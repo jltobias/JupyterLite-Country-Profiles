@@ -37,18 +37,18 @@ body[data-page="country"] { background: #e4efea; }
 .country-identity { display: flex; align-items: flex-start; gap: 13px; margin-top: 28px; }
 .story-flag {
   display: flex;
-  flex: 0 0 62px;
+  flex: 0 0 112px;
   align-items: center;
   justify-content: center;
-  width: 62px;
-  height: 54px;
+  width: 112px;
+  height: 82px;
   border: 1px solid #d7e4df;
   border-radius: 5px;
   background: #f5f8f6;
-  font-size: 2.6rem;
+  font-size: 4rem;
   line-height: 1;
 }
-.story-flag img { display: block; width: 50px; height: 50px; object-fit: contain; }
+.story-flag img { display: block; width: 100px; height: 74px; object-fit: contain; }
 .country-identity .eyebrow { font-size: .62rem; margin: 2px 0 7px; }
 .country-identity h1 { font-size: clamp(1.7rem, 2.4vw, 2.6rem); line-height: 1.1; margin: 0; }
 .story-region { margin: 20px 0 12px; color: var(--teal); font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
@@ -93,31 +93,26 @@ body[data-page="country"] { background: #e4efea; }
 .tour-controls a:hover, .tour-controls a:focus { text-decoration: underline; }
 .tour-controls span { color: #a5d8ce; font-size: .7rem; white-space: nowrap; }
 .country-map-shell { position: relative; min-width: 0; min-height: 0; overflow: hidden; background: #e5f0e9; }
-.country-map-shell #country-map { position: absolute; inset: 0; width: 100%; height: 100%; background: #e5f0e9; }
-.country-map-shell #rustgis-map { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #e5f0e9; }
+.country-map-shell #country-map { position: absolute; top: 52px; left: 0; width: 100%; height: calc(100% - 52px); background: #e5f0e9; }
+.country-map-shell #rustgis-map { position: absolute; top: 52px; left: 0; width: 100%; height: calc(100% - 52px); border: 0; background: #e5f0e9; }
 .country-map-shell [hidden] { display: none !important; }
 .country-map-shell.rustgis-active #country-map { visibility: hidden; pointer-events: none; }
 .country-map-shell.rustgis-active .map-controls, .country-map-shell.rustgis-active .map-caption { display: none; }
 .country-map-shell .leaflet-container { font: inherit; }
+.map-toolbar { position: absolute; z-index: 1200; top: 0; left: 0; right: 0; height: 52px; display: flex; align-items: center; gap: 8px; padding: 0 13px; background: #f7faf8; border-bottom: 1px solid #ccdcd4; }
 .map-topline {
-  position: absolute;
-  z-index: 800;
-  top: 24px;
-  left: 26px;
-  padding: 9px 13px;
-  border-radius: 4px;
-  background: rgba(255,255,255,.94);
-  box-shadow: 0 5px 18px rgba(21,61,66,.12);
+  white-space: nowrap;
+  padding: 5px 7px;
   font-size: .68rem;
   font-weight: 800;
   letter-spacing: .14em;
 }
 .map-topline-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); margin-right: 7px; }
-.map-mode { position: absolute; z-index: 850; top: 69px; left: 26px; display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 5px; background: rgba(255,255,255,.96); box-shadow: 0 5px 18px rgba(21,61,66,.12); }
+.map-mode { display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 5px; background: #e9f2ee; }
 .map-mode button, .map-mode a { border: 0; border-radius: 3px; padding: 7px 9px; background: transparent; color: var(--ink); font-family: inherit; font-size: .7rem; font-weight: 700; text-decoration: none; white-space: nowrap; cursor: pointer; }
 .map-mode button[aria-pressed="true"] { background: var(--deep); color: #fff; }
 .map-mode a:hover, .map-mode button:hover { text-decoration: underline; }
-.map-controls { position: absolute; z-index: 800; top: 24px; right: 25px; display: flex; gap: 5px; }
+.map-controls { display: flex; gap: 5px; margin-left: auto; }
 .map-controls button { border: 1px solid #cbdcd4; border-radius: 4px; background: rgba(255,255,255,.96); color: var(--ink); min-width: 35px; height: 35px; padding: 0 9px; font-weight: 700; box-shadow: 0 4px 12px rgba(21,61,66,.09); }
 .map-controls button:hover, .map-controls button:focus { background: #f4faf6; border-color: var(--teal); }
 .map-caption { position: absolute; z-index: 800; left: 26px; bottom: 40px; min-width: 235px; max-width: min(370px, calc(100% - 52px)); padding: 16px 19px; border-radius: 5px; color: #fff; background: rgba(8,40,52,.93); box-shadow: 0 8px 24px rgba(5,31,41,.2); }
@@ -142,12 +137,14 @@ body[data-page="country"] { background: #e4efea; }
   .country-tour { height: calc(100dvh - 112px); min-height: 620px; }
   .story-pane { flex-basis: 51%; }
   .country-identity h1 { font-size: 1.75rem; }
-  .story-flag { flex-basis: 54px; width: 54px; height: 48px; font-size: 2.25rem; }
-  .story-flag img { width: 44px; height: 44px; }
-  .map-topline { top: 12px; left: 12px; font-size: .58rem; }
-  .map-mode { top: 47px; left: 12px; max-width: calc(100% - 24px); flex-wrap: wrap; }
+  .story-flag { flex-basis: 94px; width: 94px; height: 70px; font-size: 3.3rem; }
+  .story-flag img { width: 86px; height: 64px; }
+  .map-toolbar { height: 46px; padding: 0 8px; gap: 3px; }
+  .country-map-shell #country-map, .country-map-shell #rustgis-map { top: 46px; height: calc(100% - 46px); }
+  .map-topline { display: none; }
+  .map-mode { padding: 3px; }
   .map-mode button, .map-mode a { padding: 5px 6px; font-size: .59rem; }
-  .map-controls { top: 12px; right: 12px; }
+  .map-controls button { min-width: 27px; height: 30px; padding: 0 5px; font-size: .67rem; }
   .map-caption { left: 12px; bottom: 33px; padding: 10px 12px; min-width: 0; }
   .map-caption strong { font-size: 1.15rem; }
   .country-map-credit { left: 5px; bottom: 4px; font-size: .52rem; }

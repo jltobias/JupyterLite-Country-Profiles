@@ -109,16 +109,18 @@
     <section class="country-map-shell" aria-label="Focused map of Cocos Islands">
       <div id="country-map" role="img" aria-label="Interactive map centered on Cocos Islands"></div>
       <iframe id="rustgis-map" title="RustGIS map of Cocos Islands" loading="lazy" allow="webgpu; clipboard-write" hidden></iframe>
-      <div class="map-topline"><span class="map-topline-dot" aria-hidden="true"></span> COUNTRY MAP TOUR</div>
-      <div class="map-mode" role="group" aria-label="Map view">
-        <button id="osm-view" type="button" aria-pressed="true">OpenStreetMap</button>
-        <button id="rustgis-view" type="button" aria-pressed="false">RustGIS</button>
-        <a id="rustgis-external" target="_blank" rel="noopener noreferrer" hidden>Open RustGIS ↗</a>
-      </div>
-      <div class="map-controls" aria-label="Map zoom controls">
-        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
-        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
-        <button id="zoom-reset" type="button">Reset view</button>
+      <div class="map-toolbar">
+        <div class="map-topline"><span class="map-topline-dot" aria-hidden="true"></span> COUNTRY MAP TOUR</div>
+        <div class="map-mode" role="group" aria-label="Map view">
+          <button id="osm-view" type="button" aria-pressed="true">OpenStreetMap</button>
+          <button id="rustgis-view" type="button" aria-pressed="false">RustGIS</button>
+          <a id="rustgis-external" target="_blank" rel="noopener noreferrer" hidden>Open RustGIS ↗</a>
+        </div>
+        <div class="map-controls" aria-label="Map zoom controls">
+          <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <button id="zoom-reset" type="button">Reset view</button>
+        </div>
       </div>
       <div class="map-caption">
         <span>FOCUSED COUNTRY</span>
