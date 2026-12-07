@@ -183,8 +183,8 @@ function initMapModes(country, map, healthsitesCountry) {
   const healthsitesButton = $('#healthsites-view');
   const external = $('#rustgis-external');
   const healthsitesExternal = $('#healthsites-external');
-  const boundaryUrl = new URL(`../data/boundaries/${country.iso3}.geojson`, location.href);
-  const rustgisUrl = `https://web.rustgis.app/?blank&data=${encodeURIComponent(boundaryUrl.href)}&tiles=${encodeURIComponent('https://tile.openstreetmap.org/{z}/{x}/{y}.png')}`;
+  const projectUrl = new URL(`../data/rustgis_projects/${country.iso3}.rgis`, location.href);
+  const rustgisUrl = `https://web.rustgis.app/?project=${encodeURIComponent(projectUrl.href)}`;
   external.href = rustgisUrl;
   const healthsitesUrl = healthsitesCountry ? `https://healthsites.io/map?country=${encodeURIComponent(healthsitesCountry)}` : null;
   if (healthsitesUrl) {
@@ -283,6 +283,36 @@ async function initCountry() {
   placesDownload.download = `${country.iso3}-geonames.geojson`;
   placesDownload.textContent = 'Download GeoNames places GeoJSON ↗';
   $('#geo-download').after(placesDownload);
+  const mapDownloads = document.createElement('div');
+  mapDownloads.className = 'map-layer-downloads';
+  placesDownload.after(mapDownloads);
+  const layerGuide = document.createElement('p');
+  layerGuide.textContent = 'In RustGIS, open the Contents pane and turn on the available layers. Only the country boundary and OpenStreetMap basemap are visible at first. Layer coverage varies by country.';
+  $('#geo-download').before(layerGuide);
+  const projectLink = document.createElement('a');
+  projectLink.className = 'button small';
+  projectLink.href = `../data/rustgis_projects/${country.iso3}.rgis`;
+  projectLink.download = `${country.iso3}.rgis`;
+  projectLink.textContent = 'Download RustGIS project ↗';
+  mapDownloads.append(projectLink);
+  try {
+    const manifest = await fetch('../data/rustgis_layers_manifest.json').then(response => {
+      if (!response.ok) throw new Error(`Layer manifest: HTTP ${response.status}`);
+      return response.json();
+    });
+    const available = manifest.countries[country.iso3]?.layers || {};
+    for (const [kind, label] of [['admin1', 'Administrative regions'], ['rivers', 'Rivers'], ['roads', 'Selected roads']]) {
+      if (!available[kind]) continue;
+      const download = document.createElement('a');
+      download.className = 'button small';
+      download.href = `../data/rustgis_layers/${kind}/${country.iso3}.geojson`;
+      download.download = `${country.iso3}-${kind}.geojson`;
+      download.textContent = `Download ${label} GeoJSON ↗`;
+      mapDownloads.append(download);
+    }
+  } catch (error) { console.warn('Optional map layer manifest unavailable', error); }
+  const rustgisCredit = $('.rustgis-attribution');
+  rustgisCredit.replaceChildren('Basemap © ', link('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'), ' · Boundaries, roads, rivers: ', link('Natural Earth (public domain)', 'https://www.naturalearthdata.com/about/terms-of-use/'), ' · Places: ', link('GeoNames (CC BY 4.0)', 'https://www.geonames.org/export/'));
   drawMap($('#detail-map'), country.iso3);
   const groups = [...new Set(Object.values(db.indicators).map(i => i.group))];
   for (const group of groups) {

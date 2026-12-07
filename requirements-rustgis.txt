@@ -1,0 +1,2 @@
+rustgis==0.10.0
+shapely>=2.0,<3

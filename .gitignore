@@ -4,3 +4,4 @@ lite/contents/data/
 __pycache__/
 .venv/
 .jupyterlite.doit.db
+.build/
