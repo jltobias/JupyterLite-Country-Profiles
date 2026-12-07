@@ -7,9 +7,17 @@ const svg = (name, attrs = {}) => {
   return node;
 };
 const flag = (iso2) => [...iso2].map(c => String.fromCodePoint(c.charCodeAt(0) + 127397)).join('');
+function flagIcon(iso2) {
+  const img = document.createElement('img');
+  img.src = `${base}flags/${iso2.toLowerCase()}.svg`;
+  img.alt = '';
+  img.loading = 'lazy';
+  img.onerror = () => img.replaceWith(document.createTextNode(flag(iso2)));
+  return img;
+}
 const num = (value, digits = 1) => Number(value).toLocaleString('en-US', { maximumFractionDigits: digits });
 const sourceUrl = code => `https://data.worldbank.org/indicator/${encodeURIComponent(code)}`;
-let db, geo;
+let db, geo, tourGeo;
 
 async function init() {
   try {
@@ -39,7 +47,7 @@ function initHome() {
     for (const c of matches) {
       const a = document.createElement('a');
       a.className = 'country-card'; a.href = `countries/${c.iso3}.html`;
-      const f = document.createElement('span'); f.className = 'flag'; f.textContent = flag(c.iso2); f.setAttribute('aria-hidden', 'true');
+      const f = document.createElement('span'); f.className = 'flag'; f.append(flagIcon(c.iso2)); f.setAttribute('aria-hidden', 'true');
       const label = document.createElement('span'); label.textContent = c.name;
       const code = document.createElement('small'); code.textContent = `${c.iso2} · ${c.iso3}`;
       label.append(code); a.append(f, label); list.append(a);
@@ -52,6 +60,10 @@ function initHome() {
 async function getGeo() {
   if (!geo) geo = await (await fetch(`${base}data/world.geojson`)).json();
   return geo;
+}
+async function getTourGeo() {
+  if (!tourGeo) tourGeo = await (await fetch(`${base}data/tour.geojson`)).json();
+  return tourGeo;
 }
 function featureCode(feature) {
   const p = feature.properties || {};
@@ -87,6 +99,74 @@ function drawMap(target, selected, clickable = false) {
     target.append(path);
   }
 }
+function drawFocusedMap(target, country) {
+  const feature = tourGeo.features.find(f => f.properties.iso3 === country.iso3);
+  if (!feature) throw new Error(`Missing tour outline for ${country.iso3}`);
+  const longitude = feature.properties.lon;
+  const latitude = feature.properties.lat;
+  const cosLat = Math.max(.25, Math.cos(latitude * Math.PI / 180));
+  const wrap = lon => ((((lon - longitude) + 540) % 360) - 180) * cosLat;
+  const points = rings(feature.geometry).flat();
+  const xs = points.map(p => wrap(p[0])), ys = points.map(p => p[1]);
+  const west = Math.min(...xs), east = Math.max(...xs);
+  const south = Math.min(...ys), north = Math.max(...ys);
+  const midX = (west + east) / 2, midY = (south + north) / 2;
+  let zoom = 1, panX = 0, panY = 0, width = 0, height = 0;
+  const project = ([lon, lat], scale) => [
+    width / 2 + (wrap(lon) - midX) * scale * zoom + panX,
+    height / 2 - (lat - midY) * scale * zoom + panY,
+  ];
+  const paint = () => {
+    width = Math.max(320, target.clientWidth);
+    height = Math.max(260, target.clientHeight);
+    target.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    target.replaceChildren();
+    target.append(svg('rect', { width, height, fill: '#e5f0e9' }));
+    for (let x = 0; x < width; x += 90) target.append(svg('line', { x1: x, x2: x, y1: 0, y2: height, stroke: '#d5e5dd', 'stroke-width': 1 }));
+    for (let y = 0; y < height; y += 90) target.append(svg('line', { x1: 0, x2: width, y1: y, y2: y, stroke: '#d5e5dd', 'stroke-width': 1 }));
+    const scale = Math.min(
+      (width - 100) / Math.max(.006, (east - west) * 1.5),
+      (height - 100) / Math.max(.004, (north - south) * 1.5),
+    );
+    const draw = f => {
+      const projected = rings(f.geometry).map(ring => ring.map(point => project(point, scale)));
+      const all = projected.flat();
+      if (!all.length || Math.max(...all.map(p => p[0])) < -100 || Math.min(...all.map(p => p[0])) > width + 100 ||
+          Math.max(...all.map(p => p[1])) < -100 || Math.min(...all.map(p => p[1])) > height + 100) return;
+      const d = projected.map(ring => ring.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`).join('') + 'Z').join('');
+      const selected = f.properties.iso3 === country.iso3;
+      const path = svg('path', { d, class: selected ? 'selected' : 'context' });
+      const title = svg('title'); title.textContent = f.properties.name; path.append(title);
+      target.append(path);
+    };
+    tourGeo.features.filter(f => f.properties.iso3 !== country.iso3).forEach(draw);
+    draw(feature);
+    const [cx, cy] = project([longitude, latitude], scale);
+    const tiny = (east - west) * scale * zoom < 35 || (north - south) * scale * zoom < 35;
+    target.append(svg('circle', { cx, cy, r: tiny ? 4 : 7, fill: '#123b48', stroke: '#fff', 'stroke-width': 2 }));
+    const label = svg('text', { x: cx + 13, y: cy - 12, fill: '#153640', stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke', 'font-size': 16, 'font-weight': 700 });
+    label.textContent = country.name; target.append(label);
+  };
+  $('#zoom-in').addEventListener('click', () => { zoom = Math.min(zoom * 1.5, 12); paint(); });
+  $('#zoom-out').addEventListener('click', () => { zoom = Math.max(zoom / 1.5, .5); paint(); });
+  $('#zoom-reset').addEventListener('click', () => { zoom = 1; panX = 0; panY = 0; paint(); });
+  target.addEventListener('wheel', event => {
+    event.preventDefault();
+    zoom = Math.max(.5, Math.min(12, zoom * (event.deltaY < 0 ? 1.15 : 1 / 1.15)));
+    paint();
+  }, { passive: false });
+  let drag = null;
+  target.addEventListener('pointerdown', event => { drag = [event.clientX, event.clientY]; target.setPointerCapture(event.pointerId); });
+  target.addEventListener('pointermove', event => {
+    if (!drag) return;
+    panX += event.clientX - drag[0]; panY += event.clientY - drag[1];
+    drag = [event.clientX, event.clientY]; paint();
+  });
+  target.addEventListener('pointerup', () => { drag = null; });
+  target.addEventListener('pointercancel', () => { drag = null; });
+  new ResizeObserver(paint).observe(target);
+  paint();
+}
 function link(label, href) {
   const a = document.createElement('a'); a.textContent = `${label} ↗`; a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a;
 }
@@ -119,7 +199,7 @@ async function initCountry() {
   if (!country) throw new Error('Unknown ISO code');
   const sourceIndex = await (await fetch('../data/country_sources.json')).json();
   const countrySources = sourceIndex.countries[country.iso3] || {};
-  $('#flag').textContent = flag(country.iso2); $('#flag').setAttribute('aria-label', `${country.name} flag emoji`);
+  $('#flag').replaceChildren(flagIcon(country.iso2)); $('#flag').setAttribute('aria-label', `${country.name} flag icon`);
   $('#country-name').textContent = country.name; $('#region-label').textContent = `${country.region} · ${country.subregion}`;
   $('#iso-label').textContent = country.iso3;
   const pop = latest(country.indicators['SP.POP.TOTL']);
@@ -137,9 +217,10 @@ async function initCountry() {
     const pill = document.createElement('span'); pill.textContent = `${label}: ${value}`; $('#codes').append(pill);
   }
   $('#csv-link').href = `../data/${country.iso3}.csv`;
-  $('#geo-download').href = '../data/world.geojson';
-  await getGeo(); drawMap($('#country-map'), country.iso3); drawMap($('#detail-map'), country.iso3);
-  if (!country.has_geometry) { const note = document.createElement('p'); note.className = 'muted'; note.textContent = 'No separate outline is available for this ISO entry in the Natural Earth 1:110m layer.'; $('#maps').append(note); }
+  $('#geo-download').href = '../data/tour.geojson';
+  await Promise.all([getGeo(), getTourGeo()]);
+  drawFocusedMap($('#country-map'), country);
+  drawMap($('#detail-map'), country.iso3);
   const groups = [...new Set(Object.values(db.indicators).map(i => i.group))];
   for (const group of groups) {
     const section = document.createElement('section'); section.className = 'stat-group';
@@ -184,18 +265,28 @@ async function initCountry() {
   if (countrySources.nso) more.append(link(`${countrySources.nso.agency} (UNSD listing)`, countrySources.nso.url));
   more.append(link('WHO Global Health Observatory', 'https://www.who.int/data/gho'));
   if (countrySources.who) more.append(link('WHO country health overview', countrySources.who));
+  more.append(link('WHO country profile publications', 'https://www.who.int/publications/c'));
+  more.append(link('WHO health inequality country profiles', 'https://www.who.int/data/inequality-monitor/data/country_profiles'));
   if (countrySources.unaids) more.append(link('UNAIDS country page', countrySources.unaids));
   else more.append(link('UNAIDS countries directory', sourceIndex.directories.unaids));
   more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
+  more.append(link('U.S. Census International Database', 'https://www.census.gov/programs-surveys/international-programs/about/idb.html'));
+  more.append(link('World Factbook Archive, 1990–2025', 'https://worldfactbookarchive.org/'));
+  more.append(link('World Factbook Archive source and downloads', 'https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025'));
   more.append(link('CDC 2025 Global Health Annual Report', 'https://www.cdc.gov/global-health/media/pdfs/CDC-Global-Annual-Report-FINAL_508.pdf'));
   more.append(link('Our World in Data: burden of disease', 'https://ourworldindata.org/burden-of-disease'));
   more.append(link('IHME GBD visualizations', 'https://www.healthdata.org/data-tools-practices/interactive-data-visuals'));
+  more.append(link('IHME country profiles (restricted reuse)', 'https://www.healthdata.org/research-analysis/health-by-location/profiles'));
+  more.append(link('Flag artwork: Twemoji, CC BY 4.0', 'https://github.com/jdecked/twemoji/blob/main/LICENSE-GRAPHICS'));
   const sourceNote = document.createElement('p'); sourceNote.className = 'muted';
-  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. The UNSD office directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME GBD downloads are not redistributed in this project.';
+  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. Factbook records are historical, the Census IDB uses GENC country codes, and the UNSD directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME profile data and graphics are not redistributed here.';
   $('#references').append(moreHeading, more, sourceNote);
   const index = db.countries.findIndex(c => c.iso3 === country.iso3);
+  $('#tour-count').textContent = `STOP ${index + 1} OF ${db.countries.length}`;
+  $('#progress-text').textContent = `${index + 1} / ${db.countries.length}`;
+  $('#map-caption-name').textContent = country.name;
   for (const [id, other] of [['#prev-country', db.countries[(index - 1 + db.countries.length) % db.countries.length]], ['#next-country', db.countries[(index + 1) % db.countries.length]]]) {
     $(id).href = `${other.iso3}.html`; $(id).textContent = `${id === '#prev-country' ? '←' : ''} ${other.name} ${id === '#next-country' ? '→' : ''}`;
   }

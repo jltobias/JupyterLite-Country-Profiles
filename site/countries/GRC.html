@@ -1,11 +1,126 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Open global health profile for Greece."><title>Greece | Global Health Atlas</title><link rel="stylesheet" href="../styles.css"></head>
-<body data-page="country" data-iso="GRC"><a class="skip" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="../index.html">â—‰ <span>GLOBAL HEALTH ATLAS</span></a><nav><a href="../index.html#tour">Map tour</a><a href="../explore.html">Explore</a><a href="../book/index.html">Book</a><a href="../lite/lab/index.html">Lab</a><a href="https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md">References</a></nav></header>
-<main id="main" class="wrap profile"><div class="breadcrumb"><a href="../index.html#tour">â† All places</a><span id="region-label"></span></div><section class="profile-head"><div><p class="eyebrow dark">COUNTRY PROFILE Â· <span id="iso-label">GRC</span></p><h1><span id="flag" role="img"></span> <span id="country-name">Greece</span></h1><p id="narrative" class="lead"></p><div class="code-pills" id="codes"></div></div><div class="profile-map"><svg id="country-map" viewBox="0 0 500 300" role="img" aria-label="Country outline on world map"></svg><p class="map-credit">Boundaries: Natural Earth, public domain. Map is illustrative.</p></div></section>
-<div class="tabbar" role="tablist" aria-label="Country profile sections"><button type="button" class="active" data-tab="statistics" role="tab" aria-selected="true">Statistics</button><button type="button" data-tab="maps" role="tab" aria-selected="false">Maps</button><button type="button" data-tab="animations" role="tab" aria-selected="false">Animations</button><button type="button" data-tab="media" role="tab" aria-selected="false">Photos & media</button><button type="button" data-tab="news" role="tab" aria-selected="false">News</button><button type="button" data-tab="references" role="tab" aria-selected="false">References</button></div>
-<section class="panel" id="statistics" role="tabpanel"><div class="section-head"><div><p class="eyebrow dark">THE EVIDENCE</p><h2>Statistics</h2></div><a class="button small" id="csv-link" download>Download country CSV â†—</a></div><p class="muted">Latest available observation for each World Development Indicator. Years differ by indicator and are shown below. Empty values mean no observation was available in the 2000â€“2026 snapshot.</p><div id="stats"></div><div class="chart-box"><div class="section-head"><h3>Population over time</h3><span class="muted">World Bank WDI</span></div><svg id="trend-chart" viewBox="0 0 720 250" role="img" aria-label="Population trend"></svg></div></section>
-<section class="panel hidden" id="maps" role="tabpanel"><p class="eyebrow dark">GEOGRAPHY</p><h2>Maps</h2><p>This map uses Natural Earth public domain country boundaries. Small islands and some territories may not appear at this scale.</p><svg id="detail-map" viewBox="0 0 800 400" role="img" aria-label="Location on world map"></svg><p class="map-credit">Natural Earth 1:110m cultural boundaries. Map depiction does not imply a position on sovereignty.</p><a id="geo-download" class="text-link" download>Download world boundary GeoJSON â†—</a></section>
-<section class="panel hidden" id="animations" role="tabpanel"><p class="eyebrow dark">CHANGE OVER TIME</p><h2>Animations</h2><p>Step through available annual observations for the selected indicator. Missing years are not interpolated.</p><div class="controls"><label for="animation-indicator">Indicator</label><select id="animation-indicator"></select><button type="button" id="play">Play</button><input type="range" id="year-slider" min="0" max="0" value="0" aria-label="Observation year"><strong id="animated-value"></strong></div><svg id="animation-chart" viewBox="0 0 720 250" role="img" aria-label="Indicator time series"></svg></section>
-<section class="panel hidden" id="media" role="tabpanel"><p class="eyebrow dark">OPEN MEDIA</p><h2>Photos, videos & publications</h2><p>Use these free media searches to find country material. Each Commons file has its own license and credit requirements; only individually verified Creative Commons photos should be embedded in a published country narrative.</p><div id="media-links" class="resource-grid"></div></section>
-<section class="panel hidden" id="news" role="tabpanel"><p class="eyebrow dark">CURRENT CONTEXT</p><h2>Recent global health news</h2><p>Open current search results from public health publishers. Article text and images are not copied into this project; publication dates and licensing must be checked at the source.</p><div id="news-links" class="resource-grid"></div></section>
-<section class="panel hidden" id="references" role="tabpanel"><p class="eyebrow dark">PROVENANCE</p><h2>References & downloads</h2><div id="source-links" class="resource-grid"></div><p>All numerical data shown here are from the World Bank World Development Indicators API. Indicator definitions and originating agencies are available at each source link. See the repository <a href="https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md">REFERENCES.md</a> and <a href="https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution">README attribution section</a>.</p></section>
-<div class="next-places"><a id="prev-country">â† Previous</a><a id="next-country">Next â†’</a></div></main><footer><span>Global Health Country Profiles</span><span>World Bank WDI Â· Natural Earth</span><a href="https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution">Sources & attribution â†—</a></footer><script src="../app.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Open global health map tour profile for Greece.">
+  <title>Greece | Global Health Country Tour</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../tour.css">
+</head>
+<body data-page="country" data-iso="GRC">
+  <a class="skip" href="#main">Skip to country story</a>
+  <header class="topbar">
+    <a class="brand" href="../index.html">◉ <span>GLOBAL HEALTH ATLAS</span></a>
+    <nav aria-label="Project navigation">
+      <a href="../index.html#tour">All countries</a>
+      <a href="../explore.html">Explore</a>
+      <a href="../book/index.html">Book</a>
+      <a href="../lite/lab/index.html">Lab</a>
+      <a href="https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md">References</a>
+    </nav>
+  </header>
+  <main id="main" class="country-tour">
+    <article class="story-pane" aria-labelledby="country-name">
+      <div class="story-scroll">
+        <div class="story-topline">
+          <a href="../index.html#tour">← All countries</a>
+          <span id="tour-count"></span>
+        </div>
+        <div class="country-identity">
+          <span id="flag" class="story-flag" role="img"></span>
+          <div>
+            <p class="eyebrow dark">COUNTRY PROFILE · <span id="iso-label">GRC</span></p>
+            <h1 id="country-name">Greece</h1>
+          </div>
+        </div>
+        <p id="region-label" class="story-region"></p>
+        <p id="narrative" class="lead"></p>
+        <div id="codes" class="code-pills"></div>
+
+        <div class="tabbar" role="tablist" aria-label="Country profile sections">
+          <button type="button" class="active" data-tab="statistics" role="tab" aria-selected="true">Statistics</button>
+          <button type="button" data-tab="maps" role="tab" aria-selected="false">Maps</button>
+          <button type="button" data-tab="animations" role="tab" aria-selected="false">Animations</button>
+          <button type="button" data-tab="media" role="tab" aria-selected="false">Photos & media</button>
+          <button type="button" data-tab="news" role="tab" aria-selected="false">News</button>
+          <button type="button" data-tab="references" role="tab" aria-selected="false">References</button>
+        </div>
+
+        <section class="panel" id="statistics" role="tabpanel">
+          <p class="eyebrow dark">THE EVIDENCE</p>
+          <h2>Statistics</h2>
+          <p class="muted">Latest available observation for each World Development Indicator. Years differ by indicator; blank values mean no observation in the 2000–2026 snapshot.</p>
+          <a class="button small" id="csv-link" download>Download country CSV ↗</a>
+          <div id="stats"></div>
+          <div class="chart-box">
+            <h3>Population over time</h3>
+            <p class="muted">World Bank WDI</p>
+            <svg id="trend-chart" viewBox="0 0 720 250" role="img" aria-label="Population trend"></svg>
+          </div>
+        </section>
+        <section class="panel hidden" id="maps" role="tabpanel">
+          <p class="eyebrow dark">GEOGRAPHY</p>
+          <h2>Maps</h2>
+          <p>The central map is focused on this country. Use the zoom controls to view its neighbors. Outlines come from Natural Earth and are illustrative.</p>
+          <svg id="detail-map" viewBox="0 0 800 400" role="img" aria-label="Location on world map"></svg>
+          <p class="map-credit">Global locator: Natural Earth 1:110m. Country tour: Natural Earth 1:10m. Map depiction does not imply a position on sovereignty.</p>
+          <a id="geo-download" class="text-link" download>Download ISO-coded country boundaries GeoJSON ↗</a>
+        </section>
+        <section class="panel hidden" id="animations" role="tabpanel">
+          <p class="eyebrow dark">CHANGE OVER TIME</p>
+          <h2>Animations</h2>
+          <p>Step through available annual observations. Missing years are not interpolated.</p>
+          <div class="controls">
+            <label for="animation-indicator">Indicator</label>
+            <select id="animation-indicator"></select>
+            <button type="button" id="play">Play</button>
+            <input type="range" id="year-slider" min="0" max="0" value="0" aria-label="Observation year">
+            <strong id="animated-value"></strong>
+          </div>
+          <svg id="animation-chart" viewBox="0 0 720 250" role="img" aria-label="Indicator time series"></svg>
+        </section>
+        <section class="panel hidden" id="media" role="tabpanel">
+          <p class="eyebrow dark">OPEN MEDIA</p>
+          <h2>Photos, videos & publications</h2>
+          <p>Find country material through these searches. Check each Commons file's Creative Commons license and creator credit before reuse.</p>
+          <div id="media-links" class="resource-grid"></div>
+        </section>
+        <section class="panel hidden" id="news" role="tabpanel">
+          <p class="eyebrow dark">CURRENT CONTEXT</p>
+          <h2>Recent global health news</h2>
+          <p>Open current search results from public health publishers. Article text and images are not copied into this project.</p>
+          <div id="news-links" class="resource-grid"></div>
+        </section>
+        <section class="panel hidden" id="references" role="tabpanel">
+          <p class="eyebrow dark">PROVENANCE</p>
+          <h2>References & downloads</h2>
+          <div id="source-links" class="resource-grid"></div>
+          <p>Numerical data shown here are from the World Bank World Development Indicators API. See <a href="https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md">REFERENCES.md</a> and the <a href="https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution">README attributions</a>.</p>
+        </section>
+      </div>
+      <nav class="tour-controls" aria-label="Country tour">
+        <a id="prev-country">← Previous</a>
+        <span id="progress-text"></span>
+        <a id="next-country">Next →</a>
+      </nav>
+    </article>
+    <section class="country-map-shell" aria-label="Focused map of Greece">
+      <svg id="country-map" viewBox="0 0 1000 700" role="img" aria-label="Map centered on Greece"></svg>
+      <div class="map-topline"><span class="map-topline-dot" aria-hidden="true"></span> COUNTRY MAP TOUR</div>
+      <div class="map-controls" aria-label="Map zoom controls">
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="zoom-reset" type="button">Reset view</button>
+      </div>
+      <div class="map-caption">
+        <span>FOCUSED COUNTRY</span>
+        <strong id="map-caption-name">Greece</strong>
+        <small id="map-caption-note">Natural Earth country boundary</small>
+      </div>
+      <p class="country-map-credit">Boundaries: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> 1:10m, public domain · Illustrative depiction</p>
+    </section>
+  </main>
+  <script src="../app.js" defer></script>
+</body>
+</html>

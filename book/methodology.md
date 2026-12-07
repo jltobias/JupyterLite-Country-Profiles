@@ -6,4 +6,4 @@ The numerical snapshot was fetched from the World Bank World Development Indicat
 
 Source organizations vary by indicator: UN Population Division, UNICEF, WHO, UNAIDS and others. Each indicator's original source organization and definition are retained in `site/data/countries.json`; the indicator page linked from each statistic gives current metadata. See the [README attribution table](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution).
 
-Maps use Natural Earth public-domain 1:110m country outlines. These are simplified cartographic boundaries and are not a statement on sovereignty. The presence of an ISO entry does not guarantee a separate mapped polygon or a World Bank time series.
+The focused country tour uses Natural Earth public-domain 1:10m Admin 0 map units, simplified adaptively while preserving more detail for small places; the global 2D map and globe use 1:110m country outlines. All 249 ISO entries have a tour outline, including map units for territories. These cartographic boundaries are not a statement on sovereignty. A mapped ISO entry does not guarantee a World Bank time series.

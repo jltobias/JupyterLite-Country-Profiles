@@ -125,7 +125,7 @@ def main():
 
     for country in countries:
         code = country["iso3"]
-        country["has_geometry"] = code in geo_codes
+        country["has_overview_geometry"] = code in geo_codes
         country["indicators"] = {}
         for indicator in INDICATORS:
             series = sorted(values[code].get(indicator, []), key=lambda v: v["year"])
