@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"iso3":"VAT","name":"Vatican City","lon":12.4534,"lat":41.9034},"geometry":{"type":"Polygon","coordinates":[[[12.454035,41.902752],[12.452714,41.903016],[12.453031,41.903915],[12.453983,41.903862],[12.454035,41.902752]]]}}]}

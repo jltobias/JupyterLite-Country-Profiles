@@ -76,6 +76,11 @@ def main() -> None:
 
     path = DATA / "tour.geojson"
     path.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    boundaries = DATA / "boundaries"
+    boundaries.mkdir(exist_ok=True)
+    for feature in output["features"]:
+        country_path = boundaries / f"{feature['properties']['iso3']}.geojson"
+        country_path.write_text(json.dumps({"type": "FeatureCollection", "features": [feature]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Built {len(output['features'])} country and territory outlines ({path.stat().st_size:,} bytes)")
 
 
