@@ -6,7 +6,6 @@ RustGIS Python wheel (>=0.10) is used to write its own project format.
 from __future__ import annotations
 
 import json
-import os
 from collections import defaultdict
 from pathlib import Path
 
@@ -67,8 +66,6 @@ def build():
     }
     for boundary_path in sorted((SITE / "boundaries").glob("*.geojson")):
         iso = boundary_path.stem
-        if os.environ.get("RUSTGIS_ISO") and iso != os.environ["RUSTGIS_ISO"]:
-            continue
         boundary = read(boundary_path)
         feature = boundary["features"][0]
         polygon = shape(feature["geometry"])
@@ -120,11 +117,12 @@ def build():
             if kind in layers:
                 layer = session.add_geojson(read(LAYERS / kind / f"{iso}.geojson"), name=title)
                 layer.visible = False
-        places = read(SITE / "geonames" / f"{iso}.geojson")
+        places_path = SITE / "geonames" / f"{iso}.geojson"
+        places = read(places_path)
         if places["features"]:
             layer = session.add_geojson(places, name="GeoNames places (CC BY 4.0)")
             layer.visible = False
-            layers["geonames"] = {"features": len(places["features"]), "bytes": (SITE / "geonames" / f"{iso}.geojson").stat().st_size}
+            layers["geonames"] = {"features": len(places["features"]), "bytes": len(places_path.read_text(encoding="utf-8").encode("utf-8"))}
         session.zoom_to(country)
         project_path = PROJECTS / f"{iso}.rgis"
         project_path.parent.mkdir(parents=True, exist_ok=True)

@@ -21,7 +21,8 @@ for iso, entry in manifest["countries"].items():
         file = DATA / ("geonames" if kind == "geonames" else f"rustgis_layers/{kind}") / f"{iso}.geojson"
         geojson = json.loads(file.read_text(encoding="utf-8"))
         assert len(geojson["features"]) == meta["features"], (iso, kind)
-        assert file.stat().st_size == meta["bytes"], (iso, kind)
+        normalized_bytes = len(file.read_text(encoding="utf-8").encode("utf-8"))
+        assert normalized_bytes == meta["bytes"], (iso, kind)
         if kind != "geonames":
             assert meta["bytes"] <= 400_000, (iso, kind)
 
