@@ -78,6 +78,7 @@ body[data-page="country"] { background: #e4efea; }
 .story-pane .controls { align-items: stretch; }
 .story-pane .controls label, .story-pane .controls select, .story-pane .controls input, .story-pane .controls strong { width: 100%; }
 .story-pane #detail-map { max-height: 240px; }
+.story-pane #maps .button + .button { margin: 8px 0 0 8px; }
 .tour-controls {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
@@ -124,6 +125,9 @@ body[data-page="country"] { background: #e4efea; }
 .healthsites-attribution { position: absolute; z-index: 850; left: 20px; bottom: 8px; margin: 0; padding: 3px 6px; border-radius: 3px; color: #314d56; background: rgba(255,255,255,.92); font-size: .65rem; }
 .rustgis-attribution a, .healthsites-attribution a { color: #155d69; }
 .country-map-shell .leaflet-control-attribution { font-size: .65rem; }
+.country-map-shell .leaflet-control-layers { border: 1px solid #cbdcd4; border-radius: 4px; box-shadow: 0 4px 12px rgba(21,61,66,.14); }
+.country-map-shell .leaflet-control-layers-expanded { padding: 8px 10px; font-size: .75rem; font-weight: 700; }
+.country-map-shell .leaflet-control-layers label { cursor: pointer; }
 .country-map-credit a { color: #155d69; }
 @media (max-width: 1250px) { .map-topline { display: none; } }
 @media (max-width: 900px) {

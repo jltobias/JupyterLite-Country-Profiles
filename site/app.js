@@ -126,6 +126,54 @@ function drawFocusedMap(target, country) {
   new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(target);
   return map;
 }
+function initGeoNamesLayer(country, map) {
+  const places = L.layerGroup();
+  L.control.layers(null, { 'GeoNames places': places }, { collapsed: false, position: 'topright' }).addTo(map);
+  const credit = 'Places: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0)';
+  const caption = $('#map-caption-note');
+  const defaultCaption = caption.textContent;
+  const center = tourGeo.features.find(feature => feature.properties.iso3 === country.iso3).properties.lon;
+  const wrap = lon => lon - Math.round((lon - center) / 360) * 360;
+  let loadPromise;
+  const loadPlaces = () => {
+    if (!loadPromise) loadPromise = fetch(`../data/geonames/${country.iso3}.geojson`)
+      .then(response => {
+        if (!response.ok) throw new Error(`GeoNames places: HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(data => {
+        const markers = L.geoJSON(data, {
+          pointToLayer: (feature, latlng) => L.circleMarker([latlng.lat, wrap(latlng.lng)], {
+            radius: 5, color: '#fff', weight: 1.5, fillColor: '#166d80', fillOpacity: .9,
+          }),
+          onEachFeature: (feature, layer) => {
+            const property = feature.properties;
+            const popup = document.createElement('div');
+            const name = document.createElement('strong'); name.textContent = property.name;
+            const type = document.createElement('p'); type.textContent = `GeoNames place · ${property.feature_code}`;
+            const source = document.createElement('a');
+            source.href = `https://www.geonames.org/${Number(property.geonameid)}/`;
+            source.target = '_blank'; source.rel = 'noopener noreferrer'; source.textContent = 'View GeoNames record';
+            popup.append(name, type, source); layer.bindPopup(popup);
+          },
+        });
+        places.addLayer(markers);
+        if (map.hasLayer(places)) caption.textContent = `${data.features.length} selected GeoNames places · CC BY 4.0`;
+      });
+    return loadPromise;
+  };
+  map.on('overlayadd', event => {
+    if (event.layer !== places) return;
+    map.attributionControl.addAttribution(credit);
+    caption.textContent = 'Loading GeoNames places…';
+    loadPlaces().catch(error => { loadPromise = undefined; caption.textContent = 'GeoNames places unavailable'; console.error(error); });
+  });
+  map.on('overlayremove', event => {
+    if (event.layer !== places) return;
+    map.attributionControl.removeAttribution(credit);
+    caption.textContent = defaultCaption;
+  });
+}
 function initMapModes(country, map, healthsitesCountry) {
   const shell = $('.country-map-shell');
   const frame = $('#rustgis-map');
@@ -228,6 +276,13 @@ async function initCountry() {
   const countryMap = drawFocusedMap($('#country-map'), country);
   initMapModes(country, countryMap, healthsitesCountry);
   $('#map-caption-note').textContent = 'OpenStreetMap + Natural Earth boundary';
+  initGeoNamesLayer(country, countryMap);
+  const placesDownload = document.createElement('a');
+  placesDownload.className = 'button small';
+  placesDownload.href = `../data/geonames/${country.iso3}.geojson`;
+  placesDownload.download = `${country.iso3}-geonames.geojson`;
+  placesDownload.textContent = 'Download GeoNames places GeoJSON ↗';
+  $('#geo-download').after(placesDownload);
   drawMap($('#detail-map'), country.iso3);
   const groups = [...new Set(Object.values(db.indicators).map(i => i.group))];
   for (const group of groups) {
@@ -263,8 +318,22 @@ async function initCountry() {
   );
   $('#hiv-context-links').append(
     link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'),
-    link('UNAIDS key-populations data and notes', 'https://aidsinfo.unaids.org/dataset')
+    link('UNAIDS key-populations data and notes', 'https://aidsinfo.unaids.org/dataset'),
+    link('PEPFAR public program data', 'https://data.pepfar.gov/'),
+    link('amfAR PEPFAR MER database', 'https://mer.amfar.org/')
   );
+  const tbHeading = document.createElement('h3'); tbHeading.textContent = 'Tuberculosis';
+  const tbNote = document.createElement('p');
+  tbNote.textContent = 'WHO and Stop TB publish TB profiles. WHO coverage differs from the 249-entry ISO index, so a selected profile may be unavailable. Their figures are not imported into this snapshot.';
+  const tbLinks = document.createElement('div'); tbLinks.className = 'resource-grid';
+  const whoTbProfile = `https://worldhealthorg.shinyapps.io/tb_profiles/?_inputs_=&entity_type=%22country%22&lan=%22EN%22&iso2=%22${encodeURIComponent(country.iso2)}%22`;
+  tbLinks.append(
+    link(`${country.name}: WHO TB profile`, whoTbProfile),
+    link('WHO tuberculosis data and current profiles', 'https://www.who.int/teams/global-tuberculosis-programme/data/'),
+    link('WHO Global Tuberculosis Report 2026', 'https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026'),
+    link('Stop TB interactive country dashboard', 'https://dashboards.stoptb.org/country-profile.html')
+  );
+  $('#hiv-context-links').after(tbHeading, tbNote, tbLinks);
   $('#humanitarian-links').append(
     link(countrySources.unhcr ? `${country.name}: UNHCR operational data` : 'UNHCR country directory', countrySources.unhcr || 'https://data.unhcr.org/en/countries/'),
     link(countrySources.icrc ? `${country.name}: ICRC operations` : 'ICRC where we work', countrySources.icrc || 'https://www.icrc.org/en/where-we-work'),
@@ -285,7 +354,8 @@ async function initCountry() {
   $('#comparison-links').append(
     link('Gapminder: list of countries', 'https://www.gapminder.org/tag/list-of-countries/'),
     link('Gapminder interactive tools', 'https://www.gapminder.org/tools/'),
-    link('UN SDG country profiles', 'https://unstats.un.org/sdgs/dataportal/countryprofiles/')
+    link('UN SDG country profiles', 'https://unstats.un.org/sdgs/dataportal/countryprofiles/'),
+    link('Nature Index 2025: health-sciences research leaders', 'https://www.nature.com/nature-index/research-leaders/2025/country/health-sciences/global')
   );
   $('#economic-context-links').append(
     link(`${country.name} export treemap — Harvard Atlas`, atlasTreemap),
@@ -320,6 +390,7 @@ async function initCountry() {
   more.append(link('UN Statistical Office directory', sourceIndex.directories.nso));
   if (countrySources.nso) more.append(link(`${countrySources.nso.agency} (UNSD listing)`, countrySources.nso.url));
   more.append(link('WHO Global Health Observatory', 'https://www.who.int/data/gho'));
+  more.append(link('WHO World Health Statistics 2026', 'https://www.who.int/data/gho/publications/world-health-statistics'));
   if (countrySources.who) more.append(link('WHO country health overview', countrySources.who));
   more.append(link('WHO country profile publications', 'https://www.who.int/publications/c'));
   more.append(link('WHO health inequality country profiles', 'https://www.who.int/data/inequality-monitor/data/country_profiles'));
@@ -329,12 +400,18 @@ async function initCountry() {
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
   more.append(link('Healthsites health facility map (ODbL)', 'https://healthsites.io/map'));
+  more.append(link('GeoNames gazetteer places (CC BY 4.0)', 'https://www.geonames.org/export/'));
   more.append(link('Commonwealth Fund international health system profiles', 'https://www.commonwealthfund.org/international-health-policy-center/system-profiles'));
   more.append(link('UNODC country profiles', 'https://data.unodc.org/countryprofile'));
   more.append(link('Amnesty International countries', 'https://www.amnesty.org/en/countries/'));
   more.append(link('Human Rights Watch countries', 'https://www.hrw.org/countries'));
   more.append(link('Human Dignity Trust map of criminalisation', 'https://www.humandignitytrust.org/lgbt-the-law/map-of-criminalisation/'));
   more.append(link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'));
+  more.append(link('PEPFAR public program data', 'https://data.pepfar.gov/'));
+  more.append(link('amfAR PEPFAR MER database', 'https://mer.amfar.org/'));
+  more.append(link('WHO country TB profile', whoTbProfile));
+  more.append(link('WHO Global Tuberculosis Report 2026', 'https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026'));
+  more.append(link('Stop TB country dashboard', 'https://dashboards.stoptb.org/country-profile.html'));
   more.append(link('WFP countries', 'https://www.wfp.org/countries'));
   more.append(link('UNHCR operational country data', 'https://data.unhcr.org/en/countries/'));
   more.append(link('ICRC where we work', 'https://www.icrc.org/en/where-we-work'));
@@ -345,6 +422,7 @@ async function initCountry() {
   more.append(link('WANGO worldwide NGO directory', 'https://www.wango.org/resources.aspx?section=ngodir'));
   more.append(link('Gapminder country list', 'https://www.gapminder.org/tag/list-of-countries/'));
   more.append(link('UN SDG country profiles', 'https://unstats.un.org/sdgs/dataportal/countryprofiles/'));
+  more.append(link('Nature Index 2025 health-sciences country table', 'https://www.nature.com/nature-index/research-leaders/2025/country/health-sciences/global'));
   more.append(link('Harvard Atlas of Economic Complexity', 'https://atlas.hks.harvard.edu/data-downloads/'));
   more.append(link('OEC export geomap', oecGeomap));
   more.append(link('U.S. Census International Database', 'https://www.census.gov/programs-surveys/international-programs/about/idb.html'));

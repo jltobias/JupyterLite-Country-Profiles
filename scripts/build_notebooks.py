@@ -312,7 +312,42 @@ display(pd.DataFrame([{'code': code, 'indicator': meta['label'],
                        'originating organizations': meta['source_organization']}
                       for code, meta in catalog.items()]))
 """),
-    ("markdown", "Other leads in the repository [README](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution) include WHO GHO, UNAIDS, WorldPop, Healthsites, UN Statistics, and national statistics offices. The repo documents restrictions on IHME/GBD, Our World in Data's third-party datasets, and City Population. No such datasets are bundled here.\n")])
+    ("markdown", "Other leads in the repository [README](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution) include WHO GHO, UNAIDS, WorldPop, Healthsites, UN Statistics, and national statistics offices. The [GeoNames](https://www.geonames.org/export/) place layer is CC BY 4.0 and downloadable by ISO code from the StoryMap. For HIV program context, see [PEPFAR public data](https://data.pepfar.gov/) and [amfAR MER](https://mer.amfar.org/). For TB, see [WHO country profiles](https://www.who.int/teams/global-tuberculosis-programme/data/), the [2026 Global Tuberculosis Report](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026), and [Stop TB country dashboards](https://dashboards.stoptb.org/country-profile.html). For a global statistical reference, see [WHO World Health Statistics 2026](https://www.who.int/data/gho/publications/world-health-statistics). The [Nature Index 2025 health-sciences table](https://www.nature.com/nature-index/research-leaders/2025/country/health-sciences/global) is a research-output reference with limited journal coverage. These external program, report and ranking values are not imported into the WDI charts. The repo documents restrictions on IHME/GBD, Our World in Data's third-party datasets, and City Population.\n")])
+
+book("14_geonames_places.ipynb", "14 · GeoNames place map",
+     "Map selected settlement points from the same ISO-coded GeoJSON file used by the StoryMap's GeoNames toggle. Edit `iso3` to inspect another country or territory. These are gazetteer points, **not health facilities**; the extract retains at most 80 places per entry and is not a complete settlement inventory.", [
+    ("code", """try:
+    import plotly.graph_objects as go
+except ModuleNotFoundError:
+    import piplite
+    await piplite.install('plotly')
+    import plotly.graph_objects as go
+from atlas_helpers import geonames_places, boundaries, countries
+import pandas as pd
+
+iso3 = 'KEN'
+data = geonames_places(iso3)
+features = data['features']
+outline = [f for f in boundaries('tour.geojson')['features'] if f['properties']['iso3'] == iso3]
+assert len(outline) == 1 and len(features) <= 80
+name = countries().set_index('iso3').loc[iso3, 'name']
+fig = go.Figure(go.Choropleth(geojson={'type': 'FeatureCollection', 'features': outline},
+                              locations=[iso3], z=[1], featureidkey='properties.iso3',
+                              colorscale=[[0, '#d8eee8'], [1, '#d8eee8']], showscale=False,
+                              hoverinfo='skip'))
+fig.add_trace(go.Scattergeo(lon=[f['geometry']['coordinates'][0] for f in features],
+                            lat=[f['geometry']['coordinates'][1] for f in features],
+                            text=[f['properties']['name'] for f in features],
+                            mode='markers', marker=dict(size=7, color='#16889a', line=dict(color='white', width=1)),
+                            name='Selected places', hovertemplate='%{text}<extra>GeoNames</extra>'))
+fig.update_geos(fitbounds='locations', visible=False)
+fig.update_layout(title=f'{name} ({iso3}) · {len(features)} selected GeoNames places',
+                  height=550, margin=dict(l=0, r=0, t=55, b=0))
+fig.show()
+display(pd.DataFrame([{'place': f['properties']['name'], 'GeoNames ID': f['properties']['geonameid'],
+                       'feature code': f['properties']['feature_code']} for f in features]).head(15))
+"""),
+    ("markdown", "Place data: [GeoNames cities1000 extract](https://download.geonames.org/export/dump/cities1000.zip), downloaded 7 December 2026, [CC BY 4.0](https://download.geonames.org/export/dump/readme.txt). **Attribution: GeoNames (geonames.org).** The [selection script](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/scripts/build_geonames.py) prioritizes the capital and then the largest places by GeoNames' population field, capped at 80 per ISO entry. Names, coordinates and population fields may be incomplete or outdated. Outlines: Natural Earth, public domain.\n")])
 
 print(f"Generated {len(CREATED)} notebooks:")
 for name, title in CREATED:

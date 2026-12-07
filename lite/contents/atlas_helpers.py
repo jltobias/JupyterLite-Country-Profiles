@@ -90,3 +90,11 @@ def boundaries(name="tour.geojson"):
 def source_links():
     """Load links to original country portals; these are not imported data."""
     return json.loads((DATA / "country_sources.json").read_text(encoding="utf-8"))
+
+
+def geonames_places(iso3):
+    """Load selected GeoNames CC BY 4.0 places for one ISO-3 entry."""
+    code = iso3.upper()
+    if not (len(code) == 3 and code.isalpha()):
+        raise ValueError("Use a three-letter ISO-3 code")
+    return json.loads((DATA / "geonames" / f"{code}.geojson").read_text(encoding="utf-8"))
