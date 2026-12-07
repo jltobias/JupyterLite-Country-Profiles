@@ -6,6 +6,8 @@
 - [OpenStreetMap](https://www.openstreetmap.org/copyright): live, attributed country-tour basemap; [tile usage policy](https://operations.osmfoundation.org/policies/tiles/). Tiles are not stored or prefetched.
 - [Leaflet](https://leafletjs.com/): browser map library, BSD 2-Clause license, with license text in `site/vendor/leaflet/LICENSE`.
 - [RustGIS](https://rustgis.app/): optional embedded web map using each country's public boundary GeoJSON and OpenStreetMap tiles.
+- [Healthsites](https://healthsites.io/about): linked health facility map; facility data are ODbL and the API requires a key. No facility records are included in the snapshot.
+- [Harvard Atlas of Economic Complexity](https://atlas.hks.harvard.edu/data-downloads/) and the [OEC export geomap](https://oec.world/en/visualize/geomap?dataset=hs92&flow=export&time=2024): linked trade and economic context. No trade data or graphics are copied into the health profile.
 - [Twemoji](https://github.com/jdecked/twemoji/blob/main/LICENSE-GRAPHICS): the 249 small flag SVGs, CC BY 4.0, attributed to Twitter, Inc. and other contributors.
 - [Full references](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md).
 - [UN National Statistical Offices directory](https://unstats.un.org/home/nso_sites/), [WHO Global Health Observatory](https://www.who.int/data/gho), and [UNAIDS country pages](https://www.unaids.org/en/regionscountries/countries) provide linked country research leads. They are not copied into the WDI snapshot.

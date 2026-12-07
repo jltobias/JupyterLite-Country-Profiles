@@ -47,6 +47,7 @@
         <div class="tabbar" role="tablist" aria-label="Country profile sections">
           <button type="button" class="active" data-tab="statistics" role="tab" aria-selected="true">Statistics</button>
           <button type="button" data-tab="maps" role="tab" aria-selected="false">Maps</button>
+          <button type="button" data-tab="context" role="tab" aria-selected="false">Context</button>
           <button type="button" data-tab="animations" role="tab" aria-selected="false">Animations</button>
           <button type="button" data-tab="media" role="tab" aria-selected="false">Photos & media</button>
           <button type="button" data-tab="news" role="tab" aria-selected="false">News</button>
@@ -72,6 +73,16 @@
           <svg id="detail-map" viewBox="0 0 800 400" role="img" aria-label="Location on world map"></svg>
           <p class="map-credit">Global locator: Natural Earth 1:110m. Country tour: Natural Earth 1:10m. Map depiction does not imply a position on sovereignty.</p>
           <a id="geo-download" class="text-link" download>Download this country's ISO-coded boundary GeoJSON ↗</a>
+        </section>
+        <section class="panel hidden" id="context" role="tabpanel">
+          <p class="eyebrow dark">COUNTRY LANDSCAPE</p>
+          <h2>Health assets & economic context</h2>
+          <h3>Health facilities</h3>
+          <p>Explore health facility locations through Healthsites. Its coverage and completeness vary by place; no facility records are included in this profile snapshot.</p>
+          <div id="health-asset-links" class="resource-grid"></div>
+          <h3>Trade and economy</h3>
+          <p>These external trade views help describe the wider country landscape. They are not health indicators, and their country coverage and reporting years differ from this atlas.</p>
+          <div id="economic-context-links" class="resource-grid"></div>
         </section>
         <section class="panel hidden" id="animations" role="tabpanel">
           <p class="eyebrow dark">CHANGE OVER TIME</p>

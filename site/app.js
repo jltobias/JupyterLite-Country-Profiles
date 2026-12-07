@@ -228,6 +228,20 @@ async function initCountry() {
   }
   chart($('#trend-chart'), country.indicators['SP.POP.TOTL']);
   initAnimation(country);
+  const atlasTreemap = `https://atlas.hks.harvard.edu/explore/treemap/?exporter=country-${Number(country.numeric)}`;
+  const oecGeomap = 'https://oec.world/en/visualize/geomap?dataset=hs92&flow=export&time=2024';
+  $('#health-asset-links').append(
+    link('Healthsites global health facility map', 'https://healthsites.io/map'),
+    link('Healthsites data license and project information', 'https://healthsites.io/about')
+  );
+  $('#economic-context-links').append(
+    link(`${country.name} export treemap — Harvard Atlas`, atlasTreemap),
+    link('Harvard Atlas data downloads and citation guidance', 'https://atlas.hks.harvard.edu/data-downloads/'),
+    link('OEC 2024 export geomap', oecGeomap)
+  );
+  if (country.iso3 === 'CAN' || country.iso3 === 'USA') {
+    $('#economic-context-links').append(link('Canada–US bilateral treemap example', 'https://atlas.hks.harvard.edu/explore/treemap/?importer=country-840&exporter=country-124'));
+  }
   const q = encodeURIComponent(country.name + ' global health');
   $('#media-links').append(
     link('Wikimedia Commons country photos', `https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(country.name)}`),
@@ -261,6 +275,9 @@ async function initCountry() {
   more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
+  more.append(link('Healthsites health facility map (ODbL)', 'https://healthsites.io/map'));
+  more.append(link('Harvard Atlas of Economic Complexity', 'https://atlas.hks.harvard.edu/data-downloads/'));
+  more.append(link('OEC export geomap', oecGeomap));
   more.append(link('U.S. Census International Database', 'https://www.census.gov/programs-surveys/international-programs/about/idb.html'));
   more.append(link('World Factbook Archive, 1990–2025', 'https://worldfactbookarchive.org/'));
   more.append(link('World Factbook Archive source and downloads', 'https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025'));
@@ -270,7 +287,7 @@ async function initCountry() {
   more.append(link('IHME country profiles (restricted reuse)', 'https://www.healthdata.org/research-analysis/health-by-location/profiles'));
   more.append(link('Flag artwork: Twemoji, CC BY 4.0', 'https://github.com/jdecked/twemoji/blob/main/LICENSE-GRAPHICS'));
   const sourceNote = document.createElement('p'); sourceNote.className = 'muted';
-  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. Factbook records are historical, the Census IDB uses GENC country codes, and the UNSD directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME profile data and graphics are not redistributed here.';
+  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. Trade views are economic context, not health indicators; Healthsites facility records are not included. Factbook records are historical, the Census IDB uses GENC country codes, and the UNSD directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME profile data and graphics are not redistributed here.';
   $('#references').append(moreHeading, more, sourceNote);
   const index = db.countries.findIndex(c => c.iso3 === country.iso3);
   $('#tour-count').textContent = `STOP ${index + 1} OF ${db.countries.length}`;
