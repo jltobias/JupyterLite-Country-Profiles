@@ -3,13 +3,21 @@
   "directories": {
     "nso": "https://unstats.un.org/home/nso_sites/",
     "who": "https://data.who.int/countries",
-    "unaids": "https://www.unaids.org/en/regionscountries/countries"
+    "unaids": "https://www.unaids.org/en/regionscountries/countries",
+    "wfp": "https://www.wfp.org/countries",
+    "unhcr": "https://data.unhcr.org/en/countries/",
+    "icrc": "https://www.icrc.org/en/where-we-work",
+    "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work"
   },
   "countries": {
     "AFG": {
       "nso": null,
       "who": "https://data.who.int/countries/004",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/afghanistan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/afghanistan",
+      "wfp": "https://www.wfp.org/countries/afghanistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/afghanistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/afghanistan",
+      "unhcr": "https://data.unhcr.org/en/country/afg"
     },
     "ALB": {
       "nso": {
@@ -27,7 +35,9 @@
         "url": "http://www.ons.dz"
       },
       "who": "https://data.who.int/countries/012",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/algeria"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/algeria",
+      "wfp": "https://www.wfp.org/countries/algeria",
+      "icrc": "https://www.icrc.org/en/where-we-work/algeria"
     },
     "ASM": {
       "nso": null,
@@ -50,7 +60,9 @@
         "url": "https://www.ine.gov.ao/"
       },
       "who": "https://data.who.int/countries/024",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/angola"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/angola",
+      "wfp": "https://www.wfp.org/countries/republic-angola",
+      "unhcr": "https://data.unhcr.org/en/country/ago"
     },
     "AIA": {
       "nso": {
@@ -78,7 +90,8 @@
         "url": "https://www.indec.gob.ar/"
       },
       "who": "https://data.who.int/countries/032",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/argentina"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/argentina",
+      "icrc": "https://www.icrc.org/en/where-we-work/argentina"
     },
     "ARM": {
       "nso": {
@@ -87,7 +100,11 @@
         "url": "http://www.armstat.am"
       },
       "who": "https://data.who.int/countries/051",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/armenia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/armenia",
+      "wfp": "https://www.wfp.org/countries/armenia",
+      "icrc": "https://www.icrc.org/en/where-we-work/armenia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/armenia",
+      "unhcr": "https://data.unhcr.org/en/country/arm"
     },
     "ABW": {
       "nso": {
@@ -105,7 +122,8 @@
         "url": "http://www.abs.gov.au/"
       },
       "who": "https://data.who.int/countries/036",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/australia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/australia",
+      "icrc": "https://www.icrc.org/en/where-we-work/australia"
     },
     "AUT": {
       "nso": {
@@ -123,7 +141,9 @@
         "url": "https://www.stat.gov.az/?lang=en"
       },
       "who": "https://data.who.int/countries/031",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/azerbaijan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/azerbaijan",
+      "icrc": "https://www.icrc.org/en/where-we-work/azerbaijan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/azerbaijan"
     },
     "BHS": {
       "nso": {
@@ -150,7 +170,11 @@
         "url": "http://www.bbs.gov.bd/"
       },
       "who": "https://data.who.int/countries/050",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/bangladesh"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bangladesh",
+      "wfp": "https://www.wfp.org/countries/bangladesh",
+      "icrc": "https://www.icrc.org/en/where-we-work/bangladesh",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/bangladesh",
+      "unhcr": "https://data.unhcr.org/en/country/bgd"
     },
     "BRB": {
       "nso": {
@@ -168,7 +192,9 @@
         "url": "http://belstat.gov.by"
       },
       "who": "https://data.who.int/countries/112",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/belarus"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/belarus",
+      "icrc": "https://www.icrc.org/en/where-we-work/belarus",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/belarus"
     },
     "BEL": {
       "nso": {
@@ -177,7 +203,9 @@
         "url": "http://www.statbel.fgov.be/"
       },
       "who": "https://data.who.int/countries/056",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/belgium"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/belgium",
+      "icrc": "https://www.icrc.org/en/where-we-work/belgium",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/belgium"
     },
     "BLZ": {
       "nso": {
@@ -195,7 +223,9 @@
         "url": "http://www.insae-bj.org/"
       },
       "who": "https://data.who.int/countries/204",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/benin"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/benin",
+      "wfp": "https://www.wfp.org/countries/benin",
+      "unhcr": "https://data.unhcr.org/en/country/ben"
     },
     "BMU": {
       "nso": {
@@ -213,7 +243,8 @@
         "url": "http://www.nsb.gov.bt"
       },
       "who": "https://data.who.int/countries/064",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/bhutan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bhutan",
+      "wfp": "https://www.wfp.org/countries/bhutan"
     },
     "BOL": {
       "nso": {
@@ -222,7 +253,9 @@
         "url": "http://www.ine.gob.bo/"
       },
       "who": "https://data.who.int/countries/068",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/bolivia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bolivia",
+      "wfp": "https://www.wfp.org/countries/bolivia-plurinational-state",
+      "icrc": "https://www.icrc.org/en/where-we-work/bolivia"
     },
     "BIH": {
       "nso": {
@@ -231,7 +264,8 @@
         "url": "http://www.bhas.ba"
       },
       "who": "https://data.who.int/countries/070",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/bosniaandherzegovina"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bosniaandherzegovina",
+      "icrc": "https://www.icrc.org/en/where-we-work/bosnia-and-herzegovina"
     },
     "BWA": {
       "nso": {
@@ -254,7 +288,9 @@
         "url": "http://www.ibge.gov.br/"
       },
       "who": "https://data.who.int/countries/076",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/brazil"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/brazil",
+      "icrc": "https://www.icrc.org/en/where-we-work/brazil",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil"
     },
     "IOT": {
       "nso": null,
@@ -282,7 +318,8 @@
         "url": "http://www.nsi.bg/"
       },
       "who": "https://data.who.int/countries/100",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/bulgaria"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bulgaria",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/bulgaria"
     },
     "BFA": {
       "nso": {
@@ -291,7 +328,11 @@
         "url": "http://www.insd.bf/n/"
       },
       "who": "https://data.who.int/countries/854",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/burkinafaso"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/burkinafaso",
+      "wfp": "https://www.wfp.org/countries/burkina-faso",
+      "icrc": "https://www.icrc.org/en/where-we-work/burkina-faso",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/burkina-faso",
+      "unhcr": "https://data.unhcr.org/en/country/bfa"
     },
     "BDI": {
       "nso": {
@@ -300,7 +341,11 @@
         "url": "http://www.isteebu.bi/"
       },
       "who": "https://data.who.int/countries/108",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/burundi"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/burundi",
+      "wfp": "https://www.wfp.org/countries/burundi",
+      "icrc": "https://www.icrc.org/en/where-we-work/burundi",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/burundi",
+      "unhcr": "https://data.unhcr.org/en/country/bdi"
     },
     "KHM": {
       "nso": {
@@ -309,7 +354,10 @@
         "url": "http://www.nis.gov.kh"
       },
       "who": "https://data.who.int/countries/116",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/cambodia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cambodia",
+      "wfp": "https://www.wfp.org/countries/cambodia",
+      "icrc": "https://www.icrc.org/en/where-we-work/cambodia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/cambodia"
     },
     "CMR": {
       "nso": {
@@ -318,7 +366,11 @@
         "url": "http://www.statistics-cameroon.org/"
       },
       "who": "https://data.who.int/countries/120",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/cameroon"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cameroon",
+      "wfp": "https://www.wfp.org/countries/cameroon",
+      "icrc": "https://www.icrc.org/en/where-we-work/cameroon",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/cameroon",
+      "unhcr": "https://data.unhcr.org/en/country/cmr"
     },
     "CAN": {
       "nso": {
@@ -336,7 +388,8 @@
         "url": "http://www.ine.cv"
       },
       "who": "https://data.who.int/countries/132",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/capeverde"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/capeverde",
+      "unhcr": "https://data.unhcr.org/en/country/cpv"
     },
     "BES": {
       "nso": null,
@@ -359,7 +412,11 @@
         "url": "http://www.stat-centrafrique.com/"
       },
       "who": "https://data.who.int/countries/140",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/centralafricanrepublic"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/centralafricanrepublic",
+      "wfp": "https://www.wfp.org/countries/central-african-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/central-african-republic",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/central-african-republic",
+      "unhcr": "https://data.unhcr.org/en/country/caf"
     },
     "TCD": {
       "nso": {
@@ -368,7 +425,11 @@
         "url": "http://www.inseed-tchad.org/"
       },
       "who": "https://data.who.int/countries/148",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/chad"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/chad",
+      "wfp": "https://www.wfp.org/countries/chad",
+      "icrc": "https://www.icrc.org/en/where-we-work/chad",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/chad",
+      "unhcr": "https://data.unhcr.org/en/country/tcd"
     },
     "CHL": {
       "nso": {
@@ -386,7 +447,9 @@
         "url": "http://www.stats.gov.cn"
       },
       "who": "https://data.who.int/countries/156",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/china"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/china",
+      "wfp": "https://www.wfp.org/countries/china",
+      "icrc": "https://www.icrc.org/en/where-we-work/china"
     },
     "CXR": {
       "nso": null,
@@ -405,12 +468,17 @@
         "url": "http://www.dane.gov.co/"
       },
       "who": "https://data.who.int/countries/170",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/colombia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/colombia",
+      "wfp": "https://www.wfp.org/countries/colombia",
+      "icrc": "https://www.icrc.org/en/where-we-work/colombia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/colombia",
+      "unhcr": "https://data.unhcr.org/en/country/col"
     },
     "COM": {
       "nso": null,
       "who": "https://data.who.int/countries/174",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/comoros"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/comoros",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/comoros"
     },
     "COG": {
       "nso": {
@@ -419,12 +487,17 @@
         "url": "http://www.cnsee.org/"
       },
       "who": "https://data.who.int/countries/178",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/congo"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/congo",
+      "wfp": "https://www.wfp.org/countries/congo"
     },
     "COD": {
       "nso": null,
       "who": "https://data.who.int/countries/180",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticrepublicofthecongo"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticrepublicofthecongo",
+      "wfp": "https://www.wfp.org/countries/democratic-republic-congo",
+      "icrc": "https://www.icrc.org/en/where-we-work/democratic-republic-congo",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/democratic-republic-congo",
+      "unhcr": "https://data.unhcr.org/en/country/cod"
     },
     "COK": {
       "nso": {
@@ -460,7 +533,8 @@
         "url": "http://www.one.cu/"
       },
       "who": "https://data.who.int/countries/192",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/cuba"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cuba",
+      "wfp": "https://www.wfp.org/countries/cuba"
     },
     "CUW": {
       "nso": {
@@ -496,7 +570,11 @@
         "url": "http://www.ins.ci/"
       },
       "who": "https://data.who.int/countries/384",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ctedivoire"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ctedivoire",
+      "wfp": "https://www.wfp.org/countries/cote-divoire",
+      "icrc": "https://www.icrc.org/en/where-we-work/cote-divoire",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ivory-coast",
+      "unhcr": "https://data.unhcr.org/en/country/civ"
     },
     "DNK": {
       "nso": {
@@ -514,7 +592,10 @@
         "url": "http://www.ministere-finances.dj/"
       },
       "who": "https://data.who.int/countries/262",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/djibouti"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/djibouti",
+      "wfp": "https://www.wfp.org/countries/djibouti",
+      "icrc": "https://www.icrc.org/en/where-we-work/djibouti",
+      "unhcr": "https://data.unhcr.org/en/country/dji"
     },
     "DMA": {
       "nso": null,
@@ -528,7 +609,8 @@
         "url": "http://www.one.gob.do/"
       },
       "who": "https://data.who.int/countries/214",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/dominicanrepublic"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/dominicanrepublic",
+      "wfp": "https://www.wfp.org/countries/dominican-republic"
     },
     "ECU": {
       "nso": {
@@ -537,7 +619,10 @@
         "url": "http://www.ecuadorencifras.gob.ec/"
       },
       "who": "https://data.who.int/countries/218",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ecuador"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ecuador",
+      "wfp": "https://www.wfp.org/countries/ecuador",
+      "icrc": "https://www.icrc.org/en/where-we-work/ecuador",
+      "unhcr": "https://data.unhcr.org/en/country/ecu"
     },
     "EGY": {
       "nso": {
@@ -546,7 +631,11 @@
         "url": "http://www.capmas.gov.eg/"
       },
       "who": "https://data.who.int/countries/818",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/egypt"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/egypt",
+      "wfp": "https://www.wfp.org/countries/egypt",
+      "icrc": "https://www.icrc.org/en/where-we-work/egypt",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/egypt",
+      "unhcr": "https://data.unhcr.org/en/country/egy"
     },
     "SLV": {
       "nso": {
@@ -555,7 +644,10 @@
         "url": "http://www.digestyc.gob.sv/"
       },
       "who": "https://data.who.int/countries/222",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/elsalvador"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/elsalvador",
+      "wfp": "https://www.wfp.org/countries/el-salvador",
+      "icrc": "https://www.icrc.org/en/where-we-work/el-salvador",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/el-salvador"
     },
     "GNQ": {
       "nso": {
@@ -587,7 +679,9 @@
         "url": "http://www.swazistats.org.sz/"
       },
       "who": "https://data.who.int/countries/748",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/swaziland"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/swaziland",
+      "wfp": "https://www.wfp.org/countries/eswatini",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/eswatini"
     },
     "ETH": {
       "nso": {
@@ -596,7 +690,11 @@
         "url": "http://www.csa.gov.et/"
       },
       "who": "https://data.who.int/countries/231",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ethiopia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ethiopia",
+      "wfp": "https://www.wfp.org/countries/ethiopia",
+      "icrc": "https://www.icrc.org/en/where-we-work/ethiopia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ethiopia",
+      "unhcr": "https://data.unhcr.org/en/country/eth"
     },
     "FLK": {
       "nso": null,
@@ -619,7 +717,8 @@
         "url": "http://www.statsfiji.gov.fj"
       },
       "who": "https://data.who.int/countries/242",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/fiji"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/fiji",
+      "icrc": "https://www.icrc.org/en/where-we-work/fiji"
     },
     "FIN": {
       "nso": {
@@ -637,7 +736,9 @@
         "url": "http://www.insee.fr/"
       },
       "who": "https://data.who.int/countries/250",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/france"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/france",
+      "icrc": "https://www.icrc.org/en/where-we-work/france",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france"
     },
     "GUF": {
       "nso": null,
@@ -661,7 +762,8 @@
         "url": "http://www.stat-gabon.org/"
       },
       "who": "https://data.who.int/countries/266",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/gabon"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/gabon",
+      "unhcr": "https://data.unhcr.org/en/country/gab"
     },
     "GMB": {
       "nso": {
@@ -670,7 +772,9 @@
         "url": "http://www.gbos.gm/"
       },
       "who": "https://data.who.int/countries/270",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/gambia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/gambia",
+      "wfp": "https://www.wfp.org/countries/gambia",
+      "unhcr": "https://data.unhcr.org/en/country/gmb"
     },
     "GEO": {
       "nso": {
@@ -679,7 +783,8 @@
         "url": "http://www.geostat.ge/index.php?lang=eng"
       },
       "who": "https://data.who.int/countries/268",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/georgia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/georgia",
+      "icrc": "https://www.icrc.org/en/where-we-work/georgia"
     },
     "DEU": {
       "nso": {
@@ -697,7 +802,9 @@
         "url": "http://www.statsghana.gov.gh/"
       },
       "who": "https://data.who.int/countries/288",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ghana"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ghana",
+      "wfp": "https://www.wfp.org/countries/ghana",
+      "unhcr": "https://data.unhcr.org/en/country/gha"
     },
     "GIB": {
       "nso": null,
@@ -711,7 +818,8 @@
         "url": "http://www.statistics.gr/"
       },
       "who": "https://data.who.int/countries/300",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/greece"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/greece",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/greece"
     },
     "GRL": {
       "nso": {
@@ -748,7 +856,11 @@
         "url": "http://www.ine.gob.gt/"
       },
       "who": "https://data.who.int/countries/320",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/guatemala"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guatemala",
+      "wfp": "https://www.wfp.org/countries/guatemala",
+      "icrc": "https://www.icrc.org/en/where-we-work/guatemala",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guatemala",
+      "unhcr": "https://data.unhcr.org/en/country/gtm"
     },
     "GGY": {
       "nso": null,
@@ -762,7 +874,10 @@
         "url": "http://www.stat-guinee.org/"
       },
       "who": "https://data.who.int/countries/324",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea",
+      "wfp": "https://www.wfp.org/countries/guinea",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guinea",
+      "unhcr": "https://data.unhcr.org/en/country/gin"
     },
     "GNB": {
       "nso": {
@@ -771,7 +886,10 @@
         "url": "http://www.stat-guinebissau.com/"
       },
       "who": "https://data.who.int/countries/624",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea-bissau"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea-bissau",
+      "wfp": "https://www.wfp.org/countries/guinea-bissau",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guinea-bissau",
+      "unhcr": "https://data.unhcr.org/en/country/gnb"
     },
     "GUY": {
       "nso": {
@@ -789,7 +907,10 @@
         "url": "http://www.ihsi.ht/"
       },
       "who": "https://data.who.int/countries/332",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/haiti"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/haiti",
+      "wfp": "https://www.wfp.org/countries/haiti",
+      "icrc": "https://www.icrc.org/en/where-we-work/haiti",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/haiti"
     },
     "HMD": {
       "nso": null,
@@ -803,7 +924,11 @@
         "url": "https://www.ine.gob.hn/V3/"
       },
       "who": "https://data.who.int/countries/340",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/honduras"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/honduras",
+      "wfp": "https://www.wfp.org/countries/honduras",
+      "icrc": "https://www.icrc.org/en/where-we-work/honduras",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/honduras",
+      "unhcr": "https://data.unhcr.org/en/country/hnd"
     },
     "HKG": {
       "nso": {
@@ -812,7 +937,8 @@
         "url": "http://www.censtatd.gov.hk"
       },
       "who": null,
-      "unaids": null
+      "unaids": null,
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/hong-kong"
     },
     "HUN": {
       "nso": {
@@ -821,7 +947,8 @@
         "url": "http://www.ksh.hu/?lang=en"
       },
       "who": "https://data.who.int/countries/348",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/hungary"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/hungary",
+      "icrc": "https://www.icrc.org/en/where-we-work/hungary"
     },
     "ISL": {
       "nso": {
@@ -839,7 +966,10 @@
         "url": "http://www.mospi.gov.in"
       },
       "who": "https://data.who.int/countries/356",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/india"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/india",
+      "wfp": "https://www.wfp.org/countries/india",
+      "icrc": "https://www.icrc.org/en/where-we-work/india",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india"
     },
     "IDN": {
       "nso": {
@@ -848,7 +978,9 @@
         "url": "http://www.bps.go.id"
       },
       "who": "https://data.who.int/countries/360",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/indonesia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/indonesia",
+      "wfp": "https://www.wfp.org/countries/indonesia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia"
     },
     "IRN": {
       "nso": {
@@ -857,7 +989,11 @@
         "url": "http://www.amar.org.ir/"
       },
       "who": "https://data.who.int/countries/364",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/islamicrepublicofiran"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/islamicrepublicofiran",
+      "wfp": "https://www.wfp.org/countries/iran-islamic-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/iran",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iran",
+      "unhcr": "https://data.unhcr.org/en/country/irn"
     },
     "IRQ": {
       "nso": {
@@ -866,7 +1002,11 @@
         "url": "http://cosit.gov.iq/english/index.php"
       },
       "who": "https://data.who.int/countries/368",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/iraq"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/iraq",
+      "wfp": "https://www.wfp.org/countries/iraq",
+      "icrc": "https://www.icrc.org/en/where-we-work/iraq",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iraq",
+      "unhcr": "https://data.unhcr.org/en/country/irq"
     },
     "IRL": {
       "nso": {
@@ -875,7 +1015,8 @@
         "url": "http://www.cso.ie"
       },
       "who": "https://data.who.int/countries/372",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ireland"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ireland",
+      "icrc": "https://www.icrc.org/en/where-we-work/ireland"
     },
     "IMN": {
       "nso": null,
@@ -898,7 +1039,8 @@
         "url": "http://www.istat.it/"
       },
       "who": "https://data.who.int/countries/380",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/italy"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/italy",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy"
     },
     "JAM": {
       "nso": {
@@ -907,7 +1049,8 @@
         "url": "http://www.statinja.gov.jm/"
       },
       "who": "https://data.who.int/countries/388",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/jamaica"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/jamaica",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/jamaica"
     },
     "JPN": {
       "nso": {
@@ -916,7 +1059,8 @@
         "url": "http://www.soumu.go.jp/english/dgpp_ss/seido/guide/2011ver/07.htm"
       },
       "who": "https://data.who.int/countries/392",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/japan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/japan",
+      "icrc": "https://www.icrc.org/en/where-we-work/japan"
     },
     "JEY": {
       "nso": null,
@@ -930,7 +1074,11 @@
         "url": "http://www.dos.gov.jo"
       },
       "who": "https://data.who.int/countries/400",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/jordan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/jordan",
+      "wfp": "https://www.wfp.org/countries/jordan",
+      "icrc": "https://www.icrc.org/en/where-we-work/jordan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/jordan",
+      "unhcr": "https://data.unhcr.org/en/country/jor"
     },
     "KAZ": {
       "nso": {
@@ -939,7 +1087,10 @@
         "url": "http://www.stat.gov.kz/"
       },
       "who": "https://data.who.int/countries/398",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/kazakhstan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kazakhstan",
+      "icrc": "https://www.icrc.org/en/where-we-work/kazakhstan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kazakhstan",
+      "unhcr": "https://data.unhcr.org/en/country/kaz"
     },
     "KEN": {
       "nso": {
@@ -948,7 +1099,11 @@
         "url": "http://www.knbs.or.ke/"
       },
       "who": "https://data.who.int/countries/404",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/kenya"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kenya",
+      "wfp": "https://www.wfp.org/countries/kenya",
+      "icrc": "https://www.icrc.org/en/where-we-work/kenya",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kenya",
+      "unhcr": "https://data.unhcr.org/en/country/ken"
     },
     "KIR": {
       "nso": {
@@ -957,7 +1112,8 @@
         "url": "http://www.spc.int/prism/Country/KI/Stats/"
       },
       "who": "https://data.who.int/countries/296",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/kiribati"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kiribati",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kiribati"
     },
     "KWT": {
       "nso": {
@@ -975,7 +1131,10 @@
         "url": "http://www.stat.kg"
       },
       "who": "https://data.who.int/countries/417",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/kyrgyzstan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kyrgyzstan",
+      "wfp": "https://www.wfp.org/countries/kyrgyz-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/kyrgyzstan",
+      "unhcr": "https://data.unhcr.org/en/country/kgz"
     },
     "LAO": {
       "nso": {
@@ -984,7 +1143,8 @@
         "url": "http://www.lsb.gov.la/"
       },
       "who": "https://data.who.int/countries/418",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/laopeoplesdemocraticrepublic"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/laopeoplesdemocraticrepublic",
+      "wfp": "https://www.wfp.org/countries/lao-peoples-democratic-republic"
     },
     "LVA": {
       "nso": {
@@ -993,7 +1153,8 @@
         "url": "http://www.csb.lv/"
       },
       "who": "https://data.who.int/countries/428",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/latvia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/latvia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/latvia"
     },
     "LBN": {
       "nso": {
@@ -1002,7 +1163,11 @@
         "url": "http://www.cas.gov.lb/"
       },
       "who": "https://data.who.int/countries/422",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/lebanon"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lebanon",
+      "wfp": "https://www.wfp.org/countries/lebanon",
+      "icrc": "https://www.icrc.org/en/where-we-work/lebanon",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/lebanon",
+      "unhcr": "https://data.unhcr.org/en/country/lbn"
     },
     "LSO": {
       "nso": {
@@ -1011,7 +1176,8 @@
         "url": "http://www.bos.gov.ls/"
       },
       "who": "https://data.who.int/countries/426",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/lesotho"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lesotho",
+      "wfp": "https://www.wfp.org/countries/lesotho"
     },
     "LBR": {
       "nso": {
@@ -1020,7 +1186,10 @@
         "url": "http://www.tlcafrica.com/lisgis/lisgis.htm"
       },
       "who": "https://data.who.int/countries/430",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/liberia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/liberia",
+      "wfp": "https://www.wfp.org/countries/liberia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/liberia",
+      "unhcr": "https://data.unhcr.org/en/country/lbr"
     },
     "LBY": {
       "nso": {
@@ -1029,7 +1198,11 @@
         "url": "http://www.bsc.ly/"
       },
       "who": "https://data.who.int/countries/434",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/libya"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/libya",
+      "wfp": "https://www.wfp.org/countries/libya",
+      "icrc": "https://www.icrc.org/en/where-we-work/libya",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/libya",
+      "unhcr": "https://data.unhcr.org/en/country/lby"
     },
     "LIE": {
       "nso": {
@@ -1047,7 +1220,8 @@
         "url": "http://www.stat.gov.lt"
       },
       "who": "https://data.who.int/countries/440",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/lithuania"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lithuania",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/lithuania"
     },
     "LUX": {
       "nso": {
@@ -1056,7 +1230,8 @@
         "url": "http://www.statec.lu/"
       },
       "who": "https://data.who.int/countries/442",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/luxembourg"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/luxembourg",
+      "icrc": "https://www.icrc.org/en/where-we-work/luxembourg"
     },
     "MAC": {
       "nso": {
@@ -1074,7 +1249,9 @@
         "url": "http://www.instat.mg/"
       },
       "who": "https://data.who.int/countries/450",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/madagascar"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/madagascar",
+      "wfp": "https://www.wfp.org/countries/madagascar",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/madagascar"
     },
     "MWI": {
       "nso": {
@@ -1083,7 +1260,10 @@
         "url": "http://www.nsomalawi.mw/"
       },
       "who": "https://data.who.int/countries/454",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/malawi"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/malawi",
+      "wfp": "https://www.wfp.org/countries/malawi",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/malawi",
+      "unhcr": "https://data.unhcr.org/en/country/mwi"
     },
     "MYS": {
       "nso": {
@@ -1092,7 +1272,9 @@
         "url": "https://www.dosm.gov.my/v1/"
       },
       "who": "https://data.who.int/countries/458",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/malaysia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/malaysia",
+      "icrc": "https://www.icrc.org/en/where-we-work/malaysia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/malaysia"
     },
     "MDV": {
       "nso": {
@@ -1110,7 +1292,11 @@
         "url": "http://www.instat-mali.org/"
       },
       "who": "https://data.who.int/countries/466",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/mali"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mali",
+      "wfp": "https://www.wfp.org/countries/mali",
+      "icrc": "https://www.icrc.org/en/where-we-work/mali",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mali",
+      "unhcr": "https://data.unhcr.org/en/country/mli"
     },
     "MLT": {
       "nso": {
@@ -1142,7 +1328,10 @@
         "url": "http://www.ons.mr"
       },
       "who": "https://data.who.int/countries/478",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/mauritania"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mauritania",
+      "wfp": "https://www.wfp.org/countries/mauritania",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mauritania",
+      "unhcr": "https://data.unhcr.org/en/country/mrt"
     },
     "MUS": {
       "nso": {
@@ -1165,7 +1354,10 @@
         "url": "http://www.inegi.org.mx/"
       },
       "who": "https://data.who.int/countries/484",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/mexico"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mexico",
+      "icrc": "https://www.icrc.org/en/where-we-work/mexico",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mexico",
+      "unhcr": "https://data.unhcr.org/en/country/mex"
     },
     "FSM": {
       "nso": {
@@ -1183,7 +1375,9 @@
         "url": "http://www.statistica.md/?lang=en"
       },
       "who": "https://data.who.int/countries/498",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofmoldova"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofmoldova",
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-moldova",
+      "unhcr": "https://data.unhcr.org/en/country/mda"
     },
     "MCO": {
       "nso": {
@@ -1233,7 +1427,11 @@
         "url": "http://www.ine.gov.mz/"
       },
       "who": "https://data.who.int/countries/508",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/mozambique"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mozambique",
+      "wfp": "https://www.wfp.org/countries/mozambique",
+      "icrc": "https://www.icrc.org/en/where-we-work/mozambique",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mozambique",
+      "unhcr": "https://data.unhcr.org/en/country/moz"
     },
     "MMR": {
       "nso": {
@@ -1242,7 +1440,10 @@
         "url": "http://www.csostat.gov.mm/"
       },
       "who": "https://data.who.int/countries/104",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/myanmar"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/myanmar",
+      "wfp": "https://www.wfp.org/countries/myanmar",
+      "icrc": "https://www.icrc.org/en/where-we-work/myanmar",
+      "unhcr": "https://data.unhcr.org/en/country/mmr"
     },
     "NAM": {
       "nso": {
@@ -1251,7 +1452,8 @@
         "url": "http://www.npc.gov.na/cbs/index.htm"
       },
       "who": "https://data.who.int/countries/516",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/namibia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/namibia",
+      "wfp": "https://www.wfp.org/countries/namibia"
     },
     "NRU": {
       "nso": {
@@ -1269,7 +1471,9 @@
         "url": "http://www.cbs.gov.np/"
       },
       "who": "https://data.who.int/countries/524",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/nepal"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nepal",
+      "wfp": "https://www.wfp.org/countries/nepal",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nepal"
     },
     "NLD": {
       "nso": {
@@ -1301,7 +1505,9 @@
         "url": "http://www.inide.gob.ni/"
       },
       "who": "https://data.who.int/countries/558",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/nicaragua"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nicaragua",
+      "wfp": "https://www.wfp.org/countries/nicaragua",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nicaragua"
     },
     "NER": {
       "nso": {
@@ -1310,7 +1516,8 @@
         "url": "http://www.stat-niger.org/"
       },
       "who": "https://data.who.int/countries/562",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/niger"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/niger",
+      "wfp": "https://www.wfp.org/countries/niger"
     },
     "NGA": {
       "nso": {
@@ -1319,7 +1526,11 @@
         "url": "http://www.nigerianstat.gov.ng"
       },
       "who": "https://data.who.int/countries/566",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/nigeria"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nigeria",
+      "wfp": "https://www.wfp.org/countries/nigeria",
+      "icrc": "https://www.icrc.org/en/where-we-work/nigeria",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nigeria",
+      "unhcr": "https://data.unhcr.org/en/country/nga"
     },
     "NIU": {
       "nso": {
@@ -1338,7 +1549,9 @@
     "PRK": {
       "nso": null,
       "who": "https://data.who.int/countries/408",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticpeoplesrepublicofkorea"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticpeoplesrepublicofkorea",
+      "wfp": "https://www.wfp.org/countries/democratic-peoples-republic-korea",
+      "icrc": "https://www.icrc.org/en/where-we-work/democratic-peoples-republic-korea"
     },
     "MKD": {
       "nso": {
@@ -1383,7 +1596,11 @@
         "url": "http://www.pbs.gov.pk/ "
       },
       "who": "https://data.who.int/countries/586",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/pakistan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/pakistan",
+      "wfp": "https://www.wfp.org/countries/pakistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/pakistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/pakistan",
+      "unhcr": "https://data.unhcr.org/en/country/pak"
     },
     "PLW": {
       "nso": {
@@ -1401,7 +1618,9 @@
         "url": "http://www.pcbs.gov.ps"
       },
       "who": null,
-      "unaids": null
+      "unaids": null,
+      "wfp": "https://www.wfp.org/countries/palestine",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/palestine"
     },
     "PAN": {
       "nso": {
@@ -1410,7 +1629,9 @@
         "url": "http://www.contraloria.gob.pa/inec/"
       },
       "who": "https://data.who.int/countries/591",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/panama"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/panama",
+      "icrc": "https://www.icrc.org/en/where-we-work/panama",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/panama"
     },
     "PNG": {
       "nso": {
@@ -1419,7 +1640,9 @@
         "url": "http://www.nso.gov.pg/"
       },
       "who": "https://data.who.int/countries/598",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/papuanewguinea"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/papuanewguinea",
+      "icrc": "https://www.icrc.org/en/where-we-work/papua-new-guinea",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/papua-new-guinea"
     },
     "PRY": {
       "nso": {
@@ -1437,7 +1660,9 @@
         "url": "http://www.inei.gob.pe/"
       },
       "who": "https://data.who.int/countries/604",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/peru"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/peru",
+      "wfp": "https://www.wfp.org/countries/peru",
+      "icrc": "https://www.icrc.org/en/where-we-work/peru"
     },
     "PHL": {
       "nso": {
@@ -1446,7 +1671,10 @@
         "url": "http://www.psa.gov.ph/"
       },
       "who": "https://data.who.int/countries/608",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/philippines"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/philippines",
+      "wfp": "https://www.wfp.org/countries/philippines",
+      "icrc": "https://www.icrc.org/en/where-we-work/philippines",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines"
     },
     "PCN": {
       "nso": null,
@@ -1460,7 +1688,9 @@
         "url": "http://www.stat.gov.pl/"
       },
       "who": "https://data.who.int/countries/616",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/poland"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/poland",
+      "icrc": "https://www.icrc.org/en/where-we-work/poland",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/poland"
     },
     "PRT": {
       "nso": {
@@ -1492,7 +1722,8 @@
         "url": "http://www.insse.ro/"
       },
       "who": "https://data.who.int/countries/642",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/romania"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/romania",
+      "icrc": "https://www.icrc.org/en/where-we-work/romania"
     },
     "RUS": {
       "nso": {
@@ -1501,7 +1732,8 @@
         "url": "http://www.gks.ru"
       },
       "who": "https://data.who.int/countries/643",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/russianfederation"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/russianfederation",
+      "icrc": "https://www.icrc.org/en/where-we-work/russia"
     },
     "RWA": {
       "nso": {
@@ -1510,7 +1742,10 @@
         "url": "http://www.statistics.gov.rw/"
       },
       "who": "https://data.who.int/countries/646",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/rwanda"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/rwanda",
+      "wfp": "https://www.wfp.org/countries/rwanda",
+      "icrc": "https://www.icrc.org/en/where-we-work/rwanda",
+      "unhcr": "https://data.unhcr.org/en/country/rwa"
     },
     "REU": {
       "nso": null,
@@ -1551,7 +1786,11 @@
         "url": "http://www.ansd.sn/"
       },
       "who": "https://data.who.int/countries/686",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/senegal"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/senegal",
+      "wfp": "https://www.wfp.org/countries/senegal",
+      "icrc": "https://www.icrc.org/en/where-we-work/senegal",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/senegal",
+      "unhcr": "https://data.unhcr.org/en/country/sen"
     },
     "SRB": {
       "nso": {
@@ -1560,7 +1799,9 @@
         "url": "http://webrzs.stat.gov.rs/WebSite/"
       },
       "who": "https://data.who.int/countries/688",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/serbia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/serbia",
+      "icrc": "https://www.icrc.org/en/where-we-work/serbia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/serbia"
     },
     "SYC": {
       "nso": {
@@ -1578,7 +1819,10 @@
         "url": "http://www.statistics.sl/"
       },
       "who": "https://data.who.int/countries/694",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/sierraleone"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sierraleone",
+      "wfp": "https://www.wfp.org/countries/sierra-leone",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sierra-leone",
+      "unhcr": "https://data.unhcr.org/en/country/sle"
     },
     "SGP": {
       "nso": {
@@ -1628,7 +1872,10 @@
     "SOM": {
       "nso": null,
       "who": "https://data.who.int/countries/706",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/somalia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/somalia",
+      "wfp": "https://www.wfp.org/countries/somalia",
+      "icrc": "https://www.icrc.org/en/where-we-work/somalia",
+      "unhcr": "https://data.unhcr.org/en/country/som"
     },
     "ZAF": {
       "nso": {
@@ -1637,7 +1884,9 @@
         "url": "http://www.statssa.gov.za"
       },
       "who": "https://data.who.int/countries/710",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/southafrica"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/southafrica",
+      "icrc": "https://www.icrc.org/en/where-we-work/south-africa",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/south-africa"
     },
     "SGS": {
       "nso": null,
@@ -1651,7 +1900,8 @@
         "url": "http://kostat.go.kr"
       },
       "who": "https://data.who.int/countries/410",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofkorea"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofkorea",
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-korea"
     },
     "SSD": {
       "nso": {
@@ -1660,7 +1910,11 @@
         "url": "http://ssnbs.org/"
       },
       "who": "https://data.who.int/countries/728",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/southsudan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/southsudan",
+      "wfp": "https://www.wfp.org/countries/south-sudan",
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-south-sudan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/south-sudan",
+      "unhcr": "https://data.unhcr.org/en/country/ssd"
     },
     "ESP": {
       "nso": {
@@ -1678,7 +1932,10 @@
         "url": "http://www.statistics.gov.lk/"
       },
       "who": "https://data.who.int/countries/144",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/srilanka"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/srilanka",
+      "wfp": "https://www.wfp.org/countries/sri-lanka",
+      "icrc": "https://www.icrc.org/en/where-we-work/sri-lanka",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sri-lanka"
     },
     "BLM": {
       "nso": null,
@@ -1730,7 +1987,11 @@
         "url": "http://www.cbs.gov.sd"
       },
       "who": "https://data.who.int/countries/729",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/sudan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sudan",
+      "wfp": "https://www.wfp.org/countries/sudan",
+      "icrc": "https://www.icrc.org/en/where-we-work/sudan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sudan",
+      "unhcr": "https://data.unhcr.org/en/country/sdn"
     },
     "SUR": {
       "nso": {
@@ -1762,7 +2023,8 @@
         "url": "http://www.bfs.admin.ch"
       },
       "who": "https://data.who.int/countries/756",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/switzerland"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/switzerland",
+      "icrc": "https://www.icrc.org/en/where-we-work/switzerland"
     },
     "SYR": {
       "nso": {
@@ -1771,7 +2033,11 @@
         "url": "http://www.cbssyr.org"
       },
       "who": "https://data.who.int/countries/760",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/syria"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/syria",
+      "wfp": "https://www.wfp.org/countries/syrian-arab-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/syria",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/syria",
+      "unhcr": "https://data.unhcr.org/en/country/syr"
     },
     "STP": {
       "nso": {
@@ -1780,7 +2046,8 @@
         "url": "http://www.ine.st/"
       },
       "who": "https://data.who.int/countries/678",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/saotomeandprincipe"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saotomeandprincipe",
+      "wfp": "https://www.wfp.org/countries/sao-tome-and-principe"
     },
     "TWN": {
       "nso": null,
@@ -1794,7 +2061,11 @@
         "url": "http://www.stat.tj/"
       },
       "who": "https://data.who.int/countries/762",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/tajikistan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tajikistan",
+      "wfp": "https://www.wfp.org/countries/tajikistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/tajikistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/tajikistan",
+      "unhcr": "https://data.unhcr.org/en/country/tjk"
     },
     "TZA": {
       "nso": {
@@ -1803,7 +2074,10 @@
         "url": "http://www.nbs.go.tz/"
       },
       "who": "https://data.who.int/countries/834",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedrepublicoftanzania"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedrepublicoftanzania",
+      "wfp": "https://www.wfp.org/countries/tanzania",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/tanzania",
+      "unhcr": "https://data.unhcr.org/en/country/tza"
     },
     "THA": {
       "nso": {
@@ -1812,7 +2086,9 @@
         "url": "http://www.nso.go.th"
       },
       "who": "https://data.who.int/countries/764",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/thailand"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/thailand",
+      "icrc": "https://www.icrc.org/en/where-we-work/thailand",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/thailand"
     },
     "TLS": {
       "nso": {
@@ -1821,7 +2097,8 @@
         "url": "http://dne.mof.gov.tl/index.htm"
       },
       "who": "https://data.who.int/countries/626",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/timor-leste"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/timor-leste",
+      "wfp": "https://www.wfp.org/countries/timor-leste"
     },
     "TGO": {
       "nso": {
@@ -1830,7 +2107,10 @@
         "url": "http://www.stat-togo.org/"
       },
       "who": "https://data.who.int/countries/768",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/togo"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/togo",
+      "wfp": "https://www.wfp.org/countries/togo",
+      "icrc": "https://www.icrc.org/en/where-we-work/togo",
+      "unhcr": "https://data.unhcr.org/en/country/tgo"
     },
     "TKL": {
       "nso": {
@@ -1866,12 +2146,15 @@
         "url": "http://www.ins.nat.tn"
       },
       "who": "https://data.who.int/countries/788",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/tunisia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tunisia",
+      "unhcr": "https://data.unhcr.org/en/country/tun"
     },
     "TKM": {
       "nso": null,
       "who": "https://data.who.int/countries/795",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkmenistan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkmenistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/turkmenistan",
+      "unhcr": "https://data.unhcr.org/en/country/tkm"
     },
     "TCA": {
       "nso": {
@@ -1898,7 +2181,9 @@
         "url": "http://www.turkstat.gov.tr/"
       },
       "who": "https://data.who.int/countries/792",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkey"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkey",
+      "wfp": "https://www.wfp.org/countries/turkiye",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey"
     },
     "UMI": {
       "nso": null,
@@ -1917,7 +2202,11 @@
         "url": "http://www.ubos.org/"
       },
       "who": "https://data.who.int/countries/800",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/uganda"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/uganda",
+      "wfp": "https://www.wfp.org/countries/uganda",
+      "icrc": "https://www.icrc.org/en/where-we-work/uganda",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/uganda",
+      "unhcr": "https://data.unhcr.org/en/country/uga"
     },
     "UKR": {
       "nso": {
@@ -1926,7 +2215,11 @@
         "url": "http://www.ukrstat.gov.ua/"
       },
       "who": "https://data.who.int/countries/804",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/ukraine"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ukraine",
+      "wfp": "https://www.wfp.org/countries/ukraine",
+      "icrc": "https://www.icrc.org/en/where-we-work/ukraine",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ukraine",
+      "unhcr": "https://data.unhcr.org/en/country/ukr"
     },
     "ARE": {
       "nso": {
@@ -1944,7 +2237,9 @@
         "url": "http://www.statistics.gov.uk/"
       },
       "who": "https://data.who.int/countries/826",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedkingdomofgreatbritainandnorthernireland"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedkingdomofgreatbritainandnorthernireland",
+      "icrc": "https://www.icrc.org/en/where-we-work/united-kingdom",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-kingdom"
     },
     "USA": {
       "nso": {
@@ -1953,7 +2248,9 @@
         "url": "https://fedstats.sites.usa.gov/"
       },
       "who": "https://data.who.int/countries/840",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedstatesofamerica"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedstatesofamerica",
+      "icrc": "https://www.icrc.org/en/where-we-work/united-states-america",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states"
     },
     "URY": {
       "nso": {
@@ -1971,7 +2268,10 @@
         "url": "http://www.stat.uz"
       },
       "who": "https://data.who.int/countries/860",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/uzbekistan"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/uzbekistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/uzbekistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/uzbekistan",
+      "unhcr": "https://data.unhcr.org/en/country/uzb"
     },
     "VUT": {
       "nso": {
@@ -1994,7 +2294,10 @@
         "url": "http://www.ine.gov.ve/"
       },
       "who": "https://data.who.int/countries/862",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/venezuela"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/venezuela",
+      "wfp": "https://www.wfp.org/countries/venezuela-bolivarian-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/venezuela",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/venezuela"
     },
     "VNM": {
       "nso": {
@@ -2018,7 +2321,11 @@
     "YEM": {
       "nso": null,
       "who": "https://data.who.int/countries/887",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/yemen"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/yemen",
+      "wfp": "https://www.wfp.org/countries/yemen",
+      "icrc": "https://www.icrc.org/en/where-we-work/yemen",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/yemen",
+      "unhcr": "https://data.unhcr.org/en/country/yem"
     },
     "ZMB": {
       "nso": {
@@ -2027,7 +2334,9 @@
         "url": "http://www.zamstats.gov.zm/"
       },
       "who": "https://data.who.int/countries/894",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/zambia"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/zambia",
+      "wfp": "https://www.wfp.org/countries/zambia",
+      "unhcr": "https://data.unhcr.org/en/country/zmb"
     },
     "ZWE": {
       "nso": {
@@ -2036,7 +2345,10 @@
         "url": "http://www.zimstat.co.zw/"
       },
       "who": "https://data.who.int/countries/716",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/zimbabwe"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/zimbabwe",
+      "wfp": "https://www.wfp.org/countries/zimbabwe",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/zimbabwe",
+      "unhcr": "https://data.unhcr.org/en/country/zwe"
     },
     "ALA": {
       "nso": {

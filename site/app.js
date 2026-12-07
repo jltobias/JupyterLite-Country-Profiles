@@ -234,6 +234,34 @@ async function initCountry() {
     link('Healthsites global health facility map', 'https://healthsites.io/map'),
     link('Healthsites data license and project information', 'https://healthsites.io/about')
   );
+  $('#food-security-links').append(
+    link(countrySources.wfp ? `${country.name}: WFP country page` : 'WFP countries directory', countrySources.wfp || 'https://www.wfp.org/countries')
+  );
+  $('#hiv-context-links').append(
+    link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'),
+    link('UNAIDS key-populations data and notes', 'https://aidsinfo.unaids.org/dataset')
+  );
+  $('#humanitarian-links').append(
+    link(countrySources.unhcr ? `${country.name}: UNHCR operational data` : 'UNHCR country directory', countrySources.unhcr || 'https://data.unhcr.org/en/countries/'),
+    link(countrySources.icrc ? `${country.name}: ICRC operations` : 'ICRC where we work', countrySources.icrc || 'https://www.icrc.org/en/where-we-work'),
+    link(countrySources.msf ? `${country.name}: Doctors Without Borders` : 'Doctors Without Borders where we work', countrySources.msf || 'https://www.doctorswithoutborders.org/what-we-do/where-we-work')
+  );
+  $('#public-safety-links').append(link('UNODC country profiles', 'https://data.unodc.org/countryprofile'));
+  $('#rights-links').append(
+    link('Amnesty International country directory', 'https://www.amnesty.org/en/countries/'),
+    link('Human Rights Watch countries', 'https://www.hrw.org/countries'),
+    link('Human Dignity Trust: map of criminalisation', 'https://www.humandignitytrust.org/lgbt-the-law/map-of-criminalisation/')
+  );
+  $('#community-links').append(
+    link('OpenStreetMap local communities', 'https://www.openstreetmap.org/communities'),
+    link('Humanitarian OpenStreetMap Team', 'https://www.hotosm.org/en/'),
+    link('GISCorps volunteers', 'https://www.giscorps.org/our-volunteers/'),
+    link('WANGO worldwide NGO directory', 'https://www.wango.org/resources.aspx?section=ngodir')
+  );
+  $('#comparison-links').append(
+    link('Gapminder: list of countries', 'https://www.gapminder.org/tag/list-of-countries/'),
+    link('Gapminder interactive tools', 'https://www.gapminder.org/tools/')
+  );
   $('#economic-context-links').append(
     link(`${country.name} export treemap — Harvard Atlas`, atlasTreemap),
     link('Harvard Atlas data downloads and citation guidance', 'https://atlas.hks.harvard.edu/data-downloads/'),
@@ -276,6 +304,20 @@ async function initCountry() {
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
   more.append(link('Healthsites health facility map (ODbL)', 'https://healthsites.io/map'));
+  more.append(link('UNODC country profiles', 'https://data.unodc.org/countryprofile'));
+  more.append(link('Amnesty International countries', 'https://www.amnesty.org/en/countries/'));
+  more.append(link('Human Rights Watch countries', 'https://www.hrw.org/countries'));
+  more.append(link('Human Dignity Trust map of criminalisation', 'https://www.humandignitytrust.org/lgbt-the-law/map-of-criminalisation/'));
+  more.append(link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'));
+  more.append(link('WFP countries', 'https://www.wfp.org/countries'));
+  more.append(link('UNHCR operational country data', 'https://data.unhcr.org/en/countries/'));
+  more.append(link('ICRC where we work', 'https://www.icrc.org/en/where-we-work'));
+  more.append(link('Doctors Without Borders where we work', 'https://www.doctorswithoutborders.org/what-we-do/where-we-work'));
+  more.append(link('OpenStreetMap communities', 'https://www.openstreetmap.org/communities'));
+  more.append(link('Humanitarian OpenStreetMap Team', 'https://www.hotosm.org/en/'));
+  more.append(link('GISCorps volunteers', 'https://www.giscorps.org/our-volunteers/'));
+  more.append(link('WANGO worldwide NGO directory', 'https://www.wango.org/resources.aspx?section=ngodir'));
+  more.append(link('Gapminder country list', 'https://www.gapminder.org/tag/list-of-countries/'));
   more.append(link('Harvard Atlas of Economic Complexity', 'https://atlas.hks.harvard.edu/data-downloads/'));
   more.append(link('OEC export geomap', oecGeomap));
   more.append(link('U.S. Census International Database', 'https://www.census.gov/programs-surveys/international-programs/about/idb.html'));
@@ -287,7 +329,7 @@ async function initCountry() {
   more.append(link('IHME country profiles (restricted reuse)', 'https://www.healthdata.org/research-analysis/health-by-location/profiles'));
   more.append(link('Flag artwork: Twemoji, CC BY 4.0', 'https://github.com/jdecked/twemoji/blob/main/LICENSE-GRAPHICS'));
   const sourceNote = document.createElement('p'); sourceNote.className = 'muted';
-  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. Trade views are economic context, not health indicators; Healthsites facility records are not included. Factbook records are historical, the Census IDB uses GENC country codes, and the UNSD directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME profile data and graphics are not redistributed here.';
+  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. Trade views are economic context, not health indicators; Healthsites facility records are not included. WFP, ICRC, MSF, UNODC, HOT, GISCorps, and WANGO text and media are linked only. WANGO full directory access may require membership. Factbook records are historical, the Census IDB uses GENC country codes, and the UNSD directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME profile data and graphics are not redistributed here.';
   $('#references').append(moreHeading, more, sourceNote);
   const index = db.countries.findIndex(c => c.iso3 === country.iso3);
   $('#tour-count').textContent = `STOP ${index + 1} OF ${db.countries.length}`;

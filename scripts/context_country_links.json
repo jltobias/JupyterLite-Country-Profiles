@@ -1,0 +1,566 @@
+{
+  "checked": "2026-12-07",
+  "note": "Country page URLs verified against each provider directory. Missing entries use directory links. Combined region pages are excluded. No provider content is copied.",
+  "countries": {
+    "AFG": {
+      "wfp": "https://www.wfp.org/countries/afghanistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/afghanistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/afghanistan",
+      "unhcr": "https://data.unhcr.org/en/country/afg"
+    },
+    "AGO": {
+      "wfp": "https://www.wfp.org/countries/republic-angola",
+      "unhcr": "https://data.unhcr.org/en/country/ago"
+    },
+    "ARG": {
+      "icrc": "https://www.icrc.org/en/where-we-work/argentina"
+    },
+    "ARM": {
+      "wfp": "https://www.wfp.org/countries/armenia",
+      "icrc": "https://www.icrc.org/en/where-we-work/armenia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/armenia",
+      "unhcr": "https://data.unhcr.org/en/country/arm"
+    },
+    "AUS": {
+      "icrc": "https://www.icrc.org/en/where-we-work/australia"
+    },
+    "AZE": {
+      "icrc": "https://www.icrc.org/en/where-we-work/azerbaijan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/azerbaijan"
+    },
+    "BDI": {
+      "wfp": "https://www.wfp.org/countries/burundi",
+      "icrc": "https://www.icrc.org/en/where-we-work/burundi",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/burundi",
+      "unhcr": "https://data.unhcr.org/en/country/bdi"
+    },
+    "BEL": {
+      "icrc": "https://www.icrc.org/en/where-we-work/belgium",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/belgium"
+    },
+    "BEN": {
+      "wfp": "https://www.wfp.org/countries/benin",
+      "unhcr": "https://data.unhcr.org/en/country/ben"
+    },
+    "BFA": {
+      "wfp": "https://www.wfp.org/countries/burkina-faso",
+      "icrc": "https://www.icrc.org/en/where-we-work/burkina-faso",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/burkina-faso",
+      "unhcr": "https://data.unhcr.org/en/country/bfa"
+    },
+    "BGD": {
+      "wfp": "https://www.wfp.org/countries/bangladesh",
+      "icrc": "https://www.icrc.org/en/where-we-work/bangladesh",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/bangladesh",
+      "unhcr": "https://data.unhcr.org/en/country/bgd"
+    },
+    "BGR": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/bulgaria"
+    },
+    "BIH": {
+      "icrc": "https://www.icrc.org/en/where-we-work/bosnia-and-herzegovina"
+    },
+    "BLR": {
+      "icrc": "https://www.icrc.org/en/where-we-work/belarus",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/belarus"
+    },
+    "BOL": {
+      "wfp": "https://www.wfp.org/countries/bolivia-plurinational-state",
+      "icrc": "https://www.icrc.org/en/where-we-work/bolivia"
+    },
+    "BRA": {
+      "icrc": "https://www.icrc.org/en/where-we-work/brazil",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil"
+    },
+    "BTN": {
+      "wfp": "https://www.wfp.org/countries/bhutan"
+    },
+    "CAF": {
+      "wfp": "https://www.wfp.org/countries/central-african-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/central-african-republic",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/central-african-republic",
+      "unhcr": "https://data.unhcr.org/en/country/caf"
+    },
+    "CHE": {
+      "icrc": "https://www.icrc.org/en/where-we-work/switzerland"
+    },
+    "CHN": {
+      "wfp": "https://www.wfp.org/countries/china",
+      "icrc": "https://www.icrc.org/en/where-we-work/china"
+    },
+    "CIV": {
+      "wfp": "https://www.wfp.org/countries/cote-divoire",
+      "icrc": "https://www.icrc.org/en/where-we-work/cote-divoire",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ivory-coast",
+      "unhcr": "https://data.unhcr.org/en/country/civ"
+    },
+    "CMR": {
+      "wfp": "https://www.wfp.org/countries/cameroon",
+      "icrc": "https://www.icrc.org/en/where-we-work/cameroon",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/cameroon",
+      "unhcr": "https://data.unhcr.org/en/country/cmr"
+    },
+    "COD": {
+      "wfp": "https://www.wfp.org/countries/democratic-republic-congo",
+      "icrc": "https://www.icrc.org/en/where-we-work/democratic-republic-congo",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/democratic-republic-congo",
+      "unhcr": "https://data.unhcr.org/en/country/cod"
+    },
+    "COG": {
+      "wfp": "https://www.wfp.org/countries/congo"
+    },
+    "COL": {
+      "wfp": "https://www.wfp.org/countries/colombia",
+      "icrc": "https://www.icrc.org/en/where-we-work/colombia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/colombia",
+      "unhcr": "https://data.unhcr.org/en/country/col"
+    },
+    "COM": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/comoros"
+    },
+    "CPV": {
+      "unhcr": "https://data.unhcr.org/en/country/cpv"
+    },
+    "CUB": {
+      "wfp": "https://www.wfp.org/countries/cuba"
+    },
+    "DJI": {
+      "wfp": "https://www.wfp.org/countries/djibouti",
+      "icrc": "https://www.icrc.org/en/where-we-work/djibouti",
+      "unhcr": "https://data.unhcr.org/en/country/dji"
+    },
+    "DOM": {
+      "wfp": "https://www.wfp.org/countries/dominican-republic"
+    },
+    "DZA": {
+      "wfp": "https://www.wfp.org/countries/algeria",
+      "icrc": "https://www.icrc.org/en/where-we-work/algeria"
+    },
+    "ECU": {
+      "wfp": "https://www.wfp.org/countries/ecuador",
+      "icrc": "https://www.icrc.org/en/where-we-work/ecuador",
+      "unhcr": "https://data.unhcr.org/en/country/ecu"
+    },
+    "EGY": {
+      "wfp": "https://www.wfp.org/countries/egypt",
+      "icrc": "https://www.icrc.org/en/where-we-work/egypt",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/egypt",
+      "unhcr": "https://data.unhcr.org/en/country/egy"
+    },
+    "ETH": {
+      "wfp": "https://www.wfp.org/countries/ethiopia",
+      "icrc": "https://www.icrc.org/en/where-we-work/ethiopia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ethiopia",
+      "unhcr": "https://data.unhcr.org/en/country/eth"
+    },
+    "FJI": {
+      "icrc": "https://www.icrc.org/en/where-we-work/fiji"
+    },
+    "FRA": {
+      "icrc": "https://www.icrc.org/en/where-we-work/france",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france"
+    },
+    "GAB": {
+      "unhcr": "https://data.unhcr.org/en/country/gab"
+    },
+    "GBR": {
+      "icrc": "https://www.icrc.org/en/where-we-work/united-kingdom",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-kingdom"
+    },
+    "GEO": {
+      "icrc": "https://www.icrc.org/en/where-we-work/georgia"
+    },
+    "GHA": {
+      "wfp": "https://www.wfp.org/countries/ghana",
+      "unhcr": "https://data.unhcr.org/en/country/gha"
+    },
+    "GIN": {
+      "wfp": "https://www.wfp.org/countries/guinea",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guinea",
+      "unhcr": "https://data.unhcr.org/en/country/gin"
+    },
+    "GMB": {
+      "wfp": "https://www.wfp.org/countries/gambia",
+      "unhcr": "https://data.unhcr.org/en/country/gmb"
+    },
+    "GNB": {
+      "wfp": "https://www.wfp.org/countries/guinea-bissau",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guinea-bissau",
+      "unhcr": "https://data.unhcr.org/en/country/gnb"
+    },
+    "GRC": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/greece"
+    },
+    "GTM": {
+      "wfp": "https://www.wfp.org/countries/guatemala",
+      "icrc": "https://www.icrc.org/en/where-we-work/guatemala",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/guatemala",
+      "unhcr": "https://data.unhcr.org/en/country/gtm"
+    },
+    "HKG": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/hong-kong"
+    },
+    "HND": {
+      "wfp": "https://www.wfp.org/countries/honduras",
+      "icrc": "https://www.icrc.org/en/where-we-work/honduras",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/honduras",
+      "unhcr": "https://data.unhcr.org/en/country/hnd"
+    },
+    "HTI": {
+      "wfp": "https://www.wfp.org/countries/haiti",
+      "icrc": "https://www.icrc.org/en/where-we-work/haiti",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/haiti"
+    },
+    "HUN": {
+      "icrc": "https://www.icrc.org/en/where-we-work/hungary"
+    },
+    "IDN": {
+      "wfp": "https://www.wfp.org/countries/indonesia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia"
+    },
+    "IND": {
+      "wfp": "https://www.wfp.org/countries/india",
+      "icrc": "https://www.icrc.org/en/where-we-work/india",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india"
+    },
+    "IRL": {
+      "icrc": "https://www.icrc.org/en/where-we-work/ireland"
+    },
+    "IRN": {
+      "wfp": "https://www.wfp.org/countries/iran-islamic-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/iran",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iran",
+      "unhcr": "https://data.unhcr.org/en/country/irn"
+    },
+    "IRQ": {
+      "wfp": "https://www.wfp.org/countries/iraq",
+      "icrc": "https://www.icrc.org/en/where-we-work/iraq",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iraq",
+      "unhcr": "https://data.unhcr.org/en/country/irq"
+    },
+    "ITA": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy"
+    },
+    "JAM": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/jamaica"
+    },
+    "JOR": {
+      "wfp": "https://www.wfp.org/countries/jordan",
+      "icrc": "https://www.icrc.org/en/where-we-work/jordan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/jordan",
+      "unhcr": "https://data.unhcr.org/en/country/jor"
+    },
+    "JPN": {
+      "icrc": "https://www.icrc.org/en/where-we-work/japan"
+    },
+    "KAZ": {
+      "icrc": "https://www.icrc.org/en/where-we-work/kazakhstan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kazakhstan",
+      "unhcr": "https://data.unhcr.org/en/country/kaz"
+    },
+    "KEN": {
+      "wfp": "https://www.wfp.org/countries/kenya",
+      "icrc": "https://www.icrc.org/en/where-we-work/kenya",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kenya",
+      "unhcr": "https://data.unhcr.org/en/country/ken"
+    },
+    "KGZ": {
+      "wfp": "https://www.wfp.org/countries/kyrgyz-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/kyrgyzstan",
+      "unhcr": "https://data.unhcr.org/en/country/kgz"
+    },
+    "KHM": {
+      "wfp": "https://www.wfp.org/countries/cambodia",
+      "icrc": "https://www.icrc.org/en/where-we-work/cambodia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/cambodia"
+    },
+    "KIR": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/kiribati"
+    },
+    "KOR": {
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-korea"
+    },
+    "LAO": {
+      "wfp": "https://www.wfp.org/countries/lao-peoples-democratic-republic"
+    },
+    "LBN": {
+      "wfp": "https://www.wfp.org/countries/lebanon",
+      "icrc": "https://www.icrc.org/en/where-we-work/lebanon",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/lebanon",
+      "unhcr": "https://data.unhcr.org/en/country/lbn"
+    },
+    "LBR": {
+      "wfp": "https://www.wfp.org/countries/liberia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/liberia",
+      "unhcr": "https://data.unhcr.org/en/country/lbr"
+    },
+    "LBY": {
+      "wfp": "https://www.wfp.org/countries/libya",
+      "icrc": "https://www.icrc.org/en/where-we-work/libya",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/libya",
+      "unhcr": "https://data.unhcr.org/en/country/lby"
+    },
+    "LKA": {
+      "wfp": "https://www.wfp.org/countries/sri-lanka",
+      "icrc": "https://www.icrc.org/en/where-we-work/sri-lanka",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sri-lanka"
+    },
+    "LSO": {
+      "wfp": "https://www.wfp.org/countries/lesotho"
+    },
+    "LTU": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/lithuania"
+    },
+    "LUX": {
+      "icrc": "https://www.icrc.org/en/where-we-work/luxembourg"
+    },
+    "LVA": {
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/latvia"
+    },
+    "MDA": {
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-moldova",
+      "unhcr": "https://data.unhcr.org/en/country/mda"
+    },
+    "MDG": {
+      "wfp": "https://www.wfp.org/countries/madagascar",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/madagascar"
+    },
+    "MEX": {
+      "icrc": "https://www.icrc.org/en/where-we-work/mexico",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mexico",
+      "unhcr": "https://data.unhcr.org/en/country/mex"
+    },
+    "MLI": {
+      "wfp": "https://www.wfp.org/countries/mali",
+      "icrc": "https://www.icrc.org/en/where-we-work/mali",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mali",
+      "unhcr": "https://data.unhcr.org/en/country/mli"
+    },
+    "MMR": {
+      "wfp": "https://www.wfp.org/countries/myanmar",
+      "icrc": "https://www.icrc.org/en/where-we-work/myanmar",
+      "unhcr": "https://data.unhcr.org/en/country/mmr"
+    },
+    "MOZ": {
+      "wfp": "https://www.wfp.org/countries/mozambique",
+      "icrc": "https://www.icrc.org/en/where-we-work/mozambique",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mozambique",
+      "unhcr": "https://data.unhcr.org/en/country/moz"
+    },
+    "MRT": {
+      "wfp": "https://www.wfp.org/countries/mauritania",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mauritania",
+      "unhcr": "https://data.unhcr.org/en/country/mrt"
+    },
+    "MWI": {
+      "wfp": "https://www.wfp.org/countries/malawi",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/malawi",
+      "unhcr": "https://data.unhcr.org/en/country/mwi"
+    },
+    "MYS": {
+      "icrc": "https://www.icrc.org/en/where-we-work/malaysia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/malaysia"
+    },
+    "NAM": {
+      "wfp": "https://www.wfp.org/countries/namibia"
+    },
+    "NER": {
+      "wfp": "https://www.wfp.org/countries/niger"
+    },
+    "NGA": {
+      "wfp": "https://www.wfp.org/countries/nigeria",
+      "icrc": "https://www.icrc.org/en/where-we-work/nigeria",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nigeria",
+      "unhcr": "https://data.unhcr.org/en/country/nga"
+    },
+    "NIC": {
+      "wfp": "https://www.wfp.org/countries/nicaragua",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nicaragua"
+    },
+    "NPL": {
+      "wfp": "https://www.wfp.org/countries/nepal",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nepal"
+    },
+    "PAK": {
+      "wfp": "https://www.wfp.org/countries/pakistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/pakistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/pakistan",
+      "unhcr": "https://data.unhcr.org/en/country/pak"
+    },
+    "PAN": {
+      "icrc": "https://www.icrc.org/en/where-we-work/panama",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/panama"
+    },
+    "PER": {
+      "wfp": "https://www.wfp.org/countries/peru",
+      "icrc": "https://www.icrc.org/en/where-we-work/peru"
+    },
+    "PHL": {
+      "wfp": "https://www.wfp.org/countries/philippines",
+      "icrc": "https://www.icrc.org/en/where-we-work/philippines",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines"
+    },
+    "PNG": {
+      "icrc": "https://www.icrc.org/en/where-we-work/papua-new-guinea",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/papua-new-guinea"
+    },
+    "POL": {
+      "icrc": "https://www.icrc.org/en/where-we-work/poland",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/poland"
+    },
+    "PRK": {
+      "wfp": "https://www.wfp.org/countries/democratic-peoples-republic-korea",
+      "icrc": "https://www.icrc.org/en/where-we-work/democratic-peoples-republic-korea"
+    },
+    "PSE": {
+      "wfp": "https://www.wfp.org/countries/palestine",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/palestine"
+    },
+    "ROU": {
+      "icrc": "https://www.icrc.org/en/where-we-work/romania"
+    },
+    "RUS": {
+      "icrc": "https://www.icrc.org/en/where-we-work/russia"
+    },
+    "RWA": {
+      "wfp": "https://www.wfp.org/countries/rwanda",
+      "icrc": "https://www.icrc.org/en/where-we-work/rwanda",
+      "unhcr": "https://data.unhcr.org/en/country/rwa"
+    },
+    "SDN": {
+      "wfp": "https://www.wfp.org/countries/sudan",
+      "icrc": "https://www.icrc.org/en/where-we-work/sudan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sudan",
+      "unhcr": "https://data.unhcr.org/en/country/sdn"
+    },
+    "SEN": {
+      "wfp": "https://www.wfp.org/countries/senegal",
+      "icrc": "https://www.icrc.org/en/where-we-work/senegal",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/senegal",
+      "unhcr": "https://data.unhcr.org/en/country/sen"
+    },
+    "SLE": {
+      "wfp": "https://www.wfp.org/countries/sierra-leone",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/sierra-leone",
+      "unhcr": "https://data.unhcr.org/en/country/sle"
+    },
+    "SLV": {
+      "wfp": "https://www.wfp.org/countries/el-salvador",
+      "icrc": "https://www.icrc.org/en/where-we-work/el-salvador",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/el-salvador"
+    },
+    "SOM": {
+      "wfp": "https://www.wfp.org/countries/somalia",
+      "icrc": "https://www.icrc.org/en/where-we-work/somalia",
+      "unhcr": "https://data.unhcr.org/en/country/som"
+    },
+    "SRB": {
+      "icrc": "https://www.icrc.org/en/where-we-work/serbia",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/serbia"
+    },
+    "SSD": {
+      "wfp": "https://www.wfp.org/countries/south-sudan",
+      "icrc": "https://www.icrc.org/en/where-we-work/republic-south-sudan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/south-sudan",
+      "unhcr": "https://data.unhcr.org/en/country/ssd"
+    },
+    "STP": {
+      "wfp": "https://www.wfp.org/countries/sao-tome-and-principe"
+    },
+    "SWZ": {
+      "wfp": "https://www.wfp.org/countries/eswatini",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/eswatini"
+    },
+    "SYR": {
+      "wfp": "https://www.wfp.org/countries/syrian-arab-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/syria",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/syria",
+      "unhcr": "https://data.unhcr.org/en/country/syr"
+    },
+    "TCD": {
+      "wfp": "https://www.wfp.org/countries/chad",
+      "icrc": "https://www.icrc.org/en/where-we-work/chad",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/chad",
+      "unhcr": "https://data.unhcr.org/en/country/tcd"
+    },
+    "TGO": {
+      "wfp": "https://www.wfp.org/countries/togo",
+      "icrc": "https://www.icrc.org/en/where-we-work/togo",
+      "unhcr": "https://data.unhcr.org/en/country/tgo"
+    },
+    "THA": {
+      "icrc": "https://www.icrc.org/en/where-we-work/thailand",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/thailand"
+    },
+    "TJK": {
+      "wfp": "https://www.wfp.org/countries/tajikistan",
+      "icrc": "https://www.icrc.org/en/where-we-work/tajikistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/tajikistan",
+      "unhcr": "https://data.unhcr.org/en/country/tjk"
+    },
+    "TKM": {
+      "icrc": "https://www.icrc.org/en/where-we-work/turkmenistan",
+      "unhcr": "https://data.unhcr.org/en/country/tkm"
+    },
+    "TLS": {
+      "wfp": "https://www.wfp.org/countries/timor-leste"
+    },
+    "TUN": {
+      "unhcr": "https://data.unhcr.org/en/country/tun"
+    },
+    "TUR": {
+      "wfp": "https://www.wfp.org/countries/turkiye",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey"
+    },
+    "TZA": {
+      "wfp": "https://www.wfp.org/countries/tanzania",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/tanzania",
+      "unhcr": "https://data.unhcr.org/en/country/tza"
+    },
+    "UGA": {
+      "wfp": "https://www.wfp.org/countries/uganda",
+      "icrc": "https://www.icrc.org/en/where-we-work/uganda",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/uganda",
+      "unhcr": "https://data.unhcr.org/en/country/uga"
+    },
+    "UKR": {
+      "wfp": "https://www.wfp.org/countries/ukraine",
+      "icrc": "https://www.icrc.org/en/where-we-work/ukraine",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ukraine",
+      "unhcr": "https://data.unhcr.org/en/country/ukr"
+    },
+    "USA": {
+      "icrc": "https://www.icrc.org/en/where-we-work/united-states-america",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states"
+    },
+    "UZB": {
+      "icrc": "https://www.icrc.org/en/where-we-work/uzbekistan",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/uzbekistan",
+      "unhcr": "https://data.unhcr.org/en/country/uzb"
+    },
+    "VEN": {
+      "wfp": "https://www.wfp.org/countries/venezuela-bolivarian-republic",
+      "icrc": "https://www.icrc.org/en/where-we-work/venezuela",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/venezuela"
+    },
+    "YEM": {
+      "wfp": "https://www.wfp.org/countries/yemen",
+      "icrc": "https://www.icrc.org/en/where-we-work/yemen",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/yemen",
+      "unhcr": "https://data.unhcr.org/en/country/yem"
+    },
+    "ZAF": {
+      "icrc": "https://www.icrc.org/en/where-we-work/south-africa",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/south-africa"
+    },
+    "ZMB": {
+      "wfp": "https://www.wfp.org/countries/zambia",
+      "unhcr": "https://data.unhcr.org/en/country/zmb"
+    },
+    "ZWE": {
+      "wfp": "https://www.wfp.org/countries/zimbabwe",
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/zimbabwe",
+      "unhcr": "https://data.unhcr.org/en/country/zwe"
+    }
+  }
+}

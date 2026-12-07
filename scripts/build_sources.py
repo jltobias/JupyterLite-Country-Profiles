@@ -20,6 +20,7 @@ DATA = ROOT / "site" / "data"
 NSO_URL = "https://unstats.un.org/home/nso_sites/"
 WHO_URL = "https://data.who.int/countries"
 UNAIDS_URL = "https://www.unaids.org/en/regionscountries/countries"
+CONTEXT_LINKS = ROOT / "scripts" / "context_country_links.json"
 HEADERS = {"User-Agent": "JupyterLite-Country-Profiles/1.0 (github.com/jltobias/JupyterLite-Country-Profiles)"}
 
 # Explicit aliases are used only when a directory's own label differs from the
@@ -65,6 +66,7 @@ def fetch(url: str) -> str:
 
 def main():
     countries = json.loads((DATA / "countries.json").read_text(encoding="utf-8"))["countries"]
+    context_links = json.loads(CONTEXT_LINKS.read_text(encoding="utf-8"))["countries"]
     nso = {}
     soup = BeautifulSoup(fetch(NSO_URL), "html.parser")
     for li in soup.select("li.leaf"):
@@ -95,11 +97,16 @@ def main():
             "nso": nso.get(normalize(NSO_ALIASES.get(code, country["name"]))),
             "who": f"https://data.who.int/countries/{country['numeric']}" if country["numeric"] in who_codes else None,
             "unaids": unaids.get(normalize(UNAIDS_ALIASES.get(code, country["name"]))),
+            **context_links.get(code, {}),
         }
     if len(mapped) != 249:
         raise RuntimeError("ISO source crosswalk is incomplete")
     output = {"generated": date.today().isoformat(), "directories": {
         "nso": NSO_URL, "who": WHO_URL, "unaids": UNAIDS_URL,
+        "wfp": "https://www.wfp.org/countries",
+        "unhcr": "https://data.unhcr.org/en/countries/",
+        "icrc": "https://www.icrc.org/en/where-we-work",
+        "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work",
     }, "countries": mapped}
     (DATA / "country_sources.json").write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Country source links:", {key: sum(bool(item[key]) for item in mapped.values()) for key in ("nso", "who", "unaids")})
