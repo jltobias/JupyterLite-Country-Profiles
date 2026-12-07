@@ -117,6 +117,8 @@ function latest(series) { return series.length ? series[series.length - 1] : nul
 async function initCountry() {
   const country = db.countries.find(c => c.iso3 === document.body.dataset.iso);
   if (!country) throw new Error('Unknown ISO code');
+  const sourceIndex = await (await fetch('../data/country_sources.json')).json();
+  const countrySources = sourceIndex.countries[country.iso3] || {};
   $('#flag').textContent = flag(country.iso2); $('#flag').setAttribute('aria-label', `${country.name} flag emoji`);
   $('#country-name').textContent = country.name; $('#region-label').textContent = `${country.region} · ${country.subregion}`;
   $('#iso-label').textContent = country.iso3;
@@ -167,6 +169,7 @@ async function initCountry() {
     link('ReliefWeb updates', `https://reliefweb.int/updates?search=${q}`),
     link('Google News results', `https://news.google.com/search?q=${q}`)
   );
+  if (countrySources.unaids) $('#news-links').append(link('UNAIDS country stories', countrySources.unaids));
   for (const [code, info] of Object.entries(db.indicators)) {
     const details = document.createElement('details'); details.className = 'source-detail';
     const summary = document.createElement('summary'); summary.textContent = `${info.label} (${code})`;
@@ -175,6 +178,21 @@ async function initCountry() {
     details.append(summary, origin, definition, link('WDI indicator page', sourceUrl(code)));
     $('#source-links').append(details);
   }
+  const moreHeading = document.createElement('h3'); moreHeading.textContent = 'Country and global research portals';
+  const more = document.createElement('div'); more.className = 'resource-grid';
+  more.append(link('UN Statistical Office directory', sourceIndex.directories.nso));
+  if (countrySources.nso) more.append(link(`${countrySources.nso.agency} (UNSD listing)`, countrySources.nso.url));
+  more.append(link('WHO Global Health Observatory', 'https://www.who.int/data/gho'));
+  if (countrySources.who) more.append(link('WHO country health overview', countrySources.who));
+  if (countrySources.unaids) more.append(link('UNAIDS country page', countrySources.unaids));
+  else more.append(link('UNAIDS countries directory', sourceIndex.directories.unaids));
+  more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
+  more.append(link('CDC 2025 Global Health Annual Report', 'https://www.cdc.gov/global-health/media/pdfs/CDC-Global-Annual-Report-FINAL_508.pdf'));
+  more.append(link('Our World in Data: burden of disease', 'https://ourworldindata.org/burden-of-disease'));
+  more.append(link('IHME GBD visualizations', 'https://www.healthdata.org/data-tools-practices/interactive-data-visuals'));
+  const sourceNote = document.createElement('p'); sourceNote.className = 'muted';
+  sourceNote.textContent = 'These external portals are research leads, not additional data in this CSV. The UNSD office directory may contain old URLs. Check each provider’s data license and citation instructions before reuse. IHME GBD downloads are not redistributed in this project.';
+  $('#references').append(moreHeading, more, sourceNote);
   const index = db.countries.findIndex(c => c.iso3 === country.iso3);
   for (const [id, other] of [['#prev-country', db.countries[(index - 1 + db.countries.length) % db.countries.length]], ['#next-country', db.countries[(index + 1) % db.countries.length]]]) {
     $(id).href = `${other.iso3}.html`; $(id).textContent = `${id === '#prev-country' ? '←' : ''} ${other.name} ${id === '#next-country' ? '→' : ''}`;

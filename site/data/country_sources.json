@@ -1,0 +1,2051 @@
+{
+  "generated": "2026-12-07",
+  "directories": {
+    "nso": "https://unstats.un.org/home/nso_sites/",
+    "who": "https://data.who.int/countries",
+    "unaids": "https://www.unaids.org/en/regionscountries/countries"
+  },
+  "countries": {
+    "AFG": {
+      "nso": null,
+      "who": "https://data.who.int/countries/004",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/afghanistan"
+    },
+    "ALB": {
+      "nso": {
+        "listed_name": "Albania",
+        "agency": "Institute of Statistics (INSTAT)",
+        "url": "http://www.instat.gov.al/"
+      },
+      "who": "https://data.who.int/countries/008",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/albania"
+    },
+    "DZA": {
+      "nso": {
+        "listed_name": "Algeria",
+        "agency": "Office national des statistiques",
+        "url": "http://www.ons.dz"
+      },
+      "who": "https://data.who.int/countries/012",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/algeria"
+    },
+    "ASM": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "AND": {
+      "nso": {
+        "listed_name": "Andorra",
+        "agency": "Departament d'Estadística",
+        "url": "http://www.estadistica.ad"
+      },
+      "who": "https://data.who.int/countries/020",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/andorra"
+    },
+    "AGO": {
+      "nso": {
+        "listed_name": "Angola",
+        "agency": "Instituto Nacional de Estatistica",
+        "url": "https://www.ine.gov.ao/"
+      },
+      "who": "https://data.who.int/countries/024",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/angola"
+    },
+    "AIA": {
+      "nso": {
+        "listed_name": "Anguilla",
+        "agency": "Statistics Department",
+        "url": "http://www.gov.ai/statistics/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "ATA": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "ATG": {
+      "nso": null,
+      "who": "https://data.who.int/countries/028",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/antiguaandbarbuda"
+    },
+    "ARG": {
+      "nso": {
+        "listed_name": "Argentina",
+        "agency": "Instituto Nacional de Estadística y Censos",
+        "url": "https://www.indec.gob.ar/"
+      },
+      "who": "https://data.who.int/countries/032",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/argentina"
+    },
+    "ARM": {
+      "nso": {
+        "listed_name": "Armenia",
+        "agency": "NationalStatistical Service of the Republic of Armenia",
+        "url": "http://www.armstat.am"
+      },
+      "who": "https://data.who.int/countries/051",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/armenia"
+    },
+    "ABW": {
+      "nso": {
+        "listed_name": "Aruba",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbs.aw/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "AUS": {
+      "nso": {
+        "listed_name": "Australia",
+        "agency": "Australian Bureau of Statistics",
+        "url": "http://www.abs.gov.au/"
+      },
+      "who": "https://data.who.int/countries/036",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/australia"
+    },
+    "AUT": {
+      "nso": {
+        "listed_name": "Austria",
+        "agency": "Statistics Austria",
+        "url": "http://www.statistik.at"
+      },
+      "who": "https://data.who.int/countries/040",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/austria"
+    },
+    "AZE": {
+      "nso": {
+        "listed_name": "Azerbaijan",
+        "agency": "State Statistical Committee of Azerbaijan Republic",
+        "url": "https://www.stat.gov.az/?lang=en"
+      },
+      "who": "https://data.who.int/countries/031",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/azerbaijan"
+    },
+    "BHS": {
+      "nso": {
+        "listed_name": "Bahamas",
+        "agency": "Department of Statistics",
+        "url": "http://statistics.bahamas.gov.bs/"
+      },
+      "who": "https://data.who.int/countries/044",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bahamas"
+    },
+    "BHR": {
+      "nso": {
+        "listed_name": "Bahrain",
+        "agency": "Central Informatics Organisation - Statistics",
+        "url": "http://www.cio.gov.bh/"
+      },
+      "who": "https://data.who.int/countries/048",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bahrain"
+    },
+    "BGD": {
+      "nso": {
+        "listed_name": "Bangladesh",
+        "agency": "Bureau of Statistics",
+        "url": "http://www.bbs.gov.bd/"
+      },
+      "who": "https://data.who.int/countries/050",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bangladesh"
+    },
+    "BRB": {
+      "nso": {
+        "listed_name": "Barbados",
+        "agency": "Barbados Statistical Service",
+        "url": "http://www.barstats.gov.bb/"
+      },
+      "who": "https://data.who.int/countries/052",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/barbados"
+    },
+    "BLR": {
+      "nso": {
+        "listed_name": "Belarus",
+        "agency": "National Statistical Committee of the Republic of Belarus",
+        "url": "http://belstat.gov.by"
+      },
+      "who": "https://data.who.int/countries/112",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/belarus"
+    },
+    "BEL": {
+      "nso": {
+        "listed_name": "Belgium",
+        "agency": "Statistics Belgium",
+        "url": "http://www.statbel.fgov.be/"
+      },
+      "who": "https://data.who.int/countries/056",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/belgium"
+    },
+    "BLZ": {
+      "nso": {
+        "listed_name": "Belize",
+        "agency": "Statistical Institute of Belize",
+        "url": "http://sib.org.bz/"
+      },
+      "who": "https://data.who.int/countries/084",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/belize"
+    },
+    "BEN": {
+      "nso": {
+        "listed_name": "Benin",
+        "agency": "Institut national de la statistique et de l'analyse economique",
+        "url": "http://www.insae-bj.org/"
+      },
+      "who": "https://data.who.int/countries/204",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/benin"
+    },
+    "BMU": {
+      "nso": {
+        "listed_name": "Bermuda",
+        "agency": "Department of Statistics",
+        "url": "http://www.seaexpress.bm/portal/server.pt?open=512&objID=227&mode=2&in_hi_userid=2&cached=true"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "BTN": {
+      "nso": {
+        "listed_name": "Bhutan",
+        "agency": "National Statistics Bureau",
+        "url": "http://www.nsb.gov.bt"
+      },
+      "who": "https://data.who.int/countries/064",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bhutan"
+    },
+    "BOL": {
+      "nso": {
+        "listed_name": "Bolivia",
+        "agency": "Instituto Nacional de Estadística",
+        "url": "http://www.ine.gob.bo/"
+      },
+      "who": "https://data.who.int/countries/068",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bolivia"
+    },
+    "BIH": {
+      "nso": {
+        "listed_name": "Bosnia and Herzegovina",
+        "agency": "Agency for Statistics of Bosnia and Herzegovina",
+        "url": "http://www.bhas.ba"
+      },
+      "who": "https://data.who.int/countries/070",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bosniaandherzegovina"
+    },
+    "BWA": {
+      "nso": {
+        "listed_name": "Botswana",
+        "agency": "Central Statistical Office",
+        "url": "http://www.cso.gov.bw/"
+      },
+      "who": "https://data.who.int/countries/072",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/botswana"
+    },
+    "BVT": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "BRA": {
+      "nso": {
+        "listed_name": "Brazil",
+        "agency": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "url": "http://www.ibge.gov.br/"
+      },
+      "who": "https://data.who.int/countries/076",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/brazil"
+    },
+    "IOT": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "VGB": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "BRN": {
+      "nso": {
+        "listed_name": "Brunei Darussalam",
+        "agency": "Statistics- Department of Economic Planning and Development",
+        "url": "http://www.depd.gov.bn/dept_dos.html"
+      },
+      "who": "https://data.who.int/countries/096",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bruneidarussalam"
+    },
+    "BGR": {
+      "nso": {
+        "listed_name": "Bulgaria",
+        "agency": "National Statistical Institute of the Republic of Bulgaria",
+        "url": "http://www.nsi.bg/"
+      },
+      "who": "https://data.who.int/countries/100",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/bulgaria"
+    },
+    "BFA": {
+      "nso": {
+        "listed_name": "Burkina Faso",
+        "agency": "Institut National de la Statistique des et de la Démographie",
+        "url": "http://www.insd.bf/n/"
+      },
+      "who": "https://data.who.int/countries/854",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/burkinafaso"
+    },
+    "BDI": {
+      "nso": {
+        "listed_name": "Burundi",
+        "agency": "Institut de Statistiques et d'etudes Economuques",
+        "url": "http://www.isteebu.bi/"
+      },
+      "who": "https://data.who.int/countries/108",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/burundi"
+    },
+    "KHM": {
+      "nso": {
+        "listed_name": "Cambodia",
+        "agency": "National Institute of Statistics",
+        "url": "http://www.nis.gov.kh"
+      },
+      "who": "https://data.who.int/countries/116",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cambodia"
+    },
+    "CMR": {
+      "nso": {
+        "listed_name": "Cameroon",
+        "agency": "Institut Nationalde la Statistique",
+        "url": "http://www.statistics-cameroon.org/"
+      },
+      "who": "https://data.who.int/countries/120",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cameroon"
+    },
+    "CAN": {
+      "nso": {
+        "listed_name": "Canada",
+        "agency": "Statistics Canada",
+        "url": "http://www.statcan.gc.ca/"
+      },
+      "who": "https://data.who.int/countries/124",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/canada"
+    },
+    "CPV": {
+      "nso": {
+        "listed_name": "Cabo Verde",
+        "agency": "Instituto Nacional de Estatistica",
+        "url": "http://www.ine.cv"
+      },
+      "who": "https://data.who.int/countries/132",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/capeverde"
+    },
+    "BES": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "CYM": {
+      "nso": {
+        "listed_name": "Cayman Islands",
+        "agency": "Economics and Statistics Office",
+        "url": "http://www.eso.ky/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "CAF": {
+      "nso": {
+        "listed_name": "Central African Republic",
+        "agency": "Direction Générale de la Statistiques, des Etudes Economiques et Sociales",
+        "url": "http://www.stat-centrafrique.com/"
+      },
+      "who": "https://data.who.int/countries/140",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/centralafricanrepublic"
+    },
+    "TCD": {
+      "nso": {
+        "listed_name": "Chad",
+        "agency": "Institut National de la Statistique des Etudes Economiques et Demographiques",
+        "url": "http://www.inseed-tchad.org/"
+      },
+      "who": "https://data.who.int/countries/148",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/chad"
+    },
+    "CHL": {
+      "nso": {
+        "listed_name": "Chile",
+        "agency": "Instituto Nacional de Estadísticas",
+        "url": "http://www.ine.cl/"
+      },
+      "who": "https://data.who.int/countries/152",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/chile"
+    },
+    "CHN": {
+      "nso": {
+        "listed_name": "China",
+        "agency": "National Bureau of Statistics of China",
+        "url": "http://www.stats.gov.cn"
+      },
+      "who": "https://data.who.int/countries/156",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/china"
+    },
+    "CXR": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "CCK": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "COL": {
+      "nso": {
+        "listed_name": "Colombia",
+        "agency": "Departamento Administrativo Nacional de Estadística (DANE)",
+        "url": "http://www.dane.gov.co/"
+      },
+      "who": "https://data.who.int/countries/170",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/colombia"
+    },
+    "COM": {
+      "nso": null,
+      "who": "https://data.who.int/countries/174",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/comoros"
+    },
+    "COG": {
+      "nso": {
+        "listed_name": "Congo",
+        "agency": "Centre National de la Statistique et des Etudes  Economiques",
+        "url": "http://www.cnsee.org/"
+      },
+      "who": "https://data.who.int/countries/178",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/congo"
+    },
+    "COD": {
+      "nso": null,
+      "who": "https://data.who.int/countries/180",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticrepublicofthecongo"
+    },
+    "COK": {
+      "nso": {
+        "listed_name": "Cook Islands",
+        "agency": "Cook Islands Statistics Office",
+        "url": "http://www.stats.gov.ck/"
+      },
+      "who": "https://data.who.int/countries/184",
+      "unaids": null
+    },
+    "CRI": {
+      "nso": {
+        "listed_name": "Costa Rica",
+        "agency": "Instituto Nacional de Estadística y Censos",
+        "url": "http://www.inec.go.cr/"
+      },
+      "who": "https://data.who.int/countries/188",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/costarica"
+    },
+    "HRV": {
+      "nso": {
+        "listed_name": "Croatia",
+        "agency": "Croatian Bureau of Statistics",
+        "url": "http://www.dzs.hr/"
+      },
+      "who": "https://data.who.int/countries/191",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/croatia"
+    },
+    "CUB": {
+      "nso": {
+        "listed_name": "Cuba",
+        "agency": "Oficina Nacional de Estadísticas",
+        "url": "http://www.one.cu/"
+      },
+      "who": "https://data.who.int/countries/192",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cuba"
+    },
+    "CUW": {
+      "nso": {
+        "listed_name": "Curaçao",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbs.cw/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "CYP": {
+      "nso": {
+        "listed_name": "Cyprus",
+        "agency": "Statistical Service of the Republica of Cyprus",
+        "url": "http://www.mof.gov.cy/mof/cystat/statistics.nsf"
+      },
+      "who": "https://data.who.int/countries/196",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/cyprus"
+    },
+    "CZE": {
+      "nso": {
+        "listed_name": "Czech Republic",
+        "agency": "Czech Statistical Office",
+        "url": "http://www.czso.cz"
+      },
+      "who": "https://data.who.int/countries/203",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/czechrepublic"
+    },
+    "CIV": {
+      "nso": {
+        "listed_name": "Cote d’Ivoire",
+        "agency": "Institut National de la Statistique",
+        "url": "http://www.ins.ci/"
+      },
+      "who": "https://data.who.int/countries/384",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ctedivoire"
+    },
+    "DNK": {
+      "nso": {
+        "listed_name": "Denmark",
+        "agency": "Statistics Denmark",
+        "url": "http://www.dst.dk/"
+      },
+      "who": "https://data.who.int/countries/208",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/denmark"
+    },
+    "DJI": {
+      "nso": {
+        "listed_name": "Djibouti",
+        "agency": "Ministère de l'Economie, des Finances et de la Planification, chargé de la Privatisation",
+        "url": "http://www.ministere-finances.dj/"
+      },
+      "who": "https://data.who.int/countries/262",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/djibouti"
+    },
+    "DMA": {
+      "nso": null,
+      "who": "https://data.who.int/countries/212",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/dominica"
+    },
+    "DOM": {
+      "nso": {
+        "listed_name": "Dominican Republic",
+        "agency": "Oficina Nacional de Estadística",
+        "url": "http://www.one.gob.do/"
+      },
+      "who": "https://data.who.int/countries/214",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/dominicanrepublic"
+    },
+    "ECU": {
+      "nso": {
+        "listed_name": "Ecuador",
+        "agency": "Instituto Nacional de Estadisticas y Censos",
+        "url": "http://www.ecuadorencifras.gob.ec/"
+      },
+      "who": "https://data.who.int/countries/218",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ecuador"
+    },
+    "EGY": {
+      "nso": {
+        "listed_name": "Egypt",
+        "agency": "Central Agency for Public Mobilization and Statistics",
+        "url": "http://www.capmas.gov.eg/"
+      },
+      "who": "https://data.who.int/countries/818",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/egypt"
+    },
+    "SLV": {
+      "nso": {
+        "listed_name": "El Salvador",
+        "agency": "Dirección General de Estadística y Censos",
+        "url": "http://www.digestyc.gob.sv/"
+      },
+      "who": "https://data.who.int/countries/222",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/elsalvador"
+    },
+    "GNQ": {
+      "nso": {
+        "listed_name": "Equatorial Guinea",
+        "agency": "Dirección Général de Estadística y Cuentas Nacionales",
+        "url": "http://www.inege.gq/"
+      },
+      "who": "https://data.who.int/countries/226",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/equatorialguinea"
+    },
+    "ERI": {
+      "nso": null,
+      "who": "https://data.who.int/countries/232",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/eritrea"
+    },
+    "EST": {
+      "nso": {
+        "listed_name": "Estonia",
+        "agency": "Statistics  Estonia",
+        "url": "http://www.stat.ee/"
+      },
+      "who": "https://data.who.int/countries/233",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/estonia"
+    },
+    "SWZ": {
+      "nso": {
+        "listed_name": "Swaziland",
+        "agency": "Central Statistical Office",
+        "url": "http://www.swazistats.org.sz/"
+      },
+      "who": "https://data.who.int/countries/748",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/swaziland"
+    },
+    "ETH": {
+      "nso": {
+        "listed_name": "Ethiopia",
+        "agency": "Central Statistical Agency of Ethiopia",
+        "url": "http://www.csa.gov.et/"
+      },
+      "who": "https://data.who.int/countries/231",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ethiopia"
+    },
+    "FLK": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "FRO": {
+      "nso": {
+        "listed_name": "Faroe Islands",
+        "agency": "Statistics Faroe Islands",
+        "url": "http://www.hagstova.fo/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "FJI": {
+      "nso": {
+        "listed_name": "Fiji",
+        "agency": "Fiji Islands Bureau of Statistics",
+        "url": "http://www.statsfiji.gov.fj"
+      },
+      "who": "https://data.who.int/countries/242",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/fiji"
+    },
+    "FIN": {
+      "nso": {
+        "listed_name": "Finland",
+        "agency": "Statistics Finland",
+        "url": "http://www.stat.fi/"
+      },
+      "who": "https://data.who.int/countries/246",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/finland"
+    },
+    "FRA": {
+      "nso": {
+        "listed_name": "France",
+        "agency": "Institut National de la Statistique et des Études Économiques",
+        "url": "http://www.insee.fr/"
+      },
+      "who": "https://data.who.int/countries/250",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/france"
+    },
+    "GUF": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "PYF": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "ATF": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "GAB": {
+      "nso": {
+        "listed_name": "Gabon",
+        "agency": "Direction Générale des Statistiques",
+        "url": "http://www.stat-gabon.org/"
+      },
+      "who": "https://data.who.int/countries/266",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/gabon"
+    },
+    "GMB": {
+      "nso": {
+        "listed_name": "Gambia",
+        "agency": "Gambia Bureau of Statistics",
+        "url": "http://www.gbos.gm/"
+      },
+      "who": "https://data.who.int/countries/270",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/gambia"
+    },
+    "GEO": {
+      "nso": {
+        "listed_name": "Georgia",
+        "agency": "National Statistics Office of Georgia",
+        "url": "http://www.geostat.ge/index.php?lang=eng"
+      },
+      "who": "https://data.who.int/countries/268",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/georgia"
+    },
+    "DEU": {
+      "nso": {
+        "listed_name": "Germany",
+        "agency": "Federal Statistical Office",
+        "url": "http://www.destatis.de"
+      },
+      "who": "https://data.who.int/countries/276",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/germany"
+    },
+    "GHA": {
+      "nso": {
+        "listed_name": "Ghana",
+        "agency": "Ghana Statistical Services",
+        "url": "http://www.statsghana.gov.gh/"
+      },
+      "who": "https://data.who.int/countries/288",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ghana"
+    },
+    "GIB": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "GRC": {
+      "nso": {
+        "listed_name": "Greece",
+        "agency": "National Statistical Service of Greece",
+        "url": "http://www.statistics.gr/"
+      },
+      "who": "https://data.who.int/countries/300",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/greece"
+    },
+    "GRL": {
+      "nso": {
+        "listed_name": "Greenland",
+        "agency": "Statistics Greenland",
+        "url": "http://www.stat.gl"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "GRD": {
+      "nso": null,
+      "who": "https://data.who.int/countries/308",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/grenada"
+    },
+    "GLP": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "GUM": {
+      "nso": {
+        "listed_name": "Guam",
+        "agency": "Bureau of Statistics and Plans",
+        "url": "http://www.bsp.guam.gov/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "GTM": {
+      "nso": {
+        "listed_name": "Guatemala",
+        "agency": "Instituto Nacional de Estadística",
+        "url": "http://www.ine.gob.gt/"
+      },
+      "who": "https://data.who.int/countries/320",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guatemala"
+    },
+    "GGY": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "GIN": {
+      "nso": {
+        "listed_name": "Guinea",
+        "agency": "Direction Nationale de la Statistique",
+        "url": "http://www.stat-guinee.org/"
+      },
+      "who": "https://data.who.int/countries/324",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea"
+    },
+    "GNB": {
+      "nso": {
+        "listed_name": "Guinea-Bissau",
+        "agency": "Instituto Nacional de Estatística e Censos",
+        "url": "http://www.stat-guinebissau.com/"
+      },
+      "who": "https://data.who.int/countries/624",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guinea-bissau"
+    },
+    "GUY": {
+      "nso": {
+        "listed_name": "Guyana",
+        "agency": "Bureau of Statistics",
+        "url": "http://www.statisticsguyana.gov.gy/"
+      },
+      "who": "https://data.who.int/countries/328",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/guyana"
+    },
+    "HTI": {
+      "nso": {
+        "listed_name": "Haiti",
+        "agency": "Institut Haïtien de Statistique  et d’Informatique",
+        "url": "http://www.ihsi.ht/"
+      },
+      "who": "https://data.who.int/countries/332",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/haiti"
+    },
+    "HMD": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "HND": {
+      "nso": {
+        "listed_name": "Honduras",
+        "agency": "Instituto Nacional de Estadisticas",
+        "url": "https://www.ine.gob.hn/V3/"
+      },
+      "who": "https://data.who.int/countries/340",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/honduras"
+    },
+    "HKG": {
+      "nso": {
+        "listed_name": "China, Hong Kong SAR",
+        "agency": "Census and Statistics Department",
+        "url": "http://www.censtatd.gov.hk"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "HUN": {
+      "nso": {
+        "listed_name": "Hungary",
+        "agency": "Hungarian Central Statistical Office",
+        "url": "http://www.ksh.hu/?lang=en"
+      },
+      "who": "https://data.who.int/countries/348",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/hungary"
+    },
+    "ISL": {
+      "nso": {
+        "listed_name": "Iceland",
+        "agency": "Statistics Iceland",
+        "url": "http://www.hagstofa.is/"
+      },
+      "who": "https://data.who.int/countries/352",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/iceland"
+    },
+    "IND": {
+      "nso": {
+        "listed_name": "India",
+        "agency": "Ministry of Statistcs and Programme Implementation",
+        "url": "http://www.mospi.gov.in"
+      },
+      "who": "https://data.who.int/countries/356",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/india"
+    },
+    "IDN": {
+      "nso": {
+        "listed_name": "Indonesia",
+        "agency": "BPS- Statistics Indonesia",
+        "url": "http://www.bps.go.id"
+      },
+      "who": "https://data.who.int/countries/360",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/indonesia"
+    },
+    "IRN": {
+      "nso": {
+        "listed_name": "Iran",
+        "agency": "Statistical Centre of Iran",
+        "url": "http://www.amar.org.ir/"
+      },
+      "who": "https://data.who.int/countries/364",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/islamicrepublicofiran"
+    },
+    "IRQ": {
+      "nso": {
+        "listed_name": "Iraq",
+        "agency": "Central Organization for Statistics and Information Technology (COSIT)",
+        "url": "http://cosit.gov.iq/english/index.php"
+      },
+      "who": "https://data.who.int/countries/368",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/iraq"
+    },
+    "IRL": {
+      "nso": {
+        "listed_name": "Ireland",
+        "agency": "Central Statistics Office Ireland",
+        "url": "http://www.cso.ie"
+      },
+      "who": "https://data.who.int/countries/372",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ireland"
+    },
+    "IMN": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "ISR": {
+      "nso": {
+        "listed_name": "Israel",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbs.gov.il"
+      },
+      "who": "https://data.who.int/countries/376",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/israel"
+    },
+    "ITA": {
+      "nso": {
+        "listed_name": "Italy",
+        "agency": "National Institut of Statistics",
+        "url": "http://www.istat.it/"
+      },
+      "who": "https://data.who.int/countries/380",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/italy"
+    },
+    "JAM": {
+      "nso": {
+        "listed_name": "Jamaica",
+        "agency": "Statistical Institute of Jamaica",
+        "url": "http://www.statinja.gov.jm/"
+      },
+      "who": "https://data.who.int/countries/388",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/jamaica"
+    },
+    "JPN": {
+      "nso": {
+        "listed_name": "Japan",
+        "agency": "Office of Director-General for Policy Planning\r\n                                        (Statistical Standards)",
+        "url": "http://www.soumu.go.jp/english/dgpp_ss/seido/guide/2011ver/07.htm"
+      },
+      "who": "https://data.who.int/countries/392",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/japan"
+    },
+    "JEY": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "JOR": {
+      "nso": {
+        "listed_name": "Jordan",
+        "agency": "Department of Statistics",
+        "url": "http://www.dos.gov.jo"
+      },
+      "who": "https://data.who.int/countries/400",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/jordan"
+    },
+    "KAZ": {
+      "nso": {
+        "listed_name": "Kazakhstan",
+        "agency": "Statistical Office",
+        "url": "http://www.stat.gov.kz/"
+      },
+      "who": "https://data.who.int/countries/398",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kazakhstan"
+    },
+    "KEN": {
+      "nso": {
+        "listed_name": "Kenya",
+        "agency": "National Bureau of Statistics",
+        "url": "http://www.knbs.or.ke/"
+      },
+      "who": "https://data.who.int/countries/404",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kenya"
+    },
+    "KIR": {
+      "nso": {
+        "listed_name": "Kiribati",
+        "agency": "National Statistics Office",
+        "url": "http://www.spc.int/prism/Country/KI/Stats/"
+      },
+      "who": "https://data.who.int/countries/296",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kiribati"
+    },
+    "KWT": {
+      "nso": {
+        "listed_name": "Kuwait",
+        "agency": "Central Statistical Office",
+        "url": "http://www.csb.gov.kw/Default_EN.aspx"
+      },
+      "who": "https://data.who.int/countries/414",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kuwait"
+    },
+    "KGZ": {
+      "nso": {
+        "listed_name": "Kyrgyzstan",
+        "agency": "National Statistical Committee of Kyrgyz Republic",
+        "url": "http://www.stat.kg"
+      },
+      "who": "https://data.who.int/countries/417",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/kyrgyzstan"
+    },
+    "LAO": {
+      "nso": {
+        "listed_name": "Lao People's Democratic Republic",
+        "agency": "Lao Statistics Bureau",
+        "url": "http://www.lsb.gov.la/"
+      },
+      "who": "https://data.who.int/countries/418",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/laopeoplesdemocraticrepublic"
+    },
+    "LVA": {
+      "nso": {
+        "listed_name": "Latvia",
+        "agency": "Central Statistical Bureau of Latvia",
+        "url": "http://www.csb.lv/"
+      },
+      "who": "https://data.who.int/countries/428",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/latvia"
+    },
+    "LBN": {
+      "nso": {
+        "listed_name": "Lebanon",
+        "agency": "Central Administration for Statistics",
+        "url": "http://www.cas.gov.lb/"
+      },
+      "who": "https://data.who.int/countries/422",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lebanon"
+    },
+    "LSO": {
+      "nso": {
+        "listed_name": "Lesotho",
+        "agency": "Lesotho Bureau of Statistics",
+        "url": "http://www.bos.gov.ls/"
+      },
+      "who": "https://data.who.int/countries/426",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lesotho"
+    },
+    "LBR": {
+      "nso": {
+        "listed_name": "Liberia",
+        "agency": "Liberia Institute of Statistics & Geo-Information Services",
+        "url": "http://www.tlcafrica.com/lisgis/lisgis.htm"
+      },
+      "who": "https://data.who.int/countries/430",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/liberia"
+    },
+    "LBY": {
+      "nso": {
+        "listed_name": "Libya",
+        "agency": "Bureau of Statistics and Census Libya",
+        "url": "http://www.bsc.ly/"
+      },
+      "who": "https://data.who.int/countries/434",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/libya"
+    },
+    "LIE": {
+      "nso": {
+        "listed_name": "Liechtenstein",
+        "agency": "Bureau of Statistics",
+        "url": "http://www.as.llv.li/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "LTU": {
+      "nso": {
+        "listed_name": "Lithuania",
+        "agency": "Statistics Lithuania",
+        "url": "http://www.stat.gov.lt"
+      },
+      "who": "https://data.who.int/countries/440",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/lithuania"
+    },
+    "LUX": {
+      "nso": {
+        "listed_name": "Luxembourg",
+        "agency": "STATEC",
+        "url": "http://www.statec.lu/"
+      },
+      "who": "https://data.who.int/countries/442",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/luxembourg"
+    },
+    "MAC": {
+      "nso": {
+        "listed_name": "China, Macao SAR",
+        "agency": "Statistics and Census Service",
+        "url": "http://www.dsec.gov.mo"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "MDG": {
+      "nso": {
+        "listed_name": "Madagascar",
+        "agency": "Institut National de la Statistique",
+        "url": "http://www.instat.mg/"
+      },
+      "who": "https://data.who.int/countries/450",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/madagascar"
+    },
+    "MWI": {
+      "nso": {
+        "listed_name": "Malawi",
+        "agency": "National Statistical Office of Malawi",
+        "url": "http://www.nsomalawi.mw/"
+      },
+      "who": "https://data.who.int/countries/454",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/malawi"
+    },
+    "MYS": {
+      "nso": {
+        "listed_name": "Malaysia",
+        "agency": "Department of Statistics Malaysia",
+        "url": "https://www.dosm.gov.my/v1/"
+      },
+      "who": "https://data.who.int/countries/458",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/malaysia"
+    },
+    "MDV": {
+      "nso": {
+        "listed_name": "Maldives",
+        "agency": "Department of National Planning",
+        "url": "http://www.planning.gov.mv/"
+      },
+      "who": "https://data.who.int/countries/462",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/maldives"
+    },
+    "MLI": {
+      "nso": {
+        "listed_name": "Mali",
+        "agency": "l’Institut National de la Statistique",
+        "url": "http://www.instat-mali.org/"
+      },
+      "who": "https://data.who.int/countries/466",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mali"
+    },
+    "MLT": {
+      "nso": {
+        "listed_name": "Malta",
+        "agency": "National Statistics Office",
+        "url": "http://www.nso.gov.mt"
+      },
+      "who": "https://data.who.int/countries/470",
+      "unaids": null
+    },
+    "MHL": {
+      "nso": {
+        "listed_name": "Marshall Islands",
+        "agency": "Embassy of the Republic of the Marshall Islands",
+        "url": "http://www.rmiembassyus.org/"
+      },
+      "who": "https://data.who.int/countries/584",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/marshallislands"
+    },
+    "MTQ": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "MRT": {
+      "nso": {
+        "listed_name": "Mauritania",
+        "agency": "Office National de la Statistique",
+        "url": "http://www.ons.mr"
+      },
+      "who": "https://data.who.int/countries/478",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mauritania"
+    },
+    "MUS": {
+      "nso": {
+        "listed_name": "Mauritius",
+        "agency": "Statistics Mauritius Office",
+        "url": "http://statsmauritius.govmu.org/English/Pages/default.aspx"
+      },
+      "who": "https://data.who.int/countries/480",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mauritius"
+    },
+    "MYT": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "MEX": {
+      "nso": {
+        "listed_name": "Mexico",
+        "agency": "Instituto Nacional de Estadística, Geografía (INEGI)",
+        "url": "http://www.inegi.org.mx/"
+      },
+      "who": "https://data.who.int/countries/484",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mexico"
+    },
+    "FSM": {
+      "nso": {
+        "listed_name": "Micronesia, Federated States of",
+        "agency": "Government of the Federated States of Micronesia (FSM)",
+        "url": "http://www.fsmgov.org/info/people.html"
+      },
+      "who": "https://data.who.int/countries/583",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/federatedstatesofmicronesia"
+    },
+    "MDA": {
+      "nso": {
+        "listed_name": "Moldova",
+        "agency": "National Bureau of Statistics",
+        "url": "http://www.statistica.md/?lang=en"
+      },
+      "who": "https://data.who.int/countries/498",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofmoldova"
+    },
+    "MCO": {
+      "nso": {
+        "listed_name": "Monaco",
+        "agency": "Official Government Portal",
+        "url": "http://www.gouv.mc"
+      },
+      "who": "https://data.who.int/countries/492",
+      "unaids": null
+    },
+    "MNG": {
+      "nso": {
+        "listed_name": "Mongolia",
+        "agency": "National Statistical Office",
+        "url": "http://www.nso.mn"
+      },
+      "who": "https://data.who.int/countries/496",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mongolia"
+    },
+    "MNE": {
+      "nso": {
+        "listed_name": "Montenegro",
+        "agency": "Statistical Office of Montenegro",
+        "url": "http://www.monstat.org/"
+      },
+      "who": "https://data.who.int/countries/499",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/montenegro"
+    },
+    "MSR": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "MAR": {
+      "nso": {
+        "listed_name": "Morocco",
+        "agency": "Direction de la Statistique",
+        "url": "http://www.hcp.ma/"
+      },
+      "who": "https://data.who.int/countries/504",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/morocco"
+    },
+    "MOZ": {
+      "nso": {
+        "listed_name": "Mozambique",
+        "agency": "Instituto Nacional de Estatistica",
+        "url": "http://www.ine.gov.mz/"
+      },
+      "who": "https://data.who.int/countries/508",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/mozambique"
+    },
+    "MMR": {
+      "nso": {
+        "listed_name": "Myanmar",
+        "agency": "Central Statistical Organization",
+        "url": "http://www.csostat.gov.mm/"
+      },
+      "who": "https://data.who.int/countries/104",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/myanmar"
+    },
+    "NAM": {
+      "nso": {
+        "listed_name": "Namibia",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.npc.gov.na/cbs/index.htm"
+      },
+      "who": "https://data.who.int/countries/516",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/namibia"
+    },
+    "NRU": {
+      "nso": {
+        "listed_name": "Nauru",
+        "agency": "Nauru Bureau of Statistics",
+        "url": "http://www.spc.int/prism/country/nr/stats/"
+      },
+      "who": "https://data.who.int/countries/520",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nauru"
+    },
+    "NPL": {
+      "nso": {
+        "listed_name": "Nepal",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbs.gov.np/"
+      },
+      "who": "https://data.who.int/countries/524",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nepal"
+    },
+    "NLD": {
+      "nso": {
+        "listed_name": "Netherlands",
+        "agency": "Statistics Netherlands",
+        "url": "http://www.cbs.nl/"
+      },
+      "who": "https://data.who.int/countries/528",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/netherlands"
+    },
+    "NCL": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "NZL": {
+      "nso": {
+        "listed_name": "New Zealand",
+        "agency": "Statistics New Zealand",
+        "url": "http://www.stats.govt.nz/"
+      },
+      "who": "https://data.who.int/countries/554",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/newzealand"
+    },
+    "NIC": {
+      "nso": {
+        "listed_name": "Nicaragua",
+        "agency": "Instituto Nacional de InformaciÃ³n de Desarrollo (INIDE)",
+        "url": "http://www.inide.gob.ni/"
+      },
+      "who": "https://data.who.int/countries/558",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nicaragua"
+    },
+    "NER": {
+      "nso": {
+        "listed_name": "Niger",
+        "agency": "Institut National de la Statistique",
+        "url": "http://www.stat-niger.org/"
+      },
+      "who": "https://data.who.int/countries/562",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/niger"
+    },
+    "NGA": {
+      "nso": {
+        "listed_name": "Nigeria",
+        "agency": "National Bureau of Statistics",
+        "url": "http://www.nigerianstat.gov.ng"
+      },
+      "who": "https://data.who.int/countries/566",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/nigeria"
+    },
+    "NIU": {
+      "nso": {
+        "listed_name": "Niue",
+        "agency": "Niue Statistics",
+        "url": "http://www.spc.int/prism/Country/NU/stats/"
+      },
+      "who": "https://data.who.int/countries/570",
+      "unaids": null
+    },
+    "NFK": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "PRK": {
+      "nso": null,
+      "who": "https://data.who.int/countries/408",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/democraticpeoplesrepublicofkorea"
+    },
+    "MKD": {
+      "nso": {
+        "listed_name": "North Macedonia",
+        "agency": "State Statistical Office",
+        "url": "http://www.stat.gov.mk"
+      },
+      "who": "https://data.who.int/countries/807",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/theformeryugoslavrepublicofmacedonia"
+    },
+    "MNP": {
+      "nso": {
+        "listed_name": "Northern Mariana Islands",
+        "agency": "Department of Commerce: Central Statistics Division",
+        "url": "http://commerce.gov.mp/divisions/central-statistics/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "NOR": {
+      "nso": {
+        "listed_name": "Norway",
+        "agency": "Statistics Norway",
+        "url": "http://www.ssb.no"
+      },
+      "who": "https://data.who.int/countries/578",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/norway"
+    },
+    "OMN": {
+      "nso": {
+        "listed_name": "Oman",
+        "agency": "National Center for Statistics & Information",
+        "url": "http://www.ncsi.gov.om/NCSI_website/NCSI_EN.aspx"
+      },
+      "who": "https://data.who.int/countries/512",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/oman"
+    },
+    "PAK": {
+      "nso": {
+        "listed_name": "Pakistan",
+        "agency": "Federal Bureau of Statistics",
+        "url": "http://www.pbs.gov.pk/ "
+      },
+      "who": "https://data.who.int/countries/586",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/pakistan"
+    },
+    "PLW": {
+      "nso": {
+        "listed_name": "Palau",
+        "agency": "Palau Statistics",
+        "url": "http://www.palaugov.net/stats/"
+      },
+      "who": "https://data.who.int/countries/585",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/palau"
+    },
+    "PSE": {
+      "nso": {
+        "listed_name": "State of  Palestine",
+        "agency": "Palestinian Central Bureau of Statistics",
+        "url": "http://www.pcbs.gov.ps"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "PAN": {
+      "nso": {
+        "listed_name": "Panama",
+        "agency": "Dirección Nacional de Estadística y Censo",
+        "url": "http://www.contraloria.gob.pa/inec/"
+      },
+      "who": "https://data.who.int/countries/591",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/panama"
+    },
+    "PNG": {
+      "nso": {
+        "listed_name": "Papua New Guinea",
+        "agency": "National Statistical Office of Papua New Guinea",
+        "url": "http://www.nso.gov.pg/"
+      },
+      "who": "https://data.who.int/countries/598",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/papuanewguinea"
+    },
+    "PRY": {
+      "nso": {
+        "listed_name": "Paraguay",
+        "agency": "Dirección General de Estadìstica, Encuestas y Censos",
+        "url": "http://www.dgeec.gov.py/"
+      },
+      "who": "https://data.who.int/countries/600",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/paraguay"
+    },
+    "PER": {
+      "nso": {
+        "listed_name": "Peru",
+        "agency": "Instituto Nacional de Estadística e Informática (INEI)",
+        "url": "http://www.inei.gob.pe/"
+      },
+      "who": "https://data.who.int/countries/604",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/peru"
+    },
+    "PHL": {
+      "nso": {
+        "listed_name": "Philippines",
+        "agency": "Philippine Statistics Authority",
+        "url": "http://www.psa.gov.ph/"
+      },
+      "who": "https://data.who.int/countries/608",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/philippines"
+    },
+    "PCN": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "POL": {
+      "nso": {
+        "listed_name": "Poland",
+        "agency": "Statistics Poland",
+        "url": "http://www.stat.gov.pl/"
+      },
+      "who": "https://data.who.int/countries/616",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/poland"
+    },
+    "PRT": {
+      "nso": {
+        "listed_name": "Portugal",
+        "agency": "Instituto Nacional de Estatística",
+        "url": "http://www.ine.pt/"
+      },
+      "who": "https://data.who.int/countries/620",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/portugal"
+    },
+    "PRI": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "QAT": {
+      "nso": {
+        "listed_name": "Qatar",
+        "agency": "Statistics Authority",
+        "url": "http://www.qsa.gov.qa/eng/index.htm"
+      },
+      "who": "https://data.who.int/countries/634",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/qatar"
+    },
+    "ROU": {
+      "nso": {
+        "listed_name": "Romania",
+        "agency": "National Institute of Statistics",
+        "url": "http://www.insse.ro/"
+      },
+      "who": "https://data.who.int/countries/642",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/romania"
+    },
+    "RUS": {
+      "nso": {
+        "listed_name": "Russian Federation",
+        "agency": "Federal State Statistics Service",
+        "url": "http://www.gks.ru"
+      },
+      "who": "https://data.who.int/countries/643",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/russianfederation"
+    },
+    "RWA": {
+      "nso": {
+        "listed_name": "Rwanda",
+        "agency": "National Institute of Statistics of Rwanda",
+        "url": "http://www.statistics.gov.rw/"
+      },
+      "who": "https://data.who.int/countries/646",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/rwanda"
+    },
+    "REU": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "WSM": {
+      "nso": {
+        "listed_name": "Samoa",
+        "agency": "Samoa Bureau of Statistics",
+        "url": "http://www.sbs.gov.ws/"
+      },
+      "who": "https://data.who.int/countries/882",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/samoa"
+    },
+    "SMR": {
+      "nso": {
+        "listed_name": "San Marino",
+        "agency": "Office of Economic Planning Data Processing and Statistics",
+        "url": "http://www.upeceds.sm/"
+      },
+      "who": "https://data.who.int/countries/674",
+      "unaids": null
+    },
+    "SAU": {
+      "nso": {
+        "listed_name": "Saudi Arabia",
+        "agency": "General Authority for Statistcs",
+        "url": "https://www.stats.gov.sa/en"
+      },
+      "who": "https://data.who.int/countries/682",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saudiarabia"
+    },
+    "SEN": {
+      "nso": {
+        "listed_name": "Senegal",
+        "agency": "Agence Nationale de la Statistique de la Demographie",
+        "url": "http://www.ansd.sn/"
+      },
+      "who": "https://data.who.int/countries/686",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/senegal"
+    },
+    "SRB": {
+      "nso": {
+        "listed_name": "Serbia",
+        "agency": "Statistical Office of the Republic of Serbia",
+        "url": "http://webrzs.stat.gov.rs/WebSite/"
+      },
+      "who": "https://data.who.int/countries/688",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/serbia"
+    },
+    "SYC": {
+      "nso": {
+        "listed_name": "Seychelles",
+        "agency": "National Bureau of Statistics",
+        "url": "http://www.nsb.gov.sc/"
+      },
+      "who": "https://data.who.int/countries/690",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/seychelles"
+    },
+    "SLE": {
+      "nso": {
+        "listed_name": "Sierra Leone",
+        "agency": "Statistics Sierra Leone",
+        "url": "http://www.statistics.sl/"
+      },
+      "who": "https://data.who.int/countries/694",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sierraleone"
+    },
+    "SGP": {
+      "nso": {
+        "listed_name": "Singapore",
+        "agency": "Singapore Department of Statistics",
+        "url": "http://www.singstat.gov.sg/"
+      },
+      "who": "https://data.who.int/countries/702",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/singapore"
+    },
+    "SXM": {
+      "nso": {
+        "listed_name": "Saint Martin",
+        "agency": "Department of Statistics",
+        "url": "http://www.sintmaartengov.org/Government/Ministry of Tourism Economic Affairs Transport and Telecommunication/stat/Pages/Statistics.aspx"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "SVK": {
+      "nso": {
+        "listed_name": "Slovakia",
+        "agency": "Statistical Office of the Slovak Republic",
+        "url": "http://www.statistics.sk"
+      },
+      "who": "https://data.who.int/countries/703",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/slovakia"
+    },
+    "SVN": {
+      "nso": {
+        "listed_name": "Slovenia",
+        "agency": "Statistical Office of the Republic of Slovenia",
+        "url": "http://www.stat.si"
+      },
+      "who": "https://data.who.int/countries/705",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/slovenia"
+    },
+    "SLB": {
+      "nso": {
+        "listed_name": "Solomon Islands",
+        "agency": "Solomon Islands National Statistics Office",
+        "url": "http://www.spc.int/prism/country/sb/stats/"
+      },
+      "who": "https://data.who.int/countries/090",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/solomonislands"
+    },
+    "SOM": {
+      "nso": null,
+      "who": "https://data.who.int/countries/706",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/somalia"
+    },
+    "ZAF": {
+      "nso": {
+        "listed_name": "South Africa",
+        "agency": "Statistics South Africa",
+        "url": "http://www.statssa.gov.za"
+      },
+      "who": "https://data.who.int/countries/710",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/southafrica"
+    },
+    "SGS": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "KOR": {
+      "nso": {
+        "listed_name": "Korea, Republic of",
+        "agency": "Statistcs Korea",
+        "url": "http://kostat.go.kr"
+      },
+      "who": "https://data.who.int/countries/410",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/republicofkorea"
+    },
+    "SSD": {
+      "nso": {
+        "listed_name": "South Sudan",
+        "agency": "National Bureau of Statistics",
+        "url": "http://ssnbs.org/"
+      },
+      "who": "https://data.who.int/countries/728",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/southsudan"
+    },
+    "ESP": {
+      "nso": {
+        "listed_name": "Spain",
+        "agency": "Instituto Nacional de Estadística",
+        "url": "http://www.ine.es/"
+      },
+      "who": "https://data.who.int/countries/724",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/spain"
+    },
+    "LKA": {
+      "nso": {
+        "listed_name": "Sri Lanka",
+        "agency": "Department of Census and Statistics",
+        "url": "http://www.statistics.gov.lk/"
+      },
+      "who": "https://data.who.int/countries/144",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/srilanka"
+    },
+    "BLM": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "SHN": {
+      "nso": {
+        "listed_name": "Saint Helena",
+        "agency": "Statisitics",
+        "url": "http://www.sainthelena.gov.sh/statistics/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "KNA": {
+      "nso": null,
+      "who": "https://data.who.int/countries/659",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saintkittsandnevis"
+    },
+    "LCA": {
+      "nso": {
+        "listed_name": "Saint Lucia",
+        "agency": "Saint Lucian Government Statistics Department",
+        "url": "http://www.stats.gov.lc/"
+      },
+      "who": "https://data.who.int/countries/662",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saintlucia"
+    },
+    "MAF": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "SPM": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "VCT": {
+      "nso": null,
+      "who": "https://data.who.int/countries/670",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saintvincentandthegrenadines"
+    },
+    "SDN": {
+      "nso": {
+        "listed_name": "Sudan",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbs.gov.sd"
+      },
+      "who": "https://data.who.int/countries/729",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sudan"
+    },
+    "SUR": {
+      "nso": {
+        "listed_name": "Suriname",
+        "agency": "General Bureau of Statistics",
+        "url": "http://www.statistics-suriname.org"
+      },
+      "who": "https://data.who.int/countries/740",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/suriname"
+    },
+    "SJM": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "SWE": {
+      "nso": {
+        "listed_name": "Sweden",
+        "agency": "Statistics Sweden",
+        "url": "http://www.scb.se/"
+      },
+      "who": "https://data.who.int/countries/752",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sweden"
+    },
+    "CHE": {
+      "nso": {
+        "listed_name": "Switzerland",
+        "agency": "Swiss Federal Statistical Office",
+        "url": "http://www.bfs.admin.ch"
+      },
+      "who": "https://data.who.int/countries/756",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/switzerland"
+    },
+    "SYR": {
+      "nso": {
+        "listed_name": "Syrian Arab Repblic",
+        "agency": "Central Bureau of Statistics",
+        "url": "http://www.cbssyr.org"
+      },
+      "who": "https://data.who.int/countries/760",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/syria"
+    },
+    "STP": {
+      "nso": {
+        "listed_name": "Sao Tome and Principe",
+        "agency": "Instituto Nacional de Estatisticas",
+        "url": "http://www.ine.st/"
+      },
+      "who": "https://data.who.int/countries/678",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/saotomeandprincipe"
+    },
+    "TWN": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "TJK": {
+      "nso": {
+        "listed_name": "Tajikistan",
+        "agency": "State Statistical Committee of Tajikistan",
+        "url": "http://www.stat.tj/"
+      },
+      "who": "https://data.who.int/countries/762",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tajikistan"
+    },
+    "TZA": {
+      "nso": {
+        "listed_name": "United Republic of Tanzania",
+        "agency": "National Bureau of Statistics",
+        "url": "http://www.nbs.go.tz/"
+      },
+      "who": "https://data.who.int/countries/834",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedrepublicoftanzania"
+    },
+    "THA": {
+      "nso": {
+        "listed_name": "Thailand",
+        "agency": "National Statistical Office",
+        "url": "http://www.nso.go.th"
+      },
+      "who": "https://data.who.int/countries/764",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/thailand"
+    },
+    "TLS": {
+      "nso": {
+        "listed_name": "Timor Leste",
+        "agency": "Direcçáo Nacional de Estatistica",
+        "url": "http://dne.mof.gov.tl/index.htm"
+      },
+      "who": "https://data.who.int/countries/626",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/timor-leste"
+    },
+    "TGO": {
+      "nso": {
+        "listed_name": "Togo",
+        "agency": "Direction Generale de la Statistique et de la Comptabilite Nationale",
+        "url": "http://www.stat-togo.org/"
+      },
+      "who": "https://data.who.int/countries/768",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/togo"
+    },
+    "TKL": {
+      "nso": {
+        "listed_name": "Tokelau",
+        "agency": "Tokelau: Statistics Unit",
+        "url": "http://www.spc.int/prism/country/tk/stats/"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "TON": {
+      "nso": {
+        "listed_name": "Tonga",
+        "agency": "Tonga Department of Statistics",
+        "url": "http://www.spc.int/prism/Country/TO/stats/"
+      },
+      "who": "https://data.who.int/countries/776",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tonga"
+    },
+    "TTO": {
+      "nso": {
+        "listed_name": "Trinidad and Tobago",
+        "agency": "Central Statistical Office",
+        "url": "http://www.cso.gov.tt/"
+      },
+      "who": "https://data.who.int/countries/780",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/trinidadandtobago"
+    },
+    "TUN": {
+      "nso": {
+        "listed_name": "Tunisia",
+        "agency": "Institut national de la statistique",
+        "url": "http://www.ins.nat.tn"
+      },
+      "who": "https://data.who.int/countries/788",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tunisia"
+    },
+    "TKM": {
+      "nso": null,
+      "who": "https://data.who.int/countries/795",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkmenistan"
+    },
+    "TCA": {
+      "nso": {
+        "listed_name": "Turks and Caicos Islands",
+        "agency": "Department of Economic Planning and Statistics",
+        "url": "http://www.depstc.org"
+      },
+      "who": null,
+      "unaids": null
+    },
+    "TUV": {
+      "nso": {
+        "listed_name": "Tuvalu",
+        "agency": "Central Statistics Department",
+        "url": "http://www.spc.int/prism/country/tv/stats/"
+      },
+      "who": "https://data.who.int/countries/798",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/tuvalu"
+    },
+    "TUR": {
+      "nso": {
+        "listed_name": "Turkey",
+        "agency": "Turkish Statistical Institute",
+        "url": "http://www.turkstat.gov.tr/"
+      },
+      "who": "https://data.who.int/countries/792",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/turkey"
+    },
+    "UMI": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "VIR": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "UGA": {
+      "nso": {
+        "listed_name": "Uganda",
+        "agency": "Uganda Bureau of Statistics",
+        "url": "http://www.ubos.org/"
+      },
+      "who": "https://data.who.int/countries/800",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/uganda"
+    },
+    "UKR": {
+      "nso": {
+        "listed_name": "Ukraine",
+        "agency": "The State Committee of Statistics of Ukraine",
+        "url": "http://www.ukrstat.gov.ua/"
+      },
+      "who": "https://data.who.int/countries/804",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/ukraine"
+    },
+    "ARE": {
+      "nso": {
+        "listed_name": "United Arab Emirates",
+        "agency": "Federal Competitiveness & Statistics Authority",
+        "url": "http://www.fcsa.gov.ae/"
+      },
+      "who": "https://data.who.int/countries/784",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedarabemirates"
+    },
+    "GBR": {
+      "nso": {
+        "listed_name": "United Kingdom",
+        "agency": "UK Statistics Authority",
+        "url": "http://www.statistics.gov.uk/"
+      },
+      "who": "https://data.who.int/countries/826",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedkingdomofgreatbritainandnorthernireland"
+    },
+    "USA": {
+      "nso": {
+        "listed_name": "United States",
+        "agency": "Fedstats",
+        "url": "https://fedstats.sites.usa.gov/"
+      },
+      "who": "https://data.who.int/countries/840",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedstatesofamerica"
+    },
+    "URY": {
+      "nso": {
+        "listed_name": "Uruguay",
+        "agency": "Instituto Nacional de Estadística",
+        "url": "http://www.ine.gub.uy/"
+      },
+      "who": "https://data.who.int/countries/858",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/uruguay"
+    },
+    "UZB": {
+      "nso": {
+        "listed_name": "Uzbekistan",
+        "agency": "State Committee of the Republic of Uzbekistan on Statistics",
+        "url": "http://www.stat.uz"
+      },
+      "who": "https://data.who.int/countries/860",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/uzbekistan"
+    },
+    "VUT": {
+      "nso": {
+        "listed_name": "Vanuatu",
+        "agency": "Vanuatu National Statistics Office",
+        "url": "http://www.spc.int/prism/Country/VU/stats/"
+      },
+      "who": "https://data.who.int/countries/548",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/vanuatu"
+    },
+    "VAT": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "VEN": {
+      "nso": {
+        "listed_name": "Venezuela",
+        "agency": "Instituto Nacional de Estadística",
+        "url": "http://www.ine.gov.ve/"
+      },
+      "who": "https://data.who.int/countries/862",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/venezuela"
+    },
+    "VNM": {
+      "nso": {
+        "listed_name": "Viet Nam",
+        "agency": "General Statistics Office",
+        "url": "http://www.gso.gov.vn"
+      },
+      "who": "https://data.who.int/countries/704",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/vietnam"
+    },
+    "WLF": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "ESH": {
+      "nso": null,
+      "who": null,
+      "unaids": null
+    },
+    "YEM": {
+      "nso": null,
+      "who": "https://data.who.int/countries/887",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/yemen"
+    },
+    "ZMB": {
+      "nso": {
+        "listed_name": "Zambia",
+        "agency": "Central Statistical Office of Zambia",
+        "url": "http://www.zamstats.gov.zm/"
+      },
+      "who": "https://data.who.int/countries/894",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/zambia"
+    },
+    "ZWE": {
+      "nso": {
+        "listed_name": "Zimbabwe",
+        "agency": "ZIMSTAT",
+        "url": "http://www.zimstat.co.zw/"
+      },
+      "who": "https://data.who.int/countries/716",
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/zimbabwe"
+    },
+    "ALA": {
+      "nso": {
+        "listed_name": "Åland Islands",
+        "agency": "Statistics Åland",
+        "url": "http://www.asub.ax"
+      },
+      "who": null,
+      "unaids": null
+    }
+  }
+}
