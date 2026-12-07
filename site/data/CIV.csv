@@ -1,0 +1,290 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2000,17699004,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2001,18178913,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2002,18654771,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2003,19125542,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2004,19595000,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2005,20068458,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2006,20546802,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2007,21030558,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2008,21514439,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2009,21997940,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2010,22488065,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2011,22982000,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2012,23467078,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2013,23939775,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2014,24527395,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2015,25246342,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2016,25989405,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2017,26733372,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2018,27464173,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2019,28193009,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2020,28915449,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2021,29639736,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2022,30395002,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2023,31165654,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2024,31934230,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.TOTL,Population,2025,32711547,people,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.0381329932464,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2001,46.1034991476113,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.1678155639698,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.2320571098063,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2004,46.2896645498937,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2005,46.3287375225525,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2006,46.3499648266431,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2007,46.3530187834293,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.826290098159,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.8523758327456,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2010,44.0019571270796,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.2827700653287,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.6795061575199,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.1525339700867,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.0260540912304,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2015,42.2235181195058,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2016,42.3479845411618,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2017,42.4069350923433,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.3825422011167,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2019,42.2978547625051,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.1806135159683,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.9798856848812,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.6626736856277,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.2764240403875,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.8713596664144,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.4553985241878,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.42956891811539,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.40299021179099,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.376132026061,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.34764588632312,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.31684352342834,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.28438832431441,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.25031856539037,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.21559741781459,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.21727841049628,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.25772054696305,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.30599881105819,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.36425250988279,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.4356590113179,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.52520747322798,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.55425407887274,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.5199471963117,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.49670206949143,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.48395717689405,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.48160762899374,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.48842186373225,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.49608258726879,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.50752060498244,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.53282102103497,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.56824227080234,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.60896849556103,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.65345754900338,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2000,43.0840065011913,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2001,43.4670149035012,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2002,43.859032147728,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2003,44.2593744150531,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2004,44.667357886658,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2005,45.082298743724,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2006,45.5035131674326,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2007,45.930317338965,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2008,46.3620274395029,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2009,46.7979596502274,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2010,47.2374301523201,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2011,47.6797551269623,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2012,48.1242507553354,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2013,48.5702332186208,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2014,49.0173144557368,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2015,49.4694894689553,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2016,49.929991034032,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2017,50.3977309654344,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2018,50.8718477756395,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2019,51.3514799771241,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2020,51.8357660823651,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2021,52.3183461956059,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2022,52.8492549676673,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2023,53.4075201638704,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2024,53.9733113940142,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.URB.TOTL.IN.ZS,Urban population,2025,54.5489501450761,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2000,51.393,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2001,51.428,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.544,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2003,51.443,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2004,51.939,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.432,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2006,52.885,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2007,53.452,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2008,54.179,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2009,54.744,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2010,55.282,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2011,55.972,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2012,56.57,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2013,57.057,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2014,57.772,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2015,58.281,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2016,58.814,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2017,59.315,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2018,59.795,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2019,60.274,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2020,60.14,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.29,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2022,61.562,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2023,61.944,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SP.DYN.LE00.IN,Life expectancy at birth,2024,62.11,years,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2000,140.4,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2001,136.9,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2002,133.1,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2003,129.2,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2004,125.3,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2005,121.2,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2006,117.4,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2007,113.5,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2008,109,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2009,105.2,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2010,101.6,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2011,98.4,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2012,95.3,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2013,92,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2014,88.6,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2015,85.5,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2016,83,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2017,80.5,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2018,77.9,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2019,75.3,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2020,73,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2021,70.8,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2022,68.7,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2023,66.5,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.DYN.MORT,Under-five mortality,2024,64.5,"per 1,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2000,378,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2001,405,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2002,427,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2003,451,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2004,456,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2005,492,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2006,544,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2007,567,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2008,562,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2009,588,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2010,592,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2011,569,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2012,566,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2013,544,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2014,522,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2015,505,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2016,488,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2017,465,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2018,449,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2019,429,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2020,447,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2021,459,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2022,409,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.MMRT,Maternal mortality ratio,2023,359,"per 100,000 live births",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2000,166,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2001,180,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2002,191,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2003,201,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2004,208,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2005,213,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2006,217,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2007,218,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2008,217,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2009,215,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2010,209,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2011,201,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2012,193,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2013,184,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2014,173,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2015,162,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2016,153,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2017,142,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2018,133,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2019,126,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2020,118,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2021,112,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2022,107,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2023,103,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.TBS.INCD,Tuberculosis incidence,2024,99,"per 100,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2000,3.7,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2001,3.3,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2002,3,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2003,2.6,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.4,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2005,2.1,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.9,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.7,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.3,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.3,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.2,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2011,1,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.9,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.82,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.67,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.67,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.67,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.56,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.5,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.41,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.4,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.35,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.31,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.3,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.27,"per 1,000 uninfected population",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.BEDS.ZS,Hospital beds,2006,0.4,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2004,0.106,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2005,0.085,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2008,0.128,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2011,0.14,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2014,0.214,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2018,0.351,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2019,0.149,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2020,0.153,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2021,0.167,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2022,0.162,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.MED.PHYS.ZS,Physicians,2023,0.166,"per 1,000 people",World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.61476922,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.59047151,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.54146051,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.95147705,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.02148724,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.96639085,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.92861462,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.19379663,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.1387105,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.63971424,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.57494831,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.39700699,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.4273715,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.71773791,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.7310183,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.2198832,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.32101274,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.24693036,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.0916779,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.18916845,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.62327886,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.76207662,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.63847613,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.43218303,% of GDP,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2000,20.0416175559052,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2001,20.7171311612942,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2002,21.3928455958678,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2003,22.0684596804749,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2004,22.7442737383766,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2005,23.5549453716697,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2006,24.3743169320385,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2007,25.2023258965762,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2008,26.0389018909406,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2009,26.8833706227341,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2010,27.736273942075,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2011,28.5975387967836,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2012,29.4667970282772,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2013,30.3439798658214,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2014,31.2290182892459,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2015,32.1245714539308,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2016,33.0299664803717,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2017,33.945429522791,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2018,34.8708875943719,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2019,35.8059580233634,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2020,36.7505613601134,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2021,37.704616869195,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2022,38.6680398290793,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2023,39.6407426651959,% of population,World Bank WDI
+CI,CIV,384,Côte d’Ivoire,SH.STA.BASS.ZS,Basic sanitation access,2024,40.4070687976128,% of population,World Bank WDI

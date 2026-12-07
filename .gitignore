@@ -1,0 +1,6 @@
+_site/
+book/_build/
+lite/contents/data/
+__pycache__/
+.venv/
+.jupyterlite.doit.db

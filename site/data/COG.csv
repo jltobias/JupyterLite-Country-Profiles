@@ -1,0 +1,284 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2000,3151345,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2001,3272537,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2002,3350771,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2003,3445753,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2004,3565554,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2005,3696393,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2006,3837409,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2007,3980430,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2008,4113517,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2009,4281219,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2010,4462290,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2011,4609724,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2012,4740450,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2013,4857099,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2014,4975880,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2015,5097581,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2016,5222536,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2017,5351011,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2018,5483118,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2019,5616661,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2020,5752791,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2021,5892183,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2022,6035104,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2023,6182885,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2024,6332961,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.TOTL,Population,2025,6484437,people,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2000,42.4531521535801,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.9089009675214,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2002,41.8794274331829,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2003,41.7382124804379,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2004,41.4425359986134,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2005,41.1478297897437,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2006,40.8670146966352,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2007,40.6714475571735,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2008,40.6660601298037,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2009,40.5268335957586,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2010,40.4284459324697,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2011,40.6396239774876,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2012,40.9553417924459,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2013,41.3342408709396,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2014,41.6555865495149,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.9067928402504,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2016,42.0531040858311,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2017,42.0879998190996,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.0513291889761,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2019,41.9421254015508,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2020,41.7661915552113,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.5436435019075,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.2564224245349,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2023,40.883697497204,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.4457962081244,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.0014.TO.ZS,Ages 0–14,2025,39.9430436289226,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.12687072870937,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.09159176938385,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.0735468155757,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.0547899188929,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.02342917818662,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.98408475505716,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.94124238516145,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.89708649568012,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.85075972084718,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.79991516434922,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.75270096744048,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.71648584600727,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.69249754770117,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.67643299014494,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.66463419535841,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.6610957884824,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.66785140399224,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.68201653855692,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.70147386942977,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.72775052651388,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.75917400433755,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.79756246538846,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.84985975386671,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.91461025071629,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.98559394254915,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.06138374079353,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2000,58.8947380255871,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2001,59.4417859130405,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2002,59.9716066874511,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2003,60.4694583791889,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2004,60.9205990186239,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2005,61.310286636126,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2006,61.6237792620651,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2007,61.8502563370293,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2008,62.0354815675203,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2009,62.2172294650265,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2010,62.3922871058739,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2011,62.5597508130231,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2012,62.7187169094345,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2013,62.8682817180686,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2014,63.0075415618859,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2015,63.135592763847,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2016,63.2515316469123,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2017,63.3544545340423,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2018,63.4434577481975,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2019,63.5176376123385,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2020,63.5760904494257,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2021,63.6179125824196,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2022,63.6422003342807,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2023,63.6626757615625,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2024,63.8866111699904,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.URB.TOTL.IN.ZS,Urban population,2025,64.1236534817412,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2000,55.371,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2001,55.885,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2002,56.414,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2003,57.131,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2004,57.957,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2005,58.73,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2006,59.474,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2007,60.05,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2008,60.79,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2009,61.215,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2010,61.731,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2011,62.286,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2012,62.662,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.969,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2014,63.349,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.662,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.911,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2017,64.203,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.472,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2019,63.152,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2020,64.391,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.192,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2022,65,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2023,65.772,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.001,years,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2000,112.5,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2001,109.3,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2002,104.6,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2003,98.9,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2004,92.3,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2005,85.7,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2006,79.5,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2007,73.9,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2008,69.2,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2009,65.3,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2010,62.4,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2011,60,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2012,57.9,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2013,56.2,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2014,54.5,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2015,52.7,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2016,51,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2017,49.3,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2018,47.6,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2019,52.2,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2020,44.5,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2021,43,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2022,41.5,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2023,40.3,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.DYN.MORT,Under-five mortality,2024,39.1,"per 1,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2000,509,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2001,489,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2002,464,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2003,436,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2004,400,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2005,385,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2006,394,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2007,370,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2008,395,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2009,414,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2010,382,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2011,378,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2012,374,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2013,320,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2014,302,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2015,284,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2016,263,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2017,262,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2018,259,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2019,245,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2020,247,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2021,301,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2022,241,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.MMRT,Maternal mortality ratio,2023,241,"per 100,000 live births",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2000,569,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2001,550,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2002,532,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2003,515,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2004,499,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2005,484,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2006,470,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2007,458,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2008,448,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2009,438,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2010,426,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2011,415,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2012,402,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2013,385,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2014,365,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2015,348,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2016,334,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2017,321,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2018,311,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2019,304,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2020,300,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2021,297,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2022,297,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2023,298,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.TBS.INCD,Tuberculosis incidence,2024,302,"per 100,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2000,2.4,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2001,2.3,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2002,2.3,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2003,2.3,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.1,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2005,2,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2006,2,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.9,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2015,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2016,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2019,2,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2020,1.9,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2021,1.9,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2022,1.9,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2023,1.8,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.HIV.INCD.TL.P3,New HIV infections,2024,1.7,"per 1,000 uninfected population",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.BEDS.ZS,Hospital beds,2005,1.6,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2004,0.212,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2006,0.204,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2007,0.101,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2010,0.111,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2011,0.114,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2016,0.102,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2018,0.099,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.MED.PHYS.ZS,Physicians,2022,0.173,"per 1,000 people",World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,1.50500846,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.18529987,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,1.70167828,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,1.91852403,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,1.92152369,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,1.71774101,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,1.70861316,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,1.90200174,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.2392714,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.1422224,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,1.85172856,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,1.75237322,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,1.90971065,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,1.94347155,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,1.97311735,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.45668483,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.59422994,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.36476016,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,1.75584984,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.34771276,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.01775074,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.46133351,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.30011368,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.29744148,% of GDP,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2000,11.9201113215231,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2001,11.9684717452745,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2002,12.2942562189499,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2003,12.623677389001,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2004,13.081524943127,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2005,13.5511098859657,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2006,14.0325360521402,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2007,14.526041670099,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2008,15.0320398597223,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2009,15.5506904084731,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2010,16.0823108780158,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2011,16.6267539486772,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2012,17.1843319193312,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2013,17.7552084772419,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2014,18.3393600656814,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2015,18.9369281667441,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2016,19.5480521293593,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2017,20.1728789551264,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2018,20.2685707874205,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2019,20.3642632516174,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2020,20.4597460251332,% of population,World Bank WDI
+CG,COG,178,Congo - Brazzaville,SH.STA.BASS.ZS,Basic sanitation access,2021,20.5548099594917,% of population,World Bank WDI

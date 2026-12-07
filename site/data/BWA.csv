@@ -1,0 +1,321 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2000,1677382,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2001,1712254,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2002,1744763,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2003,1775736,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2004,1807146,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2005,1839877,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2006,1874516,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2007,1911201,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2008,1949970,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2009,1990673,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2010,2033111,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2011,2073535,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2012,2108617,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2013,2140682,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2014,2172044,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2015,2203273,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2016,2234776,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2017,2266747,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2018,2299141,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2019,2332083,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2020,2365894,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2021,2401441,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2022,2439892,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2023,2480244,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2024,2521139,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.TOTL,Population,2025,2562122,people,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.3829567793869,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2001,37.7126582855114,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2002,37.0680823321226,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2003,36.4639122977987,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2004,35.9311588549016,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2005,35.4761215016004,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2006,35.0956099879622,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2007,34.7705709655866,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2008,34.4852396484972,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2009,34.2431177797659,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2010,34.0752261128945,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2011,34.0255973556263,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2012,34.1651267549125,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2013,34.3542071278669,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2014,34.4119410104031,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2015,34.3502371244962,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2016,34.1854025158232,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2017,33.9381942492921,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2018,33.6297773820744,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2019,33.2697635547277,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2020,32.8742396899945,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2021,32.5854419461985,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2022,32.4232245573215,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.2812529167991,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2024,32.1296445773121,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.9566554598103,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.34229074167639,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.36124196526917,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.38152040750532,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.40047636572205,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.41331026934182,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.41925030858041,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.41880159497129,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.41468532090555,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.40871823445534,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.40266834382141,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.39858556630345,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.39813492372565,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.40830113014861,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.43325084406492,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.48531153144227,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.56111112876162,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.63969445700474,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.71468452368085,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.78395670382982,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.84555352446718,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.89045407158014,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.86903194145347,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.88015204774475,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.96966911931465,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.03589409389962,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.08292423233554,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2000,53.2047727398794,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2001,54.0489894446035,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2002,55.0142988603802,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2003,56.0979233496432,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2004,57.2582489329358,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2005,58.4535554684584,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2006,59.6421228144112,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2007,60.7822308289942,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2008,61.8321593704079,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2009,62.7501882968523,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2010,63.4945974665277,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2011,64.0187810722889,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2012,64.3993247826904,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2013,64.7579735458393,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2014,65.0965122400825,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2015,65.4103584313295,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2016,65.6949296854899,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2017,65.9456435684731,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2018,66.1579176461888,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2019,66.3271694845464,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2020,66.4488166494554,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2021,66.5182767068255,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2022,66.5889787170477,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2023,67.0212655349864,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2024,67.4623537838418,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.URB.TOTL.IN.ZS,Urban population,2025,67.9559561532102,% of population,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2000,52.263,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2001,52.21,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2002,52.373,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2003,52.851,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2004,53.573,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2005,54.386,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2006,55.112,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2007,56.735,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2008,57.661,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2009,58.297,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2010,59.137,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2011,59.715,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2012,60.384,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2013,61.217,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.167,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.215,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.32,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.42,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2018,66.371,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.167,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2020,67.643,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2021,63.303,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2022,68.749,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2023,69.163,years,World Bank WDI
+BW,BWA,072,Botswana,SP.DYN.LE00.IN,Life expectancy at birth,2024,69.293,years,World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2000,79.8,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2001,79.3,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2002,77.9,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2003,76.7,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2004,75.7,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2005,70.8,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2006,66,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2007,64.3,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2008,63.7,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2009,60.6,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2010,58.4,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2011,58.8,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2012,53.9,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2013,50.3,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2014,49,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2015,46.7,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2016,45.1,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2017,42.1,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2018,41.2,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2019,40,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2020,38.9,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2021,37.1,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2022,35.7,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2023,34.6,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.DYN.MORT,Under-five mortality,2024,33.3,"per 1,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2000,136,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2001,138,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2002,140,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2003,142,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2004,151,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2005,166,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2006,204,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2007,201,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2008,199,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2009,213,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2010,228,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2011,269,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2012,288,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2013,221,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2014,212,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2015,141,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2016,72,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2017,46,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2018,99,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2019,100,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2020,98,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2021,165,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2022,120,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.STA.MMRT,Maternal mortality ratio,2023,155,"per 100,000 live births",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2000,976,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2001,938,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2002,901,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2003,863,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2004,826,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2005,788,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2006,751,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2007,714,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2008,676,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2009,639,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2010,601,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2011,568,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2012,536,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2013,503,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2014,470,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2015,437,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2016,405,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2017,372,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2018,339,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2019,306,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2020,274,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2021,241,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2022,208,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2023,175,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.TBS.INCD,Tuberculosis incidence,2024,143,"per 100,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2000,18.5,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2001,16.8,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2002,15.1,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2003,13.8,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2004,12.3,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2005,10.5,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2006,9.3,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2007,8.9,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2008,8.4,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2009,7.7,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2010,7.6,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2011,7.8,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2012,7,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2013,6.4,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2014,6.2,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2015,5.8,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2016,5.3,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2017,4.6,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2018,4.1,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2019,3.5,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2020,3.2,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2021,2.6,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2022,2.1,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2023,1.9,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.HIV.INCD.TL.P3,New HIV infections,2024,1.8,"per 1,000 uninfected population",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2000,2.13,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2001,2.16,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2002,2.2,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2003,2.09,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2004,2.05,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2005,2.16,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2006,2.17,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2007,2.17,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2008,2.17,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2009,2.29,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2010,2.47,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2011,2.55,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2012,2.5,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2013,2.59,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2014,2.57,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2015,2.61,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2016,2.57,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2017,2.54,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2018,2.5,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2019,2.47,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2020,2.43,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2021,2.39,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.BEDS.ZS,Hospital beds,2022,2.36,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2000,0.298,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2001,0.298,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2002,0.307,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2003,0.296,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2004,0.396,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2005,0.253,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2006,0.315,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2007,0.371,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2008,0.367,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2009,0.348,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2010,0.403,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2011,0.395,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2012,0.388,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2016,0.371,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2018,0.402,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2019,0.395,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2020,0.433,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2021,0.422,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2022,0.407,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.MED.PHYS.ZS,Physicians,2023,0.379,"per 1,000 people",World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.10838556,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.3660779,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.66529799,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.40933847,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.09125996,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.26532936,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.87599421,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.52080727,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.89747286,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.62081194,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.26718187,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.86915016,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.35010576,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.49913645,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.8804059,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.10287762,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.76837635,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.62986994,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.04010344,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.12193203,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.1213398,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.30315065,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.73650789,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.25574684,% of GDP,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2000,53.7395555164228,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2001,54.7451404334018,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2002,55.6040876882088,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2003,56.4322629301627,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2004,57.2488048403831,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2005,58.0524375220249,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2006,58.8441205990319,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2007,59.9949103231663,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2008,61.1111581446206,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2009,62.1889472021203,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2010,63.2298770256248,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2011,64.2325786938522,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2012,65.037275052661,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2013,65.7908304969597,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2014,66.5214936855642,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2015,67.2288878869323,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2016,67.9129615984092,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2017,68.5731443566445,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2018,69.2069921595304,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2019,69.8150599678289,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2020,70.3974291175514,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2021,70.9542350453954,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2022,71.4864919930582,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2023,71.9941392506475,% of population,World Bank WDI
+BW,BWA,072,Botswana,SH.STA.BASS.ZS,Basic sanitation access,2024,72.115456599001,% of population,World Bank WDI

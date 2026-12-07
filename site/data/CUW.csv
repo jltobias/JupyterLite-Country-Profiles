@@ -1,0 +1,169 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2000,133860,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2001,129047,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2002,129205,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2003,131897,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2004,134192,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2005,137658,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2006,141239,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2007,144056,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2008,145880,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2009,146833,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2010,148703,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2011,150831,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2012,152088,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2013,153822,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2014,155909,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2015,157980,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2016,159664,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2017,160175,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2018,159336,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2019,157441,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2020,155482,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2021,153948,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2022,153321,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2023,154654,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2024,155967,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.TOTL,Population,2025,156263,people,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2000,26.5411929622033,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2001,26.2201988241877,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2002,25.7352588398983,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2003,25.0494383465789,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2004,24.3443605157664,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2005,23.6400705821707,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2006,22.9621979607226,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2007,22.3094243358973,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2008,21.6753351639477,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2009,21.0620888817584,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2010,20.5056126058937,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2011,19.8961315792793,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2012,19.4250730312636,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2013,19.1929936422883,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2014,18.9723499790943,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.7561520178619,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.5105717223191,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.1905575731681,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.1816271852894,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.493091277441,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.3194932384957,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.9399291474763,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.5877298759877,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.2426561396129,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2024,14.927903861032,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.6037188590036,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2000,9.13566758401275,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2001,9.4130610496646,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2002,9.6119971761674,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2003,9.79775068199565,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2004,9.99289035458105,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2005,10.2182231533312,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2006,10.4829349857382,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2007,10.7893092811682,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2008,11.1348732030367,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2009,11.5164447296647,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2010,11.9356319201423,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2011,12.3765498278319,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2012,12.7717695319784,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2013,13.130789839923,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2014,13.5171820368788,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2015,13.9266679470866,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2016,14.3516159313397,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2017,14.7929573452966,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2018,14.2532223467441,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.1400632046554,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.9271962727951,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2021,15.3428360975531,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.7946418695996,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2023,16.2818791222422,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2024,16.7817275577349,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.POP.65UP.TO.ZS,Ages 65+,2025,17.3006733625537,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2000,90.8692145662905,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2001,91.060147058155,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2002,91.0970316517813,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2003,91.1278267399674,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2004,91.1534053060108,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2005,91.1746923604573,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2006,91.1926129138527,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2007,91.2080919767428,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2008,91.2220545596735,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2009,91.2354256731905,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2010,91.2491303278397,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2011,91.2639416184104,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2012,91.2791300612311,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2013,91.2938785868797,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2014,91.3082030810948,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2015,91.3220471649755,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2016,91.3353544596205,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2017,91.3480685861287,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2018,91.3601331655991,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2019,91.3714918191305,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2020,91.3820881678218,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2021,91.391865832772,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2022,91.4007684350799,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2023,91.4080929292235,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2024,91.4321812441765,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.URB.TOTL.IN.ZS,Urban population,2025,91.4727714986125,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2000,73.283,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2001,73.36,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.472,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.603,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.735,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.873,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.978,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.137,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.314,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.485,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2010,75.117,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2011,75.576,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.96,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.239,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2014,76.384,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.482,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.322,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2017,76.423,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.493,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.492,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2020,76.501,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2021,75.686,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.729,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2023,76.8,years,World Bank WDI
+CW,CUW,531,Curaçao,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.989,years,World Bank WDI
+CW,CUW,531,Curaçao,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2010,3.2,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2011,0.63,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2012,0.62,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2013,1.2,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2014,3,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2015,4.8,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2016,2.4,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2017,5.3,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2018,4.1,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2019,3.8,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2020,3.5,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2021,3.2,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2022,2.7,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2023,2.8,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.TBS.INCD,Tuberculosis incidence,2024,2.8,"per 100,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+CW,CUW,531,Curaçao,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+CW,CUW,531,Curaçao,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2000,98.3110015914789,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2001,98.3770070202266,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2002,98.4430124489743,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2003,98.5090178777219,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2004,98.5750233064696,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2005,98.6410287352173,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2006,98.707034163965,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2007,98.7730395927127,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2008,98.8390450214604,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2009,98.9050504502081,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2010,98.9710558789558,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2011,99.0370613077035,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2012,99.1030667364512,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2013,99.1690721651989,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1690721651989,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2015,99.1690721651989,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2016,99.1690721651989,% of population,World Bank WDI
+CW,CUW,531,Curaçao,SH.STA.BASS.ZS,Basic sanitation access,2017,99.1690721651989,% of population,World Bank WDI

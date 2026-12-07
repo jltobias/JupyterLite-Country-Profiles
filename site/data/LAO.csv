@@ -1,0 +1,318 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2000,5431212,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2001,5521482,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2002,5610889,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2003,5697945,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2004,5781626,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2005,5869523,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2006,5963200,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2007,6056236,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2008,6148969,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2009,6241642,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2010,6334194,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2011,6426590,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2012,6518978,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2013,6611385,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2014,6703172,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2015,6801645,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2016,6908802,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2017,7018147,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2018,7128045,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2019,7237636,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2020,7346533,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2021,7453194,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2022,7559007,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2023,7664993,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2024,7769819,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.TOTL,Population,2025,7873046,people,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.2247035077342,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2001,42.8815035528505,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2002,42.4744494566235,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2003,42.0145420849096,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2004,41.5187303293857,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2005,40.9135887192196,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2006,40.0304199087738,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2007,38.9872571852173,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2008,38.0023138838397,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2009,37.0990838628681,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.2914444994896,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2011,35.5673459797498,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2012,34.9125430397219,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2013,34.3053334744031,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2014,33.7191283260469,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2015,33.2337961453592,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2016,32.8603111754895,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2017,32.5273323571022,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2018,32.2217452330899,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.9208047987495,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2020,31.6070608821236,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2021,31.2704480300961,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2022,30.9169093958433,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.557668516962,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2024,30.1984061662183,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.0014.TO.ZS,Ages 0–14,2025,29.839672589216,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.36713947392042,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.36892341585103,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.37544579615154,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.38496598335014,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.39510056471143,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.40602635001175,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.45348973705393,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.53578497140922,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.61739504622645,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.69892249507421,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.78172029464206,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.86552588542291,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.94854837675476,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.02942832927052,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.11171786370079,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.13108857261085,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.10183240872785,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.10222242423819,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.1282707951479,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.17749001037701,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.24151802227786,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.31806848970176,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.41710766922774,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.53547084357878,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.66578436383138,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.80805045518916,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2000,22.1840964350091,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2001,23.3728884682287,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2002,24.5247834668291,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2003,25.5945881340707,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2004,26.5371091732139,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2005,27.3224977292697,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2006,28.0378756242097,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2007,28.7343050001346,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2008,29.4034348148069,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2009,30.0420311503825,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2010,30.6468600890172,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2011,31.2146877128668,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2012,31.7422801040872,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2013,32.2264033448341,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2014,32.6638235172635,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2015,33.1240204432199,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2016,33.8267455533474,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2017,34.5115346444216,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2018,35.2050070032013,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2019,35.9072880879451,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2020,36.6185033569111,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2021,37.338778268357,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2022,38.0682382805397,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2023,38.8070088517156,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2024,39.5552154401406,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.URB.TOTL.IN.ZS,Urban population,2025,40.3129835040701,% of population,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.317,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.887,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.302,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.643,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2004,60.08,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2005,60.688,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2006,61.074,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.694,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2008,62.248,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2009,63.023,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2010,63.69,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2011,64.505,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2012,65.126,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.723,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2014,66.35,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2015,66.688,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2016,67.014,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2017,67.345,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2018,67.594,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.911,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2020,68.339,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2021,67.807,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2022,68.715,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.964,years,World Bank WDI
+LA,LAO,418,Laos,SP.DYN.LE00.IN,Life expectancy at birth,2024,69.225,years,World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2000,100.1,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2001,95.6,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2002,91.1,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2003,86.6,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2004,82.1,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2005,77.7,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2006,73.5,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2007,69.5,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2008,65.5,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2009,61.8,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2010,58.4,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2011,55.1,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2012,52.1,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2013,49.4,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2014,46.8,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2015,44.4,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2016,42.2,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2017,40.2,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2018,38.3,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2019,36.5,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2020,34.8,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2021,33.2,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2022,31.8,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2023,30.5,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.DYN.MORT,Under-five mortality,2024,29.4,"per 1,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2000,609,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2001,574,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2002,550,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2003,524,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2004,492,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2005,458,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2006,432,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2007,402,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2008,374,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2009,336,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2010,305,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2011,267,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2012,241,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2013,215,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2014,193,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2015,180,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2016,165,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2017,154,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2018,145,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2019,137,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2020,132,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2021,139,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2022,120,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.STA.MMRT,Maternal mortality ratio,2023,112,"per 100,000 live births",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2000,330,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2001,317,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2002,305,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2003,293,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2004,282,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2005,270,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2006,260,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2007,249,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2008,240,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2009,230,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2010,221,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2011,213,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2012,204,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2013,197,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2014,189,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2015,182,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2016,175,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2017,168,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2018,162,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2019,155,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2020,149,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2021,143,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2022,138,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2023,132,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.TBS.INCD,Tuberculosis incidence,2024,127,"per 100,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.12,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.14,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.15,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.15,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.15,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.16,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.16,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.18,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.17,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.16,"per 1,000 uninfected population",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2000,1.16,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2001,1.15,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2002,1.13,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2003,1.1,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2004,1.15,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2005,1.15,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2006,1.11,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2007,1.15,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2008,1.16,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2009,1.03,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2010,1.06,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2011,1.32,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2012,1.53,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2013,1.1,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2014,1.08,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2015,1.15,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2016,1.21,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2017,1.58,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2018,1.46,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2019,1.68,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2020,1.27,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2021,1.31,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2022,1.29,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.BEDS.ZS,Hospital beds,2023,1.71,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2000,0.279,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2004,0.346,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2005,0.267,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2009,0.197,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2010,0.332,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2012,0.321,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2013,0.326,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2014,0.377,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2015,0.4,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2016,0.371,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2017,0.44,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2018,0.361,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2019,0.363,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2020,0.356,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2021,0.325,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.MED.PHYS.ZS,Physicians,2022,0.331,"per 1,000 people",World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.27513599,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.29031658,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.69751263,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.47920704,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.5405724,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.33673191,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.93200922,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.12986231,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.76727295,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.46300411,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.91154933,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,1.94457507,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.07637572,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.39984965,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.29845548,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.45366454,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.36087489,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.52606821,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.24630046,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.60312223,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.05965185,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.74392009,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.01825476,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,1.32651615,% of GDP,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2000,28.5792078387046,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2001,31.5102351712047,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2002,34.4269495344491,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2003,37.3258889602635,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2004,40.206970140516,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2005,43.0065419549901,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2006,45.6181272062028,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2007,48.2158994762992,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2008,50.8009551119223,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2009,53.3715578045122,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2010,55.92839334626,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2011,58.4713447138194,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2012,61.0006356441256,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2013,63.5147843127718,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2014,66.0147584184353,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2015,68.5001364815887,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2016,70.9711485336486,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2017,73.4268509487817,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2018,75.8672585757636,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2019,78.292642485837,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2020,80.7027420895793,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2021,83.0975867054683,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2022,85.1292056400031,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2023,86.9959981840748,% of population,World Bank WDI
+LA,LAO,418,Laos,SH.STA.BASS.ZS,Basic sanitation access,2024,88.7314131605599,% of population,World Bank WDI

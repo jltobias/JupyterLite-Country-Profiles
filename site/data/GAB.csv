@@ -1,0 +1,287 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2000,1275572,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2001,1309589,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2002,1345135,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2003,1382350,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2004,1421609,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2005,1463495,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2006,1508337,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2007,1556237,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2008,1607175,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2009,1661556,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2010,1719879,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2011,1781985,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2012,1846889,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2013,1913059,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2014,1978399,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2015,2040989,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2016,2100306,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2017,2156900,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2018,2212318,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2019,2267706,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2020,2322539,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2021,2376722,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2022,2430747,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2023,2484789,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2024,2538952,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.TOTL,Population,2025,2593130,people,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2000,40.823747768159,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2001,40.4783258252497,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2002,40.1138919141945,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2003,39.7345606158211,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2004,39.3514810863891,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2005,38.9699315679247,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2006,38.5919724836028,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2007,38.2245319239512,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2008,37.880193507241,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2009,37.580737573696,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2010,37.3379755203709,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2011,37.1413724417917,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.9636353447242,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2013,36.7939349476244,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2014,36.6582431910238,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2015,36.5819618376283,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2016,36.5774082443225,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2017,36.6311836431916,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2018,36.7075024267538,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2019,36.7756306980779,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2020,36.8180039172647,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2021,36.8222492996657,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2022,36.7738189124578,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2023,36.6621947904218,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2024,36.4845488383689,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.0014.TO.ZS,Ages 0–14,2025,36.2428486506362,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.92288756617127,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.85213484999296,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.78364625111978,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.71686067814254,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.64804480277095,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.57582704416482,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.50230949714818,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.4297865846312,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.36013501952183,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.29437828156258,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.23326292140319,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.17815082005483,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.12983559655301,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.08304293883329,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.04210575265511,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.01687514805931,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.00291671784968,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.99443645973388,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.99083766231565,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.99260397789748,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.99306534788006,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.99541890048563,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.01133890116906,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.04183293668656,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.08255139966242,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.13008683137499,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2000,79.5660404650438,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2001,80.4090993437448,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2002,81.2205241874174,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2003,81.9970830091574,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2004,82.7355438220611,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2005,83.4326746392243,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2006,84.0852434737431,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2007,84.6900183387136,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2008,85.2437672472316,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2009,85.7432582123932,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2010,86.1852592472945,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2011,86.5665383650315,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2012,86.8838635787001,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2013,87.1482480671637,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2014,87.6236017962969,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2015,88.085308383892,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2016,88.5445883406178,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2017,89.0009733256896,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2018,89.4539949981866,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2019,89.9031850170394,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2020,90.3480750410147,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2021,90.7881967286967,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2022,91.2243355459988,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2023,91.6375962797313,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2024,91.8632094677575,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.URB.TOTL.IN.ZS,Urban population,2025,92.0876666682068,% of population,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2000,61.81,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2001,61.982,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2002,62.175,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2003,62.463,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2004,62.694,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2005,62.978,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2006,63.259,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2007,63.619,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2008,64.011,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2009,64.361,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2010,64.715,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2011,65.102,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2012,65.438,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.751,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2014,66.07,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2015,66.336,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2016,66.583,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2017,66.816,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2018,67.043,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.337,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2020,67.073,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2021,67.072,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.713,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.337,years,World Bank WDI
+GA,GAB,266,Gabon,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.511,years,World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2000,73.3,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2001,71.5,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2002,69.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2003,67.7,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2004,65.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2005,63.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2006,61.8,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2007,59.7,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2008,57.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2009,55.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2010,53.4,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2011,51.3,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2012,49.4,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2013,47.3,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2014,45.8,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2015,44.4,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2016,42.7,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2017,41.4,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2018,39.9,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2019,38.5,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2020,36.8,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2021,35.8,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2022,34.7,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2023,33.8,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.DYN.MORT,Under-five mortality,2024,32.6,"per 1,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2000,178,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2001,160,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2002,151,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2003,134,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2004,142,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2005,175,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2006,186,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2007,173,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2008,158,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2009,158,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2010,144,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2011,149,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2012,173,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2013,235,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2014,273,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2015,239,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2016,215,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2017,184,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2018,176,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2019,179,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2020,194,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2021,249,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2022,216,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.STA.MMRT,Maternal mortality ratio,2023,233,"per 100,000 live births",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2000,332,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2001,336,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2002,342,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2003,350,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2004,361,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2005,373,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2006,387,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2007,405,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2008,426,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2009,445,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2010,461,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2011,475,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2012,483,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2013,488,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2014,491,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2015,488,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2016,475,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2017,456,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2018,440,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2019,427,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2020,413,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2021,401,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2022,390,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2023,380,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.TBS.INCD,Tuberculosis incidence,2024,371,"per 100,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2000,3.4,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2001,3.3,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.1,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2003,2.9,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.7,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2005,2.5,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.4,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.3,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.1,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2009,2.1,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.9,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.8,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.6,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.5,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.4,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2015,1.3,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2016,1.2,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.2,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.2,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2019,1.1,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.98,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.97,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.86,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.82,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.67,"per 1,000 uninfected population",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.BEDS.ZS,Hospital beds,2011,1.95,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2004,0.278,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2008,0.0968,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2016,0.34,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2017,0.653,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2018,0.618,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2019,0.603,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2020,0.586,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.MED.PHYS.ZS,Physicians,2022,0.521,"per 1,000 people",World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.90471101,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.15198207,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.32970691,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.53648472,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.36498594,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.92175174,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.14623928,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.0834198,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.84760666,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.78076673,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.47556901,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.55771565,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.42097569,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.84087205,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.53282261,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.65743947,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.1076982,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.78068876,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.75235105,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.76837039,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.4401269,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.79254127,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.89087176,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.13430715,% of GDP,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2000,26.818195491378,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2001,27.9500597734658,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2002,29.1019683421917,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2003,30.2734572599332,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2004,31.4642634106599,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2005,32.6738741656831,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2006,33.9024749587278,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2007,35.1495484187274,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2008,36.4153101145998,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2009,37.6987238584805,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2010,39.0002582968992,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2011,40.3193752929904,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2012,41.6563306484328,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2013,43.0100058976352,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2014,44.3780097930999,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2015,45.7595556064781,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2016,47.1547496987424,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2017,48.5637395217699,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2018,49.9863984455825,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2019,51.4223011158649,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2020,52.8720170958258,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2021,54.3351602742865,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2022,55.8117052668054,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2023,57.3016336632799,% of population,World Bank WDI
+GA,GAB,266,Gabon,SH.STA.BASS.ZS,Basic sanitation access,2024,57.4015026293834,% of population,World Bank WDI

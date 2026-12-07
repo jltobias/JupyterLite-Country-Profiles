@@ -1,0 +1,295 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2000,326424,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2001,333345,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2002,340099,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2003,346637,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2004,352911,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2005,358916,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2006,364663,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2007,370873,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2008,377793,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2009,384952,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2010,392332,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2011,399389,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2012,405557,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2013,411202,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2014,416750,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2015,422212,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2016,427564,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2017,432772,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2018,437810,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2019,442680,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2020,447404,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2021,451721,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2022,455370,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2023,458949,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2024,462721,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.TOTL,Population,2025,466330,people,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2000,30.3150197289415,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2001,29.597564085257,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2002,28.867623838941,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2003,28.131157377891,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2004,27.3939143210531,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2005,26.6628217505235,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.9427552874233,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2007,25.5391003646806,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2008,25.4579888986826,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2009,25.4019651775219,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.3446060989162,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.1905099921505,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2012,24.8750790580351,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2013,24.4727652102859,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2014,24.0360839399113,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.5771645253623,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.1364193430691,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2017,22.7212019261875,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2018,22.3246640376694,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2019,21.9466657630794,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2020,21.5994063524313,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2021,21.3389695619304,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2022,21.1818094975619,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2023,21.0243633000217,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2024,20.825269627627,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.0014.TO.ZS,Ages 0–14,2025,20.625929464189,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.79115506212778,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.83190088346908,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.87783851172747,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.93275097580466,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.00260264287971,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.08888861027178,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.18445137627258,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.27471031149519,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.34812979594646,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.40080919074431,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.43484599777739,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.48370070745652,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.59148478695324,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.751440897661,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.94036719811974,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.15680292933755,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.40308351498255,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.67856053533962,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.97590847160694,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.28835727839523,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.61350101195006,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.92302098310792,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.20177679884138,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.51107912979343,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.8678459937565,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.23853575950962,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2000,71.2246805488418,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2001,71.657883335906,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2002,72.1021556496525,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2003,72.577635652792,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2004,73.0675067339261,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2005,73.552870858133,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2006,74.0148299904911,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2007,74.4344860960786,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2008,74.7929411399737,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2009,75.0712970872547,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2010,75.2506559029998,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2011,75.312125504778,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2012,75.2714233503027,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2013,75.1756915148608,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2014,75.0572639801502,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2015,74.9484620568562,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2016,74.8816070556641,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2017,74.8476440654983,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2018,74.8172471714305,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2019,74.7923311783673,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2020,74.7748108912151,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2021,74.7667316936175,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2022,74.7772642014221,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2023,74.8199193881365,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2024,74.8983133873697,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.URB.TOTL.IN.ZS,Urban population,2025,75.0109886586819,% of population,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.017,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2001,74.209,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2002,74.365,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2003,74.509,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2004,74.603,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.683,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2006,74.753,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.793,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.814,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.814,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.82,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.835,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.843,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.854,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.862,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.88,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.905,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.943,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.992,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.049,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.114,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2021,74.869,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.917,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.327,years,World Bank WDI
+BN,BRN,096,Brunei,SP.DYN.LE00.IN,Life expectancy at birth,2024,75.501,years,World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2000,10.3,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2001,10,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2002,9.8,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2003,9.7,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2004,9.6,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2005,9.5,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2006,9.5,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2007,9.6,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2008,9.6,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2009,9.7,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2010,9.9,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2011,10,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2012,10.2,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2013,10.4,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2014,10.6,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2015,10.7,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2016,10.7,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2017,10.7,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2018,10.6,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2019,10.5,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2020,10.4,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2021,10.3,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2022,10.2,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2023,10.1,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.DYN.MORT,Under-five mortality,2024,9.9,"per 1,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2000,48,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2001,46,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2002,46,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2003,45,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2004,44,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2005,43,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2006,42,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2007,41,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2008,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2009,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2010,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2011,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2012,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2013,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2014,40,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2015,39,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2016,39,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2017,39,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2018,39,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2019,38,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2020,39,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2021,44,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2022,88,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.STA.MMRT,Maternal mortality ratio,2023,36,"per 100,000 live births",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2000,231,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2001,146,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2002,140,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2003,116,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2004,94,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2005,77,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2006,91,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2007,90,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2008,92,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2009,84,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2010,90,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2011,84,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2012,86,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2013,73,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2014,66,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2015,69,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2016,75,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2017,71,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2018,75,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2019,71,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2020,90,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2021,66,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2022,63,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2023,72,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.TBS.INCD,Tuberculosis incidence,2024,65,"per 100,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2000,2.84,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2001,2.72,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2002,2.66,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2003,2.7,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2004,2.67,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2005,3.22,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2006,2.91,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2007,2.87,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2008,2.97,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2009,2.91,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2010,2.81,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2011,2.84,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2012,2.7,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2013,2.77,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2014,2.69,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2015,3.06,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2016,3.1,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2017,3.34,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2018,3.42,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2019,3.66,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2020,3.84,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2021,3.82,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2022,4.19,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.BEDS.ZS,Hospital beds,2023,3.58,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2000,1.029,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2002,1.176,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2004,1.312,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2005,1.087,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2006,1.094,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2007,1.06,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2008,1.493,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2009,1.156,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2010,1.435,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2011,1.522,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2012,1.469,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2013,1.595,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2014,1.485,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2015,1.75,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2017,1.578,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2018,1.763,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.MED.PHYS.ZS,Physicians,2021,1.886,"per 1,000 people",World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.5479064,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.5465107,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.53447938,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.60260582,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.55193377,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.23386168,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,1.9072516,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,1.94145441,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,1.87612021,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.39306617,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.27826095,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,1.86409724,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,1.85097206,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,1.898314,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,1.91436803,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.38708901,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.54828691,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.27022862,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.41600895,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.23100758,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.45359564,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.14748693,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,1.77042186,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.2286067,% of GDP,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2000,72.7148465774726,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2001,73.9314819787646,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2002,75.1481173800566,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2003,76.3647527813482,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2004,77.5813881826402,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2005,78.7980235839323,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2006,80.0146589852238,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2007,81.2312943865159,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2008,82.4479297878079,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2009,83.6645651890999,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2010,84.8812005903915,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2011,86.0978359916835,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2012,87.3144713929755,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2013,88.5311067942671,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2014,89.7477421955591,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2015,90.9643775968511,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2016,92.1810129981427,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2017,93.3976483994347,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2018,94.6142838007268,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2019,95.8309192020188,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2020,97.0475546033103,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2021,98.2641900046024,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2022,99.4808254058944,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+BN,BRN,096,Brunei,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

@@ -1,0 +1,272 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2000,107451,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2001,107987,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2002,108404,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2003,108884,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2004,109323,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2005,109734,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2006,110135,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2007,110522,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2008,110896,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2009,111254,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2010,111586,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2011,112079,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2012,112775,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2013,113487,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2014,114132,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2015,114676,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2016,115130,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2017,115438,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2018,115691,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2019,115981,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2020,116341,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2021,116688,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2022,116913,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2023,117081,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2024,117207,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.TOTL,Population,2025,117303,people,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2000,32.9140724609357,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2001,32.1455360367452,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.981647440835,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.8193490319974,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2004,28.6985753161518,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2005,27.6521968934109,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2006,26.7096141536031,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2007,25.8845563985288,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2008,25.1708808252777,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2009,24.5510273787909,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2010,24.0056996397398,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2011,23.6105782528395,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2012,23.3306288212317,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2013,23.0449302563289,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2014,22.7303592785515,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2015,22.3656214029091,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2016,22.0676626422305,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2017,21.797415062631,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2018,21.4913001011315,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2019,21.2089859158573,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.90019855425,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.5677557579004,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.2201637114778,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.8460894594341,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.4411620416782,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.0109417025067,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2000,8.49131231910359,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2001,8.66354283385963,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2002,8.80498503290915,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2003,8.94208515484369,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2004,9.07224038967276,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2005,9.19400917669466,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2006,9.29953829181592,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2007,9.38821858190488,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2008,9.46742894243255,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2009,9.54392651050749,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2010,9.63561737135483,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2011,9.71368409782386,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2012,9.7721559395076,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2013,9.85178919171359,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2014,9.95211663738757,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2015,10.0670584952388,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2016,10.203682793364,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2017,10.363571787453,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2018,10.5474928905446,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.7581812616667,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2020,10.9858089581489,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2021,11.2278521692555,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2022,11.5213876985451,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2023,11.8704144993637,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2024,12.2394044749696,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.POP.65UP.TO.ZS,Ages 65+,2025,12.6253692345071,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2000,35.8702371019579,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2001,35.9199973947796,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2002,35.9199179937357,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2003,35.9194385233611,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2004,35.9181958391436,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2005,35.9158260786725,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2006,35.9119653795374,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2007,35.9062498793276,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2008,35.8983157156326,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2009,35.8877990260417,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2010,35.8743359481443,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2011,35.8601091092326,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2012,35.8652755773132,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2013,35.8792242623778,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2014,35.9014624346562,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2015,35.9319491111708,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2016,35.9706014181883,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2017,36.0173296416579,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2018,36.0720421424532,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2019,36.1346465679904,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2020,36.2050502515788,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2021,36.2831603706908,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2022,36.3688840183487,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2023,36.462128238584,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2024,36.5628000454229,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.URB.TOTL.IN.ZS,Urban population,2025,36.6708064336827,% of population,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.955,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2001,73.034,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.142,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.291,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.447,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.7,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.93,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.159,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.374,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.567,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.731,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.861,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.961,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.022,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.045,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2015,75.037,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2016,75.01,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.977,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.957,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.971,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.019,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2021,74.522,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2022,75.151,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.205,years,World Bank WDI
+GD,GRD,308,Grenada,SP.DYN.LE00.IN,Life expectancy at birth,2024,75.367,years,World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2000,15.5,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2001,15.3,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2002,15.1,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2003,14.9,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2004,14.8,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2005,14.8,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2006,14.9,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2007,14.9,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2008,15.1,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2009,15.4,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2010,15.7,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2011,16,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2012,16.4,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2013,16.8,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2014,17.2,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2015,17.5,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2016,17.8,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2017,18.1,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2018,18.3,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2019,18.5,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2020,18.6,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2021,18.7,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2022,18.5,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2023,18.3,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.DYN.MORT,Under-five mortality,2024,18,"per 1,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2000,46,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2001,45,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2002,42,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2003,42,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2004,48,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2005,40,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2006,39,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2007,40,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2008,41,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2009,41,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2010,43,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2011,44,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2012,44,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2013,44,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2014,45,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2015,46,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2016,44,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2017,45,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2018,46,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2019,48,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2020,51,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2021,52,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2022,50,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.STA.MMRT,Maternal mortality ratio,2023,48,"per 100,000 live births",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2000,0,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2001,0.69,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2002,0.92,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2003,1.8,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2004,1.8,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2005,1.9,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2006,0.91,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2007,2.7,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2008,4.5,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2009,4.5,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2010,3.6,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2011,1.8,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2012,0.89,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2013,2.1,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2014,0,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2015,4.4,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2016,5.2,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2017,2.6,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2018,1.7,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2019,2.6,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2020,0.86,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2021,1.7,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2022,0.86,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2023,4.3,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.TBS.INCD,Tuberculosis incidence,2024,1.7,"per 100,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2011,3.37,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2012,3.35,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2013,3.56,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2014,3.54,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2015,3.52,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2016,3.33,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2017,3.33,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2018,3.34,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2021,3.02,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2022,3.01,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.BEDS.ZS,Hospital beds,2023,3.01,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2000,0.54,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2001,0.537,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2002,0.535,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2003,0.533,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2006,0.627,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2017,1.352,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.MED.PHYS.ZS,Physicians,2018,1.383,"per 1,000 people",World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.35886383,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.62456989,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.17569733,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.28485727,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.36568451,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.14460278,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.11352158,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.23867893,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.386199,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.43471003,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.4188118,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.80423355,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.82235765,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.62652922,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.77353573,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.64675617,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.43910027,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.65701056,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.58373737,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.93189621,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.30602551,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.27963448,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.99701262,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.65330839,% of GDP,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2000,88.5722720006749,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2001,89.0844419136279,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2002,89.5954337141359,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2003,90.1052474021992,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2004,90.6138829778177,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2005,91.1213404409914,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2006,91.6276197917204,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2007,92.1327210300046,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2008,92.6366441558442,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2009,93.1393891692389,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2010,93.6409560701888,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2011,93.5480727629389,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2012,93.4551894556889,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2013,93.362306148439,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2014,93.269422841189,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2015,93.176539533939,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2016,93.0836562266891,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2017,92.9907729194391,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2018,92.8978896121892,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2019,92.8050063049392,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2020,92.7121229976892,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2021,92.6192396904393,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2022,92.6192396904393,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2023,92.6192396904393,% of population,World Bank WDI
+GD,GRD,308,Grenada,SH.STA.BASS.ZS,Basic sanitation access,2024,92.6192396904393,% of population,World Bank WDI

@@ -1,0 +1,326 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2000,4898362,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2001,4945073,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2002,4990704,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2003,5043308,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2004,5104713,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2005,5162640,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2006,5218373,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2007,5268385,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2008,5318729,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2009,5389643,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2010,5467059,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2011,5546587,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2012,5652076,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2013,5777150,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2014,5905848,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2015,6040036,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2016,6175338,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2017,6306696,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2018,6444079,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2019,6590211,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2020,6726596,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2021,6851224,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2022,6975220,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2023,7099750,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2024,7221868,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.TOTL,Population,2025,7343064,people,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2000,35.1901253406493,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2001,34.5522846168504,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2002,33.8817032930734,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2003,33.2521679029325,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2004,32.6838189435755,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2005,32.1643769399268,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.6666264391398,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2007,31.1776353529437,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2008,30.6913620062594,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2009,30.3344057969538,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2010,30.2528669995714,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2011,30.4128582625723,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2012,30.7597850546974,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2013,31.1331442047184,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2014,31.4732696321384,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2015,31.8024079780309,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2016,32.0526453346722,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2017,32.180287628135,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2018,32.3299691629984,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2019,32.6091328426779,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2020,32.8749645771971,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2021,33.0073762420041,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2022,32.9220930827679,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.6716750673693,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2024,32.3415612198649,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.9082109892695,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.35707871543222,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.35968819127061,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.37579838686664,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.39183511174654,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.39701685994787,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.37543182551161,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.30097525723137,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.15440488970461,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.93290665574548,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.65907096275802,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.44815464913301,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.40051764802615,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.49035630356012,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.6301206796728,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.79470466121749,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.96654216127541,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.07955235536804,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.11917760176021,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.1512820157017,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.17384800051124,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.14875176307459,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.11075579228056,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.19936059005824,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.42703271096246,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.68194389959712,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.96557151306138,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2000,35.3216067847574,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2001,35.3160273737858,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2002,35.3118703235333,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2003,35.3086519815317,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2004,35.3058886953128,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2005,35.3030968124082,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2006,35.2997926803498,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2007,35.2954926466692,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2008,35.2897130588983,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2009,35.2815523593591,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2010,35.267768240398,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2011,35.2466507961984,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2012,35.218916221918,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2013,35.1850529225105,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2014,35.1455493029297,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2015,35.1008937681291,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2016,35.0515747230627,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2017,34.9980805726839,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2018,34.9408997219466,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2019,34.8805205758044,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2020,34.8174315392111,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2021,34.7521210171204,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2022,34.7003053497743,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2023,34.706439175362,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2024,34.7219977865937,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.URB.TOTL.IN.ZS,Urban population,2025,34.7463537261057,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.5585365853659,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.7073170731707,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2002,68.1560975609756,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.2560975609756,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.1536585365854,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2005,67.9560975609756,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2006,67.6951219512195,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2007,67.8951219512195,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2008,68.4512195121951,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.1024390243903,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.3,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.6024390243903,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2012,70.0024390243902,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.2024390243902,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.4024390243902,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.6512195121951,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.9512195121951,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.2,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2018,71.4,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2019,71.6,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.8,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.9,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.0487804878049,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.2487804878049,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.4,years,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2000,50.8,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2001,48.1,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2002,45.5,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2003,43,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2004,40.9,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2005,39.2,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2006,37.6,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2007,35.9,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2008,33.8,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2009,31.6,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2010,29.5,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2011,27.6,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2012,26,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2013,24.7,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2014,23.5,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2015,22.3,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2016,21.1,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2017,20,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2018,19,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2019,18.3,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2020,17.8,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2021,17.5,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2022,17.3,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2023,17,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.DYN.MORT,Under-five mortality,2024,16.8,"per 1,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2000,72,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2001,72,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2002,74,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2003,75,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2004,74,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2005,74,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2006,76,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2007,75,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2008,73,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2009,71,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2010,71,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2011,70,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2012,67,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2013,64,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2014,62,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2015,58,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2016,53,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2017,49,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2018,49,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2019,47,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2020,55,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2021,70,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2022,44,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.MMRT,Maternal mortality ratio,2023,42,"per 100,000 live births",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2000,291,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2001,303,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2002,322,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2003,299,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2004,273,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2005,258,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2006,243,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2007,232,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2008,249,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2009,210,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2010,192,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2011,191,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2012,186,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2013,200,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2014,171,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2015,178,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2016,170,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2017,156,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2018,144,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2019,136,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2020,131,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2021,132,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2022,133,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2023,131,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.TBS.INCD,Tuberculosis incidence,2024,128,"per 100,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.11,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.14,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.15,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.15,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.15,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.15,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.14,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.14,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.13,"per 1,000 uninfected population",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2000,6.85,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2001,5.98,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2002,5.36,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2003,5.15,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2004,5,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2005,4.99,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2006,4.97,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2007,5.28,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2008,5.28,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2009,5.15,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2010,5.05,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2011,4.94,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2012,4.87,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2013,4.76,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2014,4.67,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2015,4.48,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2016,4.45,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2017,4.33,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2018,4.2,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2019,4.09,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2020,4.04,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2021,4.05,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2022,3.9,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.BEDS.ZS,Hospital beds,2023,3.73,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2000,1.803,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2001,1.745,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2002,2.017,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2003,2.081,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2004,1.984,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2005,2.02,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2006,1.958,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2007,1.886,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2008,1.892,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2009,1.88,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2010,1.871,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2011,1.897,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2012,1.878,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2013,1.87,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2014,1.837,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2015,1.846,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2016,1.853,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2017,1.835,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2018,1.787,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2019,1.759,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2020,1.692,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2021,1.651,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2022,1.6,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.MED.PHYS.ZS,Physicians,2023,1.568,"per 1,000 people",World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.41414976,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.27703238,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.59219551,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.82382107,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.20281315,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.45010662,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.3118391,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.93210649,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.52511883,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.89873457,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.95027161,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.1072917,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.50966358,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.18745041,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.35766459,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.14930916,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.41248226,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.18586349,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.01030922,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.25461817,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.93558979,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.35275602,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.04874945,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.50344467,% of GDP,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2000,92.8282031249624,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2001,92.8282378799564,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2002,93.005572595951,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2003,93.1829301574786,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2004,93.3602758261186,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2005,93.6560226009521,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2006,93.9520874390933,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2007,94.2485169694254,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2008,94.5452869474658,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2009,94.8423723936302,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2010,95.1391384215873,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2011,95.435495439877,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2012,95.7313479681621,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2013,96.0266897957502,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2014,96.3214166857355,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2015,96.6154706740523,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2016,96.9087481057027,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2017,97.2012105005547,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2018,97.4927558595168,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2019,97.7833519513512,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2020,98.017628465842,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2021,98.1478549913374,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2022,98.278227766543,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2023,98.4088738227501,% of population,World Bank WDI
+KG,KGZ,417,Kyrgyzstan,SH.STA.BASS.ZS,Basic sanitation access,2024,98.5398995968815,% of population,World Bank WDI

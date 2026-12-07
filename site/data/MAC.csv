@@ -1,0 +1,186 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2000,430600,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2001,433900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2002,438400,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2003,443600,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2004,454700,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2005,473500,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2006,498900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2007,520900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2008,540700,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2009,535000,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2010,537000,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2011,549600,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2012,567900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2013,591900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2014,621700,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2015,642900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2016,652500,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2017,648400,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2018,658900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2019,672000,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2020,685400,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2021,682500,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2022,677300,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2023,678800,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2024,687000,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.TOTL,Population,2025,685900,people,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2000,22.7717700756216,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2001,21.7026677899466,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2002,20.5589082791318,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2003,19.3742498182508,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.1464122770635,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2005,16.981170160907,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2006,15.9466453331866,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2007,15.0004164468753,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.1539939917527,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2009,13.4261660506331,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2010,12.7485427914262,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2011,12.2724133887506,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2012,12.2655633586435,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2013,12.5334241903454,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2014,12.8095998059983,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2015,13.0709168904769,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2016,13.2822753489413,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2017,13.4803021245695,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2018,13.7627282276721,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.1109789649077,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2020,14.3725391305239,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2021,14.4086566570949,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2022,14.2756544448727,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2023,14.0945341264288,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2024,13.910146585548,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.0014.TO.ZS,Ages 0–14,2025,13.7089391100086,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.14014575506107,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.18629598427408,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.166227352669,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2003,7.10250227586222,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2004,7.03307756117793,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.94898473084442,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.86599318127987,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.81144338572267,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.79491724665535,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.83760917080237,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.96350693090242,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.17271870507659,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.45090395619679,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.79140632959383,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.18977099937081,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.61030346572289,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.03601779251992,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.4998178807819,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2018,10.0197033267959,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.6213504547121,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2020,11.3116365683283,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2021,12.0335194887111,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2022,12.7420560469024,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2023,13.479471895326,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2024,14.2684189919779,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.POP.65UP.TO.ZS,Ages 65+,2025,15.0947982498785,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2000,99.9957926704194,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2001,99.9998984128371,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2000,80.1829268292683,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2001,80.5878048780488,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2002,80.9463414634146,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2003,81.0439024390244,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.9926829268293,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2005,81.3414634146341,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2006,81.7292682926829,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.7292682926829,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2008,82.0268292682927,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2009,82.1756097560976,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2010,82.2731707317073,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2011,82.4707317073171,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.4707317073171,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.7219512195122,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2014,83.0219512195122,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2015,83.2243902439024,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2016,83.2756097560976,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2017,83.5268292682927,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2018,83.6780487804878,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.9292682926829,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2020,84.1292682926829,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.7292682926829,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.0804878048781,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.1804878048781,years,World Bank WDI
+MO,MAC,446,Macao,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.3317073170732,years,World Bank WDI
+MO,MAC,446,Macao,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+MO,MAC,446,Macao,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2000,247,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2001,245,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2002,195,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2003,179,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2004,153,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2005,172,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2006,166,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2007,144,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2008,139,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2009,114,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2010,123,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2011,114,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2012,117,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2013,121,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2014,106,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2015,96,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2016,89,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2017,92,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2018,77,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2019,84,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2020,82,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2021,75,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2022,64,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2023,68,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.TBS.INCD,Tuberculosis incidence,2024,59,"per 100,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+MO,MAC,446,Macao,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+MO,MAC,446,Macao,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2008,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2009,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2010,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2011,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2012,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2013,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2014,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2015,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+MO,MAC,446,Macao,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

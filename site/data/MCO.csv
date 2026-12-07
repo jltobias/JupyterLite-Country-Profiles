@@ -1,0 +1,270 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2000,32455,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2001,32447,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2002,32422,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2003,32374,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2004,32307,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2005,32210,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2006,32057,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2007,31837,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2008,31836,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2009,32364,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2010,33163,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2011,33946,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2012,34711,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2013,35447,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2014,36128,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2015,36757,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2016,37276,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2017,37678,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2018,38154,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2019,38109,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2020,38050,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2021,38527,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2022,38931,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2023,38956,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2024,38631,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.TOTL,Population,2025,38341,people,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2000,13.4326518664592,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2001,13.5590347335655,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2002,13.8334130129698,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2003,14.0063939211416,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2004,14.0710361371199,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.0251474697299,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2006,13.8454339858068,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2007,13.5469179426777,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2008,13.2742806885287,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2009,13.1969657175522,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2010,13.2072911484011,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2011,13.1445994314416,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2012,12.9987611996197,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2013,12.7895167433069,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2014,12.5345992028344,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2015,12.2724923143891,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2016,12.1861251207211,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2017,12.2551621635968,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2018,12.2986803653566,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2019,12.5469049305938,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2020,12.7961524815705,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2021,12.7845407117087,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2022,12.9008643386461,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2023,13.1788019970993,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2024,13.4723408661438,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.0014.TO.ZS,Ages 0–14,2025,13.7711588117159,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2000,22.2357454282149,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2001,22.2994421672266,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2002,22.3632466110451,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2003,22.5053668782529,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2004,22.7129923392401,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2005,22.9524992238435,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2006,23.2036184980114,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2007,23.4691794267766,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2008,24.103216484483,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2009,25.398983422683,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2010,26.9890090008594,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2011,28.5634325610169,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2012,30.1057301719916,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2013,31.5583829379073,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2014,32.8858503100089,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2015,34.1159507032674,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2016,35.009121150338,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2017,35.5777907532247,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2018,36.2342580822708,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2019,36.2853919021753,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2020,36.4633841868044,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2021,37.3192825810471,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2022,37.0612486033161,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2023,36.3572189493409,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2024,36.1665501799073,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.POP.65UP.TO.ZS,Ages 65+,2025,36.0110586578337,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2000,82.121,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2001,82.485,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2002,83.055,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2003,83.613,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2004,84.151,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2005,84.34,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2006,84.194,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2007,83.903,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2008,83.827,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2009,84.187,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2010,84.644,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2011,85.01,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2012,85.045,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2013,85.056,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2014,85.093,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2015,85.323,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2016,85.63,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2017,85.878,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2018,86.084,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2019,86.151,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2020,86.089,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2021,85.113,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2022,85.746,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2023,86.372,years,World Bank WDI
+MC,MCO,492,Monaco,SP.DYN.LE00.IN,Life expectancy at birth,2024,86.497,years,World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2000,5.2,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2001,5,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2002,4.8,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2003,4.7,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2004,4.6,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2005,4.5,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2006,4.4,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2007,4.3,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2008,4.2,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2009,4.1,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2010,4,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2011,3.9,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2012,3.8,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2013,3.7,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2014,3.6,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2015,3.5,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2016,3.4,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2017,3.3,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2018,3.2,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2019,3.1,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2020,3,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2021,2.9,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2022,2.8,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2023,2.7,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.DYN.MORT,Under-five mortality,2024,2.7,"per 1,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2000,10,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2001,10,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2002,10,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2003,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2004,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2007,10,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2008,11,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2009,11,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2010,11,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2011,11,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2012,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2013,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2016,6,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2018,6,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2019,6,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2020,24,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2021,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2022,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.STA.MMRT,Maternal mortality ratio,2023,5,"per 100,000 live births",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2000,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2001,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2002,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2003,0.53,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2004,0.63,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2005,0.73,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2006,0.82,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2007,0.9,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2008,0.97,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2009,1,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2010,3,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2011,1.1,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2012,1.2,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2013,1.2,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2014,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2015,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2016,5.4,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2017,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2018,2.6,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2019,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2020,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2021,0,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2022,0.91,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2023,0.86,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.TBS.INCD,Tuberculosis incidence,2024,0.82,"per 100,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2006,14.74,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2007,14.63,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2008,14.78,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2009,15.19,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2010,15.88,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2011,18.31,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2012,17.82,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2013,22.27,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.BEDS.ZS,Hospital beds,2014,21.99,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2011,7.375,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2012,7.32,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2013,8.107,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2014,7.756,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2018,8.298,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2019,8.609,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.MED.PHYS.ZS,Physicians,2020,8.609,"per 1,000 people",World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.69517851,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.75409245,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.80900764,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.43228912,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.52476597,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.5028882,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.29611254,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.81232905,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.08434391,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.84222221,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.9583292,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.63545036,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.75676775,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.57396126,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.4414835,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.31486797,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.1231184,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.16119528,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.04786777,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.87993813,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.28652716,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.67494631,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.39488029,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.11959291,% of GDP,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2008,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2009,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2010,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2011,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2012,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2013,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2014,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2015,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+MC,MCO,492,Monaco,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

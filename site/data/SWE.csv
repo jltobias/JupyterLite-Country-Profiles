@@ -1,0 +1,300 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2000,8872109,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2001,8895960,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2002,8924958,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2003,8958229,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2004,8993531,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2005,9029572,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2006,9080505,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2007,9148092,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2008,9219637,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2009,9298515,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2010,9378126,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2011,9449213,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2012,9519374,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2013,9600379,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2014,9696110,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2015,9799186,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2016,9923085,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2017,10057698,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2018,10175214,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2019,10278887,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2020,10353442,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2021,10415811,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2022,10486941,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2023,10536632,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2024,10569709,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.TOTL,Population,2025,10596620,people,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.4314966657841,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.2727638416791,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.1075975346459,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2003,17.9213246158842,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2004,17.693310903829,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.4112453910097,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2006,17.1265286533754,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2007,16.8957654254909,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2008,16.7255176303431,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2009,16.6251556662516,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.604472996616,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2011,16.663946876681,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2012,16.7873603266311,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2013,16.9674927244282,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2014,17.1617120872329,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2015,17.343759463192,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2016,17.525253746745,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2017,17.6761928964721,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.7606158064773,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2019,17.7766784624178,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.7359001549834,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2021,17.650117992462,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2022,17.4887850472637,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2023,17.2497847224289,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.9857798610144,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.7064916282657,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2000,17.2641350678943,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2001,17.2157520077936,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2002,17.1764203133283,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2003,17.16497007121,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2004,17.2124300845409,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2005,17.2765354335417,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2006,17.3280897136683,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2007,17.4358344844156,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2008,17.6463898740767,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2009,17.9392423059468,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2010,18.2772882991165,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2011,18.6361385585896,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2012,18.9775519929568,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2013,19.2744218602549,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2014,19.5210692673755,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2015,19.6982615865952,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2016,19.773834861054,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2017,19.8018336203973,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.8625371600706,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.9506621429353,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2020,20.0599853974717,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2021,20.1967832299352,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2022,20.3419018248482,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.5364235623884,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.7467682423653,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.9127967529707,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2000,84.0400009155273,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2001,84.0827152824223,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2002,84.1342508376823,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2003,84.1954289653543,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2004,84.2670710494849,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2005,84.3499984741211,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2006,84.4553200620359,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2007,84.5906875454778,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2008,84.7517366727063,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2009,84.9341031919813,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2010,85.1334228515625,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2011,85.3600748880524,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2012,85.6250668883122,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2013,85.9249771259894,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2014,86.2563838747314,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2015,86.6158654081858,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2016,87,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2017,87.237373786911,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2018,87.4737430925296,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2019,87.7088420242759,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2020,87.9424046895699,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2021,88.1741651958315,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2022,88.4038576504809,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2023,88.631216160938,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2024,88.8559748346228,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.URB.TOTL.IN.ZS,Urban population,2025,89.0778677789555,% of population,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2000,79.6439024390244,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.7951219512195,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.8463414634146,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2003,80.0951219512195,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.4975609756098,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.5463414634146,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.7487804878049,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.9,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.1,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.3512195121951,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.4512195121951,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.8024390243903,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.7048780487805,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.9560975609756,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.2536585365854,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.2048780487805,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.3073170731707,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.409756097561,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.5585365853659,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.109756097561,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.3560975609756,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.0560975609756,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.0585365853659,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.309756097561,years,World Bank WDI
+SE,SWE,752,Sweden,SP.DYN.LE00.IN,Life expectancy at birth,2024,84.0634146341463,years,World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2000,4.1,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2001,4,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2002,4,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2003,3.9,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2004,3.7,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2005,3.6,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2006,3.5,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2007,3.3,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2008,3.2,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2009,3.1,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2010,3.1,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2011,3,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2012,3,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2013,2.9,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2014,2.9,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2015,2.9,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2016,2.8,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2017,2.8,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2018,2.7,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2019,2.6,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2020,2.6,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2021,2.5,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2022,2.5,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2023,2.4,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.DYN.MORT,Under-five mortality,2024,2.4,"per 1,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2000,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2001,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2002,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2003,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2004,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2007,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2008,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2009,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2010,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2011,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2012,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2013,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2019,4,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2020,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2021,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2022,5,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2000,6.7,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2001,6.2,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2002,5.9,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2003,6.1,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2004,6.5,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2005,8.1,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2006,7.2,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2007,6.6,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2008,7.2,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2009,7.8,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2010,8.2,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2011,7,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2012,7.6,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2013,7.7,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2014,7.8,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2015,9.4,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2016,8.3,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2017,5.7,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2018,5.5,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2019,5.4,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2020,3.6,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2021,3.8,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2022,4,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2023,3.8,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.TBS.INCD,Tuberculosis incidence,2024,3.3,"per 100,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2000,3.58,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2001,3.27,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2002,3.13,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2003,3.05,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2004,3.01,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2005,2.93,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2006,2.89,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2007,2.86,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2008,2.81,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2009,2.76,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2010,2.73,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2011,2.7,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2012,2.66,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2013,2.59,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2014,2.54,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2015,2.44,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2016,2.34,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2017,2.21,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2018,2.13,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2019,2.07,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2020,2.05,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2021,2,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.BEDS.ZS,Hospital beds,2022,1.9,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2000,3.026,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2001,3.121,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2002,3.212,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2003,3.283,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2004,3.373,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2005,3.454,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2006,3.543,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2007,3.625,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2008,3.681,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2009,3.749,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2010,3.808,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2011,3.888,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2012,3.967,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2013,4.043,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2014,4.109,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2015,4.174,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2016,4.233,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2017,4.269,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2018,4.322,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2019,4.288,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2020,4.322,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.MED.PHYS.ZS,Physicians,2021,4.408,"per 1,000 people",World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.32495546,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.89248943,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.18597412,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.31654263,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.1428194,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.15987301,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.0421772,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.9882226,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.22603607,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.77742958,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.32384682,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.50179005,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.834198,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.9872179,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,11.07212639,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.93069172,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.95692444,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.94730949,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,11.09132671,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.93444347,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.42458725,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,11.23013592,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,10.85505676,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,11.152915,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,11.21510124,% of GDP,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2000,99.2347634124279,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2001,99.2332384165328,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2002,99.2277089490057,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2003,99.2051754500928,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2004,99.182623862092,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2005,99.1600494494,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2006,99.1374844622195,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2007,99.1149041183548,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2008,99.0922716215488,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2009,99.0695949437167,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2010,99.0468670356081,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2011,99.0240725950998,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2012,99.0011691334878,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2013,98.9781745144205,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2014,98.9550794456992,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2015,98.9319079494218,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2016,98.9086418804905,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2017,98.8852906425608,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2018,98.8618710894005,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2019,98.8383650468889,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2020,98.8147945547194,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2021,98.7911500544417,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2022,98.767447686991,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2023,98.7436812461122,% of population,World Bank WDI
+SE,SWE,752,Sweden,SH.STA.BASS.ZS,Basic sanitation access,2024,98.743188223274,% of population,World Bank WDI

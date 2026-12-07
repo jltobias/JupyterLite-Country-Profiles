@@ -1,0 +1,323 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2000,22442971,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2001,22131970,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2002,21730496,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2003,21574326,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2004,21451748,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2005,21319685,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2006,21193760,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2007,20882982,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2008,20537875,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2009,20367487,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2010,20246871,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2011,20147528,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2012,20058035,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2013,19983693,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2014,19908979,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2015,19815616,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2016,19702267,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2017,19588715,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2018,19473970,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2019,19371648,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2020,19265250,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2021,19122059,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2022,19048502,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2023,19061062,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2024,19051804,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.TOTL,Population,2025,19020271,people,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.6250920592591,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.086183490426,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2002,17.4703932815118,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2003,16.883964422453,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2004,16.3647264716158,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2005,15.9859734801903,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2006,15.7972820770563,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2007,15.7179298496515,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2008,15.700374086419,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2009,15.7161250490932,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2010,15.747081106864,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.7692992080519,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2012,15.7461739684631,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2013,15.697380256843,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2014,15.6595114806191,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2015,15.6570250459469,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2016,15.7105150740248,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2017,15.8244652586317,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2018,15.9498541474299,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.0441184599659,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.0985844556462,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.0980080122979,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.0158785210186,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.8764699816463,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.7157647653274,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.5552851325905,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.4875679488788,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.8003051334477,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.1312570893091,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.4342818207771,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.7036701374455,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.916750094722,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2006,15.0906344716068,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2007,15.252749354646,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2008,15.4152530110178,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2009,15.628888988839,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2010,15.8399964683843,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2011,16.0573968725291,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.2663527867529,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2013,16.4582814237269,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2014,16.7939266755188,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2015,17.209625303825,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2016,17.5741928757273,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2017,17.9121340991497,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2018,18.2496778221635,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2019,18.604236526527,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2020,19.0166656963587,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2021,19.3269658332554,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2022,19.5152470245056,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2023,19.7531409207066,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2024,19.9809987731847,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.1384043774039,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2000,52.8619549004535,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2001,52.764808691157,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2002,52.7466427937759,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2003,52.8023493819682,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2004,52.9175295523808,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2005,53.074507031037,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2006,53.2566380678272,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2007,53.4472789126416,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2008,53.6297858153706,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2009,53.7875150259042,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2010,53.9038227941329,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2011,53.9608874244169,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2012,53.9563092496073,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2013,53.9101758034365,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2014,53.8267187624053,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2015,53.7071839518893,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2016,53.5528171972639,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2017,53.3648643239046,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2018,53.1445711571868,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2019,52.8931835224862,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2020,52.611947245178,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2021,52.2321512130811,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2022,52.1634832477272,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2023,52.1645747011867,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2024,52.1674778928768,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.URB.TOTL.IN.ZS,Urban population,2025,52.1728885041698,% of population,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2000,71.1634146341463,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.1609756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.009756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2003,71.309756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2004,71.5609756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2005,71.9121951219512,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.1634146341463,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.5658536585366,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.5658536585366,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.309756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.4585365853659,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.409756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.4121951219512,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.0634146341463,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.909756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.9121951219512,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2016,75.209756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2017,75.209756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2018,75.3585365853659,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.6073170731707,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2020,74.2536585365854,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.809756097561,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2022,75.1536585365854,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2023,76.4048780487805,years,World Bank WDI
+RO,ROU,642,Romania,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.4585365853659,years,World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2000,21.4,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2001,20.6,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2002,20.2,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2003,19.9,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2004,19.3,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2005,18.2,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2006,16.7,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2007,15.2,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2008,13.9,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2009,13,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2010,12.4,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2011,11.8,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2012,11.2,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2013,10.6,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2014,9.9,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2015,9.2,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2016,8.5,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2017,7.9,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2018,7.3,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2019,6.8,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2020,6.5,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2021,6.4,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2022,6.6,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2023,6.9,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.DYN.MORT,Under-five mortality,2024,7.3,"per 1,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2000,45,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2001,41,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2002,38,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2003,35,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2004,32,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2005,30,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2006,27,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2007,25,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2008,25,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2009,25,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2010,23,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2011,20,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2012,19,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2013,18,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2014,18,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2015,18,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2016,17,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2017,17,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2018,15,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2019,14,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2020,16,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2021,20,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2022,13,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.STA.MMRT,Maternal mortality ratio,2023,12,"per 100,000 live births",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2000,189,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2001,196,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2002,203,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2003,202,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2004,194,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2005,177,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2006,165,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2007,154,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2008,148,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2009,141,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2010,127,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2011,116,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2012,109,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2013,104,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2014,99,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2015,94,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2016,84,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2017,81,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2018,76,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2019,73,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2020,70,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2021,67,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2022,64,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2023,62,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.TBS.INCD,Tuberculosis incidence,2024,60,"per 100,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2000,7.83,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2001,7.91,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2002,7.68,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2003,6.79,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2004,6.83,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2005,6.91,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2006,6.92,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2007,6.75,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2008,6.82,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2009,6.91,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2010,6.59,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2011,6.46,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2012,6.56,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2013,6.65,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2014,6.69,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2015,6.77,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2016,6.81,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2017,6.86,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2018,6.92,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2019,7.01,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2020,7.07,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2021,7.16,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.BEDS.ZS,Hospital beds,2022,7.23,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2000,1.961,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2001,1.988,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2002,2.104,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2003,2.007,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2004,2.25,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2005,2.234,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2006,2.231,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2007,2.309,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2008,2.426,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2009,2.449,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2010,2.485,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2011,2.522,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2012,2.598,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2013,2.633,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2014,2.69,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2015,2.758,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2016,2.83,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2017,2.912,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2018,3.028,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2019,3.165,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2020,3.307,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2021,3.486,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.MED.PHYS.ZS,Physicians,2022,3.625,"per 1,000 people",World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.20876169,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.37598133,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.57694626,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.37136793,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.47733593,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.52778196,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.07106066,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.02223349,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.02277184,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.27816248,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.63882685,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.47503996,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.50939083,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.2240696,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.0276823,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.94292021,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.08012772,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.18878555,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.51454878,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.69924641,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.20959711,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.45246983,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.79823256,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.70901489,% of GDP,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2001,74.1221850215514,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2002,74.0945506298244,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2003,74.1452194428032,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2004,74.1955058645708,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2005,74.2457870285484,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2006,75.1835159880533,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2007,76.118166846837,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2008,77.0497373536879,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2009,77.9782248834449,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2010,78.9036342216492,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2011,79.8259688450856,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2012,80.7099325881725,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2013,81.5787881318127,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2014,82.4485173692872,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2015,83.3255001952095,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2016,84.2094124497179,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2017,85.0986005989272,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2018,85.9929537766502,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2019,86.8911090946585,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2020,87.7922191507809,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2021,88.6956428751098,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2022,89.6004899502368,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2023,90.505532492932,% of population,World Bank WDI
+RO,ROU,642,Romania,SH.STA.BASS.ZS,Basic sanitation access,2024,90.5413612422841,% of population,World Bank WDI

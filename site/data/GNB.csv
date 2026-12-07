@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2000,1234741,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2001,1261273,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2002,1289307,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2003,1318806,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2004,1349563,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2005,1381585,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2006,1415303,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2007,1450986,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2008,1488054,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2009,1526377,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2010,1566347,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2011,1608076,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2012,1651417,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2013,1695973,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2014,1741122,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2015,1786457,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2016,1831893,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2017,1877072,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2018,1922168,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2019,1967696,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2020,2013255,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2021,2058841,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2022,2105529,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2023,2153339,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2024,2201352,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.TOTL,Population,2025,2249515,people,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2000,44.6504346459843,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2001,44.4779203233559,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.3140988476372,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2003,44.1613853743462,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2004,44.0042235909786,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2005,43.8647481462421,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2006,43.7515301499149,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.6342403146,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.4994484409005,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.3437807304486,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.1778026126403,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.0147135413023,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.8493357066494,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.6728196734264,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.4752135475821,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2015,42.2438777546501,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.9791598146945,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.6673259383034,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2018,41.3089389972518,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2019,40.9289087338695,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2020,40.5414614641464,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2021,40.1419924748943,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2022,39.7047487828474,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2023,39.2423580309464,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.7859142926711,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.0014.TO.ZS,Ages 0–14,2025,38.3251723149212,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.59018757382624,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.48267187198965,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.38204811497645,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.28797412204676,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.20055573565507,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.1194956808681,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.04549734067452,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.97973342945191,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.922574408397,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.87566571037168,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.83925044682004,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.81252166796791,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.79668999310592,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.7923498782115,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.79988915196949,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.81952009466785,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.84981086509669,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.88896826785767,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.93416156500409,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.98298111090331,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.01894196214588,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.04676197754902,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.09029227334318,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.14256138954433,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.191856640828,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.23723113648942,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2000,36.8412054388232,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2001,37.1627839410066,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2002,37.4734924367695,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2003,37.7773055741583,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2004,38.0781980012196,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2005,38.3801443659997,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2006,38.6871193165452,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2007,39.0030975009025,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2008,39.3320535671181,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2009,39.6716434222135,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2010,40.0095596313477,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2011,40.4391136169434,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2012,40.8686027526855,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2013,41.2976379394531,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2014,41.7271995544434,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2015,42.1568145751953,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2016,42.586109161377,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2017,43.0155792236328,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2018,43.4449081420898,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2019,43.8745574951172,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2020,44.3038330078125,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2021,44.7334136962891,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2022,45.1627159118652,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2023,45.5923843383789,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2024,46.113204421822,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.URB.TOTL.IN.ZS,Urban population,2025,46.6510315281292,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2000,50.565,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2001,51.054,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.608,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2003,52.186,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2004,52.8,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.949,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2006,54.089,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.87,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.3,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.297,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2010,56.999,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.663,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2012,58.27,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.879,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2014,59.476,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2015,60.071,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.619,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2017,61.148,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2018,61.652,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2019,62.161,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.343,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.653,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2022,63.605,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2023,64.085,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SP.DYN.LE00.IN,Life expectancy at birth,2024,64.254,years,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2000,174.8,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2001,169.3,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2002,163.6,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2003,157.7,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2004,151.6,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2005,145.3,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2006,139.1,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2007,132.8,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2008,126.5,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2009,120.2,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2010,114.3,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2011,108.6,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2012,103.6,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2013,99.1,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2014,95.2,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2015,91.6,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2016,88.2,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2017,85.1,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2018,82.2,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2019,79.5,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2020,76.7,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2021,74.3,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2022,72,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2023,69.7,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.DYN.MORT,Under-five mortality,2024,67.3,"per 1,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2000,1295,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2001,1222,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2002,1141,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2003,1069,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2004,980,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2005,956,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2006,831,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2007,792,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2008,802,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2009,753,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2010,698,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2011,678,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2012,704,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2013,707,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2014,662,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2015,631,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2016,617,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2017,597,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2018,585,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2019,598,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2020,603,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2021,617,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2022,539,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.MMRT,Maternal mortality ratio,2023,505,"per 100,000 live births",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2000,202,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2001,225,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2002,245,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2003,261,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2004,273,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2005,281,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2006,286,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2007,286,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2008,282,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2009,276,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2010,266,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2011,253,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2012,241,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2013,230,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2014,218,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2015,209,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2016,203,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2017,198,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2018,194,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2019,189,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2020,186,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2021,183,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2022,180,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2023,178,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.TBS.INCD,Tuberculosis incidence,2024,176,"per 100,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2000,4.6,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2001,4.1,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.7,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2003,3.2,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.9,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2005,2.6,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.5,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.4,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.2,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2009,2.1,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.9,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.7,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.5,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.3,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.1,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2015,1,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.93,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.84,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.82,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.71,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.63,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.62,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.54,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.49,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.41,"per 1,000 uninfected population",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.BEDS.ZS,Hospital beds,2009,1,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2004,0.139,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2008,0.052,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2009,0.081,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2011,0.062,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2015,0.198,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2016,0.1,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2018,0.301,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2020,0.191,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2021,0.22,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.MED.PHYS.ZS,Physicians,2022,0.252,"per 1,000 people",World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.18953228,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.12891531,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.87280011,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.50201416,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.27070189,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.53462505,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.07826185,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.92573404,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.35239792,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.61063194,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.87133694,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.21634817,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.94134808,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.03943443,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.96897411,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.13228226,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.32881451,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.00049543,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.28164959,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.14602089,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.98898792,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.39794922,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.33752728,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.82204819,% of GDP,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2000,4.53445720097512,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2001,5.01574870772438,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2002,5.72910394514667,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2003,6.75416506576179,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2004,7.78216486739306,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2005,8.8783527585904,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2006,9.9897316228944,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2007,11.1161885061566,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2008,12.2580921089513,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2009,13.4152955008386,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2010,14.5887141664203,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2011,15.7782187068147,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2012,16.9842205721111,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2013,18.2067554736928,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2014,19.4462525723006,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2015,20.7029543822311,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2016,21.9768833616634,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2017,23.2682682564985,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2018,24.5775735612132,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2019,25.9048078160921,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2020,27.2502045881432,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2021,28.6139998460415,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2022,28.7228575496477,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2023,28.8319728978299,% of population,World Bank WDI
+GW,GNB,624,Guinea-Bissau,SH.STA.BASS.ZS,Basic sanitation access,2024,28.9416006403664,% of population,World Bank WDI

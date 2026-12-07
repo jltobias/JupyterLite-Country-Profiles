@@ -1,0 +1,298 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2000,240799,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2001,248379,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2002,256009,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2003,263780,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2004,271688,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2005,279731,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2006,287878,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2007,296100,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2008,304361,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2009,312614,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2010,320245,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2011,327298,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2012,334414,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2013,341627,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2014,348923,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2015,356333,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2016,364705,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2017,373202,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2018,380226,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2019,385829,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2020,390812,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2021,395346,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2022,402733,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2023,411106,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2024,417072,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.TOTL,Population,2025,422924,people,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2000,39.902574346239,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.4764442171927,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2002,39.0990924129472,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.717870953067,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2004,38.3236684659086,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2005,37.9270404907581,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2006,37.5201690991165,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2007,37.0996285038838,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2008,36.6647884177204,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.199434446314,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2010,35.5412262486534,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2011,34.738984045121,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2012,33.9833260569235,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2013,33.2557145658862,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2014,32.5414669446654,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2015,31.8369334302464,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2016,31.1017123428524,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2017,30.4189559795446,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2018,29.8919196847142,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2019,29.4165672053775,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2020,28.8946205523635,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2021,28.3162997522427,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2022,27.6108488750611,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.9925846285199,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2024,26.5784164106154,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.0014.TO.ZS,Ages 0–14,2025,26.270086351212,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.96347160910137,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.98464440360176,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.97643047008205,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.96845856395481,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.96630700232067,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.96917747617796,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.9735513419724,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.97534616683553,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.97931407224633,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.99022436615123,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.98694749332542,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.97344316188917,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.9768071910865,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.99543947053365,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.02797182755483,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.07610297109726,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.1311470914849,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.19438292718545,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.27416290027129,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.37513040120157,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.48553842453459,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.59849777347213,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.70833033299978,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.84133634796907,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.02383883818482,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.22800786902611,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2000,47.6836847507377,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2001,47.6257993221451,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2002,47.4865009861554,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2003,47.2806245981404,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2004,47.0226655922949,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2005,46.7271194028137,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2006,46.4084814638913,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2007,46.0812472097226,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2008,45.7599120745023,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2009,45.4589714924251,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2010,45.1914838193558,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2011,44.9417819131729,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2012,44.6903068035216,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2013,44.4380542363795,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2014,44.1850161758379,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2015,43.931184585988,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2016,43.6765514309211,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2017,43.4211086747287,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2018,43.164848281502,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2019,42.9077622153323,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2020,42.649842440311,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2021,42.3910809205294,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2022,42.1373251262137,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2023,41.9459437504976,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2024,41.7532107338224,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.URB.TOTL.IN.ZS,Urban population,2025,41.5621435428272,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.911,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.944,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2002,69.528,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2003,69.819,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2004,70.152,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2005,70.335,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2006,70.535,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2007,70.652,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2008,70.665,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2009,70.806,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2010,70.875,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.975,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2012,71.134,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2013,71.276,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2014,71.437,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2015,71.647,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2016,71.843,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2017,72.062,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2018,72.322,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2019,72.577,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.58,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2021,70.917,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.19,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2023,73.566,years,World Bank WDI
+BZ,BLZ,084,Belize,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.739,years,World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2000,24.5,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2001,23.6,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2002,22.8,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2003,22.1,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2004,21.5,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2005,21,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2006,20.6,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2007,20.2,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2008,19.7,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2009,19.3,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2010,18.8,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2011,18.3,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2012,17.7,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2013,17,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2014,16.3,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2015,15.6,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2016,15,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2017,14.4,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2018,13.9,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2019,13.5,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2020,13.2,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2021,13,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2022,12.8,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2023,12.8,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.DYN.MORT,Under-five mortality,2024,12.7,"per 1,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2000,78,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2001,76,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2002,68,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2003,67,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2004,63,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2005,60,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2006,55,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2007,52,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2008,48,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2009,45,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2010,41,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2011,39,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2012,40,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2013,41,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2014,44,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2015,47,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2016,51,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2017,56,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2018,60,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2019,61,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2020,88,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2021,157,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2022,110,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.MMRT,Maternal mortality ratio,2023,67,"per 100,000 live births",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2000,113,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2001,131,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2002,119,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2003,80,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2004,61,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2005,70,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2006,55,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2007,38,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2008,50,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2009,48,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2010,75,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2011,36,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2012,40,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2013,55,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2014,31,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2015,33,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2016,49,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2017,47,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2018,39,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2019,35,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2020,34,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2021,35,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2022,35,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2023,34,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.TBS.INCD,Tuberculosis incidence,2024,34,"per 100,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.1,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2001,1,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2002,1,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.98,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.94,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.88,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.8,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.75,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.71,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.65,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.62,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.58,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.55,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.55,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.52,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.5,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.5,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.48,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.47,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.47,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.45,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.45,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.46,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.46,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.47,"per 1,000 uninfected population",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2008,1.14,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2009,1.12,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2010,1.12,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2011,1.1,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2012,1.09,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2013,1.09,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2014,1.04,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2015,0.97,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2016,0.95,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2017,1.04,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2018,1.04,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2020,0.98,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2021,1.09,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2022,1.07,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.BEDS.ZS,Hospital beds,2023,1,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.PHYS.ZS,Physicians,2000,1.042,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.PHYS.ZS,Physicians,2009,0.771,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.PHYS.ZS,Physicians,2012,1.157,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.PHYS.ZS,Physicians,2017,1.131,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.MED.PHYS.ZS,Physicians,2018,1.086,"per 1,000 people",World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.93866777,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.45384741,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.55506229,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.5292151,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.41825557,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.43729496,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.54883528,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.05345058,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.51286459,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.50473404,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.47716761,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.52904415,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.34283972,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.42128754,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.87071466,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.65988731,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.77207184,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.62228823,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.75529861,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.81608105,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.33901167,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.04598379,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.21643019,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.14735794,% of GDP,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2000,83.9950793415802,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2001,83.9981236500007,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2002,84.0010582579802,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2003,84.0038792244829,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2004,84.0065922016108,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2005,83.9996958672325,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2006,83.9933189485274,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2007,83.9874657603305,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2008,83.9821223616587,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2009,83.977302195762,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2010,83.972997548098,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2011,83.9708984759609,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2012,83.9714754365874,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2013,83.9751251055118,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2014,83.9821211094783,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2015,83.9929567244339,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2016,84.0080355199731,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2017,84.027602259463,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2018,84.0520275827063,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2019,84.0839153038299,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2020,84.1193982319828,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2021,84.1586414948366,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2022,84.2021316466722,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2023,84.2497280854857,% of population,World Bank WDI
+BZ,BLZ,084,Belize,SH.STA.BASS.ZS,Basic sanitation access,2024,84.3017658171591,% of population,World Bank WDI

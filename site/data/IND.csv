@@ -1,0 +1,283 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+IN,IND,356,India,SP.POP.TOTL,Population,2000,1057922733,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2001,1077898575,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2002,1097600380,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2003,1116803006,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2004,1135991513,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2005,1154676322,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2006,1172878890,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2007,1190676021,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2008,1207930964,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2009,1225524753,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2010,1243481564,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2011,1261224954,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2012,1278674502,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2013,1295829511,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2014,1312277191,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2015,1328024498,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2016,1343944296,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2017,1359657400,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2018,1374659064,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2019,1389030312,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2020,1402617695,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2021,1414203896,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2022,1425423212,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2023,1438069596,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2024,1450935791,people,World Bank WDI
+IN,IND,356,India,SP.POP.TOTL,Population,2025,1463865525,people,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2000,35.5530832514968,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2001,35.1665921350717,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2002,34.7802511535299,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2003,34.3900068263248,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2004,33.9801045969698,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2005,33.561919528129,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2006,33.1286520695793,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2007,32.6823291810805,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2008,32.2404380107605,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2009,31.797288593811,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2010,31.3423674128553,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2011,30.8799657912256,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2012,30.4154795250561,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2013,29.9403754395359,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2014,29.4366305001804,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.9130012076453,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2016,28.3851530629213,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2017,27.8478721919213,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2018,27.3277554659182,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2019,26.832323620307,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2020,26.3453740591996,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.9051614152815,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2022,25.4877038842946,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2023,25.0570622244071,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2024,24.6239027058366,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.1952667831956,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.41058746962383,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.46128426322486,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.51627622226394,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.57336676437993,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.62602267494844,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.67467509912271,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.72189908061262,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.7700034284851,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.82207897305879,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.87809420851412,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.94044719106105,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.0124057389161,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.09338826047327,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.18262772655076,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.30715461269221,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.46921307827757,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.64173085340436,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.8247052897296,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.01925951437221,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.22347304109804,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.41685302336898,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.54579069268807,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.69899975408181,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.92184330138637,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2024,7.14651714039908,% of population,World Bank WDI
+IN,IND,356,India,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.37657146047502,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2000,27.6470407512523,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2001,27.9028652096636,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2002,28.1756878910456,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2003,28.4660287698,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2004,28.7726067228528,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2005,29.0945497159107,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2006,29.4309857146804,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2007,29.7810426848684,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2008,30.1438485921815,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2009,30.5185314023263,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2010,30.9042190810094,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2011,31.2746502853309,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2012,31.5898935604399,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2013,31.9096789235237,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2014,32.2288233408821,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2015,32.5472990022299,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2016,32.8650780972823,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2017,33.1821328157539,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2018,33.4984353473598,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2019,33.8139578818147,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2020,34.1286726088333,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2021,34.4425517181304,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2022,34.7555673994206,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2023,35.0676918424186,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2024,35.3788972368389,% of population,World Bank WDI
+IN,IND,356,India,SP.URB.TOTL.IN.ZS,Urban population,2025,35.689155772396,% of population,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2000,62.749,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2001,63.158,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.649,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2003,64.086,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2004,64.484,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2005,64.939,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2006,65.373,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2007,65.803,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2008,66.247,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2009,66.7,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2010,67.162,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2011,67.623,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2012,68.076,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2013,68.499,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2014,68.932,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2015,69.326,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2016,69.709,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2017,70.068,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.415,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.746,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.156,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2021,67.282,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.698,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.003,years,World Bank WDI
+IN,IND,356,India,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.235,years,World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2000,91.8,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2001,88.1,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2002,84.6,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2003,81.1,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2004,77.7,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2005,74.3,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2006,71,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2007,67.8,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2008,64.5,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2009,61.2,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2010,58.1,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2011,55,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2012,52,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2013,49.1,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2014,46.4,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2015,43.7,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2016,41.3,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2017,39,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2018,36.9,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2019,34.9,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2020,33,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2021,31.2,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2022,29.5,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2023,28,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.DYN.MORT,Under-five mortality,2024,26.6,"per 1,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2000,362,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2001,349,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2002,330,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2003,313,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2004,296,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2005,277,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2006,258,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2007,240,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2008,223,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2009,205,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2010,188,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2011,173,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2012,160,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2013,148,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2014,137,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2015,129,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2016,121,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2017,113,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2018,107,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2019,101,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2020,101,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2021,155,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2022,90,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.STA.MMRT,Maternal mortality ratio,2023,80,"per 100,000 live births",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2000,322,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2001,321,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2002,320,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2003,318,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2004,315,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2005,311,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2006,305,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2007,298,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2008,291,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2009,283,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2010,276,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2011,268,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2012,258,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2013,248,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2014,243,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2015,237,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2016,225,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2017,217,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2018,208,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2019,202,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2020,197,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2021,196,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2022,196,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2023,192,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.TBS.INCD,Tuberculosis incidence,2024,187,"per 100,000 people",World Bank WDI
+IN,IND,356,India,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2000,2.13,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2001,2.09,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2002,2.05,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2003,2.02,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2004,1.99,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2005,1.95,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2006,1.92,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2007,1.89,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2008,1.87,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2009,1.84,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2010,1.81,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2011,1.79,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2012,1.76,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2013,1.74,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2014,1.72,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2015,1.7,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2016,1.68,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2017,1.66,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2018,1.64,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2019,1.62,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2020,1.61,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.BEDS.ZS,Hospital beds,2021,1.59,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2014,0.715,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2015,0.723,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2016,0.748,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2017,0.766,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2018,0.84,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2019,0.889,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.MED.PHYS.ZS,Physicians,2020,0.723,"per 1,000 people",World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.10568476,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.33754253,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.31453371,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.07877731,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.02679491,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.85508275,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.66901541,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.58103991,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.58856082,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.54637694,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.33625913,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.24634218,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.32935286,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.74944186,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.61956549,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.59565973,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.50430417,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.93597651,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.8584938,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.95299792,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.34146094,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.34680939,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.39623499,% of GDP,World Bank WDI
+IN,IND,356,India,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.33944035,% of GDP,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2000,14.6638821125248,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2001,17.2206798996747,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2002,19.9645829063411,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2003,22.7256519741888,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2004,25.504088846955,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2005,28.2988919138167,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2006,31.1102746501892,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2007,33.9383850862219,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2008,36.7829765979312,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2009,39.6431708126058,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2010,42.5191116694177,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2011,45.4108795020998,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2012,48.3205923569019,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2013,51.2472926178236,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2014,54.1905506719672,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2015,57.1496392627885,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2016,60.1238284933312,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2017,63.1125583715917,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2018,66.1148742165368,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2019,69.1300220717047,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2020,72.0482326780192,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2021,74.9328568041953,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2022,77.8161883735175,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2023,80.6978943350927,% of population,World Bank WDI
+IN,IND,356,India,SH.STA.BASS.ZS,Basic sanitation access,2024,83.380872478201,% of population,World Bank WDI

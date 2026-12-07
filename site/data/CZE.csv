@@ -1,0 +1,301 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2000,10255063,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2001,10216605,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2002,10196916,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2003,10193998,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2004,10197101,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2005,10211216,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2006,10238905,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2007,10298828,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2008,10384603,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2009,10443936,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2010,10474410,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2011,10496088,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2012,10510785,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2013,10514272,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2014,10525347,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2015,10546059,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2016,10566332,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2017,10594438,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2018,10629928,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2019,10671870,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2020,10697858,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2021,10505772,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2022,10672118,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2023,10864042,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2024,10905028,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.TOTL,Population,2025,10886878,people,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2000,16.4614072907912,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2001,16.0621948769031,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2002,15.6932078893161,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2003,15.337828054334,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2004,15.0064228255472,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.7095677812173,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2006,14.4460838974793,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2007,14.2767048224128,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.2086860627603,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.2419317483871,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.4026460919403,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.5919098174448,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.7594799252141,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.9260797747157,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2014,15.0964291865759,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2015,15.2736021042117,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2016,15.444687915284,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2017,15.6139377516609,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2018,15.7768550518408,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.9113632326295,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.0028177853172,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.0689157611579,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.9477000974308,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.6736356440817,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.397296108304,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.085690166576,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.7609941540348,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.8031991208702,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2002,13.8299128431282,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2003,13.8568269490459,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2004,13.9214932549247,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.0575832897421,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.2526797649416,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.4823049345478,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.7818728369816,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2009,15.1357868347276,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2010,15.4590024087743,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2011,15.8988256979579,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.5000497271668,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2013,17.0821590856387,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.6054939584589,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.0968797652582,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.5951592241056,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2017,19.085882000882,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.5315793430182,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.9485877378936,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2020,20.2939736426932,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2021,20.5371541683077,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2022,20.5183106530339,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.5459005583495,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.8453836809891,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.POP.65UP.TO.ZS,Ages 65+,2025,21.1800713896599,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2000,74.0038256456769,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2001,73.9131752504002,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2002,73.8360067578753,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2003,73.7649150201353,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2004,73.6991647167017,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2005,73.6375545423198,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2006,73.578883191735,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2007,73.5219493596925,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2008,73.4655517409377,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2009,73.4084890302159,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2010,73.3495599222723,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2011,73.2878338394746,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2012,73.2249239592898,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2013,73.1622186934979,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2014,73.0995921041469,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2015,73.0370442874355,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2016,72.9745753395623,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2017,72.9121853567256,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2018,72.8498744351241,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2019,72.7876426709563,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2020,72.7254901604208,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2021,72.6810594374316,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2022,72.6967638379524,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2023,72.7352388396817,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2024,72.7947984592185,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.URB.TOTL.IN.ZS,Urban population,2025,72.8754367116112,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.9682926829268,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.1731707317073,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.2219512195122,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.1707317073171,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2004,75.7219512195122,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2005,75.9243902439025,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2006,76.5243902439024,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2007,76.7243902439025,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2008,76.9756097560976,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2009,77.0780487804878,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2010,77.4243902439025,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2011,77.8731707317073,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2012,78.0756097560976,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2013,78.1756097560976,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2014,78.8243902439024,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2015,78.5780487804878,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2016,79.0268292682927,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2017,78.9780487804878,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2018,79.0292682926829,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2019,79.2292682926829,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2020,78.2268292682927,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2021,77.2219512195122,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2022,78.9292682926829,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2023,79.8268292682927,years,World Bank WDI
+CZ,CZE,203,Czechia,SP.DYN.LE00.IN,Life expectancy at birth,2024,79.9780487804878,years,World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2000,5.5,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2001,5.2,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2002,5,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2003,4.8,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2004,4.6,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2005,4.4,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2006,4.1,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2007,3.9,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2008,3.7,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2009,3.5,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2010,3.4,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2011,3.3,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2012,3.2,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2013,3.1,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2014,3.1,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2015,3.2,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2016,3.2,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2017,3.2,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2018,3.1,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2019,3,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2020,2.9,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2021,2.8,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2022,2.7,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2023,2.6,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.DYN.MORT,Under-five mortality,2024,2.6,"per 1,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2000,7,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2001,6,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2002,6,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2003,6,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2004,5,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2007,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2008,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2009,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2010,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2012,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2013,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2014,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2015,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2016,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2017,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2018,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2019,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2020,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2021,4,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2022,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2000,18,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2001,17,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2002,15,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2003,15,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2004,13,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2005,13,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2006,12,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2007,10,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2008,10,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2009,7.9,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2010,7.6,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2011,6.9,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2012,6.8,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2013,5.7,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2014,5.7,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2015,6,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2016,5.9,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2017,5.7,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2018,5,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2019,5.2,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2020,4.1,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2021,4,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2022,4.2,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2023,4.9,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.TBS.INCD,Tuberculosis incidence,2024,4.9,"per 100,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2000,7.81,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2001,7.76,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2002,7.73,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2003,7.69,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2004,7.6,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2005,7.52,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2006,7.4,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2007,7.3,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2008,7.22,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2009,7.16,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2010,7.35,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2011,7.11,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2012,6.98,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2013,6.75,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2014,6.73,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2015,6.73,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2016,6.73,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2017,6.71,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2018,6.72,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2019,6.7,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2020,6.63,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2021,6.65,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.BEDS.ZS,Hospital beds,2022,6.54,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2000,3.38,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2001,3.442,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2002,3.491,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2003,3.509,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2004,3.499,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2005,3.539,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2006,3.551,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2007,3.561,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2008,3.558,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2009,3.584,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2010,3.599,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2011,3.637,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2012,3.676,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2013,3.689,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2014,3.9345,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2015,3.9516,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2016,4.0194,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2017,4.0676,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2018,4.069,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2019,4.112,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2020,4.153,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2021,4.246,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.MED.PHYS.ZS,Physicians,2022,4.352,"per 1,000 people",World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.66916943,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.83479309,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.14656258,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.50168419,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.33308411,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.33529043,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.16489983,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.99029112,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.33855247,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.2650013,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.47836781,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.47281456,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.53974962,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.44831276,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.53919601,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.29346752,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.32258606,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.24190664,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.37173605,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.48754358,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.96995831,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.15420723,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.47063065,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.42677402,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,8.50710297,% of GDP,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2000,99.0199352987206,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2001,99.0183220788767,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2002,99.0224988407021,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2003,99.0268406201915,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2004,99.0313656821167,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2005,99.0360747100717,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2006,99.0409691577394,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2007,99.0460417932649,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2008,99.0513031802799,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2009,99.0567489826448,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2010,99.0623856130317,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2011,99.0682046251775,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2012,99.0741157391505,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2013,99.0797791585542,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2014,99.0755485007891,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2015,99.0751703935412,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2016,99.0747972565215,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2017,99.0743713886289,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2018,99.073893834029,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2019,99.0733677168251,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2020,99.0728030542538,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2021,99.0721814938167,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2022,99.0715177493914,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2023,99.0708089030162,% of population,World Bank WDI
+CZ,CZE,203,Czechia,SH.STA.BASS.ZS,Basic sanitation access,2024,99.0700543925256,% of population,World Bank WDI

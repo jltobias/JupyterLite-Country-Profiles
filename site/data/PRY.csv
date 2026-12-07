@@ -1,0 +1,308 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2000,5100868,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2001,5187689,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2002,5261328,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2003,5326436,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2004,5388175,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2005,5448097,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2006,5505148,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2007,5559386,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2008,5613574,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2009,5671236,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2010,5737971,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2011,5814626,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2012,5897008,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2013,5982445,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2014,6069811,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2015,6159103,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2016,6249126,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2017,6338660,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2018,6427382,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2019,6515058,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2020,6603739,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2021,6684182,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2022,6760464,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2023,6844146,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2024,6929153,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.TOTL,Population,2025,7013078,people,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.9852178099884,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2001,38.4449029230549,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2002,37.9025314521353,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2003,37.270330736131,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2004,36.5538179953155,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2005,35.8472784166655,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2006,35.146033780203,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2007,34.449979327755,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2008,33.783792088943,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2009,33.1553180686434,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2010,32.547364517234,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2011,31.9647643717756,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2012,31.4263097489439,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2013,30.9367073161559,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2014,30.5063370177424,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2015,30.1529378547493,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2016,29.873417498703,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2017,29.6522664370493,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2018,29.4697304026531,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2019,29.2982426250081,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2020,29.1342730887552,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2021,29.0219356684184,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2022,28.926431676879,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2023,28.7810049639502,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2024,28.5879240940415,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.0014.TO.ZS,Ages 0–14,2025,28.3712036548862,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.99281063536637,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.03485058568469,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.09801479778489,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.18033707902084,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.27287572071023,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.37008555464413,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.48071554849348,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.6063176215577,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.73745467125352,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.86632853346885,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.98600420026485,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.09612312124632,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.20538551075393,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.32268161261825,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.44661110535402,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.56309092411671,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.67323334495096,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.78578076551032,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.90441846341313,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.03178053058008,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.15003817155416,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.18754097360006,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.23091107355945,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.36927529015307,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.53764608747996,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.POP.65UP.TO.ZS,Ages 65+,2025,6.71858395975233,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2000,57.5141169408231,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2001,57.9686577349574,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2002,58.3089732866691,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2003,58.5521334403429,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2004,58.7421370296254,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2005,58.894079141979,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2006,59.0202286834627,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2007,59.1328545601355,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2008,59.2442256780564,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2009,59.3666109432844,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2010,59.5122792618786,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2011,59.693499539898,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2012,59.9212909454702,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2013,60.2375315600901,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2014,60.7101965948157,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2015,61.3302768533263,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2016,62.0827613208606,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2017,62.9526389826574,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2018,63.9248988239553,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2019,64.9845298299929,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2020,66.116520986009,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2021,67.3058612772421,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2022,68.6396537819458,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2023,69.3466081733694,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2024,69.8622585886961,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.URB.TOTL.IN.ZS,Urban population,2025,70.3897639855864,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.026,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.281,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.539,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2003,70.795,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2004,71.054,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2005,71.317,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2006,71.584,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2007,71.817,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.047,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.282,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2010,72.551,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.787,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.105,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.292,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.415,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2015,73.454,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.487,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2017,73.45,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.627,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2019,73.668,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2020,72.72,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2021,68.108,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.319,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2023,73.844,years,World Bank WDI
+PY,PRY,600,Paraguay,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.982,years,World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2000,33.6,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2001,32.8,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2002,32,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2003,31.3,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2004,30.5,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2005,29.7,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2006,28.9,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2007,28.2,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2008,27.3,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2009,26.5,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2010,25.7,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2011,24.9,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2012,24.2,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2013,23.4,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2014,22.7,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2015,21.9,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2016,21.2,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2017,20.5,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2018,19.9,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2019,19.2,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2020,18.6,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2021,18,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2022,17.5,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2023,16.9,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.DYN.MORT,Under-five mortality,2024,16.3,"per 1,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2000,207,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2001,207,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2002,206,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2003,203,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2004,199,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2005,194,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2006,186,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2007,177,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2008,166,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2009,152,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2010,136,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2011,120,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2012,100,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2013,84,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2014,70,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2015,64,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2016,60,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2017,58,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2018,58,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2019,58,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2020,69,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2021,140,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2022,78,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.MMRT,Maternal mortality ratio,2023,58,"per 100,000 live births",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2000,98,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2001,96,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2002,91,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2003,92,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2004,88,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2005,77,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2006,82,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2007,72,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2008,67,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2009,67,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2010,62,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2011,62,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2012,62,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2013,56,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2014,54,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2015,55,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2016,55,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2017,57,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2018,56,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2019,60,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2020,50,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2021,57,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2022,67,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2023,76,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.TBS.INCD,Tuberculosis incidence,2024,81,"per 100,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.16,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.17,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.17,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.18,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.19,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.19,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.19,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.2,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.2,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.21,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.2,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.2,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.19,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.19,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.18,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.18,"per 1,000 uninfected population",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2000,0.79,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2001,0.78,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2002,0.83,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2003,0.81,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2004,0.78,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2005,0.82,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2006,0.81,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2007,0.8,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2008,0.82,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2009,0.82,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2010,0.84,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2011,0.83,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2012,0.85,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2013,0.87,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2014,0.89,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2015,0.85,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2016,0.89,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2017,0.89,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2018,0.9,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2019,0.91,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2020,1.01,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2021,1.13,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.BEDS.ZS,Hospital beds,2022,1.04,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2000,1.17,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2002,1.208,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2012,1.391,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2018,1.466,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2020,1.296,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2021,3.252,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.MED.PHYS.ZS,Physicians,2022,3.893,"per 1,000 people",World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.01865244,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.60815811,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.75770569,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.90703917,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.93224335,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.82934713,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.01927567,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.02042723,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.03776026,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.52496862,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.46593952,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.82225847,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.53144598,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.0642848,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.62719059,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.69165802,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.67556572,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.60902548,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.74497652,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.16081905,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.67533064,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.03277016,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.73537827,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.35731316,% of GDP,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2000,70.767087190756,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2001,72.0502385165428,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2002,73.3060100380697,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2003,74.4672620916261,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2004,75.6031403142363,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2005,76.728771501701,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2006,77.8439277858393,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2007,78.9486876932809,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2008,80.0433396656403,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2009,81.1277039466521,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2010,82.2018433166323,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2011,83.2658343869198,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2012,84.3199132953919,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2013,85.3589778746888,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2014,86.387257170265,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2015,87.4068345992566,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2016,88.4178947324525,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2017,89.4202504452198,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2018,90.415146711899,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2019,91.4154881056866,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2020,92.4079453626308,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2021,93.3920477799252,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2022,94.2434679233291,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2023,95.2491802778514,% of population,World Bank WDI
+PY,PRY,600,Paraguay,SH.STA.BASS.ZS,Basic sanitation access,2024,95.9347586765151,% of population,World Bank WDI

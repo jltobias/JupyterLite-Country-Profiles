@@ -1,0 +1,307 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2000,27816745,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2001,28516770,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2002,29228727,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2003,29896035,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2004,30556637,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2005,31262444,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2006,31992435,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2007,32764135,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2008,33623980,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2009,34569113,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2010,35414399,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2011,36140806,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2012,36923178,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2013,37785849,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2014,38823318,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2015,40024431,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2016,41259892,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2017,42714306,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2018,44230596,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2019,45548175,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2020,46789231,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2021,48066924,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2022,49383346,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2023,50042791,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2024,50448963,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.TOTL,Population,2025,51662147,people,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.8436104915153,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.7298056547077,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.6249326219373,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.5563739472475,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.4899061699754,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.3978653332072,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.2778070815804,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.1145993189596,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2008,44.9168115273208,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.7042312700391,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2010,44.6129504468938,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2011,44.6220789873917,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2012,44.5443089974541,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2013,44.3676473217215,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2014,44.0197447832769,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2015,43.5599841062077,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2016,43.1195457322089,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2017,42.5501547122157,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.0098567064301,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2019,41.6799263452386,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2020,41.4339626569199,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.1789830778437,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2022,40.9119122964239,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2023,40.6494318097629,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.471351616002,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.2133389828597,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.91421952701906,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.87989137619723,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.84434043261617,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.80940766894339,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.76709606492364,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.71830799150425,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.67909116639606,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.65138851752669,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.62342237033543,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.59857553473495,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.58663993441425,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.58653611654372,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.59719111935598,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.61606008397562,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.63940603943228,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.67303734220435,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.72096931324978,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.77804346419624,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.84336548392882,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.9179533217527,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.98989739754432,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.05363725791981,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.12501104243737,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.21166042888835,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.30171309271226,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.38701560944597,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2000,32.3435880462815,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2001,32.3760415318304,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2002,32.4038820246832,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2003,32.4271684741748,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2004,32.4459598296403,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2005,32.4603150404146,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2006,32.4702930558327,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2007,32.4759528252296,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2008,32.4816230749746,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2009,32.5774622972843,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2010,32.7174026591513,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2011,32.9059760141986,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2012,33.1425561614901,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2013,33.4264777958103,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2014,33.7624582408117,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2015,34.0914394628597,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2016,34.1881958841213,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2017,34.2872225663509,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2018,34.382054222005,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2019,34.4727685824236,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2020,34.5594433789246,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2021,34.6421563427994,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2022,34.7209852053086,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2023,34.7960076976764,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2024,34.8673015510839,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.URB.TOTL.IN.ZS,Urban population,2025,34.9349444966605,% of population,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.946,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2001,59.264,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.308,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2003,58.319,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2004,56.773,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2005,57.226,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2006,60.4,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.442,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2008,61.261,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2009,62.676,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2010,62.979,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2011,63.181,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2012,63.427,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2013,63.443,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2014,63.99,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2015,64.375,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.677,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.146,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.501,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2019,65.803,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2020,65.124,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.46,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2022,65.695,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.331,years,World Bank WDI
+SD,SDN,729,Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.521,years,World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2000,102,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2001,98.6,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2002,95.2,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2003,91.9,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2004,101.1,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2005,98.8,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2006,83,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2007,80.4,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2008,77.9,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2009,75.5,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2010,73.4,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2011,71.3,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2012,69.3,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2013,67.3,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2014,65.4,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2015,63.5,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2016,61.6,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2017,59.7,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2018,57.8,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2019,56.1,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2020,54.3,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2021,52.7,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2022,51,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2023,63.1,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.DYN.MORT,Under-five mortality,2024,61.6,"per 1,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2000,645,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2001,616,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2002,588,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2003,593,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2004,536,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2005,506,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2006,485,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2007,445,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2008,426,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2009,382,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2010,370,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2011,357,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2012,340,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2013,327,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2014,309,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2015,298,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2016,288,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2017,277,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2018,268,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2019,262,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2020,273,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2021,305,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2022,263,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.STA.MMRT,Maternal mortality ratio,2023,256,"per 100,000 live births",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2000,148,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2001,139,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2002,139,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2003,138,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2004,142,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2005,143,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2006,146,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2007,144,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2008,116,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2009,121,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2010,119,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2011,105,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2012,103,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2013,100,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2014,94,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2015,88,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2016,82,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2017,77,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2018,71,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2019,67,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2020,62,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2021,58,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2022,54,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2023,50,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.TBS.INCD,Tuberculosis incidence,2024,47,"per 100,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.12,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.13,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.14,"per 1,000 uninfected population",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2000,0.81,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2001,0.74,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2002,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2003,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2004,0.71,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2005,0.72,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2006,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2007,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2008,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2009,0.73,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2010,0.72,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2011,0.84,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2012,0.82,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2013,0.82,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2014,0.8,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2015,0.67,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2016,0.67,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2017,0.74,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2018,0.66,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2019,0.66,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2020,0.66,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.BEDS.ZS,Hospital beds,2021,0.66,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2000,0.158,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2004,0.247,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2006,0.346,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2007,0.346,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2008,0.322,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2015,0.396,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.MED.PHYS.ZS,Physicians,2017,0.25,"per 1,000 people",World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.60664487,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.36456871,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.30010891,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.89187932,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.15593481,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.09418154,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.88544321,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.66269159,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.42313576,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.39496326,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.05810165,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.61579561,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.68827009,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.96487474,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.67619705,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.81112576,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.68438482,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.91767406,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.46172857,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.59967566,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.04323435,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.9669323,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.79416442,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.85165739,% of GDP,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2000,17.3575354903131,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2001,17.374607093096,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2002,17.3916786977486,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2003,17.4087500196024,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2004,17.4258224608883,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2005,19.1365769047278,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2006,20.8471551509776,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2007,22.8360801058185,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2008,24.8798414748603,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2009,26.985005939161,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2010,29.1517069072564,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2011,31.3797006029968,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2012,33.6683780592082,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2013,36.0176959149453,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2014,38.4269401247106,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2015,40.8962454458167,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2016,43.424779800547,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2017,46.0119565679027,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2018,48.6574194730533,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2019,51.3601722607621,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2020,54.1197261681039,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2021,56.9352476681987,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2022,59.8058415120202,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2023,62.7305457858252,% of population,World Bank WDI
+SD,SDN,729,Sudan,SH.STA.BASS.ZS,Basic sanitation access,2024,65.7085965688426,% of population,World Bank WDI

@@ -1,0 +1,310 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2000,644989,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2001,677925,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2002,711205,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2003,744682,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2004,773332,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2005,825408,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2006,972831,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2007,1208595,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2008,1426938,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2009,1608903,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2010,1616832,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2011,1624761,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2012,1722438,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2013,1916426,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2014,2151745,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2015,2344557,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2016,2477113,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2017,2545820,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2018,2580734,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2019,2638657,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2020,2794148,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2021,2504910,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2022,2657333,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2023,2656032,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2024,2857822,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.TOTL,Population,2025,2972215,people,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2000,23.4757491988235,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2001,22.950768890364,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2002,22.5310564464536,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2003,22.1746329305663,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2004,22.2037739264805,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2005,22.5252981103273,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2006,20.1724143247902,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2007,16.3628841754268,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.5731228080257,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.0360688616591,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2010,13.8880413660073,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.1643612468594,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.4950467118693,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.6477661328292,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.4019803711911,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2015,13.9487391601597,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2016,13.7022711639581,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2017,13.7371040372083,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2018,13.9548780902974,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.555646853503,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.3971195434075,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.5429590668786,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.2480159587617,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.1605930954569,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.070743135057,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.0002960632256,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2000,1.24381966204075,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2001,1.22963454659439,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2002,1.20640321707525,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2003,1.17640818497023,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2004,1.15590641800261,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2005,1.15857924722031,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2006,1.13961212173543,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2007,1.07608421348756,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2008,0.992754768337949,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2009,0.895526905055611,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2010,0.862464636843677,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2011,0.928877108699854,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2012,1.03001021961421,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2013,1.08472179789742,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2014,1.06179216109832,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2015,1.05084577481311,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2016,1.08622390331203,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2017,1.12252533934654,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2018,1.14427291316419,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2019,1.17212029932225,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2020,1.24769251348821,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2021,1.30386268899766,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2022,1.39110202233051,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2023,1.57209502793142,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2024,1.67581729963329,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.POP.65UP.TO.ZS,Ages 65+,2025,1.70081503237359,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2000,96.2942718926638,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2001,96.4674307551724,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2002,96.6424497593905,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2003,96.8311182064009,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2004,97.0472579559041,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2005,97.3016654918171,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2006,97.5827378795062,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2007,97.8663125111735,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2008,98.1295193937322,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2009,98.3494885340955,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2010,98.5066232166665,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2011,98.6300610210909,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2012,98.7428010471968,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2013,98.8357621827901,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2014,98.901627838826,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2015,98.9382407681154,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2016,98.9855265345423,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2017,99.0310125265978,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2018,99.0755684762244,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2019,99.1191696672067,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2020,99.1617913833034,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2021,99.203408908243,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2022,99.243997525719,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2023,99.2835325193835,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2024,99.3219891728394,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.URB.TOTL.IN.ZS,Urban population,2025,99.3593427696312,% of population,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2000,75.25,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.486,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.766,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2003,76.097,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2004,76.484,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2005,76.909,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2006,77.323,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2007,77.741,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.262,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.837,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.444,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.994,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.499,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.974,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.395,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.785,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.147,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.458,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.714,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.945,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2020,80.409,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.083,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.857,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.368,years,World Bank WDI
+QA,QAT,634,Qatar,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.522,years,World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2000,12.5,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2001,12,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2002,11.6,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2003,11.2,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2004,10.8,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2005,10.4,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2006,10.1,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2007,9.8,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2008,9.6,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2009,9.3,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2010,9.1,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2011,8.9,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2012,8.7,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2013,8.4,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2014,8.1,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2015,7.8,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2016,7.5,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2017,7.1,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2018,6.8,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2019,6.6,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2020,6.3,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2021,6.2,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2022,6.1,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2023,6,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.DYN.MORT,Under-five mortality,2024,5.9,"per 1,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2000,11,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2001,12,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2002,11,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2003,11,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2004,11,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2005,11,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2006,10,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2007,9,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2008,9,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2009,8,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2010,8,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2011,7,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2012,7,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2013,6,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2014,6,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2015,6,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2020,6,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2021,7,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2022,8,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2000,99,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2001,95,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2002,89,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2003,84,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2004,79,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2005,88,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2006,72,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2007,63,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2008,71,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2009,66,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2010,54,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2011,47,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2012,58,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2013,43,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2014,30,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2015,31,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2016,27,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2017,31,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2018,38,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2019,42,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2020,41,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2021,46,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2022,40,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2023,40,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.TBS.INCD,Tuberculosis incidence,2024,37,"per 100,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.01,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2000,2.08,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2001,2.12,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2002,2.05,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2003,1.97,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2004,2,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2005,2.01,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2006,2.2,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2007,1.68,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2008,1.43,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2009,1.27,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2010,1.22,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2011,1.22,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2012,1.31,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2013,1.18,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2014,1.08,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2015,1.01,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2016,1.01,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2017,0.94,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2018,1.03,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2019,1.12,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2021,1.3,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.BEDS.ZS,Hospital beds,2022,1.25,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2001,2.217,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2005,2.605,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2006,2.378,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2008,3.231,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2009,3.232,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2010,4.048,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2014,1.927,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2016,2.751,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2018,2.504,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.MED.PHYS.ZS,Physicians,2023,3.022,"per 1,000 people",World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,1.97258496,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.3197093,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.46044064,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.50257182,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.18311739,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.56300044,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.288064,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.07008052,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,1.63775349,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.38356304,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,1.87017763,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,1.599962,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,1.74822152,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.07620168,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.42293572,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.63581347,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.54971433,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.21237087,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.96176219,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.18468714,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.81872201,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.8927927,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.18613315,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.52358818,% of GDP,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2002,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2003,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2004,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9365492602027,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9365489991929,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9365487381809,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9365484771668,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9365482161506,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2011,99.9365479551322,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9365476941116,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9365474330889,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9365471720641,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9365469110371,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2016,99.936546650008,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9365463889767,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9365461279432,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9365458669077,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2020,99.9365456058699,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2021,99.9365453448301,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2022,99.936545083788,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2023,99.936545083788,% of population,World Bank WDI
+QA,QAT,634,Qatar,SH.STA.BASS.ZS,Basic sanitation access,2024,99.936545083788,% of population,World Bank WDI

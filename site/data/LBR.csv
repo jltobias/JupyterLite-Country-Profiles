@@ -1,0 +1,271 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2000,2928117,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2001,3015338,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2002,3094782,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2003,3119532,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2004,3156892,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2005,3301015,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2006,3490787,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2007,3669050,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2008,3821003,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2009,3943028,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2010,4058890,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2011,4221178,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2012,4373043,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2013,4470239,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2014,4564293,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2015,4659431,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2016,4755608,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2017,4848925,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2018,4944726,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2019,5043721,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2020,5149463,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2021,5259323,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2022,5373294,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2023,5493031,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2024,5612817,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.TOTL,Population,2025,5731206,people,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.0431644369341,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2001,42.9761345123058,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2002,42.9310922273511,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2003,42.9165107271683,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2004,42.9324542829552,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2005,42.9815743008702,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2006,43.0640057763487,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.1571582776411,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.1546320227134,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.1135593145115,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.0894776650759,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2011,42.6782236287804,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.3870583496368,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.4767269128929,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.4854470905519,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2015,42.3992221367802,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2016,42.26653037845,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2017,42.1337762631693,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2018,41.9566119538272,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2019,41.7171411461043,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2020,41.3767570155609,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2021,40.9559842588105,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2022,40.4841052806714,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2023,39.9967704533253,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2024,39.5295891528265,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.0014.TO.ZS,Ages 0–14,2025,39.0803610967744,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.11799410986551,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.13881945221721,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.1596737928025,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.17685422415057,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.19382215068209,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.21119461910876,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.22427338366297,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.23504766016376,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.24378137837351,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.25163849351799,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.25799664440278,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.24983887793421,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.2334802981036,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.21693126664271,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.19742803568614,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.18482020658746,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.18277915252897,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.18765532439204,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.19698199657575,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.21013029964686,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.22135500135111,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.23290659273066,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.2525393175955,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.2775620599993,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.30499818540316,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.33493509045042,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2000,43.7710042955819,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2001,44.1509656015089,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2002,44.566701526991,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2003,45.0004573003041,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2004,45.4344781497244,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2005,45.8510093035277,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2006,46.2322959899902,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2007,46.6104850769043,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2008,47.1080497871025,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2009,47.6245255922562,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2010,48.1407517057907,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2011,48.6583302770849,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2012,49.1773247639526,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2013,49.6977986242077,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2014,50.2198153156642,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2015,50.7434382961363,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2016,51.2687310234384,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2017,51.7957569553849,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2018,52.3245795497906,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2019,52.85526226447,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2020,53.3878685572381,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2021,53.9224618859098,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2022,54.4591057083,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2023,54.997863482224,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2024,55.5387986654968,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.URB.TOTL.IN.ZS,Urban population,2025,56.0819747159338,% of population,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2000,51.852,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2001,53.109,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2002,54.061,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2003,53.045,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2004,55.949,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2005,56.765,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2006,57.495,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2007,58.147,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2008,58.675,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2009,59.106,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2010,59.358,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2011,59.486,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2012,59.785,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2013,59.992,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2014,59.21,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2015,59.248,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.483,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2017,60.777,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2018,60.999,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.232,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.267,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.166,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2022,61.934,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2023,62.163,years,World Bank WDI
+LR,LBR,430,Liberia,SP.DYN.LE00.IN,Life expectancy at birth,2024,62.324,years,World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2000,194.9,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2001,181.7,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2002,168.6,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2003,156.2,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2004,144.8,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2005,134.9,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2006,126.5,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2007,119.6,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2008,114,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2009,109.5,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2010,105.7,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2011,102.4,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2012,99.5,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2013,97,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2014,97,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2015,93.2,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2016,91.5,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2017,90.3,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2018,89.4,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2019,88.7,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2020,88.3,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2021,88,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2022,87.8,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2023,87.3,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.DYN.MORT,Under-five mortality,2024,86.4,"per 1,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2000,786,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2001,720,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2002,700,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2003,759,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2004,645,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2005,619,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2006,647,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2007,659,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2008,663,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2009,674,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2010,712,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2011,726,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2012,728,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2013,725,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2014,801,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2015,784,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2016,690,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2017,703,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2018,707,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2019,689,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2020,664,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2021,667,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2022,634,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.STA.MMRT,Maternal mortality ratio,2023,628,"per 100,000 live births",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2000,115,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2001,152,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2002,186,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2003,216,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2004,244,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2005,268,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2006,288,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2007,305,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2008,320,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2009,329,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2010,331,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2011,328,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2012,324,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2013,315,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2014,302,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2015,289,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2016,279,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2017,268,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2018,257,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2019,249,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2020,240,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2021,232,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2022,224,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2023,215,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.TBS.INCD,Tuberculosis incidence,2024,207,"per 100,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.BEDS.ZS,Hospital beds,2009,0.7,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.BEDS.ZS,Hospital beds,2010,0.8,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.BEDS.ZS,Hospital beds,2016,0.63,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.BEDS.ZS,Hospital beds,2018,1.64,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.BEDS.ZS,Hospital beds,2021,1.59,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2004,0.033,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2008,0.013,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2009,0.023,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2010,0.022,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2015,0.036,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2016,0.049,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2017,0.051,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2018,0.14,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2019,0.145,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2020,0.151,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2021,0.169,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.MED.PHYS.ZS,Physicians,2022,0.178,"per 1,000 people",World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.69215393,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.15581036,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.16462922,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.51847482,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.90509653,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.69497347,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.77426577,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.32884932,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.99615717,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.98514843,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.43860245,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.58399582,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.62987185,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.15610409,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.09817886,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.38244438,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.88514519,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.91087437,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.43527889,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.38325977,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,12.90504265,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,13.27175999,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,13.58819675,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,13.00574875,% of GDP,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2000,12.1734894943623,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2001,12.4677838881013,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2002,12.7650839146354,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2003,13.0649848713731,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2004,13.3677053295354,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2005,13.6730363587121,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2006,14.1158011729766,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2007,14.564331528772,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2008,15.018343502263,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2009,15.4802745365152,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2010,15.9501173630923,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2011,16.4280907750626,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2012,16.9137232016405,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2013,17.4074580077978,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2014,17.9088071106971,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2015,18.4179781203981,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2016,18.9349390175014,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2017,19.4591800299081,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2018,19.9911366216728,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2019,20.5305258325317,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2020,21.0772995001903,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2021,21.631407651363,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2022,22.1923063601074,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2023,22.7604195167576,% of population,World Bank WDI
+LR,LBR,430,Liberia,SH.STA.BASS.ZS,Basic sanitation access,2024,23.3351954904068,% of population,World Bank WDI

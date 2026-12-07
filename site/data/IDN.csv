@@ -1,0 +1,314 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2000,216077790,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2001,219097902,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2002,222088495,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2003,225048008,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2004,227926649,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2005,230871650,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2006,233951652,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2007,237062337,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2008,240157903,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2009,243220028,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2010,246305322,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2011,249470032,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2012,252698525,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2013,255852467,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2014,258877399,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2015,261799249,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2016,264627418,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2017,267346658,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2018,269951846,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2019,272489381,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2020,274814866,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2021,276758053,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2022,278830529,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2023,281190067,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2024,283487931,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.TOTL,Population,2025,285721236,people,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2000,30.8030152011458,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2001,30.4081702945932,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.0479531819062,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.6916925603085,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2004,29.3478411995607,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2005,29.0535061364182,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2006,28.7976996204327,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2007,28.5691964882444,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2008,28.3560982201862,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2009,28.1360824035429,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2010,27.9226079816497,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2011,27.7243041761425,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2012,27.5364232933295,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2013,27.3431583275356,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2014,27.1512431257083,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2015,26.9656629152515,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2016,26.7736383990264,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2017,26.5632798746263,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2018,26.3349404427949,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2019,26.0919538365423,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.834423429325,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.575153363288,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2022,25.2740669678858,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2023,24.9346390051087,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2024,24.5977969421876,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.2472504288188,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.01249966505118,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.1227590146499,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.23365156758796,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.34256074228962,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.44355763331562,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.53638742565404,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.62191135970264,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.69806327839824,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.7661831229302,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.82733610243643,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.88111754239724,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.92975191505166,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.97203208843423,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.00968683645659,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.04134063476124,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.08184727833196,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.14856356267664,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.2384335097991,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.3509593367423,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.48567879421327,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.60790527723472,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.68701065764471,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.82466625959862,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.04854077766648,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2024,7.28860130431549,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.542769252795,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2000,41.9861540600656,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2001,42.9018895186157,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2002,43.7824069030376,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2003,44.6301761521872,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2004,45.4476736441888,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2005,46.2373757571669,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2006,47.0017588692457,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2007,47.7432993585496,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2008,48.4644736032029,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2009,49.16775798133,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2010,49.8521375148888,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2011,50.4830017089844,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2012,51.1593933105469,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2013,51.8307495117188,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2014,52.5002136230469,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2015,53.1720771789551,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2016,53.812557220459,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2017,54.4541015625,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2018,55.0956840515137,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2019,55.7382049560547,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2020,56.2785287648768,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2021,56.8761702464027,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2022,57.4934704226599,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2023,58.1179353397878,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2024,58.7509635387997,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.URB.TOTL.IN.ZS,Urban population,2025,59.3929063969984,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2000,66.292,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2001,66.583,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2002,66.954,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2003,67.134,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2004,65.521,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2005,67.531,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2006,67.664,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2007,67.914,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2008,68.085,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2009,68.267,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2010,68.364,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2011,68.629,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2012,68.862,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2013,69.064,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2014,69.292,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2015,69.52,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2016,69.733,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2017,69.953,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.08,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.349,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2020,68.817,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2021,67.452,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2022,70.925,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2023,71.146,years,World Bank WDI
+ID,IDN,360,Indonesia,SP.DYN.LE00.IN,Life expectancy at birth,2024,71.288,years,World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2000,51.4,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2001,49,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2002,46.7,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2003,44.6,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2004,48.6,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2005,40.7,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2006,38.9,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2007,37.2,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2008,35.6,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2009,34.1,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2010,32.6,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2011,31.2,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2012,29.9,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2013,28.6,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2014,27.3,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2015,26.1,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2016,25,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2017,23.8,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2018,22.8,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2019,21.8,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2020,20.8,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2021,19.9,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2022,19.1,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2023,18.4,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.DYN.MORT,Under-five mortality,2024,17.7,"per 1,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2000,311,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2001,300,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2002,283,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2003,279,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2004,283,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2005,268,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2006,264,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2007,257,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2008,251,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2009,246,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2010,242,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2011,230,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2012,220,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2013,208,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2014,198,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2015,190,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2016,182,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2017,173,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2018,168,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2019,161,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2020,184,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2021,226,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2022,148,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.MMRT,Maternal mortality ratio,2023,140,"per 100,000 live births",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2000,370,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2001,369,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2002,367,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2003,366,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2004,363,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2005,360,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2006,357,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2007,353,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2008,349,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2009,345,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2010,342,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2011,338,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2012,335,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2013,332,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2014,329,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2015,325,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2016,322,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2017,319,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2018,316,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2019,312,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2020,306,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2021,330,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2022,375,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2023,388,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.TBS.INCD,Tuberculosis incidence,2024,382,"per 100,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.15,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.19,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.19,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.2,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.22,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.22,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.21,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.2,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.2,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.2,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.2,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.19,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.18,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.17,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.16,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.15,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.14,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.13,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.12,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.12,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.11,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.11,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2000,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2001,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2002,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2003,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2004,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2005,0.59,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2006,0.59,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2007,0.6,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2008,0.62,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2009,0.58,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2010,0.56,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2011,0.6,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2012,0.81,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2013,0.96,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2014,0.91,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2015,0.95,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2016,0.97,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2017,1.02,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2018,1.15,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2019,1.16,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2020,1.38,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2021,1.34,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2022,1.4,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.BEDS.ZS,Hospital beds,2023,1.37,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2003,0.131,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2009,0.259,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2010,0.239,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2012,0.197,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2015,0.27,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2017,0.373,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2018,0.421,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2019,0.462,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2020,0.62,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2021,0.688,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2022,0.681,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.MED.PHYS.ZS,Physicians,2023,0.524,"per 1,000 people",World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,1.85297656,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.11850214,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,1.98062706,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.24837184,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.12002277,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.53189397,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.61946416,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.82385564,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.54842305,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.62324095,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.7908783,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.98942471,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.91427088,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.86934805,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.96433568,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.92428517,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.02147198,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.90417194,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.86757827,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.87862897,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.42067289,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.70634937,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.69389749,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.70239949,% of GDP,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2000,41.5831787269392,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2001,43.534313765172,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2002,45.5010531020753,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2003,47.4821079251045,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2004,49.4772142680194,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2005,51.4837806650068,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2006,53.5018961119134,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2007,55.5300293728108,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2008,57.5678736084239,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2009,59.6133891473514,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2010,61.6611213279716,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2011,63.6913657210041,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2012,65.7302519834107,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2013,67.7766235595933,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2014,69.8304612551161,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2015,71.8904398574445,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2016,73.9559310852412,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2017,76.0256805835892,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2018,78.0995418857349,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2019,80.1767467592482,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2020,82.2571090356155,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2021,84.339850898343,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2022,85.6486611717997,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2023,86.9363345400971,% of population,World Bank WDI
+ID,IDN,360,Indonesia,SH.STA.BASS.ZS,Basic sanitation access,2024,88.2031685658499,% of population,World Bank WDI

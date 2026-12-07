@@ -1,0 +1,288 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2000,24000150,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2001,24745676,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2002,25532870,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2003,26352124,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2004,27154515,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2005,27963289,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2006,28794003,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2007,29653430,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2008,30539553,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2009,31451151,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2010,32390802,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2011,33354543,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2012,34337438,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2013,35337042,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2014,36395539,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2015,37531446,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2016,38799152,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2017,40177388,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2018,41565831,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2019,42999637,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2020,44457152,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2021,45910930,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2022,47312719,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2023,48656601,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2024,50015092,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.TOTL,Population,2025,51384894,people,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2000,50.0598808757445,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2001,50.1278071798848,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2002,50.1275316875855,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2003,50.0835075001924,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2004,50.0817746146451,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2005,50.0758834198652,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2006,50.0388770182653,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2007,49.9618703475134,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2008,49.8359005096751,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2009,49.6729642740261,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2010,49.4823383731335,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2011,49.2876630135861,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2012,49.0759539059955,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2013,48.8277683231098,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2014,48.4979360863145,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2015,48.072905958285,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2016,47.5229368415062,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2017,46.9022040457185,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2018,46.3282822373983,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2019,45.7632788183389,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2020,45.2237814826309,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2021,44.7325571492453,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2022,44.3070937826772,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2023,43.938060491134,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2024,43.5430165404573,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.0014.TO.ZS,Ages 0–14,2025,43.1111622026505,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.59212338256219,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.52584537447765,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.45775935098561,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.38850196667259,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.31906738161223,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.25065442051541,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.18428465496297,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.12067032176935,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.06061631060246,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.00757517586558,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2010,1.9638924340912,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2011,1.92993197463488,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2012,1.90808647267287,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2013,1.90167020771009,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2014,1.91343232907517,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2015,1.93508400842168,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2016,1.95859435278379,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2017,1.98361700367381,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.00923927155456,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.0364020510638,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.06185944995015,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.08577565298721,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.11520498203448,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.15058279399148,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.18856638123782,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.22850221312123,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2000,11.6414758125187,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2001,11.9013889740088,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2002,12.202793574555,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2003,12.5904136719317,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2004,13.1221118400615,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2005,13.7907239496723,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2006,14.5851520274647,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2007,15.494298100139,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2008,16.5070641943955,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2009,17.6123523369348,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2010,18.7990645544572,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2011,20.0561028736631,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2012,21.372369321253,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2013,22.7367659239271,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2014,24.1938503391826,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2015,24.9777856560427,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2016,25.6953567134098,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2017,26.4139260579546,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2018,27.1280475018884,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2019,27.8369781799403,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2020,28.5399752271502,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2021,29.2362957789022,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2022,29.9251969709665,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2023,30.6059359395495,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2024,31.2777698213557,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.URB.TOTL.IN.ZS,Urban population,2025,31.9399557536617,% of population,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2000,49.64,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2001,50.576,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.443,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2003,52.414,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2004,53.699,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2005,54.926,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2006,56.118,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2007,57.248,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2008,58.253,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2009,59.157,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2010,59.959,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2011,60.791,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.579,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.353,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2014,63.057,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.831,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.494,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.174,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.775,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.354,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.41,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.45,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.675,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.252,years,World Bank WDI
+UG,UGA,800,Uganda,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.487,years,World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2000,143.9,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2001,137.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2002,129.9,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2003,122.1,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2004,114.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2005,106.5,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2006,99.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2007,92.5,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2008,86.4,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2009,81.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2010,76,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2011,70.9,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2012,66.5,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2013,62.8,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2014,60.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2015,57.9,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2016,55.6,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2017,54,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2018,52.7,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2019,51.6,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2020,50.9,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2021,50.2,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2022,50,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2023,49.4,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.DYN.MORT,Under-five mortality,2024,48.7,"per 1,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2000,475,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2001,440,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2002,416,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2003,395,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2004,384,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2005,417,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2006,409,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2007,345,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2008,324,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2009,322,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2010,304,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2011,295,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2012,285,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2013,308,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2014,311,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2015,299,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2016,272,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2017,246,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2018,232,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2019,219,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2020,209,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2021,216,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2022,184,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.STA.MMRT,Maternal mortality ratio,2023,170,"per 100,000 live births",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2000,276,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2001,266,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2002,256,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2003,248,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2004,240,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2005,233,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2006,227,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2007,222,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2008,217,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2009,213,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2010,210,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2011,207,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2012,205,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2013,203,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2014,202,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2015,202,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2016,201,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2017,201,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2018,200,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2019,200,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2020,199,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2021,199,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2022,198,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2023,198,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.TBS.INCD,Tuberculosis incidence,2024,197,"per 100,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2000,4.9,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2001,4.8,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2002,4.7,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2003,4.5,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2004,4.4,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2005,4.2,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2006,4,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2007,3.9,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2008,3.8,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2009,3.6,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2010,3.4,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2011,3.2,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2012,2.8,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2013,2.6,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2014,2.3,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2015,2.1,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2016,2,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.7,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.4,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2019,1.3,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2020,1.2,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2021,1.1,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2022,1,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.9,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.79,"per 1,000 uninfected population",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.BEDS.ZS,Hospital beds,2009,0.4,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.BEDS.ZS,Hospital beds,2010,0.5,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2002,0.047,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2004,0.081,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2005,0.12,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2012,0.098,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2015,0.097,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2017,0.172,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2020,0.158,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.MED.PHYS.ZS,Physicians,2022,0.191,"per 1,000 people",World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.0827775,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.05208397,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.77136898,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.2991581,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.70022202,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.80516291,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.463305,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.11309004,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.45474958,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.78845549,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.80890226,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.6959095,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.10853958,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.78252411,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.33653069,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.99643135,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.01553297,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.99852037,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.02153397,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.79341364,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.23865509,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.47374916,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.45071125,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.23600149,% of GDP,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2000,14.7116633613524,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2001,15.1044104366213,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2002,15.4966529446954,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2003,15.8883472908915,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2004,16.2795981231902,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2005,16.6697698999299,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2006,17.0595600245412,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2007,17.4484827686049,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2008,17.8367866196346,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2009,18.2241387733923,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2010,18.6107811745522,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2011,18.9965285314938,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2012,19.3814718588075,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2013,19.7651604775123,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2014,20.1480923027985,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2015,20.5299518497404,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2016,20.9104342628765,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2017,21.2895047336164,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2018,21.6668720905552,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2019,22.0428914452572,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2020,22.4171466106688,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2021,22.789614286416,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2022,23.1603896161507,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2023,23.5293222340079,% of population,World Bank WDI
+UG,UGA,800,Uganda,SH.STA.BASS.ZS,Basic sanitation access,2024,23.896386630237,% of population,World Bank WDI

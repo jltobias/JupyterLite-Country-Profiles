@@ -1,0 +1,293 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2000,745088,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2001,812249,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2002,879159,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2003,916878,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2004,929074,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2005,948311,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2006,976597,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2007,1004889,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2008,1032429,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2009,1058782,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2010,1084679,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2011,1110207,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2012,1134885,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2013,1158695,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2014,1181903,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2015,1205131,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2016,1228312,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2017,1251703,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2018,1275959,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2019,1300945,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2020,1326053,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2021,1350139,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2022,1369295,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2023,1384286,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2024,1400638,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.TOTL,Population,2025,1418517,people,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2000,42.6038266620856,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2001,42.5007602348541,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2002,42.3679006686508,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2003,42.2110369160548,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2004,42.0430450104082,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2005,42.0507839995444,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2006,42.2079424778081,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2007,42.2634241194799,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2008,42.1470424857097,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2009,41.8773175214539,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2010,41.5653656218265,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2011,41.2647185323464,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2012,40.8969631284227,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2013,40.3963510673646,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2014,39.7826472296596,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2015,39.1229919722454,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2016,38.4458665411828,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2017,37.7850816048216,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2018,37.1670249592659,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2019,36.5772713593854,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2020,36.0057493909559,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2021,35.4378087877651,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2022,34.8343363430319,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2023,34.2297762167645,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2024,33.6584470791168,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.0014.TO.ZS,Ages 0–14,2025,33.1150655525928,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.36965298058753,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.4217943019936,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.47736898409104,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.53785265752513,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.60452881040692,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.75526844846704,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.00128917045619,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.28712922521791,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.62663988194836,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.03010251402083,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.42674541189356,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.69862615772277,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.87044942879675,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.0146069500602,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.13882901607449,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.26079519123017,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.38991941376434,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.49459416490973,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.54947298463352,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.56015264294518,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.53563638269497,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.48117841243695,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.40526131868541,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.33415782576722,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.2777020186515,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.22929748839898,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2000,24.1139427164365,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2001,24.469641672156,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2002,24.8506108883184,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2003,25.2611540807581,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2004,25.7040830077802,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2005,26.3097308948751,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2006,27.121697883382,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2007,28.0011655196859,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2008,28.8076745459306,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2009,29.4007657042596,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2010,29.6398840020416,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2011,29.633352306451,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2012,29.6136082349605,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2013,29.5836906253246,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2014,29.5463092024041,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2015,29.5043315008419,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2016,29.4462907628171,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2017,29.3600996787092,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2018,29.248617510057,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2019,29.1148755245217,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2020,28.9619049897647,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2021,28.7927371734472,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2022,28.5857292288968,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2023,28.595471832952,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2024,28.6641074179574,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.URB.TOTL.IN.ZS,Urban population,2025,28.7864318960935,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.097,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.772,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.477,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2003,60.13,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2004,60.743,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2005,61.272,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2006,61.881,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2007,62.396,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2008,62.858,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2009,63.265,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2010,63.66,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2011,64.022,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2012,64.384,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2013,64.719,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.027,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.326,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.61,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.898,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2018,66.204,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.496,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.919,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.199,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.368,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2023,67.689,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.904,years,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2000,111.5,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2001,106.4,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2002,101.5,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2003,96.8,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2004,92.3,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2005,88,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2006,84,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2007,80.4,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2008,76.9,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2009,73.9,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2010,71,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2011,68.4,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2012,65.9,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2013,63.9,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2014,61.9,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2015,60.2,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2016,58.7,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2017,57.3,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2018,56,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2019,54.8,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2020,53.4,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2021,52,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2022,50.7,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2023,49.2,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.DYN.MORT,Under-five mortality,2024,47.6,"per 1,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2000,796,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2001,761,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2002,724,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2003,714,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2004,683,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2005,648,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2006,600,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2007,559,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2008,518,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2009,477,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2010,439,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2011,404,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2012,374,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2013,349,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2014,327,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2015,305,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2016,287,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2017,269,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2018,251,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2019,237,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2020,257,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2021,263,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2022,235,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.MMRT,Maternal mortality ratio,2023,192,"per 100,000 live births",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2002,1140,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2003,1070,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2004,1010,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2005,952,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2006,894,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2007,837,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2008,779,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2009,723,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2010,671,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2011,621,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2012,574,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2013,530,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2014,483,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2015,437,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2016,403,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2017,384,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2018,374,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2019,373,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2020,381,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2021,398,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2022,422,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2023,455,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.TBS.INCD,Tuberculosis incidence,2024,496,"per 100,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.11,"per 1,000 uninfected population",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2010,0.44,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2015,0.39,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2017,0.42,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2018,0.42,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2019,0.41,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2020,0.4,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2021,0.39,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2022,0.39,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.BEDS.ZS,Hospital beds,2023,0.38,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2004,0.082,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2007,0.034,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2008,0.037,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2009,0.044,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2010,0.079,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2011,0.078,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2013,0.615,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2014,0.678,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2015,0.69,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2017,0.745,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2018,0.718,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2019,0.764,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.MED.PHYS.ZS,Physicians,2020,0.752,"per 1,000 people",World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.84187031,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.26103544,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.28044748,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.00192022,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.64793253,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.96563959,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.30931807,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.47058821,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.86541462,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.99215221,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.5323782,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.59958553,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.69146681,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.94250727,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.80442286,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.40227413,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.99218798,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.26445007,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.9192977,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.46371841,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.59779453,% of GDP,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2002,18.7862054534433,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2003,21.2656644837503,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2004,23.7373821027999,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2005,26.1851944213066,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2006,28.6397241043122,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2007,31.0966445042485,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2008,33.5563864330636,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2009,36.0178392685678,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2010,38.4806929868607,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2011,40.9452765286363,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2012,43.41056257646,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2013,45.8762265623181,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2014,48.3422173517987,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2015,50.808161320469,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2016,53.273678577949,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2017,55.7381542550198,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2018,58.2016694124243,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2019,60.663593946828,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2020,63.1237035257288,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2021,65.5812259785817,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2022,68.0360936203576,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2023,70.4877207394957,% of population,World Bank WDI
+TL,TLS,626,Timor-Leste,SH.STA.BASS.ZS,Basic sanitation access,2024,72.935802279964,% of population,World Bank WDI

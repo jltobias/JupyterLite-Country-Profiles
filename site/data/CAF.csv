@@ -1,0 +1,288 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2000,3833416,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2001,3919487,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2002,4006077,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2003,4103086,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2004,4192826,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2005,4288810,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2006,4377579,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2007,4462770,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2008,4558984,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2009,4529047,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2010,4492995,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2011,4565021,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2012,4610848,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2013,4642419,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2014,4623182,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2015,4629320,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2016,4713663,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2017,4793511,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2018,4878657,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2019,4944703,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2020,5026628,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2021,5112100,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2022,5098039,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2023,5152421,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2024,5330690,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.TOTL,Population,2025,5513282,people,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.4527312646565,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.4144636785375,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.3257207330612,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.1760942861056,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.1148580933242,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.0533895120803,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.1164673441644,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.2594414164923,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.353234991967,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.6137511504905,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.9473529408164,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2011,46.3153021294642,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2012,46.9201435397567,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2013,47.5892201888714,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2014,48.4540301463364,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2015,49.0065874678584,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2016,48.9993292902644,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2017,49.0251038356962,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2018,49.0475247593754,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2019,49.0201283049631,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2020,48.9114124904993,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2021,49.0033156628391,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2022,49.2152326399197,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2023,49.1664451688289,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2024,49.0033606346796,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.0014.TO.ZS,Ages 0–14,2025,48.682635860092,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.31739754863579,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.27643311484386,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.24145688644316,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.21505228016181,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.19158868028389,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.17168606540205,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.1532678222369,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.14019519937223,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.13386383170722,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2009,1.99633631493958,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2010,1.85814786593933,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2011,1.86645342196088,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2012,1.88120493236819,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2013,1.89541271479373,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2014,1.90700906864579,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2015,1.95385046250308,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.03200758815304,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.09752330781376,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.16203967608299,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.18855387385715,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.20062015722865,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.22176796228556,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.14369661121692,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.09527735556521,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.15107257700903,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.19798298001082,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2000,37.7014879765364,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2001,37.7560236207831,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2002,37.8169752995511,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2003,37.8863171931924,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2004,37.9626889392062,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2005,38.0448510426866,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2006,38.134433681123,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2007,38.2343339436079,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2008,38.3474489192338,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2009,38.476675697093,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2010,38.6244963104203,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2011,38.8030669465007,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2012,39.0301696038517,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2013,39.3042963482777,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2014,39.6226521868738,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2015,39.9824421267351,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2016,40.3808711749566,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2017,40.8151443386334,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2018,41.2824666248606,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2019,41.7800430407332,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2020,42.3050785933463,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2021,42.8547782897949,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2022,43.2751967457285,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2023,43.6983692134165,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2024,44.1243555638904,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.URB.TOTL.IN.ZS,Urban population,2025,44.5532156681816,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2000,46.609,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2001,46.734,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2002,46.84,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2003,47.306,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2004,47.696,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2005,48.207,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2006,48.687,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2007,49.327,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2008,49.873,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2009,14.665,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2010,46.871,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2011,50.107,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2012,51.336,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2013,49.487,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2014,40.265,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2015,51.934,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2016,50.999,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2017,45.231,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2018,52.297,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2019,31.53,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2020,50.596,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2021,40.279,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2022,18.818,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2023,57.408,years,World Bank WDI
+CF,CAF,140,Central African Republic,SP.DYN.LE00.IN,Life expectancy at birth,2024,57.671,years,World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2000,165.5,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2001,162.5,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2002,159,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2003,155.6,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2004,151.8,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2005,147.9,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2006,143.5,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2007,139.3,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2008,135.5,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2009,489.3,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2010,150.7,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2011,125.1,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2012,121.9,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2013,134.2,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2014,186.8,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2015,113.7,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2016,126.8,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2017,155.2,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2018,120.2,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2019,254.7,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2020,124.2,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2021,178.7,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2022,424.6,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2023,92.6,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.DYN.MORT,Under-five mortality,2024,89.7,"per 1,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2000,1490,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2001,1504,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2002,1496,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2003,1487,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2004,1450,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2005,1389,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2006,1337,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2007,1271,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2008,1234,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2009,1272,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2010,1230,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2011,1131,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2012,1092,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2013,1092,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2014,1034,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2015,981,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2016,962,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2017,1093,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2018,881,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2019,1650,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2020,1296,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2021,1127,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2022,841,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.MMRT,Maternal mortality ratio,2023,692,"per 100,000 live births",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2000,681,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2001,667,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2002,654,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2003,641,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2004,628,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2005,615,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2006,603,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2007,591,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2008,579,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2009,568,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2010,556,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2011,545,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2012,534,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2013,524,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2014,513,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2015,503,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2016,493,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2017,483,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2018,473,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2019,464,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2020,455,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2021,446,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2022,437,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2023,428,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.TBS.INCD,Tuberculosis incidence,2024,419,"per 100,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2000,4.3,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2001,4.1,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.7,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2003,3.5,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2004,3.3,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2005,3.1,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.8,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.7,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.4,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2009,2.3,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2010,2.1,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2011,2,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.9,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.8,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.6,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2015,1.5,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2016,1.3,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.2,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.1,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.96,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.91,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.86,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.78,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.65,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.61,"per 1,000 uninfected population",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.BEDS.ZS,Hospital beds,2006,1.2,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.BEDS.ZS,Hospital beds,2011,1,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2004,0.079,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2008,0.0405,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2009,0.045,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2015,0.07,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2018,0.069,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2021,0.022,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2022,0.029,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.MED.PHYS.ZS,Physicians,2023,0.074,"per 1,000 people",World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.3808217,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.01043987,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.23633623,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.18572474,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.14367914,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.22857571,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.31108665,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.6338892,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.02635765,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.68325615,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.56699872,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.67561865,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.91814446,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.76660204,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.56557369,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.03434181,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.44402313,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.66541576,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.99484062,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.76081514,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.98488045,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.15097523,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.94993496,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.65553188,% of GDP,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2000,20.5939671158027,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2001,20.5472812527442,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2002,20.5005930190466,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2003,20.4536055406808,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2004,20.4063183359002,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2005,19.9721484876891,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2006,19.5450443579564,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2007,19.1248924348841,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2008,18.7110288344225,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2009,18.3030854351949,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2010,17.9009516216973,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2011,17.5040118095515,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2012,17.1121597682915,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2013,16.7250416550218,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2014,16.3420825760043,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2015,15.9631877672806,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2016,15.5882414691861,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2017,15.2164870297134,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2018,14.8478356260426,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2019,14.481982156805,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2020,14.1186349646869,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2021,13.7575074575386,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2022,13.8462941483121,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2023,13.939220081887,% of population,World Bank WDI
+CF,CAF,140,Central African Republic,SH.STA.BASS.ZS,Basic sanitation access,2024,14.0362838980325,% of population,World Bank WDI

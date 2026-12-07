@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2000,126843000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2001,127149000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2002,127445000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2003,127718000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2004,127761000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2005,127773000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2006,127854000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2007,128001000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2008,128063000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2009,128047000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2010,128070000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2011,127833000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2012,127629000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2013,127445000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2014,127276000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2015,127141000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2016,127076000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2017,126972000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2018,126811000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2019,126633000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2020,126261000,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2021,125681593,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2022,125124989,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2023,124516650,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2024,123975371,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.TOTL,Population,2025,123366734,people,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2000,14.3804955150404,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2001,14.2177007369188,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2002,14.0758568340938,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2003,13.9478271660868,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2004,13.8418337943171,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2005,13.7523649265,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2006,13.6683228285827,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2007,13.5939664362105,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2008,13.5325090930202,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2009,13.4566067470913,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2010,13.3709285251368,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2011,13.2894965673615,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2012,13.1960930297784,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2013,13.0900836212039,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2014,12.9707262695196,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2015,12.8443762976365,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2016,12.7232492406355,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2017,12.6078326716887,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2018,12.4912219201068,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2019,12.3665590317386,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2020,12.2207528196353,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2021,12.0482644490059,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2022,11.8589361787474,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2023,11.6492906162775,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2024,11.4361015985054,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.0014.TO.ZS,Ages 0–14,2025,11.2383980634698,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2000,17.4418311728625,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2001,18.0343083523681,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2002,18.5996931174384,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2003,19.094589199668,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2004,19.6215781629582,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2005,20.2818997821341,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2006,20.9784589313141,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2007,21.6266998258271,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2008,22.2533796508458,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2009,22.7624685083393,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2010,23.0980258847984,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2011,23.6527395093536,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2012,24.5126783338024,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2013,25.4120635790966,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2014,26.2261883365166,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2015,26.9230034152781,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2016,27.5120281384821,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2017,27.9778213758677,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2018,28.3452163347643,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2019,28.6287707536412,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2020,28.9181743842737,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2021,29.2169970691602,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2022,29.4026473056942,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2023,29.5618100807812,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2024,29.7807703973917,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.POP.65UP.TO.ZS,Ages 65+,2025,29.9940966737423,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2000,78.6126803295375,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2001,79.1577482060887,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2002,80.5469860733981,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2003,82.4206778416671,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2004,84.3710541898905,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2005,85.9573620483714,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2006,87.1460898958075,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2007,88.2701404492656,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2008,89.2921563808851,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2009,90.1131158718189,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2010,90.6228586840649,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2011,90.8631654434251,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2012,91.0265277326652,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2013,91.1516595654317,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2014,91.2548945132333,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2015,91.3532644103625,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2016,91.4541254852142,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2017,91.5498419685883,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2018,91.6377318609728,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2019,91.7164207898107,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2020,91.7809926267889,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2021,91.8741049279527,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2022,91.9776532428406,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2023,92.0826903891473,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2024,92.1901718034531,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.URB.TOTL.IN.ZS,Urban population,2025,92.3001449420786,% of population,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2000,81.0760975609756,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2001,81.4163414634146,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2002,81.6907317073171,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2003,81.76,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2004,82.030243902439,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2005,81.9551219512195,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2006,82.3219512195122,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2007,82.5070731707317,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2008,82.5875609756098,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2009,82.9314634146342,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2010,82.8426829268293,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2011,82.5912195121951,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2012,83.0960975609756,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2013,83.3319512195122,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2014,83.5878048780488,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2015,83.7939024390244,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2016,83.9848780487805,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2017,84.099756097561,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2018,84.2109756097561,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2019,84.3563414634146,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2020,84.56,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2021,84.4456097560976,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.9963414634146,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2023,84.0412195121951,years,World Bank WDI
+JP,JPN,392,Japan,SP.DYN.LE00.IN,Life expectancy at birth,2024,84.0363414634146,years,World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2000,4.5,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2001,4.3,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2002,4.1,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2003,4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2004,3.9,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2005,3.7,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2006,3.6,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2007,3.5,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2008,3.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2009,3.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2010,3.3,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2011,3.3,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2012,3.1,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2013,3,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2014,2.9,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2015,2.8,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2016,2.7,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2017,2.6,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2018,2.5,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2019,2.5,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2020,2.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2021,2.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2022,2.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2023,2.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.DYN.MORT,Under-five mortality,2024,2.4,"per 1,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2000,9,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2001,8,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2002,8,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2003,8,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2004,7,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2005,7,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2006,7,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2007,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2008,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2009,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2010,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2013,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2020,4,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2021,4,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2022,5,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2000,47,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2001,41,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2002,37,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2003,35,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2004,32,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2005,29,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2006,27,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2007,26,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2008,25,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2009,24,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2010,22,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2011,22,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2012,20,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2013,20,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2014,19,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2015,17,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2016,17,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2017,16,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2018,15,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2019,14,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2020,12,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2021,11,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2022,9.9,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2023,9.8,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.TBS.INCD,Tuberculosis incidence,2024,9.8,"per 100,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2000,14.67,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2001,14.59,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2002,14.43,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2003,14.26,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2004,14.18,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2005,14.06,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2006,13.96,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2007,13.86,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2008,13.7,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2009,13.6,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2010,13.5,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2011,13.37,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2012,13.32,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2013,13.27,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2014,13.18,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2015,13.15,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2016,13.09,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2017,13.01,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2018,12.93,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2019,12.79,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2020,12.62,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2021,12.6,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.BEDS.ZS,Hospital beds,2022,12.59,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2000,1.931,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2002,1.976,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2004,2.029,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2006,2.082,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2008,2.146,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2010,2.212,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2012,2.283,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2014,2.354,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2016,2.423,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2018,2.485,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2020,2.592,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.MED.PHYS.ZS,Physicians,2022,2.649,"per 1,000 people",World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.03456163,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.23947906,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.35235405,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.48654842,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.53518438,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.65818596,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.68688869,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.77935696,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.08909321,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.9587822,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.0630064,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.48780155,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.67169094,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.67438698,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.7290144,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.74969959,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.65891552,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.65627098,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.73988247,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.96998405,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.44974613,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,12.08108234,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,12.32275677,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.73979473,% of GDP,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9977656818046,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9954967125937,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2002,99.9932277433829,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2003,99.990958774172,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2004,99.9886898049611,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9864208357503,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9841518665394,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9818828973285,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9796139281177,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9773449589068,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9750759896959,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2011,99.972807020485,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9705380512742,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9682690820633,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9660001128524,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9637311436416,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2016,99.9614621744307,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9591932052198,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9569242360089,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9546552667981,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2020,99.9523862975872,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2021,99.9501173283763,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2022,99.9478483591655,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2023,99.9455793899546,% of population,World Bank WDI
+JP,JPN,392,Japan,SH.STA.BASS.ZS,Basic sanitation access,2024,99.9433104207437,% of population,World Bank WDI

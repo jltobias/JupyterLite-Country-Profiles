@@ -1,0 +1,302 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2000,4490967,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2001,4513751,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2002,4538159,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2003,4564855,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2004,4591910,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2005,4623291,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2006,4660677,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2007,4709153,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2008,4768212,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2009,4828726,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2010,4889252,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2011,4953088,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2012,5018573,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2013,5079623,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2014,5137232,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2015,5188607,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2016,5234519,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2017,5276968,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2018,5311916,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2019,5347896,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2020,5379475,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2021,5408320,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2022,5457127,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2023,5519601,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2024,5572279,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.TOTL,Population,2025,5610870,people,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2000,20.0086642512459,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2001,20.0359043675671,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2002,20.0153525308648,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2003,19.9449511016023,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.8163660092002,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.6416643810549,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2006,19.4478954376939,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2007,19.2535267497839,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2008,19.0808982443954,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.9489238390452,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2010,18.8113525385332,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.6280832018297,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.4415330806328,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.2891679131092,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2014,18.1340056585098,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2015,17.9809282529036,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2016,17.8728998929141,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2017,17.7817532492452,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.6387642308259,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2019,17.4376307856202,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.2110323076155,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.9884915942143,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.7861521076037,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.5067663290493,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.1887491796165,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.9239141743008,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2000,15.1610925017374,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2001,15.0048176013375,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.8654014729792,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.7617275206592,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.7202178693601,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.7079766841642,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.6741418398994,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.6388412851109,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.6595992828172,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.7801365710407,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2010,14.9802767836288,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2011,15.2444453507473,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2012,15.5274803064487,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2013,15.7789144734543,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2014,16.0283762490523,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2015,16.2747739736493,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2016,16.5172709689852,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2017,16.7812420495177,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2018,17.0853969570307,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2019,17.3948556308139,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2020,17.7281839266957,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2021,18.0740226148213,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2022,18.3301335040316,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2023,18.5338475896816,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2024,18.7852406279027,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.POP.65UP.TO.ZS,Ages 65+,2025,19.080223244558,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2000,76.1338922449534,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2001,76.3958619273785,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2002,76.7955442460288,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2003,77.2600021362305,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2004,77.5684593888498,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2005,77.8260148882032,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2006,78.0877227783203,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2007,78.4072502632828,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2008,78.7541006020666,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2009,79.0570820210427,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2010,79.245002746582,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2011,79.311620451463,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2012,79.4905925441617,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2013,79.9723980455359,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2014,80.6117159535579,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2015,81.2378240971353,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2016,81.6800003051758,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2017,81.9699745912375,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2018,82.2452112401723,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2019,82.4935894878281,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2020,82.7029885700532,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2021,82.8612877226956,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2022,82.9563661816034,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2023,83.0718560702166,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2024,83.3293737928469,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.URB.TOTL.IN.ZS,Urban population,2025,83.5705787708326,% of population,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2000,78.6341463414634,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.7853658536585,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.9878048780488,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.390243902439,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.8414634146342,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.0414634146342,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.3439024390244,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.3951219512195,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.5926829268293,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.7951219512195,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.9975609756098,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.2951219512195,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.4512195121951,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.7512195121951,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.1,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.3048780487805,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.4073170731707,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.609756097561,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.7585365853659,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.9585365853659,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.209756097561,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.1634146341463,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.509756097561,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.0121951219512,years,World Bank WDI
+NO,NOR,578,Norway,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.1609756097561,years,World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2000,4.9,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2001,4.7,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2002,4.6,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2003,4.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2004,4.2,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2005,4.1,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2006,3.9,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2007,3.7,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2008,3.6,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2009,3.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2010,3.3,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2011,3.1,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2012,3,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2013,2.9,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2014,2.8,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2015,2.7,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2016,2.6,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2017,2.5,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2018,2.5,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2019,2.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2020,2.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2021,2.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2022,2.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2023,2.4,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.DYN.MORT,Under-five mortality,2024,2.5,"per 1,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2000,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2001,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2002,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2003,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2004,6,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2005,6,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2007,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2008,5,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2009,4,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2010,4,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2012,3,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2013,3,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2014,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2015,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2016,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2017,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2018,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2019,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2020,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2021,2,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2022,3,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.STA.MMRT,Maternal mortality ratio,2023,1,"per 100,000 live births",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2000,7,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2001,8.5,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2002,7.2,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2003,9.5,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2004,7.8,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2005,7.4,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2006,7.3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2007,7.3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2008,7.5,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2009,8.1,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2010,7.1,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2011,7.6,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2012,8,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2013,8.3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2014,6.9,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2015,6.4,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2016,6.1,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2017,5.2,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2018,4.1,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2019,3.3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2020,3.1,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2021,3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2022,3.2,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2023,2.8,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.TBS.INCD,Tuberculosis incidence,2024,3.3,"per 100,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2000,3.8,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2001,3.82,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2002,4.99,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2003,4.99,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2004,5.25,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2005,5.16,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2006,5.03,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2007,4.86,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2008,4.64,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2009,4.52,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2010,4.3,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2011,4.2,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2012,3.97,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2013,3.86,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2014,3.84,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2015,3.76,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2016,3.68,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2017,3.6,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2018,3.52,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2019,3.48,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2020,3.4,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2021,3.4,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2022,3.35,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.BEDS.ZS,Hospital beds,2023,3.3,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2000,3.38,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2001,3.54,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2002,3.218,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2003,3.23,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2004,3.401,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2005,3.563,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2006,3.732,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2007,3.844,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2008,3.955,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2009,4.048,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2010,4.114,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2011,4.188,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2012,4.232,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2013,4.306,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2014,4.429,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2015,4.091,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2016,4.22,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2017,4.346,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2018,4.466,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2019,4.578,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2020,4.682,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2021,4.768,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2022,4.908,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.MED.PHYS.ZS,Physicians,2023,4.975,"per 1,000 people",World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.70270586,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.00972462,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.98267078,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.19355106,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.79598331,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.29899502,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.8822999,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.01673985,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.91507673,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.03254128,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.8581152,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.73474026,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.72188568,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.87431335,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.28297901,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.06992245,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.53049755,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.22983646,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.96037865,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.43807507,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.42416382,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.8142643,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.90873051,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.42925453,% of GDP,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2000,98.0719414200245,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2001,98.0708656188717,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2002,98.0698018240546,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2003,98.0687468260808,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2004,98.0678039009157,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2005,98.0669754884968,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2006,98.0661529563292,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2007,98.0652982043914,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2008,98.0644197562201,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2009,98.0635534703238,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2010,98.062693752149,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2011,98.0616329327885,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2012,98.060379335627,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2013,98.0591412687485,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2014,98.0579255402038,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2015,98.0567246248415,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2016,98.0555433258963,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2017,98.0543904284695,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2018,98.053258505645,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2019,98.0521493999593,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2020,98.0510810985992,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2021,98.0500277378087,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2022,98.0490073611327,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2023,98.0480105181421,% of population,World Bank WDI
+NO,NOR,578,Norway,SH.STA.BASS.ZS,Basic sanitation access,2024,98.0470498172276,% of population,World Bank WDI

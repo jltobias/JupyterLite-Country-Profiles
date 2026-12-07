@@ -1,0 +1,324 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2000,15925513,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2001,16046180,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2002,16148929,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2003,16225302,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2004,16281779,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2005,16319868,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2006,16346101,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2007,16381696,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2008,16445593,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2009,16530388,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2010,16615394,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2011,16693074,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2012,16754962,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2013,16804432,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2014,16865008,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2015,16939923,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2016,17030314,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2017,17131296,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2018,17231624,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2019,17344874,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2020,17441500,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2021,17533044,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2022,17700982,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2023,17877117,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2024,17993485,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.TOTL,Population,2025,18087633,people,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.7684173238911,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.7873720740754,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.7622662772851,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.7196155267408,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.6407037249342,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2005,18.4908819601463,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.2959480385767,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.0939108628529,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2008,17.9024300278998,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2009,17.7293029611937,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2010,17.5793851794456,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2011,17.4391849721949,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2012,17.2792377456397,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2013,17.0822699249717,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2014,16.8645600403075,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.6382472460947,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.4165469270507,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.2134912508367,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.0002168612242,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.7938725270359,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.6195584090952,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.4869781775407,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.3509962706976,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.1712741911722,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.0256450781311,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.9340629566357,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.4807797576145,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.5185712153809,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2002,13.5686676079293,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2003,13.6596873008176,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2004,13.8139505760091,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.0184905479326,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.2338889130898,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.454348786975,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.7046277162167,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.9930922462337,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2010,15.2790715770186,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2011,15.7302862366438,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.3399904352262,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2013,16.8801636441145,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.3524406523196,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2015,17.7566909073968,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.0943972670713,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.4202330068604,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2018,18.7510079268288,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.0648534024819,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2020,19.3703952280046,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2021,19.6618088308361,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2022,19.9012830406524,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.1567559021407,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.4960775816586,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.8687702211484,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2000,78.4826828427081,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2001,80.1840578652121,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2002,80.8085275226169,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2003,81.3011308878582,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2004,82.250953139759,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2005,83.5048949725161,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2006,84.6532280358545,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2007,85.4089231499726,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2008,85.6149582464487,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2009,86.2223179632671,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2010,87.3502790247129,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2011,88.0059204972573,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2012,88.5342462391333,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2013,89.1749992370605,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2014,89.8364787097165,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2015,90.2787737214621,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2016,90.5803239452777,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2017,91.1219700676602,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2018,92.6062472401044,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2019,93.8898028856479,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2020,94.2532277765935,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2021,94.6294783220315,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2022,94.9856177734136,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2023,95.3221682092129,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2024,95.6396517079336,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.URB.TOTL.IN.ZS,Urban population,2025,95.9385903481191,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.9878048780488,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.190243902439,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.2926829268293,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.4926829268293,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.0951219512195,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.3463414634146,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.6975609756098,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.0975609756098,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.2512195121951,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.5487804878049,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.7024390243902,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.2048780487805,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.1048780487805,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.3048780487805,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.7073170731707,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.509756097561,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.5609756097561,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.7609756097561,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.8121951219512,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.1121951219512,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.3585365853659,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.309756097561,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.6146341463415,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.8634146341464,years,World Bank WDI
+NL,NLD,528,Netherlands,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.9658536585366,years,World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2000,6.2,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2001,6,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2002,5.9,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2003,5.7,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2004,5.5,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2005,5.3,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2006,5.1,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2007,4.9,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2008,4.7,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2009,4.6,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2010,4.4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2011,4.3,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2012,4.2,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2013,4.2,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2014,4.1,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2015,4.1,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2016,4.1,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2017,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2018,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2019,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2020,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2021,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2022,4,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2023,3.9,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.DYN.MORT,Under-five mortality,2024,3.9,"per 1,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2000,13,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2001,13,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2002,13,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2003,12,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2004,11,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2005,10,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2006,9,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2007,8,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2008,8,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2009,7,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2010,6,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2011,7,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2013,6,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2020,4,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2021,5,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2022,4,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2000,8.9,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2001,10,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2002,9.6,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2003,9.2,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2004,9.2,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2005,7.9,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2006,7,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2007,6.5,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2008,6.7,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2009,7.8,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2010,7,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2011,6.6,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2012,6.3,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2013,5.6,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2014,5.5,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2015,5.7,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2016,5.9,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2017,5.2,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2018,5.2,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2019,4.9,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2020,4,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2021,4.4,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2022,4,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2023,4.5,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.TBS.INCD,Tuberculosis incidence,2024,4.7,"per 100,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2000,4.88,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2001,4.71,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2002,4.65,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2003,4.45,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2004,4.46,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2005,4.4,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2006,4.36,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2007,4.25,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2008,4.21,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2009,4.17,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2010,4.08,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2011,3.94,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2012,3.74,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2013,3.66,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2014,3.51,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2015,3.46,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2016,3.38,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2017,3.24,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2018,3.15,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2019,2.99,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2020,2.88,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2021,2.92,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.BEDS.ZS,Hospital beds,2022,2.42,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2000,2.423,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2001,2.494,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2002,2.553,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2003,2.594,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2004,2.625,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2005,2.684,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2006,2.77,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2007,2.768,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2008,2.844,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2009,2.896,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2010,2.936,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2011,3.103,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2012,3.223,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2013,3.282,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2014,3.392,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2015,3.457,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2016,3.501,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2017,3.565,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2018,3.632,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2019,3.713,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2020,3.805,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2021,3.875,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.MED.PHYS.ZS,Physicians,2022,3.876,"per 1,000 people",World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.70382404,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.04176903,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.61879349,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.01979256,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.07156658,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.05984592,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,9.03575516,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.00052166,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.21819305,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.90839005,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.09452248,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.14537811,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.45467281,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.50247383,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.45699596,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.18857956,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.89148426,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.93712521,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.85083961,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.93616295,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.94954681,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,11.13498974,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,10.03109169,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.83150005,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,10.00551128,% of GDP,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2000,98.056483719237,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2001,98.0316592994205,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2002,98.0008258449046,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2003,97.971318587799,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2004,97.9431344903827,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2005,97.9163269623659,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2006,97.8921645573829,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2007,97.8704752768738,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2008,97.8497502030324,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2009,97.8284751819117,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2010,97.808168937922,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2011,97.7902878211501,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2012,97.7732705537269,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2013,97.7588931118417,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2014,97.7468177052972,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2015,97.7352192649865,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2016,97.7241321475967,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2017,97.7135252353783,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2018,97.7036451274894,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2019,97.6944050882075,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2020,97.6857903463505,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2021,97.6777500278997,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2022,97.6702396117146,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2023,97.6632296431228,% of population,World Bank WDI
+NL,NLD,528,Netherlands,SH.STA.BASS.ZS,Basic sanitation access,2024,97.6566689550594,% of population,World Bank WDI

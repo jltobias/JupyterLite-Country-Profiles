@@ -1,0 +1,291 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2000,74912,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2001,76069,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2002,77032,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2003,77884,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2004,78719,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2005,79611,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2006,80604,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2007,81704,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2008,82912,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2009,84173,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2010,85320,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2011,86332,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2012,87260,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2013,88064,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2014,88765,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2015,89409,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2016,89969,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2017,90468,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2018,90926,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2019,91364,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2020,91846,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2021,92349,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2022,92840,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2023,93316,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2024,93772,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.TOTL,Population,2025,94209,people,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2000,27.7572351559163,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2001,27.5269820820571,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2002,27.178964586146,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2003,26.7930512043552,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2004,26.3772000584353,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.8866606791818,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.4106495955536,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2007,24.9773572897288,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2008,24.588720571208,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2009,24.2304539460397,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2010,23.7551350496071,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2011,23.1982347217718,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2012,22.6426770570708,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2013,22.1150406804104,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2014,21.6526784205486,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2015,21.1583845026787,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2016,20.6426658071113,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2017,20.2049343414246,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2018,19.7902690099641,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2019,19.4070936424283,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2020,19.1053502602182,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2021,18.8437340956589,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2022,18.5733520034468,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2023,18.2172307923121,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2024,17.7996512799731,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.0014.TO.ZS,Ages 0–14,2025,17.4692304834489,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.36063648013669,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.31309731953884,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.27165333887216,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2003,7.21842740485851,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2004,7.16213898716328,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2005,7.10773076415799,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2006,7.06292491687757,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2007,7.04065896406541,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.0387881126978,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.06461691991494,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.15361489911569,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.29740999861002,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.46504698601879,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.64666806715532,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.85106742522391,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.11104027558747,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2016,8.44513110071247,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2017,8.79869124994473,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2018,9.12720234036469,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2019,9.47314846738577,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2020,9.86324935217647,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2021,10.2789418401932,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2022,10.728672985782,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2023,11.2387545477439,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2024,11.7844974219246,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.POP.65UP.TO.ZS,Ages 65+,2025,12.3369971923977,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2000,32.2326072041227,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2001,31.7554348168059,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2002,31.2280374899146,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2003,30.6003743426951,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2004,29.905566716031,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2005,29.1737995723752,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2006,28.43525787418,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2007,27.7201265838981,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2008,27.0585906639822,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2009,26.4808350768849,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2010,26.0170447850587,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2011,25.694689859722,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2012,25.4555618588267,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2013,25.2475667667937,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2014,25.0899726107741,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2015,25,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2016,24.9239807471655,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2017,24.8500263836871,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2018,24.7781432093764,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2019,24.708337524045,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2020,24.6406156275043,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2021,24.574983819566,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2022,24.5114484000414,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2023,24.4500156687422,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2024,24.3906919254799,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.URB.TOTL.IN.ZS,Urban population,2025,24.3334834700661,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.819,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.108,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.237,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.313,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2004,75.329,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2005,75.364,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2006,75.506,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2007,75.72,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2008,76.075,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2009,76.386,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2010,76.701,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2011,77.023,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2012,77.1,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2013,77.05,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2014,76.912,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.892,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.968,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2017,77.03,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2018,77.132,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2019,77.168,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2020,77.161,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2021,77.197,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.483,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.598,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.766,years,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2000,14.9,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2001,14.6,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2002,14.3,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2003,13.9,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2004,13.6,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2005,13.3,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2006,13,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2007,12.7,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2008,12.5,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2009,12.2,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2010,12,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2011,11.8,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2012,11.6,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2013,11.4,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2014,11.2,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2015,11,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2016,10.8,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2017,10.7,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2018,10.5,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2019,10.3,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2020,10.1,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2021,9.8,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2022,9.6,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2023,9.3,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.DYN.MORT,Under-five mortality,2024,9.1,"per 1,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2000,37,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2001,36,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2002,36,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2003,33,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2004,34,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2005,33,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2006,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2007,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2008,31,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2009,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2010,31,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2011,31,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2012,30,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2013,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2014,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2015,30,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2016,28,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2017,31,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2018,31,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2019,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2020,35,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2021,32,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2022,36,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.MMRT,Maternal mortality ratio,2023,35,"per 100,000 live births",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2000,5.3,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2001,1.3,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2002,5.2,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2003,1.3,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2004,4.6,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2005,7.5,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2006,5,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2007,2.4,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2008,1.2,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2009,3.6,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2010,8.2,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2011,7,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2012,3.4,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2013,11,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2014,3.4,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2015,3.8,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2016,3.3,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2017,1.1,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2018,5.5,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2019,0,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2020,2.2,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2021,4.3,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2022,1.1,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2023,1.1,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.TBS.INCD,Tuberculosis incidence,2024,1.1,"per 100,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.36,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.37,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.38,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.39,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.4,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.41,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.41,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.42,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.43,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.43,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.45,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.44,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.43,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.43,"per 1,000 uninfected population",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2011,2.14,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2013,4,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2014,3.95,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2015,4.04,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2016,3.38,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2017,3.26,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2020,3.32,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2021,3.16,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2022,3.44,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.BEDS.ZS,Hospital beds,2023,3.42,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.PHYS.ZS,Physicians,2007,1.763,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.PHYS.ZS,Physicians,2008,0.543,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.MED.PHYS.ZS,Physicians,2017,2.917,"per 1,000 people",World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.3239274,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.95880318,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.79512262,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.04073191,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.58488464,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.46260214,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.11220551,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.92354655,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.69396091,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.69979143,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.75770044,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.81000614,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.81754541,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.9103117,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.32218313,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.90963078,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.93979549,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.66318989,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.6865654,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.27709961,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.68408012,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.81315422,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.43146801,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.91348195,% of GDP,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2000,84.7653410086149,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2001,85.5344312360032,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2002,86.312524859028,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2003,87.0891468581108,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2004,87.8643554393161,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2005,88.6381274061459,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2006,89.410528383537,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2007,90.181534098799,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2008,90.9512112125374,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2009,91.7194750028069,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2010,92.4864478668601,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2011,93.2510130109521,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2012,94.0042537403254,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2013,94.7571352497532,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2014,95.5096665851238,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2015,96.2618760462753,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2016,97.0132411183707,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2017,97.7638078582703,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2018,98.5136876135771,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2019,99.0899721182438,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2020,99.6041813873018,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2021,99.6050402706189,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2022,99.605594345624,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2023,99.6058209466968,% of population,World Bank WDI
+AG,ATG,028,Antigua & Barbuda,SH.STA.BASS.ZS,Basic sanitation access,2024,99.6057190215246,% of population,World Bank WDI

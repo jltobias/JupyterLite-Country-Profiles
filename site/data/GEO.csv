@@ -1,0 +1,326 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2000,4077131,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2001,4014373,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2002,3978515,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2003,3951736,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2004,3927340,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2005,3902469,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2006,3880347,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2007,3860158,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2008,3848449,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2009,3814419,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2010,3786695,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2011,3756441,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2012,3728874,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2013,3717668,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2014,3719414,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2015,3725276,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2016,3727505,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2017,3728004,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2018,3726549,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2019,3720161,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2020,3722716,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2021,3708610,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2022,3712502,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2023,3715483,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2024,3812518,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.TOTL,Population,2025,3935766,people,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2000,22.4015434952469,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2001,21.7001396676411,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2002,21.0188048417014,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.4655483819171,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.9282384798993,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.3232038401135,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.7954785971996,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.4579933914543,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.3416300967562,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.416546513018,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2010,18.5524257464435,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.6463805637208,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.7052902577823,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.7595707675647,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2014,19.0030729659018,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2015,19.4220735591895,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2016,19.8421463601417,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2017,20.2257848235329,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2018,20.5458306026783,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.8031664152437,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2020,21.0003324834193,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2021,21.173350269015,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2022,21.1971908278825,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2023,21.0408058638075,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2024,20.7987693261233,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.0014.TO.ZS,Ages 0–14,2025,20.4880721239109,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2000,12.4064252541033,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2001,12.7919120807699,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2002,13.2308941236066,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2003,13.697878561727,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.1309569464163,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.5094136281209,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.7759784806628,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.777333343415,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.506473987398,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.0937327320994,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.7529102527526,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2011,13.6138556278504,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2012,13.662023521518,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2013,13.8538640763955,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2014,14.0293265167653,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2015,14.1419424262625,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2016,14.2606638033131,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2017,14.374380908966,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2018,14.5183098161021,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.7044720808539,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.8874851870996,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2021,14.9888437253115,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.086921296037,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2023,15.317458316393,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2024,15.6376865642243,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.POP.65UP.TO.ZS,Ages 65+,2025,15.9913346858712,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2000,52.4935999592259,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2001,52.4098165040349,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2002,52.4127676027039,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2003,52.5144705663341,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2004,52.7173199317225,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2005,53.0036280624359,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2006,53.3593916521584,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2007,53.7706073945741,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2008,54.2232719833673,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2009,54.7033821122222,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2010,55.1969344748228,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2011,55.6899257648533,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2012,56.1683526759979,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2013,56.6182119019407,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2014,57.0237612994258,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2015,57.3803800455672,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2016,57.6984032005062,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2017,57.9996827205757,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2018,58.3038181862576,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2019,58.6304091780343,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2020,58.9990552763878,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2021,59.4293560618005,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2022,60.0101622679115,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2023,60.7523077799724,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2024,61.0789605093733,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.URB.TOTL.IN.ZS,Urban population,2025,61.1781364090406,% of population,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.091,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.371,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.438,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2003,71.377,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2004,71.011,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2005,70.689,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2006,70.983,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2007,70.985,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2008,70.949,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2009,71.058,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2010,71.732,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.485,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2012,72.672,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.025,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.105,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2015,73.241,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.136,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2017,73.435,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.985,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.165,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2020,73.509,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.635,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.141,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.496,years,World Bank WDI
+GE,GEO,268,Georgia,SP.DYN.LE00.IN,Life expectancy at birth,2024,74.657,years,World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2000,35.8,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2001,33.4,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2002,30.9,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2003,28.3,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2004,25.8,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2005,23.3,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2006,21,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2007,19,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2008,17.1,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2009,15.5,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2010,14.2,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2011,13.1,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2012,12.2,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2013,11.5,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2014,11,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2015,10.6,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2016,10.2,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2017,10,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2018,9.8,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2019,9.6,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2020,9.4,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2021,9.2,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2022,9,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2023,8.8,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.DYN.MORT,Under-five mortality,2024,8.6,"per 1,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2000,43,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2001,45,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2002,46,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2003,42,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2004,43,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2005,53,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2006,45,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2007,52,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2008,54,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2009,56,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2010,41,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2011,37,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2012,35,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2013,34,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2014,32,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2015,30,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2016,28,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2017,27,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2018,24,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2019,22,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2020,30,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2021,60,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2022,22,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.STA.MMRT,Maternal mortality ratio,2023,20,"per 100,000 live births",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2000,229,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2001,222,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2002,216,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2003,211,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2004,206,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2005,201,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2006,196,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2007,191,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2008,187,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2009,181,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2010,174,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2011,165,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2012,155,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2013,143,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2014,128,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2015,115,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2016,104,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2017,95,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2018,86,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2019,78,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2020,71,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2021,63,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2022,57,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2023,51,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.TBS.INCD,Tuberculosis incidence,2024,45,"per 100,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.11,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.12,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.13,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.14,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.15,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.17,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.17,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.17,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.17,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.16,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.15,"per 1,000 uninfected population",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2000,4.91,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2001,4.64,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2002,4.43,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2003,4.44,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2004,4.39,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2005,4.25,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2006,4.12,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2007,3.67,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2008,3.57,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2009,3.48,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2010,3.43,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2011,3.26,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2012,2.96,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2013,3.05,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2014,3.08,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2015,3.38,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2016,3.64,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2017,3.98,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2018,4.22,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2019,4.61,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2020,4.9,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2021,5.44,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2022,4.72,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.BEDS.ZS,Hospital beds,2023,4.04,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2000,3.867,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2001,3.793,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2002,3.928,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2003,3.97,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2004,3.96,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2005,3.991,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2006,4.055,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2007,4.099,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2008,4.205,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2009,4.438,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2010,4.679,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2011,4.747,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2012,4.75,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2013,4.799,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2014,5.081,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2015,5.313,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2016,6.351,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2017,6.478,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2018,7.51,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2019,7.452,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2020,5.121,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2021,5.287,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2022,5.538,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.MED.PHYS.ZS,Physicians,2023,5.642,"per 1,000 people",World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.194592,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.16950893,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.81474257,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.02952862,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.08910847,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.07734203,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.63208008,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.43517828,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.44424057,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.56681633,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.02123737,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.88224316,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.95168972,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.00574589,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.2940836,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.6599493,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.07258892,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.70140266,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.75524616,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.31291389,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.22991848,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.53835487,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.29634285,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.85758877,% of GDP,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2000,76.0390884292644,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2001,76.3455620066701,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2002,76.7308281538671,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2003,77.2078100471997,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2004,77.8624268677017,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2005,78.5154686105649,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2006,79.1671925516486,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2007,79.817561698029,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2008,80.4663116596926,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2009,81.1134334337122,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2010,81.7591448045186,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2011,82.4031867443918,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2012,83.0457915125519,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2013,83.6864716943759,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2014,84.3256691388097,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2015,84.963148689816,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2016,85.6008234007507,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2017,86.2379416213095,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2018,86.8748222310992,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2019,87.5111601190334,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2020,88.1470373073336,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2021,88.7819724294363,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2022,89.416046138405,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2023,90.04898468576,% of population,World Bank WDI
+GE,GEO,268,Georgia,SH.STA.BASS.ZS,Basic sanitation access,2024,90.6806864880112,% of population,World Bank WDI

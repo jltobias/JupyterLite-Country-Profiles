@@ -1,0 +1,291 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2000,8303151,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2001,8455918,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2002,8607641,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2003,8759912,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2004,8910263,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2005,9061273,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2006,9216562,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2007,9373296,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2008,9530774,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2009,9689581,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2010,9803294,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2011,9914904,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2012,10069771,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2013,10222362,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2014,10373235,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2015,10523242,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2016,10671457,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2017,10817754,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2018,10962362,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2019,11105163,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2020,11243848,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2021,11374586,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2022,11503606,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2023,11637398,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2024,11772557,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.TOTL,Population,2025,11906095,people,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2000,40.4455308593087,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2001,40.1185418307037,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2002,39.7417306321209,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2003,39.3275034799153,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2004,38.8787794479243,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2005,38.4052053171778,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2006,37.9356695045289,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2007,37.4837250418636,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2008,37.0528806446947,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.646380098705,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.2457659639709,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2011,35.85186179573,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2012,35.4691996207858,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2013,35.0806870720932,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2014,34.6960470865646,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2015,34.3137710942013,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2016,33.9455474542979,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2017,33.6027145745781,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2018,33.2680067822972,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2019,32.9323801910877,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2020,32.6009921158664,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2021,32.272985583827,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2022,31.9324914292092,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2023,31.5721980303416,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2024,31.1886406665943,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.0014.TO.ZS,Ages 0–14,2025,30.7870535726847,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.57857516983613,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.59739770418777,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.62702742830469,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.66376418300573,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.70102992470593,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.73855858884287,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.77793259569024,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.81828867881693,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.86006404831003,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.90231548207892,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.91455667860211,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.92534834050578,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.96631680930563,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.013426446186,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.06110051493097,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.11116669706763,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.16856386152331,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.2310954750866,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.29881788711147,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.37038159637999,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.43421149058579,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.48425551488204,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.54071966651153,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.61815413470631,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.70521824612954,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.79172202171568,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2000,36.8408497942176,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2001,38.3871832598564,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2002,39.9708985140797,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2003,41.2007603284477,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2004,41.8705746346912,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2005,42.5791771857318,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2006,43.2846444920296,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2007,43.9866171992907,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2008,44.6847359532184,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2009,45.3786413995138,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2010,46.0679741838751,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2011,46.7523749519985,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2012,47.4314843495779,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2013,48.1049430223048,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2014,48.7723916158687,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2015,49.4334707759572,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2016,50.087821148256,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2017,50.735083378449,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2018,51.374898112219,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2019,52.0069059952475,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2020,52.6307476732151,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2021,53.2460637918026,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2022,53.8524949966907,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2023,54.4496819335618,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2024,55.0372652481002,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.URB.TOTL.IN.ZS,Urban population,2025,55.6148855859942,% of population,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.175,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.591,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.041,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.44,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2004,58.517,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2005,60.318,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2006,60.74,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.09,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2008,61.28,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2009,61.694,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2010,45.577,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.581,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2012,62.273,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.624,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.969,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.224,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.325,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.832,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.077,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2019,64.328,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2020,63.773,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2021,62.613,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2022,63.948,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2023,64.936,years,World Bank WDI
+HT,HTI,332,Haiti,SP.DYN.LE00.IN,Life expectancy at birth,2024,65.119,years,World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2000,102.9,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2001,99.4,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2002,96.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2003,93.3,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2004,90.7,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2005,88.4,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2006,86.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2007,84.1,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2008,82.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2009,80.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2010,137.7,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2011,76.5,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2012,74.6,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2013,72.8,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2014,70.9,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2015,69.1,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2016,67.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2017,65.3,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2018,63.4,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2019,61.5,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2020,59.8,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2021,58.1,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2022,56.2,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2023,54.4,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.DYN.MORT,Under-five mortality,2024,52.8,"per 1,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2000,440,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2001,428,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2002,410,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2003,385,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2004,427,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2005,355,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2006,368,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2007,383,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2008,394,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2009,397,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2010,398,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2011,409,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2012,385,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2013,380,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2014,373,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2015,364,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2016,356,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2017,351,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2018,358,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2019,351,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2020,346,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2021,385,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2022,331,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.STA.MMRT,Maternal mortality ratio,2023,328,"per 100,000 live births",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2000,576,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2001,576,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2002,571,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2003,562,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2004,549,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2005,532,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2006,514,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2007,488,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2008,456,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2009,428,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2010,407,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2011,389,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2012,372,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2013,353,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2014,336,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2015,318,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2016,297,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2017,276,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2018,256,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2019,239,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2020,223,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2021,209,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2022,196,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2023,185,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.TBS.INCD,Tuberculosis incidence,2024,175,"per 100,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.5,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.4,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.3,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.2,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.2,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.1,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2006,1,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.93,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.89,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.84,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.84,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.78,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.71,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.71,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.7,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.7,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.72,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.73,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.66,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.67,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.63,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.59,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.59,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.54,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.5,"per 1,000 uninfected population",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2010,0.66,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2013,0.72,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2018,5.29,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2019,4.89,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2020,5.06,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2021,4.8,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2022,4.68,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.BEDS.ZS,Hospital beds,2023,4.9,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.PHYS.ZS,Physicians,2011,0.14,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.PHYS.ZS,Physicians,2013,0.234,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.PHYS.ZS,Physicians,2015,0.087,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.PHYS.ZS,Physicians,2018,0.238,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.MED.PHYS.ZS,Physicians,2022,0.292,"per 1,000 people",World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.99165702,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.7502923,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.43250132,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.53695321,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.42928433,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.30554652,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.48013902,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.64734101,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.75722051,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.50277376,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.54871035,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.91197777,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.56462336,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.10524035,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.52035809,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.07518148,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.80760574,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.8199389,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.31650305,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.91107917,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.78651953,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.57739854,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.20755076,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.19156528,% of GDP,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2000,19.4402337637977,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2001,20.1252072093036,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2002,20.802648871567,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2003,21.4706205681824,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2004,21.9995783229731,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2005,22.5049412936123,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2006,23.0018363162708,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2007,23.4895119944276,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2008,23.9682677015387,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2009,24.4367113848506,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2010,24.8953249600046,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2011,25.3435874681096,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2012,25.7813149858061,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2013,26.2077250672239,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2014,26.6231188972666,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2015,27.0270378862153,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2016,27.4175706296699,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2017,27.7940822522494,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2018,28.1567904087872,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2019,28.5057820115222,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2020,28.6576196940519,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2021,28.793303113228,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2022,28.9133013445226,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2023,29.0180834702733,% of population,World Bank WDI
+HT,HTI,332,Haiti,SH.STA.BASS.ZS,Basic sanitation access,2024,29.1081189443114,% of population,World Bank WDI

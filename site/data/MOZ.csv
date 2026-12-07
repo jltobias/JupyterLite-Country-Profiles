@@ -1,0 +1,308 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2000,18129653,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2001,18537729,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2002,18958338,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2003,19392475,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2004,19840313,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2005,20304569,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2006,20787087,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2007,21287635,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2008,21819036,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2009,22391745,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2010,22999235,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2011,23649039,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2012,24337846,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2013,25051611,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2014,25788475,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2015,26547572,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2016,27337105,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2017,28166393,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2018,29018644,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2019,29884380,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2020,30783688,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2021,31707800,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2022,32656246,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2023,33635160,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2024,34631766,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.TOTL,Population,2025,35631653,people,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.0571763579032,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.1467167310516,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.2152161228479,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.2671461481838,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.3114222542759,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.3463897706964,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.3721520810528,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.4120220494198,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.4955090591537,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.6234417108502,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.7583828331681,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2011,45.8376659618177,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2012,45.8559038902641,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2013,45.8410000059477,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2014,45.782612194013,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2015,45.6923754516538,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2016,45.5899361982539,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2017,45.4748777119797,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2018,45.3724880223127,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2019,45.2864707248402,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2020,45.1844236467054,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2021,45.079379521758,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2022,44.9533222526557,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2023,44.7548651470663,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2024,44.4790889381731,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.0014.TO.ZS,Ages 0–14,2025,44.1685262258251,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.70113285403567,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.68347865048626,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.67599142920651,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.66959477838698,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.66597356604203,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.66629890050855,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.67117760827137,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.68010983841089,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.68977511197103,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.69724183392678,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.70217900725828,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.70404433770015,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.70652130212096,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.71546408731957,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.72836024619525,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.74244471881563,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.75909067106942,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.776631662126,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.79398474315366,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.80919999009516,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.81106994067767,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.79064141946146,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.77309890426475,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.76676995144367,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.75374348509978,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.73388102426795,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2000,29.2423697311441,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2001,29.4137097764239,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2002,29.5686323334348,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2003,29.7146340268639,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2004,29.8592114813982,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2005,30.0098613217248,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2006,30.1740801725307,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2007,30.3598131347122,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2008,30.5625357695184,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2009,30.7715592059159,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2010,30.9861779822921,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2011,31.2062230032794,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2012,31.4315251735105,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2013,31.6619153976179,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2014,31.8972245802342,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2015,32.1372836259918,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2016,32.3819234395234,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2017,32.6274411492675,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2018,32.9902559073541,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2019,33.4177241517032,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2020,33.9044006416285,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2021,34.4499259401554,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2022,35.0536638047945,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2023,35.7149783148407,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2024,36.4332337447237,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.URB.TOTL.IN.ZS,Urban population,2025,37.2077944927189,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2000,49.476,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2001,50.259,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2002,50.879,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2003,51.383,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2004,51.855,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.322,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2006,52.748,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2007,53.255,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2008,53.799,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2009,54.4,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2010,55.04,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2011,55.733,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2012,56.46,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2013,57.189,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2014,57.965,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2015,58.711,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2016,59.455,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2017,60.148,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2018,60.79,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.306,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.39,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.268,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2022,63.011,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2023,63.611,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.797,years,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2000,164.6,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2001,155.7,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2002,147.5,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2003,139.8,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2004,132.5,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2005,125.7,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2006,118.8,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2007,110.7,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2008,104.4,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2009,98.3,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2010,95.6,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2011,91.1,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2012,86.5,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2013,82.9,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2014,79.7,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2015,75.8,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2016,73.3,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2017,72,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2018,70.2,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2019,68.6,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2020,67.6,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2021,65.5,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2022,63.9,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2023,61.7,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.DYN.MORT,Under-five mortality,2024,59.4,"per 1,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2000,547,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2001,473,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2002,398,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2003,360,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2004,321,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2005,301,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2006,298,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2007,327,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2008,365,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2009,352,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2010,305,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2011,268,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2012,218,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2013,196,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2014,210,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2015,216,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2016,202,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2017,187,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2018,159,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2019,134,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2020,123,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2021,180,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2022,104,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.MMRT,Maternal mortality ratio,2023,99,"per 100,000 live births",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2000,336,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2001,338,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2002,339,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2003,339,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2004,341,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2005,342,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2006,345,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2007,348,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2008,351,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2009,354,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2010,357,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2011,359,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2012,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2013,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2014,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2015,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2016,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2017,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2018,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2019,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2020,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2021,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2022,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2023,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.TBS.INCD,Tuberculosis incidence,2024,361,"per 100,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2000,9.2,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2001,9.2,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2002,9,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2003,8.8,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2004,8.6,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2005,8.4,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2006,8.2,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2007,7.7,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2008,7.8,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2009,7.6,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2010,7.8,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2011,7.5,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2012,7.2,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2013,7,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2014,6.5,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2015,6.1,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2016,5.7,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2017,5.1,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2018,4.8,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2019,4.7,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2020,4.4,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2021,4.1,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2022,3.6,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2023,3.2,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.HIV.INCD.TL.P3,New HIV infections,2024,2.9,"per 1,000 uninfected population",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2006,0.85,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2007,0.75,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2008,0.79,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2009,0.84,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2010,0.85,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2011,0.85,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2012,0.86,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2013,0.81,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2014,0.81,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2015,0.78,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2016,0.79,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2017,0.77,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2018,0.77,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2019,0.72,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2020,0.71,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.BEDS.ZS,Hospital beds,2021,0.74,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2000,0.024,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2004,0.026,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2006,0.026,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2009,0.047,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2010,0.05,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2011,0.054,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2012,0.056,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2013,0.058,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2017,0.077,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2018,0.085,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2019,0.086,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2020,0.084,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2021,0.082,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.MED.PHYS.ZS,Physicians,2022,0.175,"per 1,000 people",World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.14253044,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.80098224,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.18652654,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.25095367,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.53062654,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.21435642,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.94559026,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.79955554,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.13496828,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.05562353,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.29249668,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.9217639,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.14035702,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.04556036,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.24013042,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.60972881,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.21501875,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.80532169,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.97903347,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.90207434,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.55190039,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.64841366,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.24868107,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.50126553,% of GDP,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2000,10.7368086528161,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2001,11.6891382934177,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2002,12.6706023887281,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2003,13.6597206754492,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2004,14.656791437849,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2005,15.661495607588,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2006,16.6744657730016,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2007,17.6947339130943,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2008,18.8175728896395,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2009,19.9603052560203,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2010,21.1157832994067,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2011,22.2833615319123,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2012,23.4630594441157,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2013,24.6548929254595,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2014,25.8588794084376,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2015,27.0750381576231,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2016,28.3033808340067,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2017,29.5435460585168,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2018,30.7959176592195,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2019,32.0616645064997,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2020,33.3404532645595,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2021,34.6331153020155,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2022,35.9385123672753,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2023,37.257486002339,% of population,World Bank WDI
+MZ,MOZ,508,Mozambique,SH.STA.BASS.ZS,Basic sanitation access,2024,38.5900804802051,% of population,World Bank WDI

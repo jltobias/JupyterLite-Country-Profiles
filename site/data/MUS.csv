@@ -1,0 +1,300 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2000,1186873,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2001,1196287,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2002,1204621,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2003,1213370,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2004,1221003,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2005,1228254,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2006,1233996,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2007,1239630,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2008,1244121,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2009,1247429,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2010,1250400,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2011,1252404,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2012,1255882,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2013,1258927,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2014,1261208,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2015,1262879,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2016,1263747,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2017,1264887,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2018,1265577,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2019,1265985,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2020,1266014,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2021,1266334,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2022,1262523,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2023,1248647,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2024,1245779,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.TOTL,Population,2025,1243741,people,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2000,25.5825011496936,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2001,25.3052901735274,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2002,25.0150009865605,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2003,24.6946598840591,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2004,24.3329430040578,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2005,23.915599161639,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2006,23.4190589267677,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2007,22.8553187684937,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2008,22.254174724529,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2009,21.6571199369494,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2010,21.0946048189399,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2011,20.5649371398007,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2012,20.1092175585842,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2013,19.7401825817294,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2014,19.3293831406934,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.8617287877082,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.3973800968955,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2017,17.9120679035064,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.3975924741249,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.872312966951,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.3546398404642,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.8821325178851,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.4755453893982,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.1242395499958,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2024,14.8108552049334,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.5371347561795,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2000,6.11764396444765,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2001,6.20659470827647,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.28631484609454,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.35746681925789,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.42863115243685,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.50179165854687,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.57606285268684,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.65992657846262,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.78417743118618,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.96762712553519,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.18822149520215,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.42446941420405,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.69584306181497,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2013,8.02578034498505,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.4197462160542,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.87991763366248,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.38091590555375,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.89137298503473,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2018,10.3966493732511,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.8947577102786,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2020,11.4011750101113,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2021,11.9015085296574,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2022,12.3957639095405,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2023,12.9415870752551,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2024,13.5258962419631,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.1145544022434,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2000,42.063123063288,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2001,41.8827214180181,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2002,41.6986829938864,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2003,41.5127065251754,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2004,41.3265540022042,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2005,41.1419874152917,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2006,40.9607687547567,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2007,40.7846600109183,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2008,40.6154231740954,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2009,40.4548202346069,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2010,40.3046131827718,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2011,40.1665923228716,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2012,40.0369511615085,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2013,39.9108848558771,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2014,39.7887571971735,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2015,39.6709610617726,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2016,39.5578893260494,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2017,39.4499348663789,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2018,39.3474905591359,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2019,39.2509492806955,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2020,39.1607039074325,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2021,39.077147315722,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2022,39.0000125885784,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2023,39.0039901092226,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2024,39.0162147027917,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.URB.TOTL.IN.ZS,Urban population,2025,39.0369663368524,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2000,71.6634146341463,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.7658536585366,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.9658536585366,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.1170731707317,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.2658536585366,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2005,72.4321951219512,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.4321951219512,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.5707317073171,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.5707317073171,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.8824390243903,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2010,72.9673170731707,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.2668292682927,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.8634146341464,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.0170731707317,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.1943902439024,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.3531707317073,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.3948780487805,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.5146341463415,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.4163414634146,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.2358536585366,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2020,74.1770731707317,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.680243902439,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2022,73.5146341463415,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2023,73.4121951219512,years,World Bank WDI
+MU,MUS,480,Mauritius,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.7890243902439,years,World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2000,18.8,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2001,17.5,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2002,16.6,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2003,16,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2004,15.7,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2005,15.6,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2006,15.4,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2007,15.2,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2008,15,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2009,14.9,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2010,14.8,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2011,14.9,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2012,15,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2013,14.9,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2014,14.7,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2015,14.5,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2016,14.6,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2017,15,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2018,15.4,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2019,15.7,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2020,15.8,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2021,15.7,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2022,15.5,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2023,15.4,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.DYN.MORT,Under-five mortality,2024,15.4,"per 1,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2000,43,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2001,42,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2002,42,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2003,42,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2004,43,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2005,43,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2006,45,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2007,46,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2008,48,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2009,51,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2010,53,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2011,55,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2012,55,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2013,58,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2014,60,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2015,61,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2016,62,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2017,66,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2018,67,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2019,67,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2020,58,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2021,80,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2022,61,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.MMRT,Maternal mortality ratio,2023,66,"per 100,000 live births",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2000,32,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2001,24,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2002,26,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2003,25,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2004,24,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2005,22,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2006,19,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2007,17,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2008,17,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2009,17,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2010,18,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2011,16,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2012,17,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2013,17,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2014,16,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2015,16,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2016,15,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2017,14,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2018,16,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2019,14,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2020,12,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2021,11,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2022,15,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2023,12,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.TBS.INCD,Tuberculosis incidence,2024,13,"per 100,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2000,3.76,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2001,3.66,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2002,3.54,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2003,3.41,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2004,3.41,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2005,3.38,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2006,3.4,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2007,3.35,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2008,3.34,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2009,3.48,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2010,3.4,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2011,3.34,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2012,3.46,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2013,3.45,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2014,3.43,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2015,3.47,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2016,3.51,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2017,3.52,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2018,3.56,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2019,3.66,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2020,3.68,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2021,3.75,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2022,3.77,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.BEDS.ZS,Hospital beds,2023,3.8,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2000,0.888,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2001,0.903,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2002,0.961,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2003,0.944,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2004,1.043,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2005,1.068,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2006,1.108,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2007,1.123,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2008,1.138,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2009,1.153,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2010,1.169,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2011,1.407,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2012,1.336,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2013,1.585,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2014,1.88,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2015,1.973,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2016,2.144,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2017,2.268,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2018,1.858,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2019,2.558,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2020,2.689,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.MED.PHYS.ZS,Physicians,2022,1.436,"per 1,000 people",World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.85734653,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.92151856,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.18897271,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.18201613,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.31652546,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.51794028,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.60573649,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.52321672,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.93896508,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.17035627,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.51898289,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.25059652,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.21993399,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.620821,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.38024664,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.55042362,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.54289532,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.59857273,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.60310221,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.69508171,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.09606028,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.6160841,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.84209728,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.56544495,% of GDP,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2000,90.5194424395301,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2001,90.8010935078889,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2002,91.0831578826494,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2003,91.3656724156252,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2004,91.6486409323772,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2005,91.9320916263266,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2006,92.2159724037212,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2007,92.5003340946351,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2008,92.7851254425672,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2009,93.0703993955795,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2010,93.356133421421,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2011,93.6423302206656,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2012,93.928957338752,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2013,94.2160990172905,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2014,94.5036776997777,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2015,94.7917221671352,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2016,95.0806649213747,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2017,95.3704562123422,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2018,95.6610436549434,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2019,95.9523952887646,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2020,96.2430585209024,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2021,96.5249988240641,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2022,96.8074578506506,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2023,97.0904086099851,% of population,World Bank WDI
+MU,MUS,480,Mauritius,SH.STA.BASS.ZS,Basic sanitation access,2024,97.3737391141644,% of population,World Bank WDI

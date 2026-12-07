@@ -1,0 +1,263 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2000,5022633,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2001,5087825,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2002,5149909,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2003,5210963,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2004,5272912,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2005,5342105,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2006,5418855,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2007,5497243,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2008,5576593,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2009,5656601,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2010,5737450,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2011,5819051,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2012,5901287,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2013,5983845,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2014,6066492,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2015,6149417,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2016,6232666,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2017,6316231,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2018,6400080,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2019,6483657,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2020,6565267,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2021,6644741,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2022,6730654,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2023,6823613,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2024,6916140,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.TOTL,Population,2025,7007502,people,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2000,40.307390535264,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.6107275702289,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2002,38.8999942620351,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.1837926901618,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2004,37.4800525288543,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2005,36.797850585317,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2006,36.1961395722768,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2007,35.6688674969555,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2008,35.1580794940567,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2009,34.6717755061741,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2010,34.2146423933978,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2011,33.7743388054169,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2012,33.3498043180923,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2013,32.9480152768007,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2014,32.5607643231677,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2015,32.1822946793168,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2016,31.8200856439352,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2017,31.4804959254581,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.1421029112136,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2019,30.7866147145045,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2020,30.4224413112216,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.0544671342344,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2022,29.6469354721648,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2023,29.2038763042394,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2024,28.758876248809,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.0014.TO.ZS,Ages 0–14,2025,28.3126497859009,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.52717354352055,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.65579594423943,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.79047437629729,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.92913901622992,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.06911817124183,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.1942076958233,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.26579930023969,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.29922742188881,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.33214329968137,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.36376898423629,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.39405136428204,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.42338450032488,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.45818890508027,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.51067871165435,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.59283590853132,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.6954695054832,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.79981638674496,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.90176777086147,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.00772646591918,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.11546955676403,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.16069643473754,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.16394845186592,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.23936494428067,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.37928367274053,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.5335856079826,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.69755099606108,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2000,55.2160707858522,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2001,55.3522521763064,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2002,55.4894961947237,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2003,55.6308042935869,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2004,55.7791779253789,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2005,55.9375480421093,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2006,56.1058547675536,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2007,56.2816618351146,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2008,56.4638124507513,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2009,56.651098305894,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2010,56.842311091973,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2011,57.0362425004184,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2012,57.2316842226606,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2013,57.4274279501299,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2014,57.6222653742564,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2015,57.8149881864705,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2016,58.0043880782023,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2017,58.1892567408822,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2018,58.3683858659405,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2019,58.5405671448072,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2020,58.7045922689128,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2021,58.8592529296875,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2022,58.9954376220703,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2023,59.1250953674316,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2024,59.2628402709961,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.URB.TOTL.IN.ZS,Urban population,2025,59.4435892957332,% of population,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2000,66.36,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.028,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.95,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.749,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2004,69.51,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2005,70.374,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2006,70.958,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2007,71.197,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2008,71.404,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2009,71.499,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2010,71.761,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.033,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2012,72.435,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2013,72.551,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2014,72.792,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2015,72.899,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.18,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2017,73.389,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.879,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2019,73.764,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.766,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2021,70.478,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.463,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.947,years,World Bank WDI
+NI,NIC,558,Nicaragua,SP.DYN.LE00.IN,Life expectancy at birth,2024,75.1,years,World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2000,37.1,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2001,35.3,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2002,33.8,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2003,32.4,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2004,31.1,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2005,29.7,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2006,28.4,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2007,27.1,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2008,25.8,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2009,24.5,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2010,23.2,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2011,21.9,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2012,20.6,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2013,19.4,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2014,18.3,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2015,17.2,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2016,16.1,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2017,15.3,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2018,14.6,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2019,14.3,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2020,14.2,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2021,14.2,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2022,14.3,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2023,13.8,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.DYN.MORT,Under-five mortality,2024,11.2,"per 1,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2000,213,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2001,194,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2002,170,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2003,154,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2004,140,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2005,124,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2006,113,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2007,106,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2008,101,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2009,99,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2010,96,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2011,93,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2012,88,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2013,86,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2014,83,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2015,81,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2016,77,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2017,72,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2018,67,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2019,69,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2020,87,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2021,124,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2022,61,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.MMRT,Maternal mortality ratio,2023,60,"per 100,000 live births",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2000,125,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2001,120,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2002,98,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2003,102,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2004,94,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2005,77,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2006,75,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2007,80,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2008,76,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2009,69,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2010,70,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2011,74,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2012,74,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2013,70,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2014,65,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2015,59,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2016,54,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2017,51,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2018,46,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2019,49,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2020,47,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2021,46,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2022,45,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2023,44,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.TBS.INCD,Tuberculosis incidence,2024,43,"per 100,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2005,0.83,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2006,0.8,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2007,0.9,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2008,0.89,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2009,0.9,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2010,0.9,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2011,0.92,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2012,0.91,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2013,0.95,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2014,0.96,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2015,0.92,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2016,0.91,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2017,0.92,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2018,0.95,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2019,0.98,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2020,0.97,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2021,0.92,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.BEDS.ZS,Hospital beds,2022,0.97,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2003,0.392,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2005,0.509,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2006,0.501,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2007,0.535,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2008,0.659,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2009,0.714,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2010,0.739,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2011,0.825,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2012,0.872,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2013,0.91,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2014,0.906,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2015,0.942,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2016,0.965,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2017,1,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.MED.PHYS.ZS,Physicians,2018,0.682,"per 1,000 people",World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.23883677,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.48459768,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.73315859,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.08317614,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.05740356,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.22468948,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.35756445,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.95643044,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.16700697,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.68584394,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.71019173,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.44982004,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.48836899,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.63869238,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.97716141,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.96303272,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.04877567,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.32754421,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.4993515,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.50037098,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.55739307,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.54984856,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.97882748,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.29879284,% of GDP,World Bank WDI
+NI,NIC,558,Nicaragua,SH.STA.BASS.ZS,Basic sanitation access,,,% of population,World Bank WDI

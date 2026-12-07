@@ -1,0 +1,296 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2000,947667,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2001,964127,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2002,981440,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2003,999590,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2004,1017875,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2005,1036151,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2006,1054418,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2007,1072714,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2008,1091026,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2009,1109371,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2010,1127816,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2011,1146493,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2012,1165397,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2013,1183895,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2014,1201801,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2015,1219502,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2016,1237112,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2017,1254275,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2018,1270737,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2019,1286671,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2020,1302247,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2021,1317309,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2022,1331370,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2023,1344976,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2024,1358282,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.TOTL,Population,2025,1370754,people,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2000,22.2806757440513,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2001,21.7380075446492,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2002,21.3313600423867,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.962694704829,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2004,20.4861007068153,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.921459361879,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2006,19.3003154346758,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.6632777531,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.0489658133877,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2009,17.4848630440132,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.9867172540923,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2011,16.6220014522555,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2012,16.3965584260128,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2013,16.2170209351336,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2014,16.0713030157668,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2015,15.9803821479514,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2016,15.9428912083582,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2017,15.9324645980887,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2018,15.9248074444958,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.9283857612452,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.9491955254282,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.9894588093829,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.033258973839,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.0538983795616,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.0721779424302,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.0809671173675,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2000,9.94469045808837,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2001,10.0289692125622,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2002,10.0892566025432,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2003,10.1426584899809,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2004,10.2251208522064,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2005,10.3365193217401,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2006,10.4796674563598,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2007,10.6559207094905,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2008,10.8584438599796,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2009,11.0792962859134,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2010,11.3182862637672,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2011,11.5524959823113,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2012,11.7783896817994,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2013,12.0174508719101,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2014,12.2610616321095,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2015,12.499902624146,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2016,12.7306530327678,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2017,12.9503446411893,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2018,13.1664879646662,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2019,13.3825533556934,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2020,13.6112758903357,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2021,13.8514250837978,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2022,14.0779422699926,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2023,14.3232720596026,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2024,14.616184268068,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.9323292144324,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2000,68.7726966799379,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2001,68.8024068077544,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2002,68.7863589370716,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2003,68.7120973207373,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2004,68.5908141437316,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2005,68.4340674211981,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2006,68.2534151682801,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2007,68.0604154001212,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2008,67.8666261318649,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2009,67.6836053786548,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2010,67.5229111556342,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2011,67.3979892758544,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2012,67.3010289148738,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2013,67.2102333625375,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2014,67.1230558819804,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2015,67.0402477918073,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2016,66.9625604106231,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2017,66.8907450570326,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2018,66.8255530496405,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2019,66.7677357070518,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2020,66.7180443478713,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2021,66.6718365394971,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2022,66.6694829407584,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2023,66.6739477522639,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2024,66.6824259192483,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.URB.TOTL.IN.ZS,Urban population,2025,66.6950270703775,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.9,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.185,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.758,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.908,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.007,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.198,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.456,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.798,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.906,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.375,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.632,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.855,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.128,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.317,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.337,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.464,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.534,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.543,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.556,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.454,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.23,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.573,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.434,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.648,years,World Bank WDI
+CY,CYP,196,Cyprus,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.821,years,World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2000,6.6,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2001,6.2,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2002,5.8,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2003,5.4,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2004,5.1,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2005,4.7,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2006,4.4,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2007,4.1,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2008,3.8,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2009,3.5,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2010,3.2,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2011,3,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2012,2.8,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2013,2.7,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2014,2.6,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2015,2.5,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2016,2.5,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2017,2.6,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2018,2.7,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2019,3,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2020,3.3,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2021,3.7,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2022,4.1,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2023,4.6,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.DYN.MORT,Under-five mortality,2024,5,"per 1,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2000,12,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2001,11,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2002,11,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2003,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2004,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2005,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2006,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2007,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2008,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2009,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2010,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2011,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2012,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2013,10,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2014,11,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2015,11,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2016,12,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2017,12,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2018,13,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2019,13,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2020,87,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2021,98,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2022,53,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.MMRT,Maternal mortality ratio,2023,14,"per 100,000 live births",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2000,8.2,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2001,8.9,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2002,4,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2003,6.4,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2004,5,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2005,5.2,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2006,5.3,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2007,5.9,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2008,6.7,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2009,6.9,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2010,8,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2011,6.4,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2012,7.6,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2013,4.7,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2014,4.3,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2015,6.7,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2016,5.9,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2017,5.2,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2018,5,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2019,6.4,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2020,3.2,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2021,4.5,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2022,8.7,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2023,7.2,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.TBS.INCD,Tuberculosis incidence,2024,5.5,"per 100,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2000,3.31,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2005,2.74,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2006,2.71,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2007,2.72,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2008,2.73,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2009,2.74,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2010,2.62,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2011,2.61,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2012,2.57,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2013,2.48,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2014,2.42,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2015,2.37,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2016,2.36,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2017,2.26,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2018,2.18,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2019,2.13,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2020,2.17,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2021,2.13,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.BEDS.ZS,Hospital beds,2022,2.15,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2000,1.899,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2001,1.908,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2002,1.87,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2003,1.851,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2004,1.898,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2005,1.881,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2006,1.822,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2007,1.974,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2008,2.007,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2009,2.046,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2010,2.127,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2011,2.206,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2012,2.236,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2013,2.326,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2014,2.396,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2015,2.498,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2016,2.594,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2017,2.651,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2018,2.789,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2019,2.928,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2020,3.197,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2021,3.355,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.MED.PHYS.ZS,Physicians,2022,3.556,"per 1,000 people",World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.30800056,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.33940458,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.61565971,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.63568783,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.40558147,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.43580961,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.46357489,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.35744858,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.01430845,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.46531534,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.50055742,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.43139076,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.53638792,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.92774534,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.93137264,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.79382181,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.65254688,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.62192535,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.78446245,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.99843168,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.64796448,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.87445068,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.27201366,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.11912918,% of GDP,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2000,99.6199406645238,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2001,99.6200247256728,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2002,99.6199751312853,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2003,99.6136877795187,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2004,99.6072927397661,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2005,99.6007951565338,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2006,99.5942003777619,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2007,99.5874947603584,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2008,99.5806869469341,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2009,99.57376515883,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2010,99.5667445489434,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2011,99.5596171415889,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2012,99.5523804913216,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2013,99.5451371787791,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2014,99.5378944664201,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2015,99.5306978983581,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2016,99.5235457103291,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2017,99.5164756897262,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2018,99.5094911557165,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2019,99.5026390696851,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2020,99.4959339092573,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2021,99.4893875128893,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2022,99.4830286709908,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2023,99.4768823557025,% of population,World Bank WDI
+CY,CYP,196,Cyprus,SH.STA.BASS.ZS,Basic sanitation access,2024,99.477676242612,% of population,World Bank WDI

@@ -1,0 +1,162 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2000,108642,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2001,108549,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2002,108509,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2003,108505,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2004,108466,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2005,108453,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2006,108369,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2007,108337,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2008,108397,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2009,108404,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2010,108357,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2011,108290,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2012,108188,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2013,108041,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2014,107882,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2015,107712,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2016,107516,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2017,107281,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2018,107001,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2019,106669,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2020,106290,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2021,105870,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2022,105413,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2023,104917,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2024,104377,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.TOTL,Population,2025,103792,people,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2000,26.0429090473713,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2001,25.5105942842926,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2002,24.9484631171167,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2003,24.3685864842378,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2004,23.8031427789807,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2005,23.229544683639,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2006,22.6333178222429,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2007,22.0653927575563,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2008,21.5440351533284,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2009,21.1551250948398,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2010,20.7650196122697,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2011,20.4136046417846,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2012,20.2098793840726,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2013,20.0198725250224,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2014,19.8638228618768,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2015,19.5416344547246,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.9795167046744,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.3320629747418,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.6161817521925,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.8513804581946,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.4634320147309,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.4876236772411,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.5096466181927,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.5190604543704,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.4966727518992,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.4579829685578,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2000,8.49293368392453,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2001,8.8509152226896,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2002,9.24712338875181,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2003,9.67366182860312,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2004,10.1354390292532,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2005,10.6090245477736,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2006,11.1070265239646,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2007,11.672681830475,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2008,12.3031974569933,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2009,12.9464494796692,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.6919039422073,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2011,14.4766368885241,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2012,15.1743082321809,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2013,15.8723311441243,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2014,16.5500811278487,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2015,17.2707548816679,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.0642621207318,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.8766525613058,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.7212396331587,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2019,20.6081288987105,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2020,21.1917018693027,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2021,21.4593627827523,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2022,21.8115297027986,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2023,22.2436144269028,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2024,22.6900653671751,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.POP.65UP.TO.ZS,Ages 65+,2025,23.1237780564189,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2000,92.6234446497486,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2001,92.9312505278715,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2002,93.2191674762441,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2003,93.4773224233974,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2004,93.7071483863705,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2005,93.9100783822029,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2006,94.0875454279337,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2007,94.2409825406024,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2008,94.3718227372483,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2009,94.4814990349105,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2010,94.5724392667003,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2011,94.6553578863453,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2012,94.7353591077883,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2013,94.8105958193224,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2014,94.8797070702488,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2015,94.9413319098685,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2016,94.9941093874829,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2017,95.0366785523929,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2018,95.0676784538999,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2019,95.0857481413049,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2020,95.0974024521293,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2021,95.1604310610968,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2022,95.2171514724412,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2023,95.2740790945924,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2024,95.3312197036061,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.URB.TOTL.IN.ZS,Urban population,2025,95.388579075538,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.619512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.6219512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.5219512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.5219512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2004,77.7731707317073,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2005,77.4219512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.3243902439024,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2007,76.8634146341463,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2008,77.1634146341463,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2009,77.5146341463415,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2010,77.8658536585366,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2011,78.3170731707317,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2012,78.5170731707317,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2013,78.7170731707317,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2014,78.8682926829268,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2015,79.0170731707317,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2016,79.1682926829268,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2017,79.3682926829268,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2018,79.5195121951219,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2019,79.6682926829268,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2020,79.819512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.0682926829268,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.319512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2023,80.519512195122,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SP.DYN.LE00.IN,Life expectancy at birth,2024,80.7707317073171,years,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.TBS.INCD,Tuberculosis incidence,,,"per 100,000 people",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2000,99.0395649488659,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2001,99.0495339073909,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2002,99.0595028659159,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2003,99.0694718244409,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2004,99.079440782966,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2005,99.089409741491,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2006,99.099378700016,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2007,99.109347658541,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2008,99.119316617066,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2009,99.129285575591,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2010,99.1392545341161,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2011,99.1492234926411,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2012,99.1591924511661,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2013,99.1691614096911,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1791303682161,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2015,99.1890993267411,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2016,99.1990682852662,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2017,99.2090372437912,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2018,99.2190062023162,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2019,99.2289751608412,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2020,99.2389441193662,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2021,99.2489130778912,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2022,99.2588820364163,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2023,99.2588820364163,% of population,World Bank WDI
+VI,VIR,850,U.S. Virgin Islands,SH.STA.BASS.ZS,Basic sanitation access,2024,99.2588820364163,% of population,World Bank WDI

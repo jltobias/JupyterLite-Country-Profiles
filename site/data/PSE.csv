@@ -1,0 +1,280 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2000,2922153,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2001,2997784,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2002,3075373,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2003,3154969,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2004,3236626,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2005,3320396,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2006,3406334,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2007,3494496,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2008,3591977,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2009,3689099,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2010,3786161,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2011,3882986,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2012,3979998,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2013,4076708,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2014,4173398,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2015,4270092,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2016,4367088,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2017,4454805,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2018,4569087,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2019,4685306,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2020,4803269,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2021,4922749,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2022,5043612,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2023,5165775,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2024,5289152,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.TOTL,Population,2025,5413596,people,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2000,47.4460326940939,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2001,47.0769997085389,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.6449491988235,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.1409202663688,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.5844485641381,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2005,44.9818202926547,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.3433314239186,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.6852209194205,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.0295527038693,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2009,42.4209549719655,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2010,41.9015535676566,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2011,41.4607471134859,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2012,41.0743994574068,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2013,40.7222113242063,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2014,40.3924788289722,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2015,40.1148606732404,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2016,39.8733125263478,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2017,39.7257493949967,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2018,39.6498159760895,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2019,39.5223919312078,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2020,39.3067665649116,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2021,39.0266165034066,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.6899535744646,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2023,38.3702289515375,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.0471055745642,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.5908894034535,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.28416052135412,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.33754898165954,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.40420676361771,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.47637593157646,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.54517934695422,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.60979892480478,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.67017658794172,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.72646343067482,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.78215913360018,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.8387915473806,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.89589113836226,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.95505912122661,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.01775929806399,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.07821509269255,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.14478547488197,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.21502621326908,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.28405075269727,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.35569557065348,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.4276431178253,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.50508535292495,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.57539471825902,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.63026654688014,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.70279929202472,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.80247435781418,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.83773428275027,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.85167300191802,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2000,72.0694328572656,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2001,73.7258284491139,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2002,75.4978748965208,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2003,77.2865026687292,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2004,78.9926422349822,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2005,80.5172240645229,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2006,81.7611786265942,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2007,82.596126313073,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2008,83.0979098899913,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2009,83.5050344815957,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2010,83.8853491139676,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2011,84.2340950604341,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2012,84.5465135943222,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2013,84.8178459889593,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2014,85.0433335176723,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2015,85.2182174537886,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2016,85.3377390706351,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2017,85.3782255354,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2018,85.5351131070872,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2019,85.8136174183656,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2020,86.0741183743925,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2021,86.334956387337,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2022,86.5961423216016,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2023,86.8576870415886,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2024,87.1196014117004,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.URB.TOTL.IN.ZS,Urban population,2025,87.3818962963393,% of population,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.298,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2001,69.75,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.88,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2003,70.967,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2004,71.094,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2005,72.004,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2006,71.831,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.064,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.204,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.306,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.302,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.557,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.722,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.14,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2014,72.781,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.577,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.917,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2017,75.216,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2018,75.38,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.811,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2020,74.998,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.89,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.662,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2023,65.17,years,World Bank WDI
+PS,PSE,275,Palestine,SP.DYN.LE00.IN,Life expectancy at birth,2024,69.213,years,World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2000,30.3,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2001,29.4,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2002,28.5,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2003,27.7,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2004,26.8,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2005,26,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2006,25.1,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2007,24.3,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2008,23.5,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2009,22.7,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2010,21.9,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2011,21.1,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2012,20.3,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2013,19.6,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2014,21.9,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2015,18.2,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2016,17.5,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2017,16.9,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2018,16.3,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2019,15.7,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2020,15.2,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2021,14.6,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2022,14.1,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2023,41.9,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.DYN.MORT,Under-five mortality,2024,37.9,"per 1,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2000,59,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2001,60,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2002,58,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2003,56,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2004,55,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2005,52,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2006,51,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2007,49,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2008,49,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2009,48,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2010,42,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2011,39,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2012,36,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2013,32,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2014,29,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2015,26,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2016,23,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2017,21,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2018,19,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2019,18,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2020,20,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2021,29,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2022,17,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.STA.MMRT,Maternal mortality ratio,2023,16,"per 100,000 live births",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2000,5.6,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2001,4.3,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2002,3.2,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2003,2.1,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2004,1.3,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2005,1.5,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2006,2.1,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2007,1.6,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2008,1.8,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2009,1.5,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2010,1.3,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2011,1.3,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2012,1.2,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2013,1.4,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2014,1.5,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2015,1.4,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2016,1.2,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2017,0.91,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2018,0.91,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2019,0.62,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2020,0.74,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2021,0.69,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2022,0.57,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2023,0.4,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.TBS.INCD,Tuberculosis incidence,2024,0.29,"per 100,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2000,1.19,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2001,1.37,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2002,1.38,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2003,1.25,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2004,1.25,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2005,1.3,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2006,1.34,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2007,1.34,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2008,1.28,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2009,2.19,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2010,1.3,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2011,1.3,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2012,1.3,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2013,1.25,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2014,1.31,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2015,1.28,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2016,1.28,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2017,1.32,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2018,1.33,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2019,1.29,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2020,1.28,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2021,1.49,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.BEDS.ZS,Hospital beds,2022,1.3,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.PHYS.ZS,Physicians,2001,0.837,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.PHYS.ZS,Physicians,2017,1.774,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.MED.PHYS.ZS,Physicians,2018,2.168,"per 1,000 people",World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,9.46541214,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,10.3154583,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,11.04674053,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.55897141,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,11.37928772,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,10.99557114,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,10.50240231,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.58784008,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,10.52610016,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.76468372,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.10499382,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,11.34622478,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.30110455,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.44874382,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.92015553,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.28473282,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.0039854,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.1223526,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.65617657,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.18576908,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.27610207,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.4347353,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.70613861,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.73343945,% of GDP,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2000,90.2843720055734,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2001,90.3396200979111,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2002,90.3948305962946,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2003,90.4499080847933,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2004,90.935395618891,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2005,91.4202595193558,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2006,91.9045563015934,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2007,92.3883325224338,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2008,92.8715067384258,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2009,93.3543676724512,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2010,93.8369024914522,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2011,94.3190277945478,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2012,94.800706660906,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2013,95.2818879253375,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2014,95.7625423734235,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2015,96.2425962734405,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2016,96.7220200053128,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2017,97.2007822905197,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2018,97.6788204548577,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2019,98.156123198693,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2020,98.6215954059263,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2021,99.0621470403227,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2022,99.3771389277401,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2023,99.3925426491979,% of population,World Bank WDI
+PS,PSE,275,Palestine,SH.STA.BASS.ZS,Basic sanitation access,2024,99.3950169288026,% of population,World Bank WDI

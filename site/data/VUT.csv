@@ -1,0 +1,286 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2000,186281,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2001,191031,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2002,195863,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2003,200746,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2004,205711,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2005,210760,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2006,215923,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2007,221276,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2008,226896,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2009,232731,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2010,238248,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2011,243474,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2012,248883,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2013,254482,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2014,260240,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2015,266101,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2016,272087,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2017,278507,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2018,285259,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2019,291985,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2020,298858,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2021,305868,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2022,313046,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2023,320409,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2024,327777,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.TOTL,Population,2025,335169,people,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2000,42.9477509783607,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2001,42.3868377383775,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2002,41.8266849787862,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2003,41.2603488986082,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2004,40.7005459114972,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2005,40.1537293604099,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2006,39.6297762865089,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2007,39.1574323469332,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2008,38.7655577885904,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2009,38.4509121064923,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2010,38.2396457465451,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2011,38.1489155904031,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2012,38.1539957449972,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2013,38.2392467836625,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2014,38.375035304018,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2015,38.5257853221145,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2016,38.6728117712566,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2017,38.8237997608678,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2018,38.9483573670898,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2019,39.003097767176,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2020,39.0050809998712,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2021,38.9610241002261,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.8356042952085,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2023,38.6133638776749,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.3139477236845,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.9617446720908,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.79309215647329,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.79692824724783,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.80425603610687,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.81998146912018,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.84671213498549,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.88195103435187,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.92511005055031,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.97366185216652,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.02870037373951,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.10294525212639,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.20611968646051,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.31966312555576,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.42730635015981,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.53580999834959,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.64164548425585,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.73749065204565,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.82507033608797,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.88715543954012,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.93748126699117,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.00620580886999,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.05961349601902,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.09620474158012,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.14986272007513,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.21820894264665,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.29574940317746,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.3788357515164,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2000,21.6572490599483,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2001,21.9341706883464,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2002,22.2011458912344,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2003,22.4641372404641,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2004,22.7291073078871,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2005,23.0020186653551,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2006,23.2888338847199,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2007,23.5955155378332,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2008,23.9280261965467,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2009,24.2861753285463,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2010,24.742504119873,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2011,24.7861634049013,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2012,24.8183551383933,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2013,24.8407362750263,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2014,24.8549637694775,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2015,24.8626945764242,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2016,24.8654875642873,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2017,24.7644441456437,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2018,24.2729727045038,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2019,23.5024668917075,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2020,22.4186852094794,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2021,22.2501822422475,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2022,22.2541249733107,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2023,22.2651966823901,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2024,22.2866933360645,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.URB.TOTL.IN.ZS,Urban population,2025,22.3219888836722,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.586,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.722,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2002,68.836,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.933,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.985,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2005,69.166,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2006,69.126,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2007,69.144,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2008,69.302,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.422,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.57,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.729,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.898,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2013,69.986,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.043,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.163,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.397,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2017,70.5,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.626,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.783,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.385,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2021,69.952,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.302,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2023,71.477,years,World Bank WDI
+VU,VUT,548,Vanuatu,SP.DYN.LE00.IN,Life expectancy at birth,2024,71.654,years,World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2000,26.6,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2001,26.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2002,25.7,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2003,25.3,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2004,25,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2005,24.5,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2006,24.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2007,23.5,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2008,22.7,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2009,21.9,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2010,21.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2011,20.3,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2012,19.7,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2013,19.2,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2014,18.8,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2015,18.6,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2016,18.4,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2017,18.3,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2018,18.2,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2019,18.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2020,18.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2021,18,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2022,17.8,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2023,17.5,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.DYN.MORT,Under-five mortality,2024,17.1,"per 1,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2000,133,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2001,132,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2002,128,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2003,131,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2004,131,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2005,127,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2006,123,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2007,120,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2008,117,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2009,114,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2010,114,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2011,112,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2012,109,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2013,110,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2014,110,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2015,109,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2016,107,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2017,107,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2018,108,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2019,105,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2020,107,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2021,124,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2022,105,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.MMRT,Maternal mortality ratio,2023,100,"per 100,000 live births",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2000,331,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2001,286,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2002,248,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2003,214,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2004,185,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2005,162,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2006,143,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2007,132,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2008,127,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2009,122,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2010,116,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2011,110,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2012,104,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2013,97,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2014,89,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2015,82,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2016,75,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2017,67,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2018,61,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2019,56,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2020,52,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2021,48,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2022,46,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2023,45,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.TBS.INCD,Tuberculosis incidence,2024,44,"per 100,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.01,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.01,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.01,"per 1,000 uninfected population",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.BEDS.ZS,Hospital beds,2008,1.73,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2004,0.146,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2007,0.118,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2008,0.115,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2012,0.185,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2016,0.169,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2018,0.137,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.MED.PHYS.ZS,Physicians,2019,0.164,"per 1,000 people",World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.30683255,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.38728333,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.90437746,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.50691938,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.53991532,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.30490398,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.32229328,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.10786796,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.13883376,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.25181413,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.52637076,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.59770703,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.93631458,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.39240074,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.64018846,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.1583128,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.98904061,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.88118052,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.44049001,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.49615431,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.12128973,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.58828115,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.05895281,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.1186676,% of GDP,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2000,54.7109808046722,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2001,54.7648829566551,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2002,54.8191733536334,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2003,54.8742326769124,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2004,54.9296762921394,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2005,54.6248564154339,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2006,54.315607363214,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2007,54.001715264459,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2008,53.6833095586201,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2009,53.3603409473561,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2010,53.0140862870426,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2011,52.6540863123359,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2012,52.2923051836702,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2013,51.9285986324004,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2014,51.5629765041894,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2015,51.1954457861803,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2016,50.826109673151,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2017,50.4548604763526,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2018,50.0825530456951,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2019,49.7088902543103,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2020,49.3338166328635,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2021,48.9569658031251,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2022,48.5782563163716,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2023,48.197355856503,% of population,World Bank WDI
+VU,VUT,548,Vanuatu,SH.STA.BASS.ZS,Basic sanitation access,2024,47.8141509828146,% of population,World Bank WDI

@@ -1,0 +1,305 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2000,16177722,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2001,17041397,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2002,17910910,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2003,18786767,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2004,19669480,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2005,20559890,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2006,21459144,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2007,22368313,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2008,23287877,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2009,24217654,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2010,23978487,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2011,25091867,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2012,26168861,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2013,27624004,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2014,28309273,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2015,29816382,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2016,30954198,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2017,30977355,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2018,30196281,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2019,30063799,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2020,31552510,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2021,30784383,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2022,32175224,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2023,33702731,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2024,35300280,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.TOTL,Population,2025,36973555,people,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.2878287808382,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2001,37.6814617956497,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2002,36.7958729287309,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2003,35.6980776867589,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2004,34.4614372113549,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2005,33.1598393765725,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.8622448313875,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2007,30.628839345838,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2008,29.4988991590152,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2009,28.4936337866094,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2010,27.6245836244784,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2011,26.8934381816653,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2012,26.2915939682828,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2013,25.8020944969312,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2014,25.4037894204104,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2015,25.0686289993327,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2016,24.9155127716875,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2017,25.1658463819685,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2018,25.6624586752422,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2019,25.7510157866464,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.4909400592239,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.2064849390766,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2022,24.6445233084711,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2023,24.0974420859461,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2024,23.818581981118,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.0014.TO.ZS,Ages 0–14,2025,23.6210800290965,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.22837924894494,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.23675617673833,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.24839224384446,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.26331125156636,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.28102623963623,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.30139606778052,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.32441704105252,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.34892551684442,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.37204957815499,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.38953786336071,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.39668648987503,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.38967855419776,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.36663228014249,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.32822122505455,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.28000575968204,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.22811303229385,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.21365075571716,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.28023790995907,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.38074635666274,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.45024814989585,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.52258164711042,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.61855430769317,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.70249417477226,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.81950386919403,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.95084263846487,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.05678115419144,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2000,79.9704860819453,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2001,80.155242811133,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2002,80.3438134074234,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2003,80.5414456330177,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2004,80.7542316538166,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2005,80.9775503092999,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2006,81.2008588083072,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2007,81.4230015549063,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2008,81.6441431042994,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2009,81.8644480116889,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2010,82.0791668544465,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2011,82.2543876159947,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2012,82.4311918025358,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2013,82.6071884619102,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2014,82.7822571294871,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2015,82.9562773406163,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2016,83.129128630626,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2017,83.300690534822,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2018,83.4708425884849,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2019,83.6394643268678,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2020,83.8064352851942,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2021,83.9716349986538,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2022,84.1349430023993,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2023,84.2962388315415,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2024,84.4554020211443,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.URB.TOTL.IN.ZS,Urban population,2025,84.6123121062185,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.607,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.951,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.296,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.657,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2004,74.027,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.4,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2006,74.762,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2007,75.066,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2008,75.301,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2009,75.447,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2010,75.616,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2011,75.808,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2012,76.09,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.517,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2014,77.116,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2015,77.776,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2016,78.354,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2017,78.721,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2018,78.75,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2019,78.313,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2020,77.596,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2021,77.089,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.31,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2023,78.732,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SP.DYN.LE00.IN,Life expectancy at birth,2024,78.982,years,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2000,21.9,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2001,20.6,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2002,19.4,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2003,18.4,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2004,17.3,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2005,16.3,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2006,15.4,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2007,14.5,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2008,13.7,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2009,12.9,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2010,12.1,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2011,11.4,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2012,10.8,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2013,10.1,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2014,9.6,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2015,9,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2016,8.5,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2017,8,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2018,7.6,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2019,7.2,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2020,6.9,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2021,6.7,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2022,6.4,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2023,6.2,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.DYN.MORT,Under-five mortality,2024,6,"per 1,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2000,20,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2001,19,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2002,18,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2003,16,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2004,16,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2005,15,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2006,14,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2007,13,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2008,12,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2009,11,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2010,11,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2011,10,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2012,9,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2013,9,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2014,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2015,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2016,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2017,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2018,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2019,8,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2020,11,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2021,12,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2022,9,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.MMRT,Maternal mortality ratio,2023,7,"per 100,000 live births",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2000,23,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2001,21,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2002,21,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2003,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2004,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2005,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2006,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2007,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2008,19,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2009,18,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2010,20,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2011,17,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2012,15,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2013,13,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2014,12,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2015,12,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2016,10,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2017,10,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2018,11,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2019,11,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2020,8.7,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2021,9,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2022,8.8,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2023,8.4,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.TBS.INCD,Tuberculosis incidence,2024,8.4,"per 100,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.01,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2002,2.63,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2003,2.62,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2004,2.6,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2005,2.59,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2006,2.49,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2007,2.39,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2008,2.31,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2009,2.31,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2010,2.31,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2011,2.25,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2012,2.26,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2013,2.31,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2014,2.34,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2015,2.32,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2016,2.31,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2017,2.37,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2018,2.48,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2019,2.53,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2020,2.54,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2021,2.46,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2022,2.44,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.BEDS.ZS,Hospital beds,2023,2.41,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2000,0.924,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2001,0.849,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2008,1.971,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2009,1.937,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2010,2.244,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2011,2.27,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2012,2.273,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2013,2.426,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2014,2.371,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2015,2.444,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2016,2.466,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2017,2.676,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2018,2.899,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2019,2.633,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2020,3.076,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2021,3.2,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2022,3.482,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.MED.PHYS.ZS,Physicians,2023,3.406,"per 1,000 people",World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.2115941,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.46173573,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.2493763,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.97909737,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.58400965,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.4186728,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.61922002,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.56229162,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.97100711,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.29042768,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.64786148,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.68218255,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.98779845,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.42293596,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.15800905,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.8620224,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.24142838,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.03126049,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.34063101,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.46743011,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.64630127,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.93033648,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.31400585,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.68722248,% of GDP,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2013,97.5515166629486,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2014,97.5565788684819,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2015,97.5616457387732,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2016,97.5667358551859,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2017,97.5718278390654,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2018,97.5769396449473,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2019,97.5820275772784,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2020,97.5871417429561,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2021,97.5922328659359,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2022,97.5973210358859,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2023,97.6024090977173,% of population,World Bank WDI
+SA,SAU,682,Saudi Arabia,SH.STA.BASS.ZS,Basic sanitation access,2024,97.6074983619299,% of population,World Bank WDI

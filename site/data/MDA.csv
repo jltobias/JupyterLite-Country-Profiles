@@ -1,0 +1,326 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2000,2924668,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2001,2918135,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2002,2911385,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2003,2903198,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2004,2896023,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2005,2888985,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2006,2880967,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2007,2874299,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2008,2868833,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2009,2865213,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2010,2862354,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2011,2860699,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2012,2860324,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2013,2859558,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2014,2857815,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2015,2835978,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2016,2803186,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2017,2755189,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2018,2707203,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2019,2664224,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2020,2635130,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2021,2595809,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2022,2528654,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2023,2457783,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2024,2402306,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.TOTL,Population,2025,2360527,people,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2000,23.4793828947643,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2001,22.53519882953,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2002,21.5740938869464,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.6610580430161,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.8895536193405,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.3052267943551,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.8433272346162,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.4304364482952,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.0499875115888,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2009,17.7275707528715,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2010,17.4937771743133,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2011,17.3587103129201,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2012,17.3316030300694,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2013,17.4347394013179,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2014,17.752382872694,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.2318834363172,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.7172191930679,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2017,19.1468131727048,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2018,19.4953790269623,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2019,19.779429293296,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2020,19.9923691755093,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.1461350426296,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.1457277167038,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.9922238488199,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.7887254216323,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.5343421651874,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2000,10.1002569914071,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2001,10.2473524799691,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2002,10.386551352129,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2003,10.4815758190339,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2004,10.5262117402966,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2005,10.5968570714764,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2006,10.7301336171156,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2007,10.8582590388341,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2008,10.9037323415983,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2009,10.8357594415859,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2010,10.6813851298936,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2011,10.5443759336524,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2012,10.485419553317,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2013,10.6157631674484,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2014,11.0822689022586,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2015,11.7091797505114,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2016,12.2990838824212,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2017,12.8296483714172,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2018,13.3074098865074,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2019,13.8014600191097,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.2911788385703,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2021,14.6975547316048,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.1170014189217,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2023,15.6147071961188,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2024,16.2115124727323,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.POP.65UP.TO.ZS,Ages 65+,2025,16.8576673952236,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2000,40.4185981750488,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2001,39.6744270324707,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2002,39.620719909668,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2003,39.5945358276367,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2004,39.4460945129395,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2005,39.3704032897949,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2006,39.2182388305664,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2007,39.4315032958984,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2008,39.3710708618164,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2009,39.3255348205566,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2010,39.2804946899414,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2011,39.3469161987305,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2012,39.3614196777344,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2013,39.4275512695312,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2014,39.6298484802246,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2015,39.6954040527344,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2016,39.7373237609863,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2017,39.9736557006836,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2018,40.3258094787598,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2019,40.772289276123,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2020,41.3368530273438,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2021,41.8115425109863,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2022,42.4048843383789,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2023,43.0011825561523,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2024,43.516471862793,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.URB.TOTL.IN.ZS,Urban population,2025,43.7336240404545,% of population,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2000,67.462,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.672,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.793,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2003,67.9,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.017,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.197,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2006,68.423,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2007,68.674,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2008,69,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.406,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.876,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.173,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2012,70.344,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.291,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.241,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.118,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.179,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2017,70.375,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.236,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.181,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2020,69.914,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2021,68.991,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.546,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2023,71.198,years,World Bank WDI
+MD,MDA,498,Moldova,SP.DYN.LE00.IN,Life expectancy at birth,2024,71.332,years,World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2000,31.4,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2001,28.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2002,25.8,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2003,23.4,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2004,21.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2005,20.1,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2006,19,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2007,18.2,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2008,17.7,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2009,17.2,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2010,16.8,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2011,16.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2012,16.2,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2013,16,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2014,15.8,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2015,15.6,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2016,15.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2017,15.4,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2018,15.4,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2019,15.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2020,15.6,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2021,15.8,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2022,16,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2023,16.2,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.DYN.MORT,Under-five mortality,2024,16.5,"per 1,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2000,38,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2001,35,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2002,31,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2003,29,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2004,28,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2005,26,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2006,25,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2007,24,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2008,23,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2009,22,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2010,20,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2011,19,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2012,19,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2013,19,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2014,20,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2015,20,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2016,21,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2017,20,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2018,20,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2019,21,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2020,29,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2021,24,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2022,19,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.STA.MMRT,Maternal mortality ratio,2023,19,"per 100,000 live births",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2000,70,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2001,87,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2002,92,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2003,106,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2004,120,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2005,130,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2006,129,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2007,127,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2008,119,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2009,122,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2010,115,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2011,120,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2012,128,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2013,133,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2014,123,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2015,111,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2016,111,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2017,106,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2018,97,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2019,91,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2020,86,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2021,80,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2022,75,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2023,70,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.TBS.INCD,Tuberculosis incidence,2024,64,"per 100,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.59,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.6,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.61,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.61,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.61,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.6,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.59,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.58,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.55,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.54,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.52,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.5,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.49,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.47,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.43,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.41,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.4,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.38,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.36,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.33,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.32,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.3,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.28,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.26,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.24,"per 1,000 uninfected population",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2000,6.09,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2001,5.98,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2002,5.9,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2003,5.88,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2004,5.71,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2005,5.76,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2006,5.73,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2007,5.68,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2008,5.77,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2009,5.92,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2010,6.06,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2011,6.19,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2012,6.36,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2013,6.09,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2014,6.02,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2015,5.72,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2016,5.81,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2017,5.76,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2018,5.75,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2019,5.8,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2020,5.59,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2021,5.73,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2022,5.69,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.BEDS.ZS,Hospital beds,2023,5.54,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2000,2.437,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2001,2.291,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2002,2.33,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2003,2.326,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2004,2.247,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2005,2.515,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2006,2.573,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2007,2.62,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2008,2.623,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2009,2.709,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2010,2.743,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2011,2.828,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2012,2.889,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2013,3.06,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2014,3.091,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2015,3.159,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2016,3.239,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2017,3.285,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2018,3.204,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2019,4.033,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2020,4.038,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2021,4.039,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2022,4.145,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.MED.PHYS.ZS,Physicians,2023,4.016,"per 1,000 people",World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.92687273,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.23449755,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.40437651,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.02227592,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.97114944,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.55814838,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,10.54445267,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,11.02066803,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,10.94920063,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,13.6766243,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.13112831,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.09670353,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.13962078,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.68300343,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.73206043,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.50013351,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.62106228,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.1278038,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.70760345,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.49662447,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.00484037,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.7490406,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.96505404,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.7359705,% of GDP,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2000,71.2506597546078,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2001,71.6566360139353,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2002,72.0679189727621,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2003,72.4845086683778,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2004,73.0585042277255,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2005,73.6881674871304,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2006,74.3686465028657,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2007,75.053404668561,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2008,75.742452878246,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2009,76.4357878576591,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2010,77.1334278567767,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2011,77.835369795755,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2012,78.5416235324603,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2013,79.2521957133911,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2014,79.9670878839298,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2015,80.6901033429329,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2016,81.420818324275,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2017,82.1581768544632,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2018,82.9015800000824,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2019,83.6501429350345,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2020,84.4032169070888,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2021,85.1600042772456,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2022,85.734993748898,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2023,86.3094330336137,% of population,World Bank WDI
+MD,MDA,498,Moldova,SH.STA.BASS.ZS,Basic sanitation access,2024,86.8828564200079,% of population,World Bank WDI

@@ -1,0 +1,186 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2000,223098,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2001,227707,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2002,232236,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2003,236678,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2004,240852,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2005,244381,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2006,247547,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2007,250725,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2008,253825,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2009,257250,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2010,261582,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2011,266543,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2012,271633,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2013,276822,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2014,281224,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2015,283168,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2016,283423,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2017,283546,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2018,283541,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2019,283606,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2020,284176,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2021,285214,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2022,287123,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2023,289870,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2024,292639,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.TOTL,Population,2025,295333,people,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2000,29.7564299097258,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2001,29.6049959048161,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2002,29.3542546251542,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2003,28.9845887336143,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2004,28.5648448009566,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2005,28.132301611009,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2006,27.6313743074533,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2007,27.1365041379998,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2008,26.6922091992515,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.2591375299077,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.8481088148267,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.4848663909133,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.1604186531092,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2013,24.8641726452377,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2014,24.5659606470987,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2015,24.2011809243982,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.7775339333787,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.360759806169,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2018,22.9596425208347,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2019,22.5959605932174,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2020,22.3026886459647,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2021,22.029598827547,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2022,21.7617536735127,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2023,21.5262385314771,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2024,21.3062488146679,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.0014.TO.ZS,Ages 0–14,2025,21.0894143221381,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.37252687159903,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.53892840125337,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.71962512191289,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.91353212705052,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.11578894923023,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.3067505247953,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.53553978747427,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.8234121048958,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.13247316064217,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.42664222865351,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.65132921990045,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.83871240046146,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2012,8.04320535428317,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2013,8.26704524929377,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.51508314531629,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.79654480732286,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.09188739093157,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.38454430674388,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2018,9.68078690559743,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2019,9.99185489728708,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2020,10.2547184584228,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2021,10.5087758665423,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2022,10.7931095732491,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2023,11.0903354785516,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2024,11.4260036666274,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.POP.65UP.TO.ZS,Ages 65+,2025,11.7777220967518,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2000,61.6103287085477,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2001,61.9960127034469,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2002,62.4118035339378,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2003,62.8540725422625,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2004,63.3117500793361,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2005,63.918391040144,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2006,64.7508025811084,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2007,65.6204802173329,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2008,66.3257509774158,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2009,66.6631859586932,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2010,66.703836218007,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2011,66.726209122213,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2012,66.7417059914448,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2013,66.7584127864925,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2014,66.7846387072769,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2015,66.8278045547803,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2016,66.8902054658406,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2017,66.9683393293094,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2018,67.0588809757675,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2019,67.1574673707832,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2020,67.2747261065933,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2021,67.4130776539646,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2022,67.5720305021282,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2023,67.751522311337,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2024,67.9514695585577,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.URB.TOTL.IN.ZS,Urban population,2025,68.1717888335577,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2000,73.574,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2001,73.958,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2002,74.278,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2003,74.5,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2004,74.713,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.867,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2006,75.016,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2007,75.181,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2008,75.398,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2009,75.676,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2010,75.992,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2011,76.315,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2012,76.615,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.867,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2014,77.053,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2015,77.206,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2016,77.359,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2017,77.504,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2018,77.557,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2019,77.262,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2020,77.049,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2021,77.113,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.698,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2023,78.766,years,World Bank WDI
+NC,NCL,540,New Caledonia,SP.DYN.LE00.IN,Life expectancy at birth,2024,78.921,years,World Bank WDI
+NC,NCL,540,New Caledonia,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2000,101,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2001,63,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2002,64,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2003,36,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2004,55,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2005,41,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2006,41,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2007,37,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2008,37,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2009,38,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2010,33,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2011,34,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2012,24,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2013,26,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2014,17,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2015,32,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2016,21,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2017,19,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2018,20,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2019,13,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2020,23,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2021,13,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2022,17,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2023,17,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.TBS.INCD,Tuberculosis incidence,2024,18,"per 100,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+NC,NCL,540,New Caledonia,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+NC,NCL,540,New Caledonia,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2008,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2009,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2010,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2011,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2012,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2013,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2014,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2015,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+NC,NCL,540,New Caledonia,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

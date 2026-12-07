@@ -1,0 +1,318 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2000,4027887,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2001,4138012,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2002,4175950,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2003,4114826,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2004,4166664,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2005,4265762,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2006,4401365,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2007,4588599,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2008,4839396,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2009,4987573,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2010,5076732,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2011,5183688,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2012,5312437,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2013,5399162,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2014,5469724,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2015,5535002,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2016,5607283,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2017,5612253,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2018,5638676,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2019,5703569,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2020,5685807,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2021,5453566,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2022,5637022,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2023,5917648,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2024,6036860,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.TOTL,Population,2025,6111175,people,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.7907425695342,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.5640836642643,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.4471263723378,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.2492578375616,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2004,17.8099306994698,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.2361725987021,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2006,16.5801539258163,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2007,15.8167655277966,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2008,15.0892257352747,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.5511659044584,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.133474912616,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2011,13.7463459327136,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2012,13.4010013905211,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2013,13.1066177818821,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2014,12.8770131369208,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2015,12.6825690982427,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2016,12.5211872971862,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2017,12.4248348769561,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2018,12.3293830835908,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2019,12.2130675867847,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2020,12.1745227285284,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2021,12.1688552167305,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2022,12.005289665656,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2023,11.787475387969,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2024,11.686158685972,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.0014.TO.ZS,Ages 0–14,2025,11.6891623727803,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2000,6.24975683013051,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2001,6.35275642430359,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.4447293967712,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.58553323933213,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.81212169141942,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2005,7.04428055389378,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2006,7.18262614197499,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2007,7.18487810874108,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.16862006919033,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.24648502812934,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.3372360210155,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.48226779969044,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.78031524333552,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2013,8.16514295512923,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.57606405394016,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.99820725948152,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.44794121187799,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.96401995439571,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2018,10.4836486140996,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.9750531897302,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2020,11.5849477696371,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2021,12.258194216314,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2022,12.6908966015146,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2023,13.0953667239036,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2024,13.6562182859265,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.2110377720053,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.9512195121951,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.2512195121951,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.5512195121951,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.0390243902439,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.490243902439,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.990243902439,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.1414634146341,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.4414634146342,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.790243902439,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.2414634146342,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.5414634146342,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.7439024390244,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.9951219512195,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.2463414634147,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.4951219512195,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.7439024390244,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.8463414634146,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2017,83.0951219512195,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2018,83.2975609756098,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.5951219512195,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.5439024390244,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.0926829268293,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.8951219512195,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.0975609756098,years,World Bank WDI
+SG,SGP,702,Singapore,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.3463414634146,years,World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2000,3.9,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2001,3.6,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2002,3.4,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2003,3.2,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2004,3.1,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2005,3,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2006,2.9,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2007,2.9,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2008,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2009,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2010,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2011,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2012,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2013,2.8,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2014,2.7,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2015,2.7,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2016,2.6,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2017,2.6,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2018,2.5,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2019,2.5,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2020,2.4,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2021,2.4,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2022,2.5,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2023,2.6,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.DYN.MORT,Under-five mortality,2024,2.7,"per 1,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2000,17,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2001,16,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2002,16,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2003,15,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2004,14,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2005,14,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2006,13,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2007,12,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2008,11,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2009,10,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2010,10,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2011,10,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2012,10,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2013,9,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2014,9,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2015,8,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2016,8,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2017,8,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2018,8,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2019,7,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2020,13,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2021,20,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2022,34,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.STA.MMRT,Maternal mortality ratio,2023,6,"per 100,000 live births",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2000,77,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2001,65,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2002,62,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2003,63,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2004,55,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2005,51,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2006,45,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2007,43,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2008,45,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2009,40,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2010,39,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2011,39,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2012,53,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2013,48,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2014,47,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2015,46,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2016,51,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2017,48,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2018,47,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2019,42,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2020,47,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2021,50,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2022,53,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2023,41,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.TBS.INCD,Tuberculosis incidence,2024,43,"per 100,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2006,2.51,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2007,2.4,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2008,2.31,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2009,2.26,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2010,2.19,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2011,2.14,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2012,2.19,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2013,2.19,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2014,2.25,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2015,2.4,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2016,2.5,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2017,2.49,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2018,2.58,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2019,2.69,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2020,2.77,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2021,2.84,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2022,2.83,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.BEDS.ZS,Hospital beds,2023,2.81,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2000,1.382,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2001,1.439,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2002,1.454,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2003,1.521,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2004,1.556,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2005,1.581,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2006,1.573,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2007,1.606,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2008,1.631,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2009,1.675,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2010,1.779,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2011,1.861,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2012,1.932,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2013,2.034,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2014,2.15,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2015,2.255,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2016,2.325,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2017,2.389,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2018,2.443,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2019,2.519,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2020,2.638,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2021,2.781,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.MED.PHYS.ZS,Physicians,2022,2.834,"per 1,000 people",World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.343364,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.16302657,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.358464,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.60699272,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.15019798,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.03367925,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.9347465,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.83749056,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.19488454,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.39370513,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.1982615,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.1539185,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.32392788,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.68225336,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.87132597,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.18061399,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.37989521,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.35978413,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.07275724,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.40746737,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.70015287,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.14599705,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.33121586,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.49163246,% of GDP,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2008,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2009,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2010,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2011,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2012,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2013,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2014,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2015,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+SG,SGP,702,Singapore,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

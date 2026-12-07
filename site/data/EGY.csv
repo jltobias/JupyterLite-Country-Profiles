@@ -1,0 +1,308 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2000,73083284,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2001,74652029,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2002,76239137,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2003,77853548,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2004,79477443,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2005,81101004,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2006,82700403,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2007,84276225,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2008,85864789,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2009,87501636,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2010,89196072,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2011,91093059,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2012,93161001,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2013,95333553,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2014,97528654,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2015,99597342,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2016,101644589,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2017,103696057,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2018,105682094,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2019,107553158,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2020,109315124,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2021,110957008,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2022,112618250,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2023,114535772,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2024,116538258,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.TOTL,Population,2025,118365995,people,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2000,36.9399950609773,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2001,36.4236422830517,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2002,35.9287809094691,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2003,35.4436267952746,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2004,34.9863379790267,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2005,34.591385173181,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2006,34.2811449177581,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2007,34.0685851792721,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2008,33.9447160701419,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2009,33.8866340389718,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2010,33.8874180811044,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2011,33.8837408018102,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2012,33.8811203097682,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2013,33.906155789662,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2014,33.9580258125986,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2015,34.0618753661117,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2016,34.1221179024099,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2017,34.104326001015,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2018,33.9830711245326,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2019,33.7421026726152,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2020,33.4741409316525,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2021,33.1918381396874,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2022,32.8513404037593,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.4351191889426,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2024,31.9946550599489,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.5562617099458,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.02584673124432,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.03136798867182,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.03284732879387,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.02508116906888,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.00520620671449,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.97614068980047,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.94617847267322,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.92195426408812,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.9077991334271,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.90865837016269,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.92986585816321,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.9682551444452,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.02277395010615,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.08274880933054,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.13855347578159,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.20129434779494,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.27700484872835,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.36669397966263,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.47225716625305,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.5935289970751,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.6911816369123,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.74091190346445,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.82840349955892,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.96968538776552,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.11629539338187,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.27119509818337,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2000,42.7339398932519,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2001,42.7835506765333,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2002,42.8347629483917,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2003,42.8834685533792,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2004,42.9255593360476,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2005,42.9569271409488,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2006,42.9729991680104,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2007,42.9729666344509,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2008,42.9608989120873,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2009,42.9383470624904,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2010,42.9057175520154,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2011,42.8634168470177,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2012,42.8118514138525,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2013,42.7514277188751,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2014,42.6825522284408,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2015,42.6056314089048,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2016,42.5210717266225,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2017,42.4486008687179,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2018,42.4577177449969,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2019,42.4812027332648,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2020,42.5181534630674,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2021,42.5686062621468,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2022,42.6325129008032,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2023,42.7098115041919,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2024,42.8004363938404,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.URB.TOTL.IN.ZS,Urban population,2025,42.9043204925248,% of population,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2000,67.332,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.612,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.846,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.045,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.211,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.355,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2006,68.493,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2007,68.627,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2008,68.761,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2009,68.915,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.078,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.232,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.464,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2013,69.632,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2014,69.911,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.135,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.437,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2017,70.709,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.974,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2019,71.213,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2020,69.79,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2021,68.976,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.01,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2023,71.633,years,World Bank WDI
+EG,EGY,818,Egypt,SP.DYN.LE00.IN,Life expectancy at birth,2024,71.806,years,World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2000,47.3,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2001,44.8,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2002,42.5,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2003,40.4,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2004,38.6,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2005,37,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2006,35.6,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2007,34.2,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2008,32.8,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2009,31.6,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2010,30.5,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2011,29.5,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2012,28.6,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2013,27.8,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2014,27.1,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2015,26.5,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2016,26,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2017,25.6,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2018,25.2,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2019,24.8,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2020,24.4,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2021,24,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2022,23.5,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2023,22.9,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.DYN.MORT,Under-five mortality,2024,22.4,"per 1,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2000,53,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2001,50,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2002,48,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2003,45,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2004,43,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2005,41,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2006,40,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2007,38,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2008,36,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2009,34,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2010,32,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2011,31,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2012,29,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2013,27,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2014,26,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2015,24,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2016,23,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2017,21,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2018,20,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2019,19,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2020,31,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2021,42,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2022,24,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.STA.MMRT,Maternal mortality ratio,2023,17,"per 100,000 live births",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2000,21,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2001,21,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2002,20,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2003,19,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2004,19,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2005,18,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2006,17,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2007,17,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2008,16,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2009,16,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2010,15,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2011,15,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2012,14,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2013,14,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2014,13,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2015,13,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2016,13,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2017,12,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2018,12,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2019,11,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2020,11,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2021,11,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2022,11,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2023,10,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.TBS.INCD,Tuberculosis incidence,2024,10,"per 100,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2000,1.92,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2001,1.92,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2002,1.9,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2003,1.9,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2004,1.92,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2005,1.88,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2006,2.08,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2007,1.82,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2008,1.59,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2009,1.48,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2010,1.4,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2011,1.4,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2012,1.38,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2013,1.37,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2014,1.34,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2015,1.25,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2016,1.25,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2017,1.27,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2018,1.24,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2019,1.19,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2020,1.11,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.BEDS.ZS,Hospital beds,2021,1.06,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2003,0.494,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2014,0.73,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2015,0.763,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2016,0.763,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2017,0.743,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2018,0.716,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2019,0.697,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.MED.PHYS.ZS,Physicians,2020,0.671,"per 1,000 people",World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.92244291,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.40030336,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.5107379,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.2242527,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.85732365,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.92229176,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.84190083,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.44493246,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.46634817,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.37870932,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.15319157,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.35707569,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.45891809,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.6710043,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.77415323,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.06153202,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.07462406,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.34661913,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.74892998,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.5994668,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.15384626,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.60955143,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.72362804,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.88449335,% of GDP,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2000,91.974568364989,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2001,92.1886612012788,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2002,92.4027780839966,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2003,92.6169160199968,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2004,92.8310689127908,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2005,93.0452392877341,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2006,93.2594315118991,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2007,93.4714314337652,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2008,93.6821208332209,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2009,93.8929162055799,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2010,94.1037046412727,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2011,94.3145999279775,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2012,94.5236904418701,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2013,94.7328979128496,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2014,94.9421220877045,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2015,95.1514018679127,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2016,95.3608044893643,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2017,95.5716159808707,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2018,95.7838228519798,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2019,95.9974521361916,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2020,96.21249765428,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2021,96.4288914179465,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2022,96.6466119170931,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2023,96.8657483684403,% of population,World Bank WDI
+EG,EGY,818,Egypt,SH.STA.BASS.ZS,Basic sanitation access,2024,97.086129419198,% of population,World Bank WDI

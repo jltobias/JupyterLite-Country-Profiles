@@ -1,0 +1,11 @@
+title: Global Health Country Profiles
+author: JupyterLite Country Profiles contributors
+copyright: "2026"
+execute:
+  execute_notebooks: "off"
+html:
+  use_issues_button: true
+  use_repository_button: true
+repository:
+  url: https://github.com/jltobias/JupyterLite-Country-Profiles
+  branch: main

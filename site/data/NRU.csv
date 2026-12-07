@@ -1,0 +1,261 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2000,10168,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2001,10130,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2002,10082,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2003,10059,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2004,10060,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2005,10049,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2006,10034,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2007,10020,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2008,10009,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2009,10016,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2010,10043,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2011,10098,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2012,10267,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2013,10517,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2014,10742,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2015,10954,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2016,11150,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2017,11324,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2018,11477,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2019,11587,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2020,11643,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2021,11709,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2022,11801,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2023,11875,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2024,11947,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.TOTL,Population,2025,12025,people,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.8984509466437,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2001,38.5321553723903,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2002,38.1986807518722,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2003,37.7224376180535,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2004,37.1272365805169,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2005,36.5757786844462,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2006,36.0791348980914,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2007,35.7135728542914,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2008,35.5811978620311,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2009,35.7877396166134,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.3088718510405,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2011,37.0784847734588,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2012,37.7130612642447,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2013,37.9908719216507,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2014,38.1661624389109,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2015,38.2417381778346,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2016,38.1569506726457,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2017,37.9636170964324,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2018,37.6214332389458,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2019,37.5938551825321,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2020,37.9927853645967,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2021,38.2756117350643,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.3230234725871,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2023,38.1810526315789,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2024,37.7767546980287,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.1543802752484,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2000,1.62281780181952,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2001,1.54977543063027,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2002,1.46307593116104,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2003,1.44646585147629,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2004,1.47614314115308,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2005,1.47775898099313,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2006,1.49499177754522,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2007,1.50698602794411,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2008,1.48359058894051,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2009,1.42272364217252,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2010,1.33924126257095,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2011,1.27259222579846,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2012,1.27106262783676,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2013,1.33117809261196,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2014,1.37770537584361,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2015,1.49716998356765,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2016,1.66367713004484,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2017,1.78823737195337,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2018,1.92550642561533,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.04108052127384,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.11715193678605,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.22060895930307,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.43199728836539,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.67789473684211,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.85020717364919,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.01026984324976,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2000,59.574,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2001,59.482,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.427,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.359,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2004,59.346,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2005,59.361,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2006,59.409,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2007,59.49,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2008,59.675,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2009,59.852,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2010,60.074,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2011,60.287,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2012,60.533,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2013,60.701,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2014,60.834,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2015,60.897,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.996,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2017,61.101,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2018,61.238,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.393,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.527,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.331,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2022,61.93,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2023,62.109,years,World Bank WDI
+NR,NRU,520,Nauru,SP.DYN.LE00.IN,Life expectancy at birth,2024,62.279,years,World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2000,41.1,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2001,39.4,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2002,37.9,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2003,36.5,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2004,35.2,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2005,34,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2006,32.7,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2007,31.4,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2008,29.8,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2009,28.2,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2010,26.4,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2011,24.6,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2012,22.7,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2013,20.9,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2014,19.2,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2015,17.5,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2016,15.9,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2017,14.4,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2018,13.1,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2019,12,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2020,10.9,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2021,10,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2022,9.3,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2023,8.7,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.DYN.MORT,Under-five mortality,2024,8.3,"per 1,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2000,278,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2001,299,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2002,321,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2003,323,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2004,324,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2005,328,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2006,304,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2007,303,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2008,302,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2009,300,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2010,297,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2011,260,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2012,255,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2013,247,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2014,240,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2015,253,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2016,248,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2017,259,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2018,269,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2019,267,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2020,309,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2021,266,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2022,317,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.STA.MMRT,Maternal mortality ratio,2023,273,"per 100,000 live births",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2000,39,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2001,30,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2002,50,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2003,30,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2004,65,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2005,109,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2006,120,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2007,30,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2008,50,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2009,40,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2010,30,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2011,50,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2012,60,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2013,67,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2014,74,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2015,91,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2016,90,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2017,80,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2018,44,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2019,147,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2020,112,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2021,179,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2022,161,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2023,152,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.TBS.INCD,Tuberculosis incidence,2024,161,"per 100,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.BEDS.ZS,Hospital beds,2010,4.97,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2004,0.99,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2008,1,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2009,1,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2010,1.1,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2011,1.386,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.MED.PHYS.ZS,Physicians,2015,1.273,"per 1,000 people",World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,18.96671295,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,16.22330093,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,13.80812454,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.97444248,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.87889576,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,10.82081795,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,12.41761494,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,24.23069,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,23.00409317,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,12.31576252,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,12.69640064,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.97123718,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.84148979,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,9.56899357,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.1214447,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,13.91331863,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.95251656,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,11.4886446,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,11.09015656,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,11.56155682,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.55650234,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.85399055,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,18.34229279,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,18.21076012,% of GDP,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2000,64.6715903640463,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2001,64.6701987454564,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2002,64.6688071268665,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2003,64.6674155082765,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2004,64.6660238896866,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2005,64.6646322710967,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2006,65.0151108339822,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2007,65.3655742516606,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2008,65.7160225241319,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2009,66.0664556513962,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2010,66.4168736334532,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2011,66.7672764703033,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2012,67.1176641619461,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2013,67.4680367083819,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2014,67.8183941096107,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2015,68.1687363656322,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2016,68.5190634764467,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2017,68.8693754420541,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2018,69.2196722624544,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2019,69.5699539376476,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2020,69.9202204676336,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2021,70.2704718524126,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2022,70.6207080919845,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2023,70.9709291863493,% of population,World Bank WDI
+NR,NRU,520,Nauru,SH.STA.BASS.ZS,Basic sanitation access,2024,71.321135135507,% of population,World Bank WDI

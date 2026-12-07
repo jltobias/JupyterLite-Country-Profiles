@@ -1,0 +1,314 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2000,2247031,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2001,2312079,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2002,2392978,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2003,2493903,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2004,2598284,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2005,2661215,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2006,2703502,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2007,2743222,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2008,2816327,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2009,2887885,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2010,2945186,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2011,2998485,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2012,3036988,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2013,3074360,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2014,3095173,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2015,3105546,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2016,3124698,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2017,3150347,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2018,3192760,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2019,3240194,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2020,3291271,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2021,3350183,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2022,3409447,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2023,3470390,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2024,3535603,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.TOTL,Population,2025,3607003,people,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.2371151087813,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2001,44.964260512781,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.4318752617032,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2003,43.6776009331558,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2004,43.0056612375055,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2005,42.9435319851143,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2006,43.1325924671038,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.2999875146839,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.0202453372344,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2009,42.7315318996428,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2010,42.5705978212246,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2011,42.3165031674329,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.1150590461571,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2013,41.96199502303,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2014,41.9957369096553,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2015,42.1052207888726,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2016,42.0787704923804,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.9127797668003,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2018,41.5061981630003,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2019,40.9911412711708,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2020,40.4027107465035,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2021,39.7738571295956,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2022,39.2010493197284,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2023,38.6774308762748,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.1370165145804,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.590556481378,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.16749079118179,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.21851096318745,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.26444706136036,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.30083006436096,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.33162258852816,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.37460584255797,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.43060593260149,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.49410228299017,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.5481668946527,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.60497388227024,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.66032847155859,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.71230804889803,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.77403470576197,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.82588509057412,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.88317613961742,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.93267399677867,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.9638070623145,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.00094021388755,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.03411092062809,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.06758052141323,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.09100376283262,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.10061181732461,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.11604873165648,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.15096057661539,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.20287571879535,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.2581056905137,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2000,34.0983619689941,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2001,34.3253211975098,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2002,34.5420799255371,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2003,34.7451286315918,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2004,34.9324645996094,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2005,35.1022033691406,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2006,35.2525177001953,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2007,35.3820953369141,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2008,35.4897117614746,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2009,35.5742034912109,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2010,35.6346549987793,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2011,35.6706275939941,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2012,35.6824264526367,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2013,35.6713333129883,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2014,35.639720916748,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2015,35.591007232666,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2016,35.5254287719727,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2017,35.4427146911621,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2018,35.3451042175293,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2019,35.2352333068848,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2020,35.116138458252,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2021,34.9871139526367,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2022,34.8469276428223,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2023,34.696403503418,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2024,34.5365524291992,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.URB.TOTL.IN.ZS,Urban population,2025,34.5404504255216,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2000,56.285,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.359,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2002,58.941,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.455,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2004,60.063,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2005,60.628,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2006,61.457,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.998,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2008,62.422,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2009,63.203,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2010,63.665,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2011,64.231,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2012,64.697,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.005,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.517,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.909,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2016,66.242,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2017,66.612,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2018,66.979,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.306,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.98,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.94,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.789,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.624,years,World Bank WDI
+ER,ERI,232,Eritrea,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.893,years,World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2000,85.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2001,81.1,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2002,77.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2003,73.8,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2004,70.5,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2005,67.5,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2006,64.7,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2007,62,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2008,59.6,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2009,57.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2010,55.2,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2011,53.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2012,51.4,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2013,49.7,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2014,48.1,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2015,46.4,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2016,44.7,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2017,43.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2018,41.9,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2019,40.5,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2020,39.1,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2021,37.8,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2022,36.6,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2023,35.4,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.DYN.MORT,Under-five mortality,2024,34.3,"per 1,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2000,741,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2001,651,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2002,636,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2003,588,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2004,588,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2005,567,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2006,555,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2007,541,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2008,530,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2009,515,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2010,498,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2011,478,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2012,458,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2013,443,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2014,430,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2015,413,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2016,395,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2017,379,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2018,363,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2019,351,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2020,334,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2021,338,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2022,301,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.MMRT,Maternal mortality ratio,2023,291,"per 100,000 live births",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2000,1440,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2001,538,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2002,498,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2003,756,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2004,617,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2005,483,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2006,375,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2007,417,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2008,312,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2009,281,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2010,258,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2011,262,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2012,261,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2013,229,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2014,186,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2015,156,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2016,163,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2017,147,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2018,132,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2019,127,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2020,111,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2021,111,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2022,134,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2023,149,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.TBS.INCD,Tuberculosis incidence,2024,115,"per 100,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.99,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.81,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.63,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.56,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.41,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.34,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.3,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.25,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.21,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.16,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.15,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.13,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.14,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.11,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.11,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.11,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.11,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.12,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.11,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2003,1.57,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2004,1.61,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2005,1.48,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2006,1.43,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2007,1.47,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2008,1.4,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2009,1.4,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2010,1.27,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2011,1.33,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2012,1.29,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2013,1.25,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2014,1.24,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2015,1.23,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2016,1.23,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2017,1.23,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2018,1.16,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2019,1.09,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2020,1.08,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2021,1.06,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2022,1.04,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.BEDS.ZS,Hospital beds,2023,1.02,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2000,0.045,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2001,0.041,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2002,0.055,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2003,0.042,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2004,0.055,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2005,0.046,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2006,0.05,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2007,0.045,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2008,0.045,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2009,0.044,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2010,0.044,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2011,0.045,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2012,0.05,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2013,0.056,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2014,0.066,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2015,0.068,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2016,0.072,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2017,0.071,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2018,0.088,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2019,0.077,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2020,0.088,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2021,0.085,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.MED.PHYS.ZS,Physicians,2022,0.088,"per 1,000 people",World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.76670074,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.91931677,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.68857431,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.33703375,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.00984907,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.8641758,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.85727453,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.2786293,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.57807541,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.42343187,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.81866503,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.1622901,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.74245787,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.96813059,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.91432381,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.50776815,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.73838949,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.15359449,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.24748898,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.64806461,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.31117725,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.17839003,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.87537837,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.6837678,% of GDP,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2000,8.28530072689983,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2001,8.6404789305264,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2002,8.98629579771191,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2003,9.32208650503035,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2004,9.64744722939411,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2005,9.96153520031783,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2006,10.2644175982683,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2007,10.5550786241031,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2008,10.8337740406528,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2009,11.0220414202395,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2010,11.2019452505005,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2011,11.3735403344941,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2012,11.5365173088441,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2013,11.6362700094956,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2014,11.7366810070379,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2015,11.8379124928254,% of population,World Bank WDI
+ER,ERI,232,Eritrea,SH.STA.BASS.ZS,Basic sanitation access,2016,11.9399660140866,% of population,World Bank WDI

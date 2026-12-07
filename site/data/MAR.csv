@@ -1,0 +1,306 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2000,28423435,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2001,28814643,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2002,29198142,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2003,29571415,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2004,29953018,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2005,30358144,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2006,30771178,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2007,31186468,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2008,31606767,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2009,32030778,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2010,32467016,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2011,32912588,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2012,33355241,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2013,33787571,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2014,34204780,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2015,34607588,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2016,35023457,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2017,35446392,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2018,35839760,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2019,36210898,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2020,36584208,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2021,36954442,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2022,37329064,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2023,37712505,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2024,38081173,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.TOTL,Population,2025,38430770,people,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2000,34.0350430193423,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2001,33.4959422106313,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2002,32.9474309178206,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2003,32.3927273620027,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2004,31.8223904545714,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2005,31.242860235461,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2006,30.7015193032506,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2007,30.2235828693394,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2008,29.8139640446928,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2009,29.4756015604741,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2010,29.2048124965475,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2011,28.9759624642092,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2012,28.748790501187,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.511937126229,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2014,28.2848084390544,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.0671448691087,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2016,27.8420355842938,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2017,27.6275847764703,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2018,27.4330324756639,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2019,27.2315933728017,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2020,26.999138535403,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2021,26.7273305503121,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2022,26.4042985379971,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.0351984043489,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2024,25.6329078938824,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.0014.TO.ZS,Ages 0–14,2025,25.1994729743901,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.32319661006496,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.40841665830142,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.49755851755154,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.58784937095757,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.66525268563501,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.73323072714854,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.81319085043138,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.90761409724243,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.99700277787036,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.07741023336992,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.162106754161,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.26097499930688,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.37392001793781,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.49610979729795,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.63543604139538,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.80213787505015,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.99554455752977,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.21542948574287,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.45847935365639,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.72020202315888,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.97052126972381,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.21841629730986,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.5098132650741,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.82574109038898,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.13865292437289,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.45030687649506,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2000,53.58724711125,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2001,53.8972613497219,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2002,54.222745830177,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2003,54.5782811140771,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2004,54.9787569660869,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2005,55.4397798676399,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2006,55.9627589629824,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2007,56.5303841299064,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2008,57.1254169272616,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2009,57.7306189138977,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2010,58.3287516486646,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2011,58.902576690412,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2012,59.4348555979895,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2013,59.9083499302469,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2014,60.3030486171654,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2015,60.6417124737154,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2016,60.9657656537179,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2017,61.2761057031842,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2018,61.5695822753314,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2019,61.8430450233765,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2020,62.0933436005366,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2021,62.3173276600289,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2022,62.5118468550703,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2023,62.673750838878,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2024,62.7998124018197,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.URB.TOTL.IN.ZS,Urban population,2025,63.1278612260269,% of population,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2000,66.794,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.2,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.582,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2003,67.958,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.272,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.748,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2006,69.157,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2007,69.62,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2008,70.051,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2009,70.454,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2010,70.821,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2011,71.263,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2012,71.674,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2013,72.117,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2014,72.522,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2015,72.894,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.228,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2017,73.608,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.946,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.245,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2020,73.133,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.385,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2022,75.161,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.313,years,World Bank WDI
+MA,MAR,504,Morocco,SP.DYN.LE00.IN,Life expectancy at birth,2024,75.493,years,World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2000,52.4,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2001,50.2,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2002,48,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2003,45.8,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2004,43.6,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2005,41.4,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2006,39.2,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2007,36.9,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2008,34.8,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2009,32.8,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2010,30.9,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2011,29.2,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2012,27.5,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2013,26,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2014,24.5,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2015,23.1,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2016,21.9,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2017,20.8,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2018,19.9,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2019,19.1,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2020,18.3,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2021,17.6,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2022,17,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2023,16.3,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.DYN.MORT,Under-five mortality,2024,15.7,"per 1,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2000,271,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2001,254,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2002,238,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2003,224,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2004,213,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2005,196,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2006,182,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2007,169,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2008,158,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2009,148,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2010,140,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2011,130,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2012,121,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2013,113,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2014,106,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2015,100,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2016,94,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2017,88,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2018,83,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2019,79,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2020,81,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2021,92,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2022,71,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.STA.MMRT,Maternal mortality ratio,2023,70,"per 100,000 live births",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2000,114,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2001,110,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2002,115,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2003,102,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2004,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2005,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2006,95,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2007,92,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2008,96,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2009,96,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2010,98,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2011,98,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2012,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2013,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2014,99,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2015,100,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2016,101,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2017,98,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2018,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2019,96,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2020,89,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2021,89,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2022,92,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2023,97,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.TBS.INCD,Tuberculosis incidence,2024,98,"per 100,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2000,0.88,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2001,0.89,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2002,0.89,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2003,0.89,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2004,0.87,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2005,0.86,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2006,0.87,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2008,0.87,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2009,0.85,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2010,0.84,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2011,0.83,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2012,0.83,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2013,0.82,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2017,0.72,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2018,0.71,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2019,0.7,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2020,0.74,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2021,0.72,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2022,0.73,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.BEDS.ZS,Hospital beds,2023,0.73,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2001,0.483,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2004,0.534,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2007,0.586,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2009,0.646,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2013,0.631,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2014,0.913,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2017,0.734,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.MED.PHYS.ZS,Physicians,2021,0.74,"per 1,000 people",World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.69304585,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.81601191,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.06117535,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.08037519,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.23211098,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.37350655,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.56586647,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.80759001,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.83789158,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.27312183,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.41861057,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.37019396,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.39619017,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.25540543,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.41626596,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.10435581,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.09203386,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.98920393,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.94516659,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.020401,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.78939486,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.45314503,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.75281,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.06396198,% of GDP,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2000,68.2172980422046,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2001,68.9979286734151,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2002,70.1959471768186,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2003,71.3611031579094,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2004,72.2380118322512,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2005,73.1773231573067,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2006,74.1286277364386,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2007,75.07865785853,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2008,76.0270465893793,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2009,76.9734340408013,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2010,77.9186321842885,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2011,78.8617098179303,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2012,79.8028926607457,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2013,80.7418405934609,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2014,81.6787833331369,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2015,82.6133857695212,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2016,83.5458723077839,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2017,84.4759106100825,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2018,85.4034661501233,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2019,86.3282321764417,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2020,87.2504334400562,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2021,87.3836441048483,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2022,87.5163508881869,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2023,87.6475617548846,% of population,World Bank WDI
+MA,MAR,504,Morocco,SH.STA.BASS.ZS,Basic sanitation access,2024,87.7780205460508,% of population,World Bank WDI

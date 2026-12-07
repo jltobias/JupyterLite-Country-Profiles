@@ -1,0 +1,301 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PE,PER,604,Peru,SP.POP.TOTL,Population,2000,26598331,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2001,26964601,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2002,27288217,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2003,27580490,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2004,27852190,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2005,28101180,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2006,28324491,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2007,28530699,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2008,28719041,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2009,28896811,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2010,29086019,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2011,29304086,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2012,29550366,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2013,29817919,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2014,30115826,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2015,30457600,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2016,30866494,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2017,31324637,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2018,31897584,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2019,32449303,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2020,32838579,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2021,33155882,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2022,33475438,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2023,33845617,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2024,34217848,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.TOTL,Population,2025,34576665,people,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2000,34.7183249956548,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2001,34.1205537237609,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2002,33.5041140008504,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2003,32.8898048423033,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2004,32.3000363705691,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2005,31.7355795782316,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.1868499243287,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2007,30.6604983635347,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2008,30.1634044813683,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2009,29.7030250154593,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2010,29.2761338484285,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2011,28.8896594299112,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2012,28.5328733322626,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.1855769344601,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2014,27.8450273952307,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2015,27.5072198728725,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2016,27.1922157273874,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2017,26.8437608206563,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2018,26.3792882617581,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2019,25.9076658749804,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.503688428423,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.1403582025054,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2022,24.765130780365,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2023,24.3581613536547,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2024,23.9704046258316,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.0014.TO.ZS,Ages 0–14,2025,23.6140674642855,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.30714618898456,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.52374401022556,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.78991344890886,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.08934567352963,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.40226280231465,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.73387833297608,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.08628765826719,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.44280920001294,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.73961223148085,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.97179007053754,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.194093712273,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.40521999910217,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.61336086328,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.82223601854979,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.02200809634111,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.19443422988023,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2016,8.30477229297199,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2017,8.4037750924899,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2018,8.50395140434384,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2019,8.60697377690978,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2020,8.71807503122965,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2021,8.75409226031146,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2022,8.81067934047644,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.99256615708912,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2024,9.22812283852747,% of population,World Bank WDI
+PE,PER,604,Peru,SP.POP.65UP.TO.ZS,Ages 65+,2025,9.46656075708863,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2000,72.7724831207703,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2001,73.1565814081586,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2002,73.5500651944675,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2003,73.9558750733136,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2004,74.3769516383133,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2005,74.8162354830832,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2006,75.2766672012397,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2007,75.7615250588738,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2008,76.2744879116779,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2009,76.822147540745,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2010,77.4020936833934,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2011,78.0118164985462,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2012,78.6488061451268,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2013,79.3105527820586,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2014,79.9945465682649,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2015,80.698277662669,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2016,81.4192362241943,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2017,82.1931650502403,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2018,82.6854929960921,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2019,83.1033003087105,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2020,83.5267437189637,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2021,83.9480118272361,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2022,84.3663554951194,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2023,84.7810255849745,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2024,85.1912729600355,% of population,World Bank WDI
+PE,PER,604,Peru,SP.URB.TOTL.IN.ZS,Urban population,2025,85.5963484845463,% of population,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2000,69.821,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.315,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.815,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2003,71.278,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2004,71.447,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2005,71.988,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.337,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.746,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.743,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.631,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2010,72.886,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.327,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.979,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.591,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.26,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2015,75.732,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2016,75.951,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2017,75.958,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.018,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.275,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2020,73.832,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.596,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.834,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.74,years,World Bank WDI
+PE,PER,604,Peru,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.941,years,World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2000,38.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2001,35.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2002,32.7,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2003,30.4,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2004,28.4,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2005,26.6,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2006,25,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2007,23.6,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2008,22.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2009,21.2,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2010,20.2,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2011,19.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2012,18.5,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2013,17.8,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2014,17.2,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2015,16.6,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2016,16.1,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2017,15.7,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2018,15.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2019,14.9,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2020,14.5,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2021,14.1,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2022,13.7,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2023,13.3,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.DYN.MORT,Under-five mortality,2024,12.9,"per 1,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2000,115,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2001,109,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2002,106,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2003,104,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2004,107,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2005,103,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2006,99,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2007,94,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2008,91,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2009,89,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2010,86,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2011,83,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2012,79,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2013,75,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2014,73,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2015,71,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2016,69,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2017,67,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2018,66,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2019,60,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2020,75,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2021,141,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2022,81,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.STA.MMRT,Maternal mortality ratio,2023,51,"per 100,000 live births",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2000,367,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2001,327,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2002,295,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2003,245,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2004,240,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2005,228,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2006,218,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2007,194,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2008,182,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2009,171,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2010,159,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2011,155,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2012,143,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2013,139,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2014,136,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2015,131,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2016,129,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2017,128,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2018,132,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2019,131,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2020,128,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2021,137,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2022,149,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2023,149,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.TBS.INCD,Tuberculosis incidence,2024,139,"per 100,000 people",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.23,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.22,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.18,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.17,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.16,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.15,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.15,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.15,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.17,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.17,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.18,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.21,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.2,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.19,"per 1,000 uninfected population",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2011,1.55,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2012,1.55,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2013,1.55,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2014,1.6,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2015,1.6,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2016,1.64,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2017,1.63,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2018,1.61,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2019,1.6,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2020,1.67,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2021,1.63,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2022,1.59,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.BEDS.ZS,Hospital beds,2023,1.56,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2007,1.653,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2009,0.944,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2012,1.139,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2016,1.307,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2018,1.373,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2019,1.354,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2020,1.436,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2021,1.673,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2022,1.649,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.MED.PHYS.ZS,Physicians,2023,1.688,"per 1,000 people",World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.41482639,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.72161007,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.93902588,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.58703804,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.42972279,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.66598511,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.409585,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.42611313,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.53098345,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.95976877,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.70582962,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.52216864,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.72939587,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.71272659,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.90967321,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.90453625,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.89353323,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.80915499,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.0835557,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.12525272,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.34739399,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.67309427,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.0974617,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.63786411,% of GDP,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2000,64.6899370720139,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2001,65.4068839269518,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2002,66.1134789664025,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2003,66.8103000461573,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2004,67.4970575513904,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2005,68.1735152494759,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2006,68.8406174970812,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2007,69.4977421323012,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2008,70.0979718244948,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2009,70.6712078070281,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2010,71.2400990831427,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2011,71.803986474928,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2012,72.3636014252996,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2013,72.9183194169617,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2014,73.4685325137981,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2015,74.0145820909902,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2016,74.5559040876133,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2017,75.0928493726003,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2018,75.6274098296364,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2019,76.1591748496731,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2020,76.6882865431078,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2021,77.2143581209312,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2022,77.7372734420618,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2023,78.2571577701354,% of population,World Bank WDI
+PE,PER,604,Peru,SH.STA.BASS.ZS,Basic sanitation access,2024,78.7732036574365,% of population,World Bank WDI

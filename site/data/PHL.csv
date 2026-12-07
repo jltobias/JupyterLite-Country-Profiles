@@ -1,0 +1,322 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2000,79625397,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2001,81401488,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2002,83068889,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2003,84731835,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2004,86394504,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2005,88015962,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2006,89508986,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2007,91075184,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2008,92699095,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2009,94384250,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2010,96337125,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2011,98248614,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2012,100175512,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2013,102076336,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2014,103767130,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2015,105312992,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2016,106735719,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2017,108119693,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2018,109465287,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2019,110804683,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2020,112081264,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2021,113100950,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2022,113964338,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2023,114891199,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2024,115843670,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.TOTL,Population,2025,116786962,people,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2000,39.1869455922461,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2001,38.7864525277474,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2002,38.4237312865935,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.0368771666517,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2004,37.6399606528214,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2005,37.2470594438714,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2006,36.9079887688595,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2007,36.582978520252,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2008,36.2781170424486,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2009,35.9821082436953,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2010,35.6064798487603,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2011,35.2356688958703,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2012,34.8495192375482,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2013,34.4490974871982,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2014,34.0549945825812,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2015,33.5421646435711,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2016,32.9321204085392,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2017,32.3359092763244,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.786152133261,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.2733955871098,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2020,30.6822971768056,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.013648868555,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2022,29.3310099808108,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2023,28.6075480855588,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2024,27.8680674907316,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.0014.TO.ZS,Ages 0–14,2025,27.1388610693595,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.98848745457432,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.02090178007557,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.05926748977748,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.09952274726494,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.13944331956901,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.17798834703408,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.21661056466442,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.25148670575291,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.28354609763745,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.31330809960348,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.34135983402037,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.37924918015002,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.43181972740095,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.50982278595893,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.62337717155712,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.77024234469686,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.93781110895032,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.11815540339097,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.31408910623004,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.51942674426754,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.72567431073939,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.8807304447929,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.04131518299472,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.26217156111322,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.49193411039176,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.72400622201301,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2000,39.1384171397742,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2001,39.5375185608843,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2002,39.9553922931877,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2003,40.3928506135438,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2004,40.8507057988121,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2005,41.3297701258519,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2006,41.8308558715226,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2007,42.3470499959497,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2008,43.1547492407016,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2009,44.3356772609527,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2010,45.5208176726647,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2011,46.6833632464759,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2012,47.9182784810426,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2013,49.1313688766206,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2014,50.2392400212368,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2015,51.1549047745227,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2016,51.9114748151175,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2017,52.6010482354344,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2018,53.2088897464754,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2019,53.7157859948017,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2020,54.1077719895977,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2021,54.4504102510776,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2022,54.7902343568327,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2023,55.1242716168851,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2024,55.4520983215477,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.URB.TOTL.IN.ZS,Urban population,2025,55.7732907605332,% of population,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2000,67.789,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.829,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.886,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.049,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.301,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.423,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2006,68.172,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2007,68.549,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2008,68.643,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2009,68.631,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2010,68.883,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.096,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.237,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2013,69.283,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2014,69.311,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2015,69.45,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2016,69.49,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2017,69.966,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2018,69.761,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2019,69.68,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.097,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.675,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2022,69.472,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2023,69.833,years,World Bank WDI
+PH,PHL,608,Philippines,SP.DYN.LE00.IN,Life expectancy at birth,2024,69.946,years,World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2000,36.8,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2001,36,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2002,35.2,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2003,34.4,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2004,33.6,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2005,32.8,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2006,32,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2007,31.3,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2008,30.7,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2009,30.1,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2010,29.5,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2011,29,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2012,28.6,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2013,28.3,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2014,28,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2015,27.9,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2016,27.8,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2017,27.8,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2018,27.9,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2019,28,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2020,28,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2021,27.9,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2022,27.5,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2023,27,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.DYN.MORT,Under-five mortality,2024,26.5,"per 1,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2000,127,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2001,132,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2002,126,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2003,127,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2004,122,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2005,118,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2006,129,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2007,123,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2008,123,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2009,122,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2010,117,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2011,115,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2012,110,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2013,110,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2014,106,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2015,104,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2016,98,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2017,86,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2018,92,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2019,92,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2020,88,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2021,153,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2022,92,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.STA.MMRT,Maternal mortality ratio,2023,84,"per 100,000 live births",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2000,590,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2001,579,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2002,569,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2003,559,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2004,549,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2005,539,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2006,530,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2007,520,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2008,524,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2009,528,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2010,531,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2011,535,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2012,539,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2013,543,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2014,546,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2015,550,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2016,554,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2017,554,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2018,554,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2019,554,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2020,544,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2021,579,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2022,627,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2023,632,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.TBS.INCD,Tuberculosis incidence,2024,625,"per 100,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.01,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.11,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.12,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.14,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.15,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.16,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.18,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.21,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.24,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.27,"per 1,000 uninfected population",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2000,0.99,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2001,0.98,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2002,1.03,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2003,1,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2004,0.95,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2005,0.98,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2006,1.03,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2007,1.02,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2008,1.52,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2009,1.02,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2010,1.02,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2011,1.04,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2012,1.01,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2013,0.95,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2014,0.92,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2015,0.93,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2016,1.03,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2017,0.98,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2018,0.94,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2019,0.98,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2020,0.99,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.BEDS.ZS,Hospital beds,2021,0.97,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2000,1.194,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2001,1.194,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2002,1.088,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2003,1.201,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2004,1.086,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2005,1.205,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2006,1.214,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2007,1.221,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2008,1.232,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2009,1.237,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2010,0.543,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2011,0.554,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2012,0.564,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2013,0.574,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2014,0.589,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2015,0.609,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2016,0.631,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2017,0.66,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2018,0.695,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2019,0.732,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2020,0.752,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.MED.PHYS.ZS,Physicians,2021,0.792,"per 1,000 people",World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.05512357,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.84775972,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.63767385,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.07663488,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.0468533,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.74253035,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.77762938,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.75318074,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.86315918,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.16451931,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.13107872,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.02518559,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.17709208,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.27408695,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.70313668,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.8982749,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.95484328,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.96042776,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.9538188,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.16646004,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.16214037,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.97500563,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.15588379,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.10122538,% of GDP,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2000,64.5780150363269,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2001,65.0101350604839,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2002,65.4430807592906,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2003,65.8768513398554,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2004,66.311449594431,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2005,66.7468776426565,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2006,67.1831301872284,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2007,68.2064372279476,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2008,69.2399098229444,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2009,70.2836819040094,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2010,71.3424056654417,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2011,72.4331957075581,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2012,73.5302350229801,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2013,74.6335366418639,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2014,75.7428560199161,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2015,76.8582853974515,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2016,77.9796692916052,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2017,79.1077756692214,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2018,80.2422384212533,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2019,81.3825055793541,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2020,82.5280655331601,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2021,83.6784077055498,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2022,84.8329995746262,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2023,85.991294396015,% of population,World Bank WDI
+PH,PHL,608,Philippines,SH.STA.BASS.ZS,Basic sanitation access,2024,87.1527398416478,% of population,World Bank WDI

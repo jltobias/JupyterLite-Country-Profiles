@@ -1,0 +1,162 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2000,27709,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2001,27657,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2002,27831,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2003,28274,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2004,28715,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2005,29163,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2006,29594,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2007,30006,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2008,30413,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2009,30823,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2010,31248,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2011,31660,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2012,32029,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2013,32407,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2014,32813,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2015,33193,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2016,33658,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2017,34245,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2018,34854,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2019,35494,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2020,36173,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2021,36858,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2022,37609,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2023,38471,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2024,39329,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.TOTL,Population,2025,40126,people,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2000,19.1724710382908,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.691470513794,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.4075311702777,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.509938459362,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.6157060769633,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2005,18.7014590155503,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.6541190781915,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.5076566743872,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.4052609946568,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.3369561690945,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2010,18.3035714285714,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.2469993682881,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.153860563864,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.1084625472499,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2014,18.1406759516045,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.1501845296377,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.1410342112691,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.167880973587,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.1829919091066,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.1481377134164,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2020,18.0590495673569,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2021,18.0677455675082,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2022,18.0180539491352,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2023,17.7928542649563,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2024,17.6472831752651,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.0014.TO.ZS,Ages 0–14,2025,17.587100633006,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2000,15.1304630264535,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2001,15.3867013775898,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2002,15.5995113362797,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2003,15.699936337271,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2004,15.7687619710952,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2005,15.8194318240266,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2006,15.7362978982226,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2007,15.5066402279506,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2008,15.2848335388409,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2009,15.2321318495928,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2010,15.5801971326165,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2011,16.0375868603917,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.371101189547,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2013,16.7121808223405,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.0206930180112,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2015,17.3292159373352,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2016,17.523062525068,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2017,17.5488034574895,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2018,17.5130544557296,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2019,17.46069758269,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2020,17.424598457413,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2021,17.3284317050341,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2022,17.3373748653931,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2023,17.4705293666576,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2024,17.6155000127133,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.POP.65UP.TO.ZS,Ages 65+,2025,17.8350695309774,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2000,80.145,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2001,80.419,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2002,80.59,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2003,80.713,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.856,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.991,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2006,81.103,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.269,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.541,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.807,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2010,82.08,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2011,82.333,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.527,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.586,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.644,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.668,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.741,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.858,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2018,83.028,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.183,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.07,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.274,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.517,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.553,years,World Bank WDI
+GI,GIB,292,Gibraltar,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.63,years,World Bank WDI
+GI,GIB,292,Gibraltar,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+GI,GIB,292,Gibraltar,SH.TBS.INCD,Tuberculosis incidence,,,"per 100,000 people",World Bank WDI
+GI,GIB,292,Gibraltar,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+GI,GIB,292,Gibraltar,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+GI,GIB,292,Gibraltar,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+GI,GIB,292,Gibraltar,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2008,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2009,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2010,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2011,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2012,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2013,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2014,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2015,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+GI,GIB,292,Gibraltar,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

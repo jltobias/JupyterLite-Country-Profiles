@@ -1,0 +1,311 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2000,8213931,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2001,8287094,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2002,8400180,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2003,8586875,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2004,8816844,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2005,9054528,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2006,9299246,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2007,9549933,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2008,9804269,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2009,10060432,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2010,10317553,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2011,10573733,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2012,10829901,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2013,11093340,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2014,11364757,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2015,11640022,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2016,11919183,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2017,12202060,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2018,12487996,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2019,12776103,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2020,13065837,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2021,13355260,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2022,13651030,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2023,13954471,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2024,14256567,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.TOTL,Population,2025,14569341,people,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.4295077734101,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.218797734236,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.3058779692816,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2003,43.7179707402285,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2004,43.3304901011343,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2005,43.0768174773992,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2006,42.9329485422797,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2007,42.8503193242131,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2008,42.766229831425,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2009,42.6254231739464,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2010,42.4153167705891,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2011,42.1655956321197,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2012,41.9072944434118,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2013,41.6574088597303,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2014,41.4114617672864,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.1487495470369,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2016,40.8506984077684,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2017,40.5134608208179,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2018,40.1229508721816,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2019,39.6628690297816,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2020,39.1565729772995,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2021,38.6402735701139,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.1567617974614,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2023,37.7313644590553,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2024,37.3607979172264,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.01944504626,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.14435707728474,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.29433850428519,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.43390022594754,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.51514666278477,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.55695816762541,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.59692719487973,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.63100363190736,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.66092952375009,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.6883188684602,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.71271167643257,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.73524145040779,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.76015102707814,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.79399137628313,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.83577804340262,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.88932706612205,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.96109405978786,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.04670211037116,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.14278477802991,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.24675392272707,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.35702522122747,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.47570155666262,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.60565799542652,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.72144812515979,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.82185022198798,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.92606803328137,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.02416636497719,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2000,15.7804474645996,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2001,16.5487399668155,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2002,16.8778847116752,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2003,16.8947432312369,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2004,16.9020099536792,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2005,16.9072114459454,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2006,16.9110139245047,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2007,16.9140836058266,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2008,16.9170867063804,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2009,16.9206894426355,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2010,16.9255580310614,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2011,16.9323586881273,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2012,16.9410248882148,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2013,17.0742206053612,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2014,17.5020716539756,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2015,18.1953149858416,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2016,19.1213951786548,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2017,20.2477568101111,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2018,21.5418444579064,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2019,22.9711026997362,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2020,24.5029761132966,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2021,26.1049092762833,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2022,27.7806702737761,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2023,28.8555310645477,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2024,29.8849714294083,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.URB.TOTL.IN.ZS,Urban population,2025,30.9133840928162,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2000,47.798,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2001,49.49,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.262,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2003,53.529,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2004,55.52,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2005,56.968,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2006,58.342,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2007,59.504,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2008,60.641,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2009,61.813,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2010,62.804,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2011,63.476,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2012,64.189,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2013,64.651,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.088,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.419,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.733,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2017,66.14,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2018,66.354,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.691,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.953,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.85,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.528,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2023,67.785,years,World Bank WDI
+RW,RWA,646,Rwanda,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.017,years,World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2000,184.2,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2001,166.5,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2002,149.1,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2003,132.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2004,117.5,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2005,104.5,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2006,93.4,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2007,84.1,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2008,76,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2009,69.1,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2010,63.3,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2011,58.1,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2012,54.2,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2013,51.4,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2014,49.2,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2015,47.3,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2016,45.8,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2017,44.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2018,43.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2019,42.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2020,41.6,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2021,40.6,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2022,39.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2023,38.8,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.DYN.MORT,Under-five mortality,2024,37.7,"per 1,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2000,885,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2001,769,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2002,677,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2003,551,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2004,460,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2005,465,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2006,494,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2007,494,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2008,454,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2009,418,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2010,393,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2011,358,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2012,331,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2013,317,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2014,301,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2015,292,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2016,278,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2017,275,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2018,269,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2019,261,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2020,252,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2021,254,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2022,234,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.MMRT,Maternal mortality ratio,2023,229,"per 100,000 live births",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2000,238,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2001,215,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2002,193,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2003,173,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2004,155,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2005,138,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2006,123,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2007,110,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2008,99,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2009,90,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2010,82,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2011,76,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2012,72,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2013,70,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2014,68,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2015,66,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2016,65,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2017,65,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2018,64,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2019,63,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2020,63,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2021,63,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2022,62,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2023,62,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.TBS.INCD,Tuberculosis incidence,2024,62,"per 100,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2000,3.1,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2001,3,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2002,2.7,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2003,2.2,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.1,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.9,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.8,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.5,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.4,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.2,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.1,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.93,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.88,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.83,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.67,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.6,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.5,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.41,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.36,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.29,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.24,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.25,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.23,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.21,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.18,"per 1,000 uninfected population",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2008,0.6,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2009,0.75,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2010,0.74,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2011,0.72,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2012,0.71,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2013,0.77,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2014,0.71,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2015,0.74,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2016,0.73,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2017,0.72,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2018,0.73,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2019,0.73,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2020,0.74,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2021,0.74,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2022,0.73,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.BEDS.ZS,Hospital beds,2023,0.75,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2002,0.019,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2004,0.049,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2005,0.024,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2008,0.052,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2009,0.055,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2010,0.055,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2011,0.0129,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2013,0.1,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2014,0.089,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2015,0.11,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2016,0.12,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2017,0.135,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2018,0.132,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2019,0.117,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2020,0.116,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2021,0.121,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.MED.PHYS.ZS,Physicians,2022,0.09,"per 1,000 people",World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.57583427,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.31599975,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.12787294,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.92888737,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.50856972,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.71997023,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.60511971,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.86262226,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.55971909,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.79951382,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.08185482,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.93233776,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.1021471,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.77388763,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.98448992,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.65061283,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.968925,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.37623835,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.45722818,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.91471481,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.79862261,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.23147202,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.92842579,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.12708998,% of GDP,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2000,43.8876413678193,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2001,45.6902028796929,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2002,47.4611936352188,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2003,49.0827278042719,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2004,50.6829486597842,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2005,52.2806585813749,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2006,53.8759294452882,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2007,55.4685962150806,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2008,57.0587484402126,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2009,58.6463993130751,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2010,60.2315011971765,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2011,61.8140834716847,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2012,63.3941024387453,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2013,64.9716279211285,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2014,66.5451269597636,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2015,68.1134578237063,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2016,69.6758086260828,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2017,71.2308954690674,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2018,72.7776126104957,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2019,74.3150494792337,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2020,75.8419280137536,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2021,77.3571126484404,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2022,78.8594683891809,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2023,80.3475631851087,% of population,World Bank WDI
+RW,RWA,646,Rwanda,SH.STA.BASS.ZS,Basic sanitation access,2024,81.3307323783745,% of population,World Bank WDI

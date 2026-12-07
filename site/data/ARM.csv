@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2000,3221100,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2001,3211800,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2002,3199800,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2003,3182500,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2004,3164900,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2005,3146400,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2006,3127100,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2007,3107400,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2008,3087100,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2009,3066000,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2010,3044800,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2011,3027900,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2012,3024100,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2013,3022000,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2014,3013800,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2015,3004600,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2016,2992300,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2017,2979400,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2018,2969000,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2019,2962500,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2020,2961500,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2021,2962300,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2022,2969200,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2023,2964300,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2024,3033500,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.TOTL,Population,2025,3086700,people,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2000,26.2595026888192,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2001,24.8686959762504,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2002,23.7999201474,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2003,22.910586272941,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2004,22.0739106599381,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2005,21.2332658428773,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2006,20.4306513860961,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2007,19.7836238103898,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2008,19.4151331592337,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2009,19.2989243142926,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2010,19.3046722059256,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2011,19.3559576508571,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2012,19.4619041223735,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2013,19.6515983819432,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2014,19.8849276387873,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2015,20.1142347563611,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2016,20.3211773361758,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2017,20.4716971584721,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2018,20.4515725191837,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.3005780187581,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.1691865055515,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.0488372753343,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2022,19.8625625656376,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.5453342452061,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.2370774424519,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.0014.TO.ZS,Ages 0–14,2025,18.9875606484226,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2000,9.14660843411173,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2001,9.55277603916158,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2002,10.0057434964312,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2003,10.428801746382,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2004,10.8083562803615,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2005,11.1165828607505,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2006,11.3035413260602,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2007,11.3129067684454,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2008,11.153010652063,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2009,10.9145543744196,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2010,10.7247572394866,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2011,10.6448924244267,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2012,10.6601563201715,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2013,10.7083857139631,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2014,10.7767290281828,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2015,10.923814112631,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2016,11.1448655565615,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2017,11.4171755495395,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2018,11.7116892663124,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2019,12.0453317121053,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2020,12.343281529839,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2021,12.600194715032,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2022,12.9151582271286,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2023,13.2110458915952,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2024,13.7027691969357,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.4428643549941,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2000,64.959237917436,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2001,64.8228123790872,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2002,64.7396211980252,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2003,64.6663537455064,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2004,64.5972633621116,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2005,64.5334210637509,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2006,64.4758978663344,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2007,64.4257647857723,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2008,64.3840928379746,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2009,64.3519530388516,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2010,64.3304164043132,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2011,64.3207449145194,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2012,64.3268379506998,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2013,64.3584061131466,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2014,64.4142934233291,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2015,64.4929623431549,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2016,64.5928753345316,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2017,64.7124948593667,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2018,64.8502833795679,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2019,65.0047033570428,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2020,65.174217253699,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2021,65.3572875314441,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2022,65.5624462874485,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2023,65.6956882008852,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2024,65.8113671449901,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.URB.TOTL.IN.ZS,Urban population,2025,65.9287015589872,% of population,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.8804878048781,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.9756097560976,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2002,72.8268292682927,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.8268292682927,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.0268292682927,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.0756097560976,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.8243902439025,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.8731707317073,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.0731707317073,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.0731707317073,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.1731707317073,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.8170731707317,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.119512195122,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.6219512195122,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.8731707317073,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.8707317073171,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.8682926829268,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2017,75.2170731707317,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2018,75.619512195122,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.2219512195122,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2020,73.3756097560976,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.2780487804878,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.7658536585366,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.4658536585366,years,World Bank WDI
+AM,ARM,051,Armenia,SP.DYN.LE00.IN,Life expectancy at birth,2024,78.319512195122,years,World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2000,30.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2001,29.1,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2002,27.7,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2003,26.4,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2004,25.1,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2005,23.9,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2006,22.7,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2007,21.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2008,20.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2009,19.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2010,18.7,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2011,17.8,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2012,16.9,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2013,16.1,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2014,15.4,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2015,14.7,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2016,14,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2017,13.3,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2018,12.7,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2019,12.1,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2020,11.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2021,11,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2022,10.5,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2023,10,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.DYN.MORT,Under-five mortality,2024,9.6,"per 1,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2000,40,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2001,38,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2002,36,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2003,35,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2004,34,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2005,32,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2006,31,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2007,30,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2008,29,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2009,29,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2010,28,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2011,27,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2012,27,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2013,26,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2014,26,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2015,25,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2016,25,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2017,24,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2018,24,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2019,23,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2020,43,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2021,57,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2022,27,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.STA.MMRT,Maternal mortality ratio,2023,19,"per 100,000 live births",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2000,115,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2001,116,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2002,116,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2003,120,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2004,125,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2005,161,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2006,124,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2007,114,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2008,108,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2009,98,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2010,86,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2011,75,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2012,70,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2013,79,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2014,73,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2015,63,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2016,54,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2017,43,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2018,37,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2019,31,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2020,29,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2021,26,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2022,24,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2023,21,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.TBS.INCD,Tuberculosis incidence,2024,19,"per 100,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.11,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.12,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.13,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.14,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.15,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.16,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.17,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.17,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.18,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.18,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.18,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.19,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.19,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.19,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.2,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.21,"per 1,000 uninfected population",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2000,6.65,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2001,5.24,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2002,4.57,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2003,4.68,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2004,4.72,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2005,4.77,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2006,4.77,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2007,4.41,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2008,4.18,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2009,4.1,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2010,4.15,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2011,4.19,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2012,4.19,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2013,4.2,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2014,4.28,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2015,4.29,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2016,4.28,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2017,4.27,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2018,4.18,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2019,4.06,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2020,4.45,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2021,4.43,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2022,4.2,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.BEDS.ZS,Hospital beds,2023,4.24,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2000,2.652,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2001,2.59,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2002,2.545,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2003,2.439,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2004,2.443,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2005,2.543,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2006,2.562,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2007,2.635,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2008,2.695,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2009,2.714,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2010,2.79,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2011,2.822,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2012,2.859,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2013,2.878,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2014,2.883,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2015,2.919,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2016,2.887,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2017,2.903,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2018,2.893,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2019,3.026,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2020,3.163,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2021,3.255,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.MED.PHYS.ZS,Physicians,2022,3.36,"per 1,000 people",World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.19581175,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.64563894,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.61358786,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.17936182,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.05510139,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.8618803,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.85007095,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.49814034,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.63976622,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.44377708,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.23538303,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.37588882,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.13455009,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.32345009,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.17827892,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.11762714,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.95194912,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.36270332,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.00543404,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,11.3798008,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,12.24056244,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,12.32268524,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.96211243,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.32119179,% of GDP,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2000,88.0309026952269,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2001,88.2341286586243,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2002,88.4571722319779,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2003,88.6878398317561,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2004,88.9185327648482,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2005,89.1491045548132,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2006,89.3798500479523,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2007,89.6104696374139,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2008,89.8412620835162,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2009,90.0719230280142,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2010,90.3025970300034,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2011,90.5332906665256,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2012,90.7640014188273,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2013,90.9987016315075,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2014,91.2374729178599,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2015,91.480572190435,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2016,91.7279143880493,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2017,91.9795911262643,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2018,92.2358515104765,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2019,92.4966218956113,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2020,92.7619845664061,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2021,93.0320229848765,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2022,93.3068358390677,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2023,93.5674537130871,% of population,World Bank WDI
+AM,ARM,051,Armenia,SH.STA.BASS.ZS,Basic sanitation access,2024,93.6649426520095,% of population,World Bank WDI

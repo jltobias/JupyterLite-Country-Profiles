@@ -1,0 +1,314 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2000,3089027,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2001,3060173,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2002,3051010,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2003,3039616,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2004,3026939,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2005,3011487,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2006,2992547,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2007,2970017,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2008,2947314,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2009,2927519,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2010,2913021,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2011,2905195,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2012,2860708,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2013,2816902,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2014,2773767,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2015,2731293,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2016,2689469,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2017,2648285,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2018,2607733,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2019,2567801,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2020,2528480,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2021,2489762,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2022,2451636,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2023,2411658,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2024,2377128,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.TOTL,Population,2025,2349580,people,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2000,29.6167029489308,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2001,29.0369887515453,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2002,28.2843164782655,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2003,27.4974483557629,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2004,26.6979328951328,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.8703792619302,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.0285784899314,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2007,24.1921381778413,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2008,23.363673162474,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2009,22.53029271349,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2010,21.6960540631808,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2011,20.9264009254324,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2012,20.2920855091608,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2013,19.794192578173,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2014,19.3865379916553,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.9935976695213,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.6062746506784,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.2833562063906,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.0052663384505,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2019,17.7442916565786,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.5219758955011,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2021,17.3674317294264,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2022,17.2224721389952,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2023,17.0419734995937,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.8407829528601,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.6061971688693,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.33069132123503,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.60579089173614,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.91442944240309,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2003,8.24096501461232,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2004,8.58600861824839,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2005,8.95907851317178,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2006,9.36032202611209,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2007,9.77459627170979,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2008,10.1805404435552,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2009,10.5633856320802,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2010,10.9200550479108,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2011,11.2281830971209,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2012,11.5093140765442,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2013,11.8201351814959,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2014,12.1667692065035,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2015,12.5431065412926,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2016,12.9202121629827,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2017,13.3053911120274,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2018,13.739521828078,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.2480986631067,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.7670044100644,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2021,15.2660050732804,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.7763381628571,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2023,16.3020000675759,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2024,16.922756199529,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.POP.65UP.TO.ZS,Ages 65+,2025,17.6221063807332,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2000,41.6135829609314,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2001,42.354513990929,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2002,43.1520419609419,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2003,44.0295089223208,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2004,44.9784925669394,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2005,45.9937666920583,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2006,47.0701050949378,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2007,48.2022815728384,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2008,49.3850699230207,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2009,50.6132439427449,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2010,51.8815774292716,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2011,53.2917382892465,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2012,53.8637553661449,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2013,54.2979678058548,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2014,54.7325813178673,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2015,55.1579291374894,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2016,55.5738734464276,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2017,55.980276426546,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2018,56.377000259892,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2019,56.7639071287255,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2020,57.1408592155544,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2021,57.5077187031778,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2022,57.8643477747383,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2023,58.2106086137857,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2024,58.5463634043555,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.URB.TOTL.IN.ZS,Urban population,2025,58.871474331067,% of population,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.826,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.083,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.299,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.557,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2004,75.951,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2005,76.427,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2006,76.994,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2007,77.691,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.248,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.509,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2010,78.414,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2011,78.303,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2012,78.084,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2013,77.995,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2014,78.029,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2015,78.358,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2016,78.643,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2017,78.9,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2018,79.238,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2019,79.467,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2020,77.824,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2021,76.844,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2022,78.769,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2023,79.602,years,World Bank WDI
+AL,ALB,008,Albania,SP.DYN.LE00.IN,Life expectancy at birth,2024,79.776,years,World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2000,27,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2001,25.6,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2002,24.3,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2003,22.9,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2004,21.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2005,20,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2006,18.5,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2007,17.1,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2008,15.8,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2009,14.5,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2010,13.3,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2011,12.2,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2012,11.2,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2013,10.5,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2014,9.9,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2015,9.6,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2016,9.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2017,9.3,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2018,9.3,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2019,9.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2020,9.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2021,9.5,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2022,9.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2023,9.4,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.DYN.MORT,Under-five mortality,2024,9.2,"per 1,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2000,15,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2001,14,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2002,14,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2003,13,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2004,13,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2005,12,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2006,11,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2007,10,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2008,10,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2009,9,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2010,9,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2011,9,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2012,10,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2013,10,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2014,10,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2015,9,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2016,8,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2017,8,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2018,7,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2019,7,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2020,7,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2021,14,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2022,8,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.STA.MMRT,Maternal mortality ratio,2023,7,"per 100,000 live births",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2000,21,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2001,20,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2002,21,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2003,20,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2004,20,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2005,19,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2006,17,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2007,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2008,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2009,17,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2010,17,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2011,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2012,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2013,18,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2014,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2015,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2016,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2017,20,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2018,17,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2019,16,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2020,15,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2021,15,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2022,15,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2023,15,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.TBS.INCD,Tuberculosis incidence,2024,15,"per 100,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2000,3.21,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2001,3.17,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2002,3.09,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2003,3.05,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2004,3.04,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2005,3.02,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2006,3.06,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2007,3.04,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2008,3.04,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2009,2.97,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2010,2.97,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2011,2.88,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2012,2.87,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2013,2.88,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2014,2.86,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2015,2.84,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2016,2.82,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2017,2.82,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2018,2.83,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2019,2.84,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.BEDS.ZS,Hospital beds,2020,2.9,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2000,1.366,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2001,1.303,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2002,1.167,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2003,1.186,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2004,1.194,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2006,1.189,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2007,1.2,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2009,1.235,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2010,1.243,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2011,1.229,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2012,1.27,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2013,1.276,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2016,1.212,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2019,1.645,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.MED.PHYS.ZS,Physicians,2020,1.879,"per 1,000 people",World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.87429667,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.8561573,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.59802675,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.84188986,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.82433939,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.6621623,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.56553745,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.85639858,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.44421673,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.75751925,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.16333199,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.11026192,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.08504725,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.20897436,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.35884142,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.38810158,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.65018797,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.50111914,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.59002447,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.78144073,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.46513748,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.35750389,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.53646231,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,7.05240345,% of GDP,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2000,89.4886699063414,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2001,90.0309557632919,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2002,90.6055152426868,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2003,91.1654528669664,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2004,91.710652089826,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2005,92.32297892735,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2006,92.9214090363528,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2007,93.5057448871061,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2008,94.075815843771,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2009,94.6311562732715,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2010,95.1721611108923,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2011,95.6984906230124,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2012,96.210272006809,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2013,96.7065607873958,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2014,97.1880171020454,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2015,97.6549680441734,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2016,98.1079014758832,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2017,98.5472964296809,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2018,98.9736466158724,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2019,99.1830672601737,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2020,99.298792439378,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2021,99.2990351357274,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2022,99.2992678183537,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2023,99.2994944120586,% of population,World Bank WDI
+AL,ALB,008,Albania,SH.STA.BASS.ZS,Basic sanitation access,2024,99.2997151439025,% of population,World Bank WDI

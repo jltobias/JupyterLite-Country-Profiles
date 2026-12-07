@@ -1,0 +1,310 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2000,453317,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2001,460293,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2002,467046,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2003,473383,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2004,479370,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2005,485115,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2006,490728,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2007,496190,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2008,501355,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2009,506141,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2010,509784,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2011,511447,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2012,511955,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2013,512225,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2014,512326,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2015,512394,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2016,512554,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2017,512893,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2018,513415,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2019,514104,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2020,514679,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2021,516649,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2022,519741,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2023,522331,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2024,524877,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.TOTL,Population,2025,527326,people,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2000,41.7819740027685,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2001,40.8940609568253,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2002,39.9273304984948,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.9324289211907,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2004,37.9275277213089,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2005,36.9332664076905,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2006,35.9639514802003,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2007,35.0141427821427,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2008,34.0710674073261,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2009,33.1313803860979,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2010,32.1883070199271,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2011,31.2683731338468,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2012,30.4464259554062,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2013,29.7566499097076,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2014,29.1915003254767,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.7705640294032,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2016,28.5198939820058,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2017,28.4092393540173,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2018,28.3744144600372,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2019,28.3753870812131,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2020,28.3955354740183,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2021,27.9920216626762,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2022,27.1745927298404,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.3708514053841,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2024,25.5473187051443,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.6949938889737,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.84880905766929,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.89264446776292,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.94769251850995,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.00429884469869,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.05403451825784,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.08621142800014,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.0940695192342,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.07830173754181,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.03784743345534,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.97193469803869,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.90795620502389,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.88565275155857,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.90560693810979,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.95622041095222,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.03995994733817,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.15658375838101,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.30060705739585,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.46527248373442,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.63793422474996,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.81429049375224,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.98265522524212,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.13617755961978,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.32872911700251,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.57945496194459,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.85817820175012,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.15393054195179,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2000,53.9332149202283,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2001,54.7762172320995,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2002,55.5703407979481,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2003,56.3297071979641,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2004,57.0677167011018,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2005,57.7977695763157,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2006,58.5332660925599,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2007,59.287606518789,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2008,60.0741911239572,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2009,60.906420177019,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2010,61.7974262732302,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2011,62.7419929036884,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2012,63.7260454520996,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2013,64.7486207521826,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2014,65.8085112712742,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2015,66.9045094767116,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2016,68.0354078358316,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2017,69.1999988159713,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2018,70.3970748844677,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2019,71.6254285086577,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2020,72.8838521558784,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2021,74.1607930892827,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2022,75.033738060849,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2023,75.9064245753376,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2024,76.7721471004354,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.URB.TOTL.IN.ZS,Urban population,2025,77.6300668010068,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.117,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.707,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2002,69.447,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2003,70.006,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2004,70.499,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2005,70.936,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2006,71.341,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2007,71.487,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2008,71.888,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.142,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2010,72.507,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.913,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.315,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.481,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.788,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.096,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.35,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.71,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.84,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.449,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2020,73.818,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2021,74.424,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2022,75.907,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2023,76.059,years,World Bank WDI
+CV,CPV,132,Cape Verde,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.224,years,World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2000,36,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2001,32.8,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2002,30.5,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2003,29,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2004,28.2,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2005,28,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2006,28,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2007,28.1,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2008,27.9,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2009,27.5,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2010,26.7,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2011,25.6,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2012,24.2,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2013,22.6,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2014,20.9,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2015,19.2,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2016,17.6,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2017,16.2,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2018,15.1,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2019,14.1,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2020,13.3,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2021,12.7,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2022,12.1,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2023,11.6,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.DYN.MORT,Under-five mortality,2024,11.1,"per 1,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2000,110,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2001,101,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2002,92,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2003,86,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2004,80,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2005,75,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2006,76,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2007,73,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2008,68,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2009,62,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2010,61,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2011,55,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2012,51,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2013,50,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2014,48,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2015,46,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2016,44,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2017,43,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2018,43,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2019,41,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2020,56,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2021,56,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2022,42,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.MMRT,Maternal mortality ratio,2023,40,"per 100,000 live births",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2000,176,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2001,168,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2002,104,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2003,156,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2004,135,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2005,126,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2006,106,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2007,105,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2008,121,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2009,114,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2010,117,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2011,121,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2012,131,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2013,92,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2014,81,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2015,78,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2016,70,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2017,70,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2018,56,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2019,57,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2020,57,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2021,49,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2022,39,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2023,53,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.TBS.INCD,Tuberculosis incidence,2024,47,"per 100,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.49,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.48,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.46,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.47,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.47,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.42,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.38,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.36,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.35,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.36,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.38,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.39,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.39,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.39,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.4,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.41,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.45,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.47,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.45,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.42,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.42,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.39,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.38,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.41,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.41,"per 1,000 uninfected population",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2004,2.07,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2005,2.02,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2006,2.01,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2007,2.05,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2009,2,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2010,2.03,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2011,2.11,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2012,2.19,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2013,2.09,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2014,2.05,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2015,2.08,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2016,2.07,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2017,2.1,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2018,2.19,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2019,2.14,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.BEDS.ZS,Hospital beds,2022,2.21,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2004,0.493,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2009,0.136,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2010,0.573,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2011,0.571,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2012,0.508,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2013,0.601,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2014,0.461,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2015,0.743,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2016,0.731,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2017,0.659,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2018,0.711,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2019,0.743,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2020,0.725,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2021,0.732,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2022,0.718,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.MED.PHYS.ZS,Physicians,2023,0.73,"per 1,000 people",World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.86025023,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.69652915,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.72489762,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.6274426,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.54616308,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.34086585,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.82406759,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.84218621,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.26951575,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.55867004,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.08085394,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.92527819,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.6740551,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.82468271,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.85231543,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.40073681,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.36134005,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.48070955,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.78548193,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.82431316,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.03399324,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.60773611,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.70243406,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.84791613,% of GDP,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2000,36.827954010232,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2001,39.1910554393962,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2002,41.5375071985025,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2003,43.8664094982459,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2004,46.1784728572733,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2005,48.4726022548582,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2006,50.7498010778296,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2007,53.0093493269466,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2008,55.2521980462488,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2009,57.4769284411617,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2010,59.6818514080991,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2011,61.8006547143134,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2012,63.9530735782999,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2013,66.0992428842147,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2014,68.2388818808702,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2015,70.3717073692285,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2016,72.496932762021,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2017,74.6142580571751,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2018,76.7237249815456,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2019,78.8249549430518,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2020,80.9181460926349,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2021,83.0030877232497,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2022,83.045304882988,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2023,83.0869470550891,% of population,World Bank WDI
+CV,CPV,132,Cape Verde,SH.STA.BASS.ZS,Basic sanitation access,2024,83.1279216157097,% of population,World Bank WDI

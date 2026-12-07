@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2000,81131,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2001,81202,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2002,83723,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2003,82781,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2004,82475,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2005,82858,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2006,84600,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2007,85033,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2008,86956,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2009,87298,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2010,89770,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2011,87441,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2012,88303,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2013,89949,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2014,91359,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2015,93419,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2016,94677,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2017,95843,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2018,96762,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2019,97625,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2020,98462,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2021,99258,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2022,119878,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2023,119773,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2024,121354,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.TOTL,Population,2025,122730,people,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2000,27.6128807700617,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2001,27.0372493514015,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2002,26.5057013406012,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2003,26.0076521819059,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2004,25.5196782957388,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.0201644523111,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2006,24.4990207252166,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2007,23.9843442515415,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2008,23.4614657338124,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2009,22.9311744349981,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2010,22.487917364248,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2011,22.1805944920844,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2012,21.9523221120521,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2013,21.7680045057179,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2014,21.5881782436493,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2015,21.3733161117043,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2016,21.1735460431065,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2017,21.0159526446167,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2018,20.875347705146,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.7364184597601,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.5892377650863,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.4484195548328,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.310302933737,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2023,20.139819695898,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.9511572361283,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.7660012727964,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.42096545764421,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.42977702395234,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.41873114597529,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2003,7.3838959487097,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2004,7.34327410087856,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2005,7.31465507584074,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2006,7.29587376760758,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2007,7.27576857480212,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.25681406845134,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.24676378861025,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.21851933748197,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.1451393469657,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.06930673176416,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.03136861179812,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.03075357485822,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.05775929198588,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.09153986942388,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.1411099696246,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.2279207232267,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.36545956030786,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.57787365638327,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.89185892875292,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2022,8.14754326913502,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.33095611193391,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.53904929131987,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.74539176146741,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2000,43.3974230710038,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2001,43.2172985855685,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2002,43.0948464521927,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2003,43.0049328648162,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2004,42.9237756892027,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2005,42.8510349075107,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2006,42.7880431397027,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2007,42.7361330057413,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2008,42.696637125589,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2009,42.6708881192085,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2010,42.660307244583,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2011,42.6739844860866,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2012,42.7261758463169,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2013,42.815069634181,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2014,42.9386256186342,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2015,43.094803568632,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2016,43.2815632531296,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2017,43.4968644410824,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2018,43.7386669014459,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2019,44.0049304031754,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2020,44.2936147152263,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2021,44.6026796065539,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2022,44.9108209981157,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2023,45.0971081321658,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2024,45.2898622460415,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.URB.TOTL.IN.ZS,Urban population,2025,45.4828390704609,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.7780487804878,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2001,73.2536585365854,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.0878048780488,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2003,71.0292682926829,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.6609756097561,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2005,72.1317073170732,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.2170731707317,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.1439024390244,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.1634146341463,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.0829268292683,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.1975609756098,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.7243902439024,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.2756097560976,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.119512195122,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.2292682926829,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.2951219512195,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.309756097561,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.3,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2018,72.8414634146341,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.0463414634146,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2020,77.2365853658537,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.3975609756097,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.509756097561,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.419512195122,years,World Bank WDI
+SC,SYC,690,Seychelles,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.2951219512195,years,World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2000,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2001,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2002,13.7,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2003,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2004,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2005,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2006,13.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2007,13.9,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2008,13.9,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2009,14,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2010,14.1,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2011,14.2,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2012,14.3,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2013,14.4,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2014,14.5,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2015,14.6,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2016,14.7,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2017,14.7,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2018,14.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2019,14.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2020,14.8,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2021,14.7,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2022,14.5,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2023,14.3,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.DYN.MORT,Under-five mortality,2024,14,"per 1,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2000,45,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2001,43,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2002,45,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2003,47,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2004,52,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2005,50,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2006,51,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2007,52,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2008,51,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2009,51,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2010,50,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2011,50,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2012,49,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2013,48,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2014,46,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2015,46,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2016,47,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2017,47,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2018,49,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2019,48,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2020,51,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2021,74,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2022,89,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.MMRT,Maternal mortality ratio,2023,42,"per 100,000 live births",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2000,24,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2001,22,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2002,34,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2003,11,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2004,20,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2005,16,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2006,19,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2007,19,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2008,6.5,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2009,16,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2010,18,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2011,22,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2012,20,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2013,24,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2014,12,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2015,7.5,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2016,11,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2017,14,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2018,13,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2019,12,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2020,7.5,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2021,8.9,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2022,13,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2023,18,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.TBS.INCD,Tuberculosis incidence,2024,17,"per 100,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2003,4.81,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2004,4.72,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2005,4.58,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2006,4.61,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2007,4.38,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2008,3.68,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2009,3.51,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2010,3.47,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2011,3.25,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2012,3.08,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2013,2.96,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2014,2.89,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2015,2.82,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2016,2.75,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2017,2.69,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2018,2.9,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2019,2.88,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2020,2.8,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2021,2.74,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2022,2.68,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.BEDS.ZS,Hospital beds,2023,2.63,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2004,1.372,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2005,1.165,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2006,0.83,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2007,0.995,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2008,0.757,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2009,1.1,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2010,1.053,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2011,1.103,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2012,0.935,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2016,1.849,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2018,2.087,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2019,1.869,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2021,3.634,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.MED.PHYS.ZS,Physicians,2022,6.598,"per 1,000 people",World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.61071777,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.54768324,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.19562864,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.86075974,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.66628933,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.44606543,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.33191252,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.79315019,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.51518679,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.43580508,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.40148449,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.35539675,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.2896843,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.19129515,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.43609142,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.24428654,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.71349716,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.47661018,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.41706038,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.25269794,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.83709192,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.2088151,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.39909697,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.48238087,% of GDP,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2000,95.4940997507991,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2001,95.6912191218088,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2002,95.8883384928185,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2003,96.0854578638281,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2004,96.2825772348378,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2005,96.4796966058475,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2006,96.6768159768572,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2007,96.8739353478668,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2008,97.0710547188765,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2009,97.2681740898861,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2010,97.4652934608958,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2011,97.6624128319055,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2012,97.8595322029151,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2013,98.0566515739248,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2014,98.2537709449345,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2015,98.4508903159442,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2016,98.6480096869539,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2017,98.8451290579635,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2018,98.8746286644801,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2019,98.885830584073,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2020,98.8969906145227,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2021,98.8985665517452,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2022,99.7,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2023,99.7,% of population,World Bank WDI
+SC,SYC,690,Seychelles,SH.STA.BASS.ZS,Basic sanitation access,2024,99.7,% of population,World Bank WDI

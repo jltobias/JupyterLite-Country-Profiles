@@ -1,0 +1,294 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2000,30642890,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2001,31619170,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2002,32629808,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2003,33652223,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2004,34713455,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2005,35796484,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2006,36904008,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2007,38036349,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2008,39206351,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2009,40408891,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2010,41598567,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2011,42758461,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2012,43888303,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2013,44986791,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2014,46051440,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2015,47088526,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2016,48139687,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2017,49197766,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2018,50207107,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2019,51202827,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2020,52217334,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2021,53219166,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2022,54252461,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2023,55339003,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2024,56432944,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.TOTL,Population,2025,57532493,people,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.0777181917241,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.6774118359211,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.2979029895318,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2003,44.9594592904011,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2004,44.6396398076821,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2005,44.3705155511921,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.1566319842549,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2007,44.0025310525659,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.8814473721178,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.7622997374513,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.6258242216111,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.4305177634901,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2012,43.1708649113182,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.8390273807152,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.4434095606629,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.9989362164362,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.5236216637636,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.0136025385137,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2018,40.4529458304285,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2019,39.868889076487,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2020,39.2841689244817,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2021,38.6874677694824,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.0712456350252,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2023,37.4471305296838,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2024,36.8360577038471,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.0014.TO.ZS,Ages 0–14,2025,36.2577929332716,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.2276113643328,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.22491766861686,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.21673688339299,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.20288121827791,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.18575186212735,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.16746287149319,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.14842788891656,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.12750569031342,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.1056843302545,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.08742551237053,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.09128360228471,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.13156993653256,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.18748147997429,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.25415502801872,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.34503413633717,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.44316524157074,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.49676010564838,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.54036944015272,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.64365458615595,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.74689322576961,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.78922227999252,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.81860394823365,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.86391987696116,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.91330784287267,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.96616899017204,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.02095116077232,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2000,19.4553832211834,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2001,20.4416297068833,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2002,21.8586568137501,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2003,23.563889811899,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2004,25.4147539714454,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2005,27.2686745625048,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2006,28.9830768551925,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2007,30.4153861196239,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2008,31.4230276259143,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2009,31.8603086707305,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2010,31.8713287706458,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2011,31.8673949025409,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2012,31.8558130142761,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2013,31.8324454433988,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2014,31.7931545274563,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2015,31.7338026039958,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2016,31.6502520105647,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2017,31.5383650847102,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2018,31.3940041639796,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2019,31.1895566421135,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2020,31.2063494632616,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2021,31.2879334021971,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2022,31.4307820066946,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2023,31.6330340816429,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2024,31.8937831721599,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.URB.TOTL.IN.ZS,Urban population,2025,32.2121192871745,% of population,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2000,56.084,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2001,56.501,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2002,56.759,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2003,57.369,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2004,57.947,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2005,58.51,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2006,59.059,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2007,59.407,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2008,59.955,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.483,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2010,60.915,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.283,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.537,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2013,61.729,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2014,61.99,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2015,62.279,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2016,62.526,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2017,62.725,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2018,62.825,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2019,62.939,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.596,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.225,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2022,63.549,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2023,63.646,years,World Bank WDI
+KE,KEN,404,Kenya,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.834,years,World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2000,95.2,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2001,90.5,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2002,85.6,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2003,80.8,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2004,76.1,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2005,71.2,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2006,66.8,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2007,62.9,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2008,58,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2009,55.2,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2010,53.1,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2011,51.7,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2012,50.7,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2013,49.4,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2014,48.3,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2015,46.8,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2016,45.5,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2017,44.7,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2018,43.7,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2019,42.7,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2020,42.1,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2021,41.3,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2022,40.5,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2023,39.6,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.DYN.MORT,Under-five mortality,2024,38.8,"per 1,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2000,206,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2001,188,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2002,182,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2003,177,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2004,177,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2005,178,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2006,188,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2007,198,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2008,197,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2009,208,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2010,210,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2011,209,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2012,214,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2013,206,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2014,203,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2015,203,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2016,196,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2017,186,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2018,183,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2019,176,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2020,184,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2021,183,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2022,155,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.STA.MMRT,Maternal mortality ratio,2023,149,"per 100,000 live births",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2000,451,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2001,499,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2002,534,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2003,610,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2004,634,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2005,630,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2006,646,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2007,618,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2008,564,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2009,566,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2010,531,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2011,506,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2012,471,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2013,443,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2014,423,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2015,380,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2016,348,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2017,319,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2018,292,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2019,267,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2020,248,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2021,247,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2022,238,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2023,214,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.TBS.INCD,Tuberculosis incidence,2024,207,"per 100,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2000,4.7,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2001,4.3,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.9,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2003,3.6,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2004,3.3,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2005,3,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.7,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.4,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.1,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.9,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.8,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.5,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.4,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.3,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.1,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.87,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.73,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.65,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.54,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.51,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.48,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.47,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.44,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.37,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.37,"per 1,000 uninfected population",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.BEDS.ZS,Hospital beds,2004,1.4,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.BEDS.ZS,Hospital beds,2010,1.4,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.BEDS.ZS,Hospital beds,2019,1.33,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2002,0.138,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2008,0.169,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2009,0.171,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2010,0.171,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2011,0.177,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2012,0.184,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2013,0.193,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2014,0.199,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2018,0.16,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2020,0.074,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2021,0.098,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2022,0.236,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.MED.PHYS.ZS,Physicians,2023,0.289,"per 1,000 people",World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.62451434,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.74002314,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.82159472,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.03365707,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.21159506,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.2174139,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.0134387,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.12358475,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.19050598,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.29172945,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.38849831,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.20212841,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.0180583,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.93100405,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.91267347,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.76439571,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.75429106,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.98597503,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.09903383,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.36874676,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.49248886,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.56992722,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.32241869,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.35172892,% of GDP,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2000,23.6473801064419,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2001,24.3164597238105,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2002,25.0346081207823,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2003,25.7535178867465,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2004,26.4731149422539,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2005,27.1932269454509,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2006,27.9138955031129,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2007,28.6350439627237,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2008,29.3565994040011,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2009,30.0784132028819,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2010,30.8004947681643,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2011,31.5229174481557,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2012,32.2455260120869,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2013,32.9682462912978,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2014,33.6908976254492,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2015,34.4133695043635,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2016,35.1355349703251,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2017,35.857250498731,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2018,36.5783889502292,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2019,37.298797647533,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2020,38.018340896347,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2021,38.7368777065186,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2022,39.454252565811,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2023,40.1703366344741,% of population,World Bank WDI
+KE,KEN,404,Kenya,SH.STA.BASS.ZS,Basic sanitation access,2024,40.8849654611543,% of population,World Bank WDI

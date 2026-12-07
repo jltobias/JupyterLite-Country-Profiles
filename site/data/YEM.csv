@@ -1,0 +1,298 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2000,19624141,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2001,20226147,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2002,20835086,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2003,21456379,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2004,22095167,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2005,22790085,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2006,23543083,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2007,24318082,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2008,25111941,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2009,25927724,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2010,26754387,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2011,27582897,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2012,28433647,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2013,29312952,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2014,30226309,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2015,31159379,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2016,32109010,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2017,33090921,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2018,34085182,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2019,35111408,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2020,36134863,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2021,37140230,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2022,38222876,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2023,39390799,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2024,40583164,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.TOTL,Population,2025,41773878,people,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2000,49.0469786434723,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2001,48.5773402967619,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2002,48.0901758696844,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2003,47.5959387182711,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2004,47.0950627552382,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2005,46.5198001674851,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.8903268083098,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.2698622627776,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2008,44.6552786312949,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.0686433577556,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.5241835292283,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.0498391258569,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.654997041797,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.3318180304734,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.0599551205541,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.8427177255362,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.684013303431,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.5612919694606,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2018,41.4727578688006,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2019,41.3900254497061,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2020,41.3521086083527,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.3543731237748,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.3080564804707,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.2261185664195,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2024,41.1284265424891,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.0014.TO.ZS,Ages 0–14,2025,41.0204008473956,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.75108354427038,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.75216523561889,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.75570736785056,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.76037955891812,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.76365861449116,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.76473080289082,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.76370776851332,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.76075437941106,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.75713459897693,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.75371071432476,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.7517393689491,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.75377885880191,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.75664246031045,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.75006420370081,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.73033998295988,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.69658134072569,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.65747059781663,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.62395533469807,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.59535360556385,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.57211420533341,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.54660433406646,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.5188817823842,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.50407638745023,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.50752339397838,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.52303760097367,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.54534547337627,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2000,26.6054859383233,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2001,27.1033603053549,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2002,27.5777619268614,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2003,28.0277061455611,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2004,28.4506523754813,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2005,28.8523786558834,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2006,29.2379493450977,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2007,29.6091538946366,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2008,29.9646637170333,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2009,30.3031502248211,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2010,30.6232848305331,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2011,30.9237389467026,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2012,31.2031839858628,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2013,31.4427187944215,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2014,31.8626162180918,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2015,32.3883178702702,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2016,32.9512008005236,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2017,33.5586912522175,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2018,34.2106045810864,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2019,34.9067561732024,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2020,35.7025604580302,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2021,36.0704951256305,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2022,36.3226310308295,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2023,36.5707979836506,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2024,36.8077517596594,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.URB.TOTL.IN.ZS,Urban population,2025,37.0336664607078,% of population,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2000,62.761,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2001,63.286,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.807,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2003,64.407,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2004,64.881,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2005,65.356,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2006,65.8,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2007,66.23,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2008,66.609,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2009,66.905,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2010,67.223,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2011,67.412,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2012,67.569,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2013,67.961,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2014,68.003,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2015,66.761,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2016,67.105,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2017,67.12,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.915,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.567,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.435,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.019,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.952,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2023,69.295,years,World Bank WDI
+YE,YEM,887,Yemen,SP.DYN.LE00.IN,Life expectancy at birth,2024,69.439,years,World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2000,92.9,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2001,88.2,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2002,83.5,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2003,79,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2004,74.7,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2005,70.6,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2006,66.9,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2007,63.4,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2008,60.2,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2009,57.5,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2010,55,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2011,53.1,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2012,51.6,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2013,49.6,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2014,48.7,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2015,49.3,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2016,47.9,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2017,47.5,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2018,47.3,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2019,46.1,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2020,43.4,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2021,42.6,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2022,41.1,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2023,39.5,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.DYN.MORT,Under-five mortality,2024,38.1,"per 1,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2000,241,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2001,231,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2002,218,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2003,205,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2004,194,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2005,181,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2006,171,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2007,161,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2008,153,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2009,149,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2010,144,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2011,140,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2012,137,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2013,135,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2014,134,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2015,135,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2016,134,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2017,142,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2018,134,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2019,131,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2020,135,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2021,156,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2022,125,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.STA.MMRT,Maternal mortality ratio,2023,118,"per 100,000 live births",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2000,94,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2001,87,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2002,76,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2003,66,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2004,61,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2005,54,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2006,49,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2007,47,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2008,45,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2009,45,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2010,45,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2011,42,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2012,47,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2013,48,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2014,43,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2015,33,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2016,40,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2017,40,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2018,39,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2019,39,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2020,33,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2021,34,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2022,36,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2023,38,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.TBS.INCD,Tuberculosis incidence,2024,40,"per 100,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2006,0.61,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2007,0.6,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2008,0.59,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2009,0.61,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2010,0.6,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2011,0.59,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2012,0.57,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2013,0.55,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2014,0.54,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2021,0.41,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2022,0.48,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.BEDS.ZS,Hospital beds,2023,0.46,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2004,0.305,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2008,0.275,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2009,0.275,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2014,0.27,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2020,0.176,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2021,0.174,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2022,0.165,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.MED.PHYS.ZS,Physicians,2023,0.098,"per 1,000 people",World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.66606569,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.94514799,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.83237982,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.75758314,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.5144043,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.20585251,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.52930164,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.82077599,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.76191616,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.98619986,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.15932894,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.7695322,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.19593525,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.96083164,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.8377471,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.49017286,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.71249437,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.14723873,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.08948231,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.97374439,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.6478138,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.44125366,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.81763458,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.69559193,% of GDP,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2000,43.4185272650508,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2001,43.7166842861444,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2002,44.0194283654926,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2003,44.9249753275396,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2004,45.8273231512099,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2005,46.737084522042,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2006,47.6441864752994,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2007,48.5478342567652,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2008,49.4478001068261,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2009,50.3438521211975,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2010,51.235755853278,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2011,52.1227789441392,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2012,53.0047122525844,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2013,53.8818214244113,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2014,54.7529231819499,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2015,55.6182996414083,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2016,56.4772672906306,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2017,57.3296474501288,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2018,58.1748003487901,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2019,59.0129962088495,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2020,59.8436190728003,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2021,60.6660832932611,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2022,61.480658139543,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2023,62.2859746985692,% of population,World Bank WDI
+YE,YEM,887,Yemen,SH.STA.BASS.ZS,Basic sanitation access,2024,63.0827307655577,% of population,World Bank WDI

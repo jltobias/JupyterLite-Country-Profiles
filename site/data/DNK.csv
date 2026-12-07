@@ -1,0 +1,323 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2000,5339616,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2001,5358783,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2002,5375931,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2003,5390574,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2004,5404523,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2005,5419432,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2006,5437272,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2007,5461438,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2008,5493621,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2009,5523095,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2010,5547683,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2011,5570572,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2012,5591572,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2013,5614932,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2014,5643475,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2015,5683483,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2016,5728010,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2017,5764980,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2018,5793636,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2019,5814422,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2020,5831404,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2021,5856733,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2022,5903037,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2023,5946952,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2024,5976992,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.TOTL,Population,2025,6009169,people,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.4996287683941,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.6578669813623,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.7708369799695,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.8346220996266,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.833084347809,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2005,18.7654631021793,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.6671068263993,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.5297752108491,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.3659798970232,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.190304739685,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2010,17.9921726610924,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2011,17.7845423561112,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2012,17.5611348989206,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2013,17.3294991881603,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2014,17.1096783475797,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.9156945448045,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.7748652674723,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.6698524657044,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.552020172513,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.4286530578059,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.3064495938459,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.1739311718656,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.0362862106758,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.8669526161681,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.6963833177301,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.5619810189309,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2000,14.8179045532594,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2001,14.8038992854408,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.817030784647,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.8698837174681,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.9629722691678,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2005,15.0928272794378,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2006,15.2481599729283,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2007,15.4557349146506,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2008,15.735788408074,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2009,16.1019309009513,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2010,16.5574489274022,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2011,17.0763558660448,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2012,17.6035443304634,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2013,18.0533476868912,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2014,18.4155552098464,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.7039395633233,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.9425702764271,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2017,19.1822684091773,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.4403886413888,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.7143802297606,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2020,20.0008145375227,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2021,20.2481262517018,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2022,20.4007400764725,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.6001829312424,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.8660704666167,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.POP.65UP.TO.ZS,Ages 65+,2025,21.1189674580971,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2000,85.0999984741211,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2001,85.188307882087,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2002,85.3000030517578,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2003,85.4199981689453,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2004,85.7130276911593,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2005,86.0059706832865,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2006,86.2501288149818,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2007,86.4251464366349,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2008,86.583137512207,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2009,86.7617653139929,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2010,86.8652420043945,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2011,87.1567653955846,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2012,87.2336196899414,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2013,87.5436524760432,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2014,87.6823985731907,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2015,87.7254056577329,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2016,87.6999969482422,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2017,88.0161943799509,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2018,88.1059762310689,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2019,88.2096490810669,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2020,88.2394485473632,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2021,88.2616449318149,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2022,88.3880239837703,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2023,88.552638542867,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2024,88.6960552688405,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.URB.TOTL.IN.ZS,Urban population,2025,88.8458435892689,% of population,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.5926829268293,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2001,76.7926829268293,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2002,76.8951219512195,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.1439024390244,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2004,77.4926829268293,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2005,77.8439024390244,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.0951219512195,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2007,78.1951219512195,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.4463414634146,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.5975609756098,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.1,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.8,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.0512195121951,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.3,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2014,80.7,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.7024390243902,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2016,80.8536585365854,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.1024390243903,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2018,80.9536585365854,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.4512195121951,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.6024390243903,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.4048780487805,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.3048780487805,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.7536585365854,years,World Bank WDI
+DK,DNK,208,Denmark,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.2536585365854,years,World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2000,5.6,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2001,5.5,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2002,5.4,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2003,5.2,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2004,5,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2005,4.8,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2006,4.6,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2007,4.5,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2008,4.3,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2009,4.2,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2010,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2011,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2012,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2013,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2014,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2015,4.1,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2016,4,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2017,3.9,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2018,3.9,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2019,3.8,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2020,3.7,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2021,3.7,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2022,3.8,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2023,3.9,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.DYN.MORT,Under-five mortality,2024,4,"per 1,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2000,9,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2001,9,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2002,9,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2003,8,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2004,8,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2005,8,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2006,7,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2007,7,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2008,7,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2009,7,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2010,7,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2013,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2019,4,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2020,4,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2021,8,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2022,6,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2000,16,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2001,13,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2002,10,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2003,10,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2004,9.1,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2005,10,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2006,8.5,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2007,8.7,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2008,8,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2009,7,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2010,7.8,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2011,8.3,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2012,7.8,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2013,7.5,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2014,6.5,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2015,7,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2016,6.3,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2017,5.4,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2018,5.7,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2019,5.4,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2020,4.3,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2021,4,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2022,4.2,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2023,3.5,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.TBS.INCD,Tuberculosis incidence,2024,3.2,"per 100,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2000,4.29,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2001,4.22,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2002,4.29,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2003,4.13,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2004,3.97,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2005,3.86,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2006,3.79,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2007,3.69,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2008,3.57,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2009,3.49,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2010,3.5,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2011,3.13,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2013,3.07,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2015,2.53,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2016,2.6,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2017,2.61,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2018,2.61,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2019,2.59,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2020,2.59,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2021,2.51,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2022,2.48,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.BEDS.ZS,Hospital beds,2023,2.43,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2000,2.913,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2001,2.933,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2002,3.037,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2003,3.081,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2004,3.227,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2005,3.335,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2006,3.424,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2007,3.458,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2008,3.579,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2009,3.651,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2010,3.726,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2011,3.789,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2012,3.837,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2013,3.849,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2014,3.877,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2015,3.93,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2016,3.999,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2017,4.109,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2018,4.196,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2019,4.251,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2020,4.377,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.MED.PHYS.ZS,Physicians,2021,4.498,"per 1,000 people",World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,8.11006165,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.44370651,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.69506168,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.89037418,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.98551464,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.06716251,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,9.15257931,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.30215549,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.46797943,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.62873173,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.59621811,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.39758492,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.53344631,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.29778957,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.31388664,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.3754549,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.28229332,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.1137991,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.14163208,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.18468761,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.69237614,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.65575886,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.47411346,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.5572958,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,9.38812923,% of GDP,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2000,99.5972376023296,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2001,99.5972416304782,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2002,99.5972442699568,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2003,99.5972440111371,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2004,99.5972402944734,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2005,99.597236324295,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2006,99.5972374048181,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2007,99.5972334856175,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2008,99.5972323943496,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2009,99.5972316699416,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2010,99.5972300585554,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2011,99.5972309188778,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2012,99.5972365782487,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2013,99.5972308171769,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2014,99.5972357033725,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2015,99.5972338246899,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2016,99.5972301475052,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2017,99.5972303913109,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2018,99.5972321137483,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2019,99.5972264992143,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2020,99.5972310070963,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2021,99.5972289739284,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2022,99.5972313839473,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2023,99.5972246130908,% of population,World Bank WDI
+DK,DNK,208,Denmark,SH.STA.BASS.ZS,Basic sanitation access,2024,99.5972261435858,% of population,World Bank WDI

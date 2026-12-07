@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2000,11315942,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2001,11593058,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2002,11880440,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2003,12181574,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2004,12500737,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2005,12840031,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2006,13198701,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2007,13576343,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2008,13976417,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2009,14395788,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2010,14826463,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2011,15265022,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2012,15709577,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2013,16161816,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2014,16621538,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2015,17085587,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2016,17557739,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2017,18039715,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2018,18528081,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2019,19025752,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2020,19533888,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2021,20047258,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2022,20568728,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2023,21104482,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2024,21655286,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.TOTL,Population,2025,22216120,people,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.1694969804547,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2001,46.1252783292692,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.0968196464104,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.061498292421,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2004,46.0347377918598,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2005,46.0378387700996,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2006,46.0520564126749,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2007,46.0718361343699,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2008,46.1322760285316,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2009,46.2041987559139,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2010,46.2252156836057,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2011,46.1977766491992,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2012,46.1112192899911,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2013,45.951684697799,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2014,45.7217647368132,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2015,45.4289835052199,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2016,45.0660446655461,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2017,44.6414563644714,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2018,44.1768929011051,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2019,43.668681269471,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2020,43.1180685360249,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2021,42.536827230936,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.9334292329599,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.3160806004127,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.705553369279,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.1264766333292,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.31076281585749,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.46603530034805,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.6044750867813,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.73192331302999,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.84605723646534,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.93747865805469,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.00034836762907,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.01672600640688,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.91511272470216,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.74329282981939,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.59881517257353,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.47653598283265,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.369813840309,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.26474770114781,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.16478836074014,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.06993549592414,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.97776097480433,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.89717991664502,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.82687397577763,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.76517585218182,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.70765099880912,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.65376192594518,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.61321944653068,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.59256771636073,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.58611915815843,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.58857988227872,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2000,14.6770603287659,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2001,14.780400724713,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2002,14.8722487440558,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2003,14.9551384691108,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2004,15.0316039821946,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2005,15.1041793656241,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2006,15.1753987017157,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2007,15.2477960727861,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2008,15.3238029928378,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2009,15.4015312766848,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2010,15.4776969380518,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2011,15.5523153908723,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2012,15.6253133040464,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2013,15.6966173464742,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2014,15.766154187056,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2015,15.8338504946918,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2016,15.899632938282,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2017,15.9634281867266,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2018,16.0221486554255,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2019,16.1383746619001,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2020,16.2961471756409,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2021,16.4881925800694,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2022,16.7146031979436,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2023,16.9748746665356,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2024,17.268503531213,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.URB.TOTL.IN.ZS,Urban population,2025,17.5949868386317,% of population,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2000,46.17,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2001,47.205,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2002,48.176,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2003,49.601,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2004,51.073,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.469,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2006,53.652,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.687,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.715,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.714,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.787,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2011,58.859,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2012,59.87,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2013,60.816,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2014,61.651,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2015,62.324,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.163,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.914,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.464,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2019,64.995,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2020,65.216,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.782,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.037,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2023,67.353,years,World Bank WDI
+MW,MWI,454,Malawi,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.561,years,World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2000,171,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2001,239,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2002,143.2,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2003,130,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2004,118.7,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2005,109.7,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2006,102.7,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2007,96.9,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2008,91,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2009,85.3,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2010,80.1,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2011,74,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2012,67.9,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2013,62.9,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2014,60,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2015,57.4,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2016,55.8,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2017,53.8,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2018,52,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2019,51.3,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2020,50.4,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2021,50,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2022,50.1,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2023,49.6,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.DYN.MORT,Under-five mortality,2024,48.8,"per 1,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2000,506,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2001,447,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2002,404,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2003,346,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2004,304,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2005,283,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2006,286,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2007,333,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2008,430,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2009,512,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2010,517,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2011,486,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2012,447,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2013,410,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2014,367,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2015,354,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2016,312,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2017,284,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2018,267,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2019,260,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2020,256,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2021,286,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2022,239,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.STA.MMRT,Maternal mortality ratio,2023,225,"per 100,000 live births",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2000,386,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2001,395,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2002,401,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2003,403,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2004,402,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2005,398,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2006,392,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2007,383,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2008,371,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2009,356,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2010,338,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2011,316,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2012,291,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2013,261,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2014,228,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2015,197,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2016,176,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2017,162,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2018,153,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2019,146,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2020,138,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2021,132,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2022,125,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2023,119,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.TBS.INCD,Tuberculosis incidence,2024,113,"per 100,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2000,9.3,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2001,8.6,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2002,7.9,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2003,7.3,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2004,6.8,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2005,6.2,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2006,5.7,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2007,5.2,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2008,4.9,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2009,4.3,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2010,4.1,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2011,3.8,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2012,3.5,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2013,3.2,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2014,2.9,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2015,2.5,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2016,2.2,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.8,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.4,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2019,1.2,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2020,1,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.87,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.78,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.65,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.58,"per 1,000 uninfected population",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.BEDS.ZS,Hospital beds,2007,1.1,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.BEDS.ZS,Hospital beds,2011,1.3,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2003,0.021,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2004,0.021,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2008,0.018,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2009,0.018,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2013,0.012,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2016,0.031,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2018,0.15,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2020,0.049,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.MED.PHYS.ZS,Physicians,2022,0.054,"per 1,000 people",World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.35247517,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.06040049,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.69725966,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.32019806,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.07199907,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.30046511,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.91223288,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.44258356,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.10668802,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.87333822,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.14304781,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.32226658,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.02199793,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.22379494,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.89776182,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.62879086,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.72703791,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.58438921,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.88249922,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.37021732,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.03859568,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.5164628,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.62527609,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.53459597,% of GDP,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2000,9.3511917456521,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2001,9.35302758911489,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2002,9.35480608724583,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2003,9.35670106577719,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2004,9.35853844568126,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2005,11.6430173155279,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2006,13.9195182666637,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2007,16.1881872542677,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2008,18.4488656297589,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2009,20.7030011916433,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2010,22.950220782325,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2011,25.1902507973083,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2012,27.4226021008412,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2013,29.6470619671529,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2014,31.8630595478382,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2015,34.0704035850355,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2016,36.2684898070789,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2017,38.4570661478088,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2018,40.6356741988533,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2019,42.8038384563156,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2020,44.9611479828173,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2021,47.1071277327455,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2022,49.2412879464451,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2023,49.23687867184,% of population,World Bank WDI
+MW,MWI,454,Malawi,SH.STA.BASS.ZS,Basic sanitation access,2024,49.2322090448262,% of population,World Bank WDI

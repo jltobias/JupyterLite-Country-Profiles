@@ -1,0 +1,260 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2000,88613,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2001,90335,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2002,92264,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2003,94175,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2004,96085,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2005,98035,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2006,100017,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2007,102068,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2008,104222,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2009,106467,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2010,108704,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2011,110647,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2012,112284,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2013,113838,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2014,115326,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2015,116815,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2016,118478,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2017,120275,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2018,122084,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2019,123921,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2020,126099,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2021,128377,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2022,130469,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2023,132530,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2024,134518,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.TOTL,Population,2025,136488,people,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2000,40.1368873641565,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.7533611189523,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2002,39.3392872626376,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.881337934696,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2004,38.434919263773,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2005,38.0199009542462,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2006,37.618416777064,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2007,37.2658423795901,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2008,36.9992084242846,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.7935604459598,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.6095083897557,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2011,36.3654849861045,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.0567845819529,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2013,35.7409839377715,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2014,35.4311454869436,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2015,35.166716603176,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2016,35.0187376559361,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2017,34.9991062112085,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2018,35.0608395073863,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2019,35.1362365387486,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2020,35.1798983338488,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2021,35.165956518691,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2022,35.0797318893066,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2023,34.9289408853056,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2024,34.6938699653578,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.0014.TO.ZS,Ages 0–14,2025,34.3644336336028,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.41315608319321,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.39626609988432,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.39677447325067,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.40430050438014,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.42823244123662,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.46354126821407,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.50338690729122,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.54665517106243,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.58128043368754,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.59641954784112,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.60244333235208,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.60333491493256,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.60024580527947,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.60993864114513,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.63879940863548,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.68403030432735,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.73866878238998,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.79299020158055,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.84531898249968,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.89281837952558,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.93024528346775,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.9574845961504,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.01552865250999,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.11829729760319,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.23660774022807,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.37509387237753,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2000,43.3274808848011,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2001,43.4777440627131,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2002,43.4985457088421,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2003,43.510668313316,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2004,43.5238025326975,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2005,43.5443274444527,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2006,43.7349826427011,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2007,44.6212141757087,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2008,45.9461325515373,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2009,47.3510238975116,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2010,48.4603839564718,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2011,49.1228169536795,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2012,49.5800786695548,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2013,49.9687043258795,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2014,50.3909308922385,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2015,50.9541970402064,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2016,51.7710553002321,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2017,52.9734697275451,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2018,54.5004023142497,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2019,56.2846727145489,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2020,58.4123714112748,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2021,59.6364645301985,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2022,60.5739126559419,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2023,61.5244676194408,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2024,62.4620431275642,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.URB.TOTL.IN.ZS,Urban population,2025,63.3850857782871,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2000,64.674,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2001,64.918,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2002,65.123,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2003,65.287,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2004,65.416,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2005,65.517,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2006,65.601,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2007,65.677,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2008,65.746,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2009,65.808,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2010,65.859,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2011,65.896,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2012,65.908,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.898,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.869,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.831,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.799,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.787,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.807,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2019,65.866,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2020,65.205,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.148,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.269,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.473,years,World Bank WDI
+KI,KIR,296,Kiribati,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.6,years,World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2000,65.8,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2001,64.1,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2002,62.5,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2003,61.4,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2004,60.7,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2005,60.1,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2006,59.7,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2007,59.2,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2008,58.7,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2009,58.2,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2010,57.7,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2011,57.5,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2012,57.4,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2013,57.7,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2014,58,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2015,58.6,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2016,59.1,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2017,59.6,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2018,59.6,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2019,59.1,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2020,58.3,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2021,57.2,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2022,55.9,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2023,54.5,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.DYN.MORT,Under-five mortality,2024,53.1,"per 1,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2000,119,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2001,113,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2002,109,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2003,105,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2004,106,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2005,104,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2006,102,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2007,101,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2008,100,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2009,99,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2010,102,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2011,98,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2012,98,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2013,93,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2014,91,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2015,90,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2016,88,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2017,90,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2018,87,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2019,89,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2020,89,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2021,122,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2022,86,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.MMRT,Maternal mortality ratio,2023,80,"per 100,000 live births",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2000,1280,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2001,908,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2002,888,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2003,1220,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2004,1260,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2005,1280,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2006,1320,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2007,1060,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2008,974,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2009,742,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2010,704,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2011,809,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2012,784,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2013,888,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2014,870,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2015,1010,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2016,1010,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2017,718,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2018,582,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2019,715,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2020,655,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2021,547,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2022,588,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2023,908,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.TBS.INCD,Tuberculosis incidence,2024,945,"per 100,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.BEDS.ZS,Hospital beds,2010,1.32,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.BEDS.ZS,Hospital beds,2016,1.86,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.PHYS.ZS,Physicians,2008,0.24,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.PHYS.ZS,Physicians,2010,0.377,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.PHYS.ZS,Physicians,2011,0.136,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.MED.PHYS.ZS,Physicians,2013,0.193,"per 1,000 people",World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.77379847,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,11.90547657,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,11.4402895,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,10.05060768,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,12.17176056,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,11.36301994,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,11.30852318,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,10.9454546,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,13.51428604,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,12.73888874,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.76666641,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.98947382,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.94999981,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.7081337,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.9549551,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.21568632,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.04265118,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.68424225,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.89694214,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.16600227,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,13.65645027,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,11.83228588,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,10.52553844,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.94525623,% of GDP,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2000,29.4332516112154,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2001,30.4939861959849,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2002,31.411410840326,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2003,32.3289642125859,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2004,33.2463631405513,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2005,34.163338666221,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2006,35.2022104813693,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2007,36.3306938222446,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2008,37.1173607941238,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2009,37.8765617583736,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2010,38.6081785659638,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2011,39.3118291707544,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2012,39.9871295227772,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2013,40.6328916636928,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2014,41.2494292871662,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2015,41.8362047246118,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2016,42.3903837205277,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2017,42.9115121446096,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2018,43.4001999878848,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2019,43.8567170359075,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2020,44.2810965836604,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2021,44.6738091395008,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2022,45.0352022161591,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2023,45.1052498687683,% of population,World Bank WDI
+KI,KIR,296,Kiribati,SH.STA.BASS.ZS,Basic sanitation access,2024,45.1735078207297,% of population,World Bank WDI

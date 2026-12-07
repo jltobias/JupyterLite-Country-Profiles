@@ -1,0 +1,296 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2000,11925546,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2001,12295001,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2002,12680897,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2003,13082532,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2004,13500533,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2005,13932123,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2006,14373707,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2007,14816307,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2008,15258093,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2009,15710066,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2010,16176498,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2011,16661908,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2012,17172287,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2013,17695409,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2014,18229461,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2015,18777487,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2016,19334856,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2017,19894407,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2018,20438288,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2019,20961952,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2020,21478690,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2021,21995243,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2022,22509038,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2023,23025776,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2024,23548781,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.TOTL,Population,2025,24074580,people,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.5509271672311,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2001,46.2995326311889,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.0448360255917,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.817376942017,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.6238525684929,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.4655028000577,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.3759492940826,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.3718981852866,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.4345113770115,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.5152303470663,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.5854907533139,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2011,45.6294501205984,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2012,45.6317903375363,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2013,45.6185499866095,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2014,45.5777738025277,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2015,45.4828779804241,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2016,45.3293871267877,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2017,45.122536198239,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2018,44.8544883015642,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2019,44.5027699590484,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2020,44.0467375814525,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2021,43.5166435760678,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2022,42.9683169274423,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2023,42.4012506679471,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2024,41.8020300074131,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.0014.TO.ZS,Ages 0–14,2025,41.1699311057555,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.94366827915754,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.89887329004691,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.85967163283763,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.82495773753888,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.79361922993636,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.76554037150187,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.74056302942588,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.72033046832556,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.70720266287537,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.70124271601541,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.70027542426055,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.70084614559149,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.69625414483231,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.66998914803269,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.62943594437597,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.5964842899372,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.57349738145185,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.5594856886159,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.55480791737547,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.55918669789944,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.56884154873602,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.57917814320124,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.59465547584363,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.62071297835956,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.65177208111112,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.68420882108847,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2000,18.0003503329444,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2001,18.8591452143893,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2002,19.725053583448,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2003,20.563327262892,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2004,21.3392180754924,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2005,22.0179778440204,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2006,22.5528306908743,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2007,22.9741760828193,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2008,23.3633747838557,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2009,23.7452325601116,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2010,24.115092498158,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2011,24.4682976845657,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2012,24.8001912059054,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2013,25.106116148748,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2014,25.3814155996643,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2015,25.621432645225,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2016,25.821510372001,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2017,25.9769918665632,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2018,26.0832202154822,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2019,26.1187254401157,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2020,26.3578373628627,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2021,26.8114307743017,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2022,27.2791369742712,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2023,27.7872478365158,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2024,28.3352514896662,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.URB.TOTL.IN.ZS,Urban population,2025,28.9226360719085,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2000,50.808,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2001,51.188,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.447,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2003,51.959,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2004,52.6,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2005,53.271,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2006,53.784,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.377,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.199,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2009,55.791,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2010,56.343,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.001,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2012,57.457,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2013,57.903,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2014,58.331,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2015,58.778,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2016,59.173,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2017,59.578,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2018,59.972,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2019,60.184,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2020,60.454,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.046,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2022,60.7,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2023,61.092,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SP.DYN.LE00.IN,Life expectancy at birth,2024,61.292,years,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2000,176,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2001,171.9,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2002,167.3,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2003,162.3,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2004,156.8,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2005,150.8,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2006,144.4,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2007,138.1,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2008,132.1,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2009,126.5,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2010,121.3,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2011,116.6,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2012,112.3,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2013,108.2,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2014,104.3,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2015,100.8,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2016,97.4,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2017,94.1,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2018,91,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2019,88.1,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2020,85.1,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2021,82.4,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2022,79.8,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2023,77.4,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.DYN.MORT,Under-five mortality,2024,74.9,"per 1,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2000,524,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2001,513,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2002,508,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2003,495,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2004,481,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2005,467,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2006,463,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2007,453,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2008,429,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2009,419,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2010,404,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2011,388,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2012,376,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2013,361,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2014,344,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2015,328,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2016,313,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2017,298,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2018,286,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2019,274,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2020,334,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2021,354,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2022,316,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.MMRT,Maternal mortality ratio,2023,242,"per 100,000 live births",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2000,93,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2001,91,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2002,89,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2003,87,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2004,85,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2005,84,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2006,82,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2007,80,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2008,79,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2009,77,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2010,76,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2011,74,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2012,73,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2013,71,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2014,70,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2015,68,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2016,67,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2017,66,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2018,64,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2019,63,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2020,62,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2021,61,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2022,59,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2023,58,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.TBS.INCD,Tuberculosis incidence,2024,57,"per 100,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.89,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.8,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.73,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.64,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.57,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.51,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.44,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.38,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.36,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.31,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.29,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.25,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.23,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.21,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.17,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.19,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.17,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.16,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.17,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.14,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.13,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.14,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.13,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.14,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.13,"per 1,000 uninfected population",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.BEDS.ZS,Hospital beds,2020,0.2,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2001,0.04,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2004,0.052,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2008,0.031,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2009,0.043,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2010,0.044,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2011,0.037,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2012,0.046,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2013,0.045,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2014,0.047,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2015,0.063,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2016,0.062,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2017,0.082,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2018,0.082,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2019,0.091,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2020,0.096,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2021,0.101,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.MED.PHYS.ZS,Physicians,2022,0.148,"per 1,000 people",World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.0211668,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.95983911,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.17985535,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.42266035,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.23083639,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.83784914,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.17043304,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.77535009,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.96721601,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.19683933,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.28967237,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.64868164,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.60267258,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.56331587,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.00027227,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.13192415,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.95284653,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.12075186,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.94427681,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.35001135,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.89469957,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.08691931,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.41435528,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,7.79943228,% of GDP,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2000,8.8416258208353,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2001,9.13087025476494,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2002,10.0598427351821,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2003,11.0080883489168,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2004,11.9759949734472,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2005,12.9610876994314,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2006,13.9636797865369,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2007,14.9188541884319,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2008,15.8385590424802,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2009,16.7713190117343,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2010,17.717348101652,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2011,18.6760821491649,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2012,19.6465931645733,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2013,20.6283173579476,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2014,21.6210077487698,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2015,22.623723352134,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2016,23.6358671659231,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2017,24.6558918981723,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2018,25.6835548762607,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2019,26.7185691114763,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2020,27.7597483878875,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2021,28.8068022658045,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2022,29.8585926182987,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2023,30.9150753845811,% of population,World Bank WDI
+BF,BFA,854,Burkina Faso,SH.STA.BASS.ZS,Basic sanitation access,2024,31.7963485938203,% of population,World Bank WDI

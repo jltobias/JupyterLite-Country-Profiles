@@ -1,0 +1,306 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2000,20130327,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2001,20284307,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2002,21378117,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2003,22733049,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2004,23560654,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2005,24404567,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2006,25424094,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2007,25909852,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2008,26482622,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2009,27466101,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2010,28284089,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2011,29347708,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2012,30560034,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2013,31622704,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2014,32792523,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2015,33831764,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2016,34700612,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2017,35688935,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2018,36743039,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2019,37856121,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2020,39068979,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2021,40000412,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2022,40578842,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2023,41454761,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2024,42647492,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.TOTL,Population,2025,43844111,people,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2000,50.0249300470877,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2001,50.1686895194398,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2002,50.2378974724481,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2003,50.2402911285679,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2004,50.1769146598586,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2005,50.0495665421968,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2006,49.8559368554896,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2007,49.5860532125,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2008,49.2514090938579,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2009,48.8782053353369,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2010,48.4673299618618,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2011,48.0397975201334,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2012,47.6053053475006,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2013,47.161386009242,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2014,46.7130662681856,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2015,46.2593370280565,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2016,45.801448689147,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2017,45.3646045386981,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2018,44.9596071789272,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2019,44.5768321059625,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2020,44.2241042439322,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2021,43.90812524631,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2022,43.5798414355935,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2023,43.2262038611198,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2024,42.8875055536677,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.0014.TO.ZS,Ages 0–14,2025,42.5609240593232,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.26197021041933,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.26194811585133,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.26397395055888,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.26675269120301,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.2686467503968,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.26974934650551,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.2717800234734,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.27621524044213,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.28356920247549,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.29354363572652,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.30661490116607,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.32214045471626,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.33791133871121,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.34976901406028,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.35653566515757,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.35669506261475,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.35549736125691,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.35973702156897,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.36712047688815,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.37615338349114,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.37073382439812,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.35254951873996,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.35514236704931,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.37753752819851,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.400970026561,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.42557886023075,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2000,18.5581995230666,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2001,18.7412381251552,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2002,18.9412480133309,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2003,19.1600346409089,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2004,19.3993593959593,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2005,19.7059095753667,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2006,20.1104530189181,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2007,20.5906579215423,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2008,21.1241481349633,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2009,21.6885475109053,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2010,22.2614799010924,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2011,22.8205691572485,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2012,23.3434391310979,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2013,23.8077136743646,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2014,24.1910166387726,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2015,24.4649118421568,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2016,24.6588345720126,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2017,24.8352821238871,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2018,24.9991645191406,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2019,25.1437258839803,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2020,25.2622103446137,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2021,25.3478620272481,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2022,25.3939250580909,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2023,25.4730529631167,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2024,25.7007352636188,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.URB.TOTL.IN.ZS,Urban population,2025,25.9401644699898,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2000,55.005,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2001,55.511,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2002,56.225,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2003,57.171,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2004,57.81,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2005,58.247,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2006,58.553,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2007,58.956,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2008,59.708,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.248,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2010,60.702,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.25,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.735,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.188,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.26,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2015,62.27,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2016,62.646,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2017,62.406,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2018,62.443,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2019,62.941,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.454,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.417,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2022,65.617,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.035,years,World Bank WDI
+AF,AFG,004,Afghanistan,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.289,years,World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2000,131.7,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2001,127.5,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2002,123.1,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2003,118.5,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2004,113.9,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2005,109.3,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2006,104.8,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2007,100.4,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2008,96.1,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2009,91.9,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2010,88,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2011,84.3,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2012,80.8,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2013,77.6,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2014,74.6,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2015,71.9,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2016,69.4,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2017,67.1,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2018,64.8,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2019,62.7,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2020,60.7,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2021,58.7,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2022,56.8,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2023,54.9,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.DYN.MORT,Under-five mortality,2024,53,"per 1,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2000,1372,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2001,1311,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2002,1263,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2003,1201,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2004,1166,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2005,1108,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2006,1069,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2007,1032,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2008,955,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2009,925,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2010,893,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2011,838,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2012,810,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2013,778,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2014,755,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2015,741,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2016,702,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2017,659,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2018,629,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2019,601,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2020,634,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2021,660,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2022,551,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.MMRT,Maternal mortality ratio,2023,521,"per 100,000 live births",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2000,148,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2001,175,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2002,197,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2003,215,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2004,228,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2005,237,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2006,242,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2007,241,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2008,235,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2009,229,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2010,218,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2011,204,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2012,194,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2013,194,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2014,197,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2015,200,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2016,204,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2017,209,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2018,212,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2019,213,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2020,205,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2021,206,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2022,206,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2023,204,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.TBS.INCD,Tuberculosis incidence,2024,203,"per 100,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2011,0.45,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2012,0.46,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2013,0.46,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2014,0.46,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2015,0.44,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2016,0.45,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2017,0.42,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2018,0.4,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2019,0.38,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2020,0.33,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2021,0.36,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2022,0.36,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.BEDS.ZS,Hospital beds,2023,0.35,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2001,0.202,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2006,0.166,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2007,0.182,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2008,0.183,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2009,0.22,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2010,0.244,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2011,0.258,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2012,0.246,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2013,0.29,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2014,0.304,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2015,0.29,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2016,0.284,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2017,0.245,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2018,0.303,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2019,0.214,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2020,0.253,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.MED.PHYS.ZS,Physicians,2023,0.317,"per 1,000 people",World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,9.44339085,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.94125843,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.80847359,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.94828892,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,10.62276554,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.90467453,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,10.25649548,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.81848717,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.56967163,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.56190777,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.89716864,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.80596447,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.52887821,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.10534763,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,11.81859016,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,12.62081718,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,14.20841885,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,14.83131981,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,15.53361416,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,21.50844383,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,23.0881691,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,14.9857626,% of GDP,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2000,22.298273284655,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2001,22.3095245309963,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2002,23.7347094449173,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2003,25.160116505547,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2004,26.592743290922,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2005,28.0329173729232,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2006,29.4737113537171,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2007,30.8753174900848,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2008,32.2737202067488,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2009,33.6691080892303,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2010,35.0616668763216,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2011,36.4517450288191,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2012,37.8393855148321,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2013,39.2247837532389,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2014,40.6081362553092,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2015,41.9898186307368,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2016,43.3698641937307,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2017,44.7508111861658,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2018,46.1335435081079,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2019,47.5183902057843,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2020,48.9056813120247,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2021,50.2966403259731,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2022,51.6914397704169,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2023,53.0909369400519,% of population,World Bank WDI
+AF,AFG,004,Afghanistan,SH.STA.BASS.ZS,Basic sanitation access,2024,54.4957993646086,% of population,World Bank WDI

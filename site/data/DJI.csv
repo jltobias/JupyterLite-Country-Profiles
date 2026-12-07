@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2000,747318,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2001,771313,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2002,795574,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2003,813519,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2004,826124,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2005,839167,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2006,855764,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2007,874528,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2008,892734,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2009,911527,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2010,930251,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2011,948558,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2012,966747,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2013,984824,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2014,1002717,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2015,1020313,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2016,1037653,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2017,1054841,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2018,1071882,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2019,1088709,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2020,1105188,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2021,1121248,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2022,1137096,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2023,1152944,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2024,1168722,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.TOTL,Population,2025,1184076,people,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2000,39.5671992597534,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.1284083115415,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2002,38.7299610092839,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.5696584836986,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2004,38.5461737863649,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2005,38.4263799696604,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2006,38.1172262446188,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2007,37.6891521421568,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2008,37.2403970501835,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.7891461251285,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.3643595307291,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2011,35.9408891922735,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2012,35.5177541188366,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2013,35.0719341364883,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2014,34.5776851406303,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2015,34.0336739804354,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2016,33.4449473957094,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2017,32.8238250237832,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2018,32.1897373031733,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.5752877949939,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2020,31.0085564589208,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.4978470418676,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2022,30.0233665407318,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2023,29.5746062144416,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.1700678176675,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.0014.TO.ZS,Ages 0–14,2025,28.8031220955741,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.1642465695684,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.18106916388029,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.20278189081091,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.2468202955309,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.30743526845562,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.36774444180956,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.42010180376833,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.47044546912476,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.52764850876549,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.59243335633503,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.66669658689075,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.74842853490695,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.83735153181156,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.93298501408119,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.03239197480846,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.12368557491672,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.20015168847389,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.26723281861097,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.33377927794291,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.4058145932476,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.47507370914554,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.54105603755815,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.62735776047053,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.73574810907906,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.85081139911801,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.97206050453666,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2000,73.3486361649708,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2001,72.8935327252495,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2002,72.4503357641707,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2003,72.0304414068997,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2004,71.6452457786012,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2005,71.3061450044404,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2006,71.0245352095823,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2007,70.8118125191918,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2008,70.6793730584341,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2009,70.6383251554484,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2010,70.6486554782903,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2011,70.6776532458676,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2012,70.7266311335377,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2013,70.7969331287484,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2014,70.8899032189478,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2015,71.0068853915837,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2016,71.1492236341041,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2017,71.318261933957,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2018,71.5153442785902,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2019,71.7418146554518,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2020,71.9990170519895,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2021,72.2882954556515,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2022,72.6109938538856,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2023,72.8408245988921,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2024,72.9052635052978,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.URB.TOTL.IN.ZS,Urban population,2025,72.9758660686475,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2000,56.734,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2001,57.506,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2002,57.824,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2003,58.041,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2004,58.103,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2005,58.548,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2006,58.962,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2007,59.362,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2008,59.815,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.351,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2010,60.743,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.337,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.719,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.116,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.427,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2015,62.833,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.335,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.71,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.105,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2019,64.381,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2020,64.2,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2021,63.83,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2022,65.54,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2023,65.987,years,World Bank WDI
+DJ,DJI,262,Djibouti,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.202,years,World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2000,98.5,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2001,96.3,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2002,94,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2003,91.6,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2004,89.3,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2005,86.9,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2006,84.6,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2007,82.3,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2008,79.9,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2009,77.7,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2010,75.5,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2011,73.4,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2012,71.3,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2013,69.2,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2014,67.2,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2015,65.2,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2016,63.2,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2017,61.2,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2018,59.4,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2019,57.5,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2020,55.7,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2021,54,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2022,52.1,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2023,50.5,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.DYN.MORT,Under-five mortality,2024,48.9,"per 1,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2000,501,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2001,441,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2002,404,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2003,391,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2004,364,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2005,315,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2006,298,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2007,285,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2008,273,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2009,263,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2010,243,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2011,229,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2012,221,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2013,219,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2014,212,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2015,210,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2016,204,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2017,201,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2018,199,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2019,194,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2020,192,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2021,221,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2022,174,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.MMRT,Maternal mortality ratio,2023,162,"per 100,000 live births",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2000,2700,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2001,2650,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2002,1870,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2003,1780,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2004,1530,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2005,1530,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2006,1350,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2007,1320,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2008,1390,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2009,1320,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2010,1350,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2011,1140,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2012,1020,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2013,889,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2014,651,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2015,691,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2016,600,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2017,454,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2018,433,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2019,389,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2020,366,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2021,392,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2022,462,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2023,477,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.TBS.INCD,Tuberculosis incidence,2024,495,"per 100,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2000,2.7,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2001,2.5,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2002,2.1,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.8,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.7,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.6,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.4,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.2,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.2,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.1,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2010,1,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.81,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.68,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.57,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.49,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.47,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.34,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.33,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.41,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.39,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.41,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.38,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.37,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.4,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.37,"per 1,000 uninfected population",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2012,1.1,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2013,1.07,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2014,1.18,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2015,1.26,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2016,1.44,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2017,1.42,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.BEDS.ZS,Hospital beds,2018,1.4,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.PHYS.ZS,Physicians,2004,0.156,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.PHYS.ZS,Physicians,2005,0.167,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.PHYS.ZS,Physicians,2006,0.216,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.PHYS.ZS,Physicians,2014,0.201,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.MED.PHYS.ZS,Physicians,2022,0.211,"per 1,000 people",World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.39641857,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.1960845,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.75243783,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.27048731,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.53544688,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.80321956,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.21972466,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.05262756,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.6125772,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.63905573,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.35699701,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.37387872,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.29730988,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.91782117,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.95930099,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.3475771,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.74166131,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.47976375,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.530864,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.41347837,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.33861232,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.87128091,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.52554536,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.28316021,% of GDP,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2000,43.8005585471414,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2001,43.8212949493816,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2002,43.8420347636871,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2003,43.8627723780355,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2004,43.883509634259,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2005,45.4139101542283,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2006,46.9402321181691,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2007,48.4620248883816,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2008,49.9792625492526,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2009,51.4914501079009,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2010,53.0040688366127,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2011,54.5173591170882,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2012,56.031031232703,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2013,57.545815952446,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2014,59.060863750812,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2015,60.5779617075524,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2016,62.0957006266769,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2017,63.6147917367826,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2018,65.1354027813767,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2019,66.6577106028334,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2020,66.7421157146302,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2021,66.8311205695029,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2022,66.9247194918968,% of population,World Bank WDI
+DJ,DJI,262,Djibouti,SH.STA.BASS.ZS,Basic sanitation access,2023,67.0234840121481,% of population,World Bank WDI

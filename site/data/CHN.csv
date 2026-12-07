@@ -1,0 +1,301 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CN,CHN,156,China,SP.POP.TOTL,Population,2000,1262645000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2001,1271850000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2002,1280400000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2003,1288400000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2004,1296075000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2005,1303720000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2006,1311020000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2007,1317885000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2008,1324655000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2009,1331260000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2010,1337705000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2011,1345035000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2012,1354190000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2013,1363240000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2014,1371860000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2015,1379860000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2016,1387790000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2017,1396215000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2018,1402760000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2019,1407745000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2020,1411100000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2021,1412360000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2022,1412175000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2023,1410710000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2024,1408975000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.TOTL,Population,2025,1406585000,people,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2000,24.5440964322175,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2001,23.8063676412849,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2002,22.9283090660666,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2003,22.0429286861472,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2004,21.1864300865381,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2005,20.2944682438603,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2006,19.5921793755655,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2007,19.1700513968524,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.8667349652856,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.6456512442356,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2010,18.4740498241207,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.3420127268756,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.2973601933028,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.3054006638332,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2014,18.3286355819234,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.3181445490203,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.3047480302718,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.3531272310458,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.3284745596771,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.1974813802408,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.9548374596279,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2021,17.5818540220458,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2022,17.1217997582731,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.5896107225921,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.0078123326803,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.4072909264023,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.01747574076251,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.21351682273765,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.40162875834336,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2003,7.57962663220469,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2004,7.73725110121901,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2005,7.88962840533466,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2006,8.05386346846253,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2007,8.21258625792709,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2008,8.35535290441098,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2009,8.49817888668038,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2010,8.66147143784386,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2011,8.85916872860311,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2012,9.08920186808881,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2013,9.3562686156071,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2014,9.6661987378912,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2015,10.053420914992,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2016,10.4907994645602,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2017,10.9809606634325,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2018,11.5162092042497,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2019,12.0613659717192,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2020,12.6452376078587,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2021,13.2057410345267,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2022,13.781930345649,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2023,14.3160774690688,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2024,14.665268836569,% of population,World Bank WDI
+CN,CHN,156,China,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.9114314271952,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2000,36.4320234662299,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2001,37.6597442626953,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2002,39.0897827148438,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2003,40.5302314758301,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2004,41.7600135803223,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2005,42.9899978637695,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2006,44.3430099487305,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2007,45.8892440795898,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2008,46.9895057678223,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2009,48.3417053222656,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2010,49.2340270628041,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2011,51.8300285339355,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2012,53.1003112792969,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2013,54.4900016784668,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2014,55.7502555847168,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2015,57.3297843933105,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2016,58.8399238586426,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2017,60.2402687072754,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2018,61.5001983642578,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2019,62.7099151611328,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2020,63.5234230266258,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2021,64.721076965332,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2022,65.2176361083984,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2023,65.5301448035523,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2024,65.8946980998325,% of population,World Bank WDI
+CN,CHN,156,China,SP.URB.TOTL.IN.ZS,Urban population,2025,66.3429910348272,% of population,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.288,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.675,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.034,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.385,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.727,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.085,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2006,74.404,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.789,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.833,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2009,75.317,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2010,75.668,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2011,75.889,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2012,76.2,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.452,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2014,76.714,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.975,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2016,77.214,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2017,77.235,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2018,77.709,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2019,77.94,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2020,78.019,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.117,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2022,78.202,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.953,years,World Bank WDI
+CN,CHN,156,China,SP.DYN.LE00.IN,Life expectancy at birth,2024,78.017,years,World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2000,36.6,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2001,34.1,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2002,31.4,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2003,28.8,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2004,26.3,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2005,24,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2006,21.9,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2007,20.1,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2008,18.5,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2009,17.1,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2010,15.7,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2011,14.6,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2012,13.5,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2013,12.5,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2014,11.6,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2015,10.7,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2016,10,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2017,9.3,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2018,8.6,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2019,8,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2020,7.5,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2021,7,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2022,6.6,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2023,6.1,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.DYN.MORT,Under-five mortality,2024,5.7,"per 1,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2000,56,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2001,52,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2002,50,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2003,47,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2004,45,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2005,42,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2006,40,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2007,38,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2008,38,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2009,35,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2010,34,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2011,33,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2012,32,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2013,30,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2014,28,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2015,26,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2016,25,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2017,24,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2018,22,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2019,21,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2020,20,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2021,21,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2022,18,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.STA.MMRT,Maternal mortality ratio,2023,16,"per 100,000 live births",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2000,107,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2001,104,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2002,100,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2003,97,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2004,94,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2005,91,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2006,88,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2007,85,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2008,82,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2009,81,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2010,76,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2011,75,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2012,73,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2013,70,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2014,67,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2015,65,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2016,63,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2017,62,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2018,61,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2019,58,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2020,58,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2021,55,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2022,52,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2023,52,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.TBS.INCD,Tuberculosis incidence,2024,49,"per 100,000 people",World Bank WDI
+CN,CHN,156,China,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2000,1.71,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2001,1.69,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2002,1.73,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2003,1.75,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2004,1.82,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2005,1.87,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2006,1.94,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2007,2.02,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2008,2.16,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2009,2.32,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2010,2.51,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2011,2.72,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2012,3.04,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2013,3.32,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2014,3.57,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2015,3.82,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2016,4.05,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2017,4.33,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2018,4.59,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2019,4.82,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2020,5,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2021,5.2,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2022,5.38,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.BEDS.ZS,Hospital beds,2023,5.63,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2000,1.263,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2001,1.28,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2002,1.137,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2003,1.185,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2004,1.215,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2005,1.239,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2006,1.273,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2007,1.294,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2008,1.343,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2009,1.419,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2010,1.46,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2011,1.485,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2012,1.562,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2013,1.658,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2014,1.711,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2015,1.797,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2016,1.888,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2017,2.003,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2018,2.122,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2019,2.255,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2020,2.385,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2021,2.517,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.MED.PHYS.ZS,Physicians,2022,3.112,"per 1,000 people",World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.4535861,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.19752026,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.32156181,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.35460472,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.22949076,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.11230803,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.88655019,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.61737728,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.83627748,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.27631998,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.15821123,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.26719379,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.49046612,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.63882637,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.69880247,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.85367584,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.88338089,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.9695034,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.06933308,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.26516867,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.50441837,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.25590324,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.88078785,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.94388866,% of GDP,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2000,56.8201092570023,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2001,57.5684600392291,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2002,59.7190918918749,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2003,61.8436136467816,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2004,63.9406214031558,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2005,66.007414871417,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2006,68.0323487727096,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2007,70.020980914326,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2008,71.9796237589,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2009,73.906061649452,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2010,75.8010481056182,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2011,77.6512502388913,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2012,79.464667537609,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2013,81.2468005281191,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2014,82.9984761523817,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2015,84.7193121416501,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2016,86.4094766918916,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2017,88.0683084431652,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2018,89.6942189460529,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2019,91.2881339239822,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2020,92.8514975328901,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2021,94.3857583646751,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2022,95.8923648413213,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2023,97.2411682339468,% of population,World Bank WDI
+CN,CHN,156,China,SH.STA.BASS.ZS,Basic sanitation access,2024,97.2718787578263,% of population,World Bank WDI

@@ -1,0 +1,322 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2000,637582,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2001,661316,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2002,710553,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2003,764517,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2004,823741,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2005,888822,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2006,960424,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2007,1039295,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2008,1103496,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2009,1178415,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2010,1228543,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2011,1195020,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2012,1208964,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2013,1253191,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2014,1314562,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2015,1370322,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2016,1423726,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2017,1501116,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2018,1503091,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2019,1483756,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2020,1472204,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2021,1504365,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2022,1524693,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2023,1577059,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2024,1588670,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.TOTL,Population,2025,1600366,people,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2000,29.7516878105022,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2001,28.9351965946407,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2002,27.6091053214083,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2003,26.1730286610229,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2004,24.8656250215161,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2005,23.7426603360054,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2006,22.7911117635112,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2007,21.9773880395875,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2008,21.264266023386,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2009,20.5814352839692,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2010,20.3817616242075,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2011,20.3771686742994,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2012,19.8728030762072,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2013,19.7594978694769,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2014,20.3305333138337,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2015,20.5087796152302,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2016,20.0882901838551,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2017,19.7793852205979,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2018,19.8433119628372,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.1004529604647,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2020,19.8945840303639,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2021,19.2911533673578,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2022,19.0789580940866,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2023,18.9918807542116,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2024,18.7167655487684,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.0014.TO.ZS,Ages 0–14,2025,18.4203856616879,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.24991617886124,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.22235556403228,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.18260496744539,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.15721899822009,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.14879475627753,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.14426487555275,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.13167266226833,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.11532005239241,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.1058459633082,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.10821933490508,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.15047426568769,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.23517644407025,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.30275679662058,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.45568933577155,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.62539913226817,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.58876355273245,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.53748590518773,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.61201960870313,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.77238869129833,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.00446835284136,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.27889246478774,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.46416063514661,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.49895236846893,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.63800440284889,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.85339957070368,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.01595782713348,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2000,87.8356209595597,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2001,87.8397146150894,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2002,88.1427867595875,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2003,88.8325339694118,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2004,89.8569005979296,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2005,91.168165501421,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2006,92.7186075361661,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2007,94.460505558445,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2008,96.3461384245376,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2009,98.3277849907243,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.673,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2001,74.942,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.209,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.486,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2004,75.787,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2005,76.125,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2006,76.51,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2007,76.952,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2008,77.457,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.016,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2010,78.593,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.141,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2012,79.622,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2013,79.998,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2014,80.214,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.338,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2016,80.407,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2017,80.407,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2018,80.412,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2019,80.471,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2020,78.683,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.083,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.992,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.284,years,World Bank WDI
+BH,BHR,048,Bahrain,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.423,years,World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2000,12.5,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2001,12,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2002,11.6,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2003,11.3,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2004,11,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2005,10.6,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2006,10.3,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2007,9.8,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2008,9.4,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2009,9,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2010,8.6,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2011,8.3,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2012,8.1,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2013,7.9,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2014,7.8,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2015,7.7,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2016,7.6,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2017,7.7,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2018,7.7,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2019,7.8,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2020,8,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2021,8.2,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2022,8.4,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2023,8.6,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.DYN.MORT,Under-five mortality,2024,8.8,"per 1,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2000,25,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2001,24,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2002,23,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2003,22,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2004,21,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2005,20,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2006,20,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2007,19,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2008,19,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2009,18,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2010,18,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2011,18,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2012,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2013,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2014,16,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2015,16,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2016,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2017,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2018,16,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2019,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2020,7,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2021,10,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2022,5,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.MMRT,Maternal mortality ratio,2023,17,"per 100,000 live births",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2000,57,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2001,49,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2002,45,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2003,56,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2004,48,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2005,51,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2006,47,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2007,46,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2008,44,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2009,44,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2010,32,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2011,29,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2012,28,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2013,24,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2014,21,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2015,18,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2016,15,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2017,14,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2018,14,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2019,16,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2020,17,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2021,17,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2022,16,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2023,14,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.TBS.INCD,Tuberculosis incidence,2024,12,"per 100,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2000,2.71,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2001,2.64,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2002,2.56,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2003,2.35,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2004,2.19,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2005,2.18,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2006,2.05,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2007,1.93,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2008,1.88,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2009,1.77,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2010,1.76,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2011,2.06,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2012,2.02,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2013,2.02,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2014,1.95,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2015,1.89,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2016,1.81,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2017,1.74,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2018,1.81,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2019,1.93,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2020,1.99,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2021,2.13,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.BEDS.ZS,Hospital beds,2022,1.84,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2000,1.013,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2001,1.06,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2002,1.053,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2003,1.006,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2004,0.922,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2005,0.995,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2006,0.977,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2007,0.995,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2008,0.984,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2009,0.971,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2010,0.971,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2011,1.001,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2012,1.023,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2013,0.998,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2014,0.974,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2015,0.927,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2016,0.83,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2017,0.76,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2018,0.729,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2019,0.687,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.MED.PHYS.ZS,Physicians,2020,0.741,"per 1,000 people",World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.20020556,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.3434751,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.52897096,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.72810912,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.35499287,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.12594414,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.98138189,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.16071057,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.07321215,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.15054226,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.92259479,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.7181015,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.95061135,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.14491081,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.2369051,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.75126362,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.62360859,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.30236721,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.94324946,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.78430986,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.55685711,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.32771444,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.89098358,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.99562383,% of GDP,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9393894019496,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9434088778498,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2002,99.9474283537501,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2003,99.9514478296503,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2004,99.9554673055506,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9594867814508,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9635062573511,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9675257332513,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9715452091516,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9755646850518,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9795841609521,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2011,99.9836036368523,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9876231127526,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9916425886528,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9956620645531,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9996815404533,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2016,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2017,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2018,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2019,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+BH,BHR,048,Bahrain,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

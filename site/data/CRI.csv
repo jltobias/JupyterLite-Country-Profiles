@@ -1,0 +1,319 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2000,3937739,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2001,4008947,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2002,4075705,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2003,4138784,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2004,4200078,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2005,4261240,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2006,4321340,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2007,4380248,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2008,4440056,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2009,4499791,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2010,4555962,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2011,4609833,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2012,4663934,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2013,4716147,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2014,4767119,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2015,4818038,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2016,4866998,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2017,4913177,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2018,4957818,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2019,4999553,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2020,5034320,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2021,5059988,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2022,5081765,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2023,5105525,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2024,5129910,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.TOTL,Population,2025,5152950,people,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2000,31.1210062424147,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2001,30.4630243303291,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2002,29.77529040988,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.0680995833439,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2004,28.3699407927592,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2005,27.7064187888971,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2006,27.0674405470804,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2007,26.4553087468231,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2008,25.8993947260344,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2009,25.3802898845746,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2010,24.8507669730344,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2011,24.3414349283369,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2012,23.8829627394988,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2013,23.4234747135744,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2014,22.9642578672779,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2015,22.5297805320568,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2016,22.1206092668016,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2017,21.7587214952769,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2018,21.4468038157109,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2019,21.1293168479945,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.7362762001621,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.2971746471706,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2022,19.8396344419345,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.3309875741488,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2024,18.7992771803014,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.0014.TO.ZS,Ages 0–14,2025,18.308580521837,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.56966827918255,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.70296888434793,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.85323275359723,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.01677859767765,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.18755249159093,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.36375796716449,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.54827050732765,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.74111451464786,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.93914749489055,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.14634301904244,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.37013390366294,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.61268358311462,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.8715744982213,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2013,8.15266148404619,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.45127843462687,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.75896902857875,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.07487624557029,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.40002772137051,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2018,9.74221925855286,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.105472418687,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2020,10.4850903399069,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2021,10.8653726911381,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2022,11.2620626162428,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2023,11.7188426539051,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2024,12.2251559968888,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.POP.65UP.TO.ZS,Ages 65+,2025,12.7519673196907,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2000,59.0462378975394,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2001,60.1427600448608,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2002,61.2787633575946,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2003,62.4518059303802,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2004,63.6596013546005,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2005,64.8998632216384,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2006,66.1703051228767,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2007,67.4686406496983,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2008,68.7925833934861,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2009,70.1398469456228,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2010,71.5081448974915,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2011,72.8426586679914,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2012,73.3895020668217,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2013,73.9431776192863,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2014,74.4866963181212,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2015,75.0198195767549,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2016,75.5423088085047,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2017,76.0539254265608,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2018,76.5544308439668,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2019,77.0435864735963,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2020,77.5211537281257,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2021,77.9868940200009,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2022,78.4405687613972,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2023,78.8819393641702,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2024,79.3107672397967,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.URB.TOTL.IN.ZS,Urban population,2025,79.7268137993004,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.317,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.609,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.939,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.214,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2004,78.512,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2005,78.877,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.049,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.098,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.18,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2009,79.372,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.354,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.624,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2012,79.925,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.189,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2014,80.231,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.407,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2016,79.988,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2017,79.994,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2018,80.09,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2019,80.296,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2020,79.725,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.05,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2022,79.316,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2023,80.799,years,World Bank WDI
+CR,CRI,188,Costa Rica,SP.DYN.LE00.IN,Life expectancy at birth,2024,80.996,years,World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2000,13.1,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2001,12.6,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2002,12.2,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2003,11.8,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2004,11.5,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2005,11.3,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2006,11.2,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2007,11.1,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2008,10.9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2009,10.7,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2010,10.5,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2011,10.2,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2012,9.8,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2013,9.5,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2014,9.2,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2015,9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2016,8.9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2017,8.9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2018,9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2019,9.1,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2020,9.3,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2021,9.6,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2022,9.9,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2023,10.1,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.DYN.MORT,Under-five mortality,2024,10.4,"per 1,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2000,36,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2001,35,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2002,34,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2003,33,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2004,33,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2005,31,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2006,30,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2007,30,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2008,30,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2009,29,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2010,29,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2011,28,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2012,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2013,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2014,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2015,26,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2016,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2017,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2018,28,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2019,26,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2020,34,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2021,44,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2022,27,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.MMRT,Maternal mortality ratio,2023,24,"per 100,000 live births",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2000,25,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2001,26,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2002,21,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2003,21,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2004,26,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2005,19,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2006,17,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2007,18,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2008,16,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2009,14,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2010,15,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2011,15,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2012,14,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2013,12,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2014,13,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2015,12,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2016,9.6,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2017,9.6,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2018,10,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2019,9.9,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2020,9.7,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2021,9.8,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2022,9.8,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2023,9.5,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.TBS.INCD,Tuberculosis incidence,2024,9.3,"per 100,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.12,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.14,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.15,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.16,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.17,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.18,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.19,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.19,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.2,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.21,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.21,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.21,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.23,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.22,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.23,"per 1,000 uninfected population",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2000,1.62,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2001,1.58,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2002,1.55,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2003,1.52,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2004,1.48,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2005,1.33,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2006,1.3,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2007,1.29,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2008,1.24,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2009,1.23,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2010,1.23,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2011,1.22,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2012,1.2,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2013,1.18,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2014,1.17,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2015,1.16,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2016,1.16,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2017,1.15,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2018,1.12,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2019,1.11,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2020,1.17,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2021,1.2,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.BEDS.ZS,Hospital beds,2022,1.14,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2000,1.322,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2006,2.053,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2007,2.102,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2008,2.169,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2009,2.228,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2010,2.317,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2011,2.384,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2012,2.471,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2013,2.556,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2014,2.659,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2015,1.806,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2016,1.955,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2017,2.101,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2018,2.253,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2019,2.376,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2020,2.494,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2021,2.564,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.MED.PHYS.ZS,Physicians,2022,2.687,"per 1,000 people",World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.56498718,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.47409868,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.8690877,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.9691925,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.63006067,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.66429663,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.93530846,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.99642611,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.4685483,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.86019182,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.02937698,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.12197781,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.78642273,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.68229342,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.66376209,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.59196186,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.31724358,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.04522991,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.28587723,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.2212491,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.82545757,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.61130476,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.18368196,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.8663702,% of GDP,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2000,93.6849644850518,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2001,93.9239551778215,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2002,94.1561067618918,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2003,94.3814516576699,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2004,94.5999033929198,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2005,94.8112740526154,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2006,95.0158919320253,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2007,95.2137195498557,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2008,95.4049708043013,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2009,95.6700736028265,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2010,95.9272885931521,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2011,96.176583273924,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2012,96.4170699422162,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2013,96.6492260936329,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2014,96.8735289807789,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2015,97.0905446199626,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2016,97.3007564187582,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2017,97.5045870013496,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2018,97.7025136559983,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2019,97.8949564570676,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2020,98.0823538854413,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2021,98.265064236441,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2022,98.4434940972081,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2023,98.6179737414505,% of population,World Bank WDI
+CR,CRI,188,Costa Rica,SH.STA.BASS.ZS,Basic sanitation access,2024,98.7888406524124,% of population,World Bank WDI

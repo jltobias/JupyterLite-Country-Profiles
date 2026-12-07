@@ -1,0 +1,282 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2000,16194869,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2001,16747208,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2002,17327699,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2003,17943712,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2004,18600423,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2005,19291161,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2006,20015279,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2007,20778561,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2008,21578655,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2009,22414773,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2010,23294825,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2011,24218352,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2012,25177394,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2013,26165620,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2014,27160769,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2015,28157798,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2016,29183070,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2017,30234839,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2018,31297155,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2019,32375632,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2020,33451132,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2021,34532429,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2022,35635029,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2023,36749906,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2024,37885849,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.TOTL,Population,2025,39040039,people,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.6185056396105,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.525249508015,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.4313597716766,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.3374446714258,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.2520891594777,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.1862188384156,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.1406198234859,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.1122542818953,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.108712753413,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.1244934507146,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.140169544094,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2011,45.1495594157183,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2012,45.1630895556546,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2013,45.1839857033772,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2014,45.2258854448141,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2015,45.2743037648043,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2016,45.2826022073757,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2017,45.2508263728476,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2018,45.1972407715653,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2019,45.1127665227853,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2020,45.019550533902,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2021,44.9092503744813,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2022,44.7578771438631,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2023,44.5722650283786,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2024,44.3509627519372,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.0014.TO.ZS,Ages 0–14,2025,44.0984836631245,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.67386240277283,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.69953363866782,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.71997445477399,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.73612839974248,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.7468515097748,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.74989158894821,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.74799317061731,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.74350079527883,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.73834722321665,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.73339143935583,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.72990245687615,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.72825960098894,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.72626706322346,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.71903360210842,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.70449443635977,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.69128111509288,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.68501394815556,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.68524168427026,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.69303871230468,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.70797798313284,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.72560876675849,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.74470411565894,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.77333855965152,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.81144936806097,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.85242119224488,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.89492414306917,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2000,50.5070653484197,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2001,51.7224790407329,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2002,52.8926234794038,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2003,54.0043545370761,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2004,55.0445280863936,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2005,56,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2006,56.8939032662772,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2007,57.7564632930133,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2008,58.5851745819614,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2009,59.3775316348744,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2010,60.1310289535053,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2011,60.8431610396073,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2012,61.5114223949332,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2013,62.1333075212361,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2014,62.723115793241,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2015,63.51567832685,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2016,64.2992302517989,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2017,65.0850525086068,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2018,65.8732136723372,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2019,66.6637823180533,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2020,67.4568270208187,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2021,68.2524163556969,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2022,69.0506188977513,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2023,69.8515032220457,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2024,70.6551379036435,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.URB.TOTL.IN.ZS,Urban population,2025,71.4615915176085,% of population,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2000,46.501,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2001,47.032,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2002,47.874,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2003,50.218,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2004,51.123,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.13,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2006,52.965,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.2,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.281,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.225,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.242,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2011,58.093,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2012,58.916,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2013,59.705,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2014,60.396,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2015,61.042,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2016,61.619,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2017,62.122,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2018,62.622,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2019,63.051,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2020,63.116,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2021,62.958,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2022,64.246,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2023,64.617,years,World Bank WDI
+AO,AGO,024,Angola,SP.DYN.LE00.IN,Life expectancy at birth,2024,64.805,years,World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2000,185,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2001,176.3,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2002,166.4,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2003,155.5,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2004,143.7,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2005,131.5,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2006,119.8,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2007,109,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2008,99.2,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2009,90.7,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2010,83.4,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2011,77.2,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2012,72,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2013,67.9,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2014,64.5,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2015,61.8,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2016,59.6,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2017,57.9,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2018,56.5,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2019,55.3,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2020,54.2,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2021,53.2,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2022,51.9,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2023,50.5,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.DYN.MORT,Under-five mortality,2024,49,"per 1,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2000,659,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2001,629,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2002,602,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2003,538,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2004,499,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2005,462,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2006,437,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2007,401,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2008,372,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2009,348,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2010,321,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2011,301,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2012,278,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2013,267,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2014,262,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2015,249,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2016,236,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2017,220,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2018,208,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2019,202,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2020,195,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2021,211,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2022,185,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.STA.MMRT,Maternal mortality ratio,2023,183,"per 100,000 live births",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2000,270,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2001,336,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2002,390,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2003,434,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2004,468,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2005,491,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2006,507,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2007,509,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2008,499,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2009,489,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2010,480,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2011,469,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2012,458,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2013,453,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2014,451,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2015,445,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2016,433,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2017,418,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2018,403,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2019,390,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2020,373,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2021,371,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2022,379,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2023,383,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.TBS.INCD,Tuberculosis incidence,2024,373,"per 100,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.3,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.2,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.2,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.2,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.1,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.1,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.99,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.94,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.92,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.91,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.86,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.79,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.76,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.7,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.63,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.59,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.55,"per 1,000 uninfected population",World Bank WDI
+AO,AGO,024,Angola,SH.MED.BEDS.ZS,Hospital beds,2019,0.75,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.MED.PHYS.ZS,Physicians,2004,0.063,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.MED.PHYS.ZS,Physicians,2009,0.132,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.MED.PHYS.ZS,Physicians,2017,0.212,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.MED.PHYS.ZS,Physicians,2018,0.211,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.MED.PHYS.ZS,Physicians,2022,0.244,"per 1,000 people",World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,1.68525279,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.95882654,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.9398222,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.10680342,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.46084046,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.54726577,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.39833426,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.65790844,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.97807598,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.30655909,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.36373854,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.35561895,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.13677311,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.4297719,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.15680027,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.29966879,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.39068723,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.4379425,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.29887486,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.20394278,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.81688905,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.73987103,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.60041046,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.54692864,% of GDP,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2000,33.8004076625916,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2001,34.2558546036306,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2002,34.7112995930867,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2003,35.7566857674784,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2004,36.8026608112345,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2005,37.8465318357126,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2006,38.7338819151989,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2007,39.6205689404056,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2008,40.5073529931406,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2009,41.3926874563562,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2010,42.2777189153195,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2011,43.1620627220945,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2012,44.0453181222275,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2013,44.9270819739207,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2014,45.8077399649675,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2015,46.6837650963553,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2016,47.555908833618,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2017,48.4237656848917,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2018,49.2865229934191,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2019,49.5470237290202,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2020,49.8016376564917,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2021,50.0511353702384,% of population,World Bank WDI
+AO,AGO,024,Angola,SH.STA.BASS.ZS,Basic sanitation access,2022,50.2951359158799,% of population,World Bank WDI

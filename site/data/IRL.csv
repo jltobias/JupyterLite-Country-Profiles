@@ -1,0 +1,327 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2000,3805174,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2001,3866243,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2002,3931947,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2003,3996521,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2004,4070262,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2005,4159914,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2006,4273591,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2007,4398942,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2008,4489544,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2009,4535375,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2010,4560155,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2011,4580084,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2012,4599533,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2013,4623816,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2014,4657740,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2015,4701957,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2016,4762722,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2017,4827445,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2018,4898022,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2019,4976456,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2020,5039747,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2021,5110585,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2022,5212836,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2023,5311538,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2024,5395790,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.TOTL,Population,2025,5484367,people,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2000,21.7809463825266,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2001,21.4238433996957,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2002,21.1294143761281,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.9600081143319,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2004,20.805658641175,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2005,20.6059682081899,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2006,20.3857193306515,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2007,20.299222968044,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2008,20.4501471745594,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2009,20.7485433698182,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2010,21.0882349070426,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2011,21.3562203269825,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2012,21.4888833624774,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2013,21.5014250155119,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2014,21.4354310111,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2015,21.3179749353906,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2016,21.1532211087276,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2017,20.9435227052672,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2018,20.6992100962216,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.412624650577,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.1012562400824,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2021,19.8060804520222,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2022,19.4557824726755,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.0170360406648,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2024,18.5554853052345,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.0014.TO.ZS,Ages 0–14,2025,18.0959201693884,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2000,11.1884415470003,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2001,11.1405544060403,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2002,11.1021211202504,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2003,11.0840647293282,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2004,11.078943779667,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2005,11.0134951064717,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2006,10.8715785725539,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2007,10.7786980486913,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2008,10.8486525689537,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2009,11.0745691427321,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2010,11.378359230371,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2011,11.7171523074328,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2012,12.0822402487581,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2013,12.4475140098686,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2014,12.7951907142582,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2015,13.1102542122923,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2016,13.3920921055483,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2017,13.6720454120936,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2018,13.9535917035732,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.2437778846663,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.5621473419585,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2021,14.8535759354494,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.16194031114,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2023,15.5417068369309,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2024,15.8920783803289,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.POP.65UP.TO.ZS,Ages 65+,2025,16.2081043488942,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2000,59.1247997891425,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2001,59.3763923617156,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2002,59.6367259990731,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2003,59.9120142632573,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2004,60.1994750854288,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2005,60.4882988006461,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2006,60.7703677431593,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2007,61.0601979374234,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2008,61.3581903884996,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2009,61.6421022728798,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2010,61.8910689348512,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2011,62.0872735820277,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2012,62.2529318511038,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2013,62.4047157756118,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2014,62.535401730577,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2015,62.6392123492764,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2016,62.7229399123734,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2017,62.9035196521232,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2018,63.0844503476779,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2019,63.2737009154127,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2020,63.4713366724915,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2021,63.6774229356985,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2022,63.8920250215059,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2023,64.1152082461268,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2024,64.3470379255585,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.URB.TOTL.IN.ZS,Urban population,2025,64.5875793756168,% of population,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.5365853658537,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.1341463414634,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.6341463414634,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.1390243902439,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2004,78.5390243902439,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2005,78.9439024390244,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.2414634146342,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.6414634146341,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.0951219512195,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.190243902439,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.7439024390244,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.7463414634146,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.8463414634146,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.9487804878049,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.3487804878049,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.4536585365854,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.6536585365854,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.1560975609756,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.2048780487805,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.7024390243903,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.4560975609756,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2021,82.2536585365854,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.509756097561,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.8073170731707,years,World Bank WDI
+IE,IRL,372,Ireland,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.009756097561,years,World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2000,7.2,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2001,6.9,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2002,6.5,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2003,6.1,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2004,5.6,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2005,5.2,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2006,4.8,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2007,4.6,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2008,4.4,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2009,4.3,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2010,4.2,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2011,4.1,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2012,4,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2013,3.9,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2014,3.8,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2015,3.7,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2016,3.6,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2017,3.5,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2018,3.4,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2019,3.4,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2020,3.5,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2021,3.6,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2022,3.7,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2023,3.8,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.DYN.MORT,Under-five mortality,2024,3.9,"per 1,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2000,8,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2001,7,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2002,7,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2003,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2004,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2005,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2006,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2007,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2008,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2009,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2010,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2013,5,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2014,5,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2016,4,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2017,4,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2019,4,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2020,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2021,6,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2022,7,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2000,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2001,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2002,13,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2003,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2004,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2005,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2006,14,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2007,13,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2008,13,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2009,12,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2010,11,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2011,11,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2012,9.5,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2013,9.7,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2014,8,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2015,7.7,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2016,7.6,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2017,7.7,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2018,7.4,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2019,6.2,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2020,5.6,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2021,5,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2022,4.7,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2023,4.8,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.TBS.INCD,Tuberculosis incidence,2024,6.2,"per 100,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2000,6.14,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2001,5.87,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2002,5.79,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2003,5.68,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2004,5.65,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2005,5.47,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2006,5.26,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2007,5.1,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2008,4.86,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2009,2.83,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2010,2.73,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2011,2.62,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2012,2.54,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2013,2.56,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2014,2.57,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2015,2.92,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2016,2.95,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2017,2.97,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2018,2.97,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2019,2.88,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2020,2.89,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2021,2.9,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2022,2.94,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.BEDS.ZS,Hospital beds,2023,2.96,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2000,2.219,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2001,2.373,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2002,2.404,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2003,2.572,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2004,2.74,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2005,3.531,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2006,3.631,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2007,3.838,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2008,3.952,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2009,4.004,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2010,4.128,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2011,4.104,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2012,3.949,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2013,3.927,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2014,3.012,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2015,3.119,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2016,3.193,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2017,3.256,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2018,3.276,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2019,3.317,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2020,3.458,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2021,4.028,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2022,3.362,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.MED.PHYS.ZS,Physicians,2023,3.875,"per 1,000 people",World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.8990283,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.39249372,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.67263031,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.00761414,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.21972942,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.64242792,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.51646996,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.80773735,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.12564754,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.52275753,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.52062798,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.4888649,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.47466946,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.0333004,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.23077869,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.07827806,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.3382206,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.91718578,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.74710846,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.61860561,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.97323275,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.44113493,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.02078247,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.57538509,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,6.85410833,% of GDP,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2000,90.0039815195189,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2001,89.9934206605421,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2002,89.9824305641103,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2003,89.9700431850216,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2004,89.9574538006016,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2005,89.944799688173,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2006,89.9326745170445,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2007,89.923319628906,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2008,89.9138931088148,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2009,89.9043585226446,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2010,89.8947557932751,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2011,89.8850354586049,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2012,89.8752066389218,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2013,89.8653106033212,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2014,89.8553013523079,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2015,89.8452309062707,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2016,89.8349918949082,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2017,89.8240697617023,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2018,89.812337262782,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2019,89.7998496161213,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2020,89.7865313699403,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2021,89.7724871048145,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2022,89.757648052779,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2023,89.742009351926,% of population,World Bank WDI
+IE,IRL,372,Ireland,SH.STA.BASS.ZS,Basic sanitation access,2024,89.7256064199387,% of population,World Bank WDI

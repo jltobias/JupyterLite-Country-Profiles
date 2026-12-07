@@ -1,0 +1,316 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2000,16637888,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2001,17051338,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2002,17468332,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2003,17889296,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2004,18336875,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2005,18814091,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2006,19637022,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2007,20884125,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2008,21636564,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2009,21976969,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2010,22482421,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2011,22878098,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2012,22759763,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2013,21666917,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2014,20273659,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2015,19424618,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2016,19193834,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2017,19224668,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2018,19577845,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2019,20353534,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2020,21049429,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2021,21628839,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2022,22462173,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2023,23594623,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2024,24672760,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.TOTL,Population,2025,25620427,people,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2000,41.8509188185424,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.3154510606573,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2002,40.7617464781911,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2003,40.2027598012454,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2004,39.6281738199168,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2005,39.0542891495529,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2006,38.0600470361533,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2007,36.7269172941908,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2008,36.2577717977771,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.3157804810167,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.1434481665353,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2011,36.0781674245822,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.5269848488094,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2013,38.0045084862671,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2014,39.7603363063372,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2015,40.5548593027672,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2016,40.1904653387766,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2017,39.3089805243971,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2018,37.9352196321914,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2019,36.1049486541256,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2020,34.5884513066839,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2021,33.3574184597375,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2022,31.9347917036965,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.3355281413058,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.1634383255752,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.0014.TO.ZS,Ages 0–14,2025,28.4407365349675,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.31790609481203,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.33852109841823,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.36375285756399,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.39354336228612,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.41738718885817,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.43119686196904,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.41533702474497,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.37091921804435,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.37052824099057,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.40501450848353,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.43197699731664,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.47450211988776,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.56391240901569,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.75405730879808,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.98945498688717,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.16985034145845,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.29243069134678,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.39669751384003,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.46661775083008,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.4946862790511,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.54759604167885,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.61846785630824,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.66656330771211,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.68683691195235,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.74170917120154,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.83918173649451,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2000,51.876811612138,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2001,52.2854637030759,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2002,52.6957745699164,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2003,53.1024010548332,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2004,53.5,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2005,53.8227202374695,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2006,54.059770380523,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2007,54.2883969431774,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2008,54.5858464394493,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2009,55.0293653833552,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2010,55.6962002889119,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2011,58.4817704183521,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2012,65.0896662830335,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2013,73.0620491886137,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2014,76,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2015,75.7529067188542,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2016,75.15400963398,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2017,74.5395596323392,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2018,74.0612602381775,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2019,73.8248788261986,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2020,73.4125031102512,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2021,73.0125007629395,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2022,72.6124992370605,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2023,72.1673803143204,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2024,72.0761345758254,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.URB.TOTL.IN.ZS,Urban population,2025,72.0836286208518,% of population,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.856,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.296,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.742,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.188,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.494,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2005,72.797,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.04,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.256,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.368,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.496,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.542,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.259,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2012,66.206,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.146,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.492,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.265,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.19,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.651,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2018,67.371,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.97,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.944,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.418,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.79,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.12,years,World Bank WDI
+SY,SYR,760,Syria,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.56,years,World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2000,23.1,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2001,22.2,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2002,21.4,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2003,20.8,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2004,20.2,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2005,19.8,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2006,19.4,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2007,19.1,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2008,18.9,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2009,18.8,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2010,18.8,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2011,21.6,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2012,34.2,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2013,36.9,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2014,35.5,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2015,37.1,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2016,32.2,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2017,32.9,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2018,32.5,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2019,24.6,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2020,21.9,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2021,20.5,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2022,20.7,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2023,20.1,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.DYN.MORT,Under-five mortality,2024,18.4,"per 1,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2000,31,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2001,29,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2002,26,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2003,24,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2004,22,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2005,21,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2006,20,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2007,19,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2008,20,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2009,19,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2010,19,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2011,21,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2012,22,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2013,25,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2014,25,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2015,24,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2016,23,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2017,23,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2018,21,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2019,24,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2020,23,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2021,30,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2022,21,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.STA.MMRT,Maternal mortality ratio,2023,20,"per 100,000 live births",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2000,79,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2001,73,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2002,65,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2003,62,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2004,56,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2005,49,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2006,42,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2007,41,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2008,34,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2009,35,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2010,30,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2011,29,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2012,24,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2013,23,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2014,31,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2015,26,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2016,27,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2017,24,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2018,22,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2019,21,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2020,20,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2021,24,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2022,22,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2023,23,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.TBS.INCD,Tuberculosis incidence,2024,23,"per 100,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.01,"per 1,000 uninfected population",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2000,1.4,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2001,1.4,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2002,1.38,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2003,1.49,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2004,1.49,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2005,1.28,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2006,1.47,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2007,1.47,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2008,1.54,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2009,1.51,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2010,1.54,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2011,1.55,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2012,1.53,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2013,1.52,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2014,1.5,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2015,1.47,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2016,1.46,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2017,1.4,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2018,1.26,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2019,1.26,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2020,1.39,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.BEDS.ZS,Hospital beds,2021,1.43,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2000,1.347,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2002,1.435,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2003,1.368,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2004,1.412,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2005,1.501,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2007,1.417,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2008,1.419,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2009,1.362,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2010,1.388,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2014,1.432,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2016,1.172,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2017,1.468,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2018,1.5,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2019,1.517,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2020,1.5,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.MED.PHYS.ZS,Physicians,2021,1.521,"per 1,000 people",World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.57202911,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.71458244,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.96416759,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.13501024,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.49753141,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.12713289,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.79620314,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.73920178,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.41378117,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.57431221,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.35286307,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.6616261,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.22060776,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.77518535,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.23171377,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.67464328,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.89073515,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.91299295,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.93852568,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.96978569,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.67009115,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.50403309,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.3840971,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.70998812,% of GDP,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2000,88.4362434436707,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2001,88.5934283502185,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2002,88.7492874257757,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2003,88.9036732275118,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2004,89.0567218578073,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2005,89.4008999377627,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2006,89.7438154668414,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2007,90.0855961151044,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2008,90.4260958959399,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2009,90.765252574693,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2010,91.1032333325641,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2011,91.3661532755884,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2012,91.6346537137352,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2013,91.9089982459699,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2014,92.1891347366773,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2015,92.5483239351902,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2016,92.9046403526053,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2017,93.258034132691,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2018,93.6084625778636,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2019,93.9559328365603,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2020,94.3003801258049,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2021,94.6418305675614,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2022,94.980328483975,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2023,95.3158526472943,% of population,World Bank WDI
+SY,SYR,760,Syria,SH.STA.BASS.ZS,Basic sanitation access,2024,95.6484324566991,% of population,World Bank WDI

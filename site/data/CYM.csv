@@ -1,0 +1,185 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2000,39674,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2001,41089,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2002,42514,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2003,43934,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2004,45352,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2005,46788,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2006,48232,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2007,49687,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2008,51151,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2009,52618,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2010,54099,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2011,55606,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2012,57136,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2013,58655,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2014,60160,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2015,61642,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2016,63100,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2017,64535,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2018,65941,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2019,67327,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2020,68684,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2021,70108,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2022,71591,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2023,73038,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2024,74457,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.TOTL,Population,2025,75844,people,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2000,19.5984775923779,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2001,19.6329917982915,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2002,19.5726063485716,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2003,19.465340449988,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.3113788959571,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.1087363077745,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.8889119256925,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.6779238030068,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.476486515547,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2009,18.2958465178597,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2010,18.186271338392,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.1651425642686,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.1288340873887,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.0223339868724,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2014,17.8672052260204,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2015,17.6647605142556,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2016,17.442017099706,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2017,17.230051676984,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2018,17.0198891424845,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.7681613617122,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.4716930311788,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.3456120957102,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.3552935753546,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.2942577836195,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.1877581170466,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.0560891836479,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.5653576649695,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.53919540509625,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.51589495101556,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.48430049277902,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.44524436898449,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.41277050494256,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.37817216785537,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.33640590093988,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.31069470103516,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.32132234860363,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.37722857380519,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.48047440497064,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.62259890960961,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.76762424345751,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.94160620340589,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.15646672344567,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.38267525613902,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.61806292660629,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.87362091582563,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.16354508592392,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.44709505055726,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.76379132047213,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2022,8.13783759245162,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.54144417974205,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.99775039452036,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.POP.65UP.TO.ZS,Ages 65+,2025,9.51366959594428,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.378,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2001,74.529,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2002,74.609,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2003,74.639,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2004,74.596,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.863,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2006,75,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2007,75.152,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2008,75.386,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2009,75.671,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2010,76.069,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2011,76.562,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2012,77.121,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2013,77.652,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2014,77.865,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2015,78.119,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2016,78.367,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2017,78.615,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2018,78.835,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2019,79.052,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2020,79.23,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2021,79.3,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2022,79.984,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2023,80.358,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SP.DYN.LE00.IN,Life expectancy at birth,2024,80.54,years,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2000,13,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2001,2.4,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2002,0,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2003,0,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2004,2.2,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2005,0.97,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2006,0,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2007,2,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2008,2,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2009,3.8,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2010,7.4,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2011,3.6,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2012,11,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2013,8.5,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2014,0,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2015,11,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2016,4.8,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2017,6.2,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2018,4.5,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2019,5.9,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2020,2.9,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2021,2.9,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2022,8.4,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2023,4.1,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.TBS.INCD,Tuberculosis incidence,2024,4.9,"per 100,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+KY,CYM,136,Cayman Islands,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2001,83.9378304447852,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2002,83.9378304447852,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2003,83.9378304447852,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2004,83.9378304447852,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2005,83.9378304447852,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2006,83.8037938650307,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2007,83.669757285276,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2008,83.5357207055214,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2009,83.518925,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2010,83.5017524539877,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2011,83.4842030674846,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2012,83.4662768404908,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2013,83.4479737730061,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2014,83.4292938650307,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2015,83.4102371165644,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2016,83.3908035276073,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2017,83.3709930981595,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2018,83.3508058282208,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2019,83.3302417177914,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2020,83.3093007668711,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2021,83.2879829754601,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2022,83.2662883435582,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2023,83.2442168711656,% of population,World Bank WDI
+KY,CYM,136,Cayman Islands,SH.STA.BASS.ZS,Basic sanitation access,2024,83.2442168711656,% of population,World Bank WDI

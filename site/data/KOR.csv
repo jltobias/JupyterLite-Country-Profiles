@@ -1,0 +1,301 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2000,47008111,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2001,47370164,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2002,47644736,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2003,47892330,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2004,48082519,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2005,48184561,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2006,48438292,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2007,48683638,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2008,49054708,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2009,49307835,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2010,49554112,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2011,49936638,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2012,50199853,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2013,50428893,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2014,50746659,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2015,51014947,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2016,51217803,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2017,51361911,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2018,51585058,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2019,51764822,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2020,51836239,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2021,51769539,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2022,51672569,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2023,51712619,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2024,51751065,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.TOTL,Population,2025,51684564,people,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2000,20.9800973389997,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2001,20.758511043446,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2002,20.4706343324079,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.1292286327988,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.7278636087447,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.2448382755669,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.696438457549,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.1120356536962,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2008,17.5160034868534,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2009,16.9408709284412,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.3887244099558,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.7923959857753,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2012,15.1880390437584,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.6611848821691,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.1995085365218,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2015,13.7638350874668,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2016,13.3553842297333,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2017,13.0157834990204,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2018,12.7122160201177,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2019,12.4104062587422,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2020,12.1146595856263,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2021,11.799988611027,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2022,11.4142590399463,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2023,10.970817085997,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2024,10.568126821068,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.0014.TO.ZS,Ages 0–14,2025,10.2044670479846,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2000,7.091050395922,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2001,7.44493688262949,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.81606605137616,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2003,8.20122350683224,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2004,8.60086379929101,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2005,9.00039400945138,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2006,9.42057086311249,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2007,9.85710348983429,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2008,10.248148061523,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2009,10.6131373147372,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2010,10.9916944218993,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2011,11.3503836185426,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2012,11.7033965983522,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2013,12.0971432569738,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2014,12.5254091857732,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2015,12.954685714924,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2016,13.3631038531662,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2017,13.8737462057967,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2018,14.4543760222277,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2019,15.0634884441589,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2020,15.822165945989,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2021,16.6596412164908,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2022,17.4846463366305,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2023,18.3350235838597,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2024,19.2735131316057,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.3304188408974,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2000,79.579960745642,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2001,79.8787704357425,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2002,80.2766294544335,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2003,80.707793508044,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2004,81.104386778171,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2005,81.3901352283669,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2006,81.566462110512,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2007,81.712125801927,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2008,81.8350833138518,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2009,81.9245045084002,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2010,81.9685075986486,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2011,81.9615408086376,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2012,81.9087898200378,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2013,81.8269383502703,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2014,81.7315682816954,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2015,81.639489860678,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2016,81.5559241797057,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2017,81.471030429984,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2018,81.3823523035196,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2019,81.2901063535619,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2020,81.1759595622913,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2021,81.1616526507785,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2022,81.1624941626873,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2023,81.1645551720421,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2024,81.1682528469686,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.URB.TOTL.IN.ZS,Urban population,2025,81.1740263306674,% of population,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2000,75.909756097561,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2001,76.4121951219512,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2002,76.7658536585366,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.2146341463415,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2004,77.6658536585366,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2005,78.1682926829268,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.6682926829268,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.119512195122,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.5170731707317,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2009,79.9682926829268,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.1170731707317,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.5682926829269,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.819512195122,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.2707317073171,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.7219512195122,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.0243902439024,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.2756097560976,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.6268292682927,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.6268292682927,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.2268292682927,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.4268292682927,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.5268292682927,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.6804878048781,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.4292682926829,years,World Bank WDI
+KR,KOR,410,South Korea,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.6292682926829,years,World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2000,7.6,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2001,7.2,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2002,6.8,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2003,6.4,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2004,6,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2005,5.6,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2006,5.2,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2007,4.8,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2008,4.5,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2009,4.3,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2010,4.1,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2011,4,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2012,3.8,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2013,3.7,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2014,3.6,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2015,3.5,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2016,3.4,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2017,3.3,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2018,3.2,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2019,3.1,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2020,3.1,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2021,3,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2022,2.9,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2023,2.9,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.DYN.MORT,Under-five mortality,2024,2.8,"per 1,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2000,15,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2001,14,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2002,13,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2003,13,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2004,12,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2005,11,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2006,10,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2007,10,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2008,9,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2009,9,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2010,8,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2011,8,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2012,8,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2013,7,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2014,7,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2015,6,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2016,6,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2017,6,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2020,12,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2021,5,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2022,7,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.STA.MMRT,Maternal mortality ratio,2023,4,"per 100,000 live births",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2000,50,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2001,85,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2002,79,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2003,83,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2004,78,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2005,96,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2006,94,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2007,93,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2008,90,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2009,95,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2010,97,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2011,101,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2012,94,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2013,89,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2014,85,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2015,79,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2016,76,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2017,70,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2018,64,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2019,58,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2020,48,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2021,44,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2022,40,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2023,38,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.TBS.INCD,Tuberculosis incidence,2024,35,"per 100,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2000,4.68,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2001,4.48,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2002,4.87,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2003,5.13,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2004,5.46,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2005,5.94,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2006,6.54,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2007,7.32,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2008,7.84,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2009,8.32,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2010,8.88,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2011,9.68,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2012,10.38,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2013,11,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2014,11.63,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2015,11.62,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2016,11.97,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2017,12.26,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2018,12.43,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2019,12.43,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2020,12.65,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2021,12.75,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.BEDS.ZS,Hospital beds,2022,12.81,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2000,1.302,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2001,1.397,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2002,1.5,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2003,1.579,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2004,1.577,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2005,1.637,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2006,1.701,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2007,1.753,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2008,1.872,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2009,1.95,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2010,2.016,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2011,2.063,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2012,2.099,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2013,2.175,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2014,2.21,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2015,2.242,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2016,2.29,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2017,2.343,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2018,2.386,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2019,2.458,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2020,2.507,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2021,2.517,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.MED.PHYS.ZS,Physicians,2022,2.61,"per 1,000 people",World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.71794796,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.16983986,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.90854764,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.46640348,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.43287992,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.65223551,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.95851803,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.95834208,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.24642324,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.68525076,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.79390717,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.90292883,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.9576025,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,6.06858635,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.24487352,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.46202612,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.6356945,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.79827499,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.14222002,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.69397116,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.02722836,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.34412766,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.8595314,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.5650692,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,8.67656994,% of GDP,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2000,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2001,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2003,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2004,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2005,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2006,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2007,100,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9913543263754,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9749792813269,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9586042362784,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2011,99.9422291912298,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9258541461813,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9094791011328,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2014,99.8931040560842,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2015,99.8767290110357,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2016,99.8603539659872,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2017,99.8439789209386,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2018,99.8276038758901,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2019,99.8112288308416,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2020,99.7948537857931,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2021,99.7784787407445,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2022,99.762103695696,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2023,99.7457286506475,% of population,World Bank WDI
+KR,KOR,410,South Korea,SH.STA.BASS.ZS,Basic sanitation access,2024,99.7293536055989,% of population,World Bank WDI

@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2000,4329340,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2001,4401918,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2002,4463504,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2003,4525508,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2004,4599279,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2005,4671102,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2006,4751136,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2007,4844118,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2008,4925354,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2009,4992287,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2010,5041288,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2011,5096020,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2012,5235742,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2013,5743436,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2014,6346990,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2015,6472469,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2016,6323060,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2017,6160128,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2018,5984119,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2019,5794594,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2020,5702398,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2021,5718122,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2022,5744489,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2023,5773493,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2024,5805962,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.TOTL,Population,2025,5849421,people,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2000,31.9044741120441,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2001,31.3533668732584,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.7933184332309,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2003,30.2022855553138,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2004,29.5721568532807,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2005,28.924405846843,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2006,28.3053223160395,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2007,27.7325792091998,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2008,27.2103819553256,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.7614749273705,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2010,26.4097488578316,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2011,26.1386801721068,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.9164317111118,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2013,25.7298831457438,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2014,25.5697011047992,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2015,25.7961065553192,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2016,26.3908318433505,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2017,26.9464692941445,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2018,27.4621771841288,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2019,27.9082883114848,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2020,27.9465523054119,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2021,27.5996234077922,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2022,27.1853795163834,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.7158310156288,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2024,26.1864378535752,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.0014.TO.ZS,Ages 0–14,2025,25.5876800103532,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.11336660014767,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.20422006952424,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.29570489911065,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.38634498200589,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.4709988239461,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.55037119720357,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.6269378915971,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.7021210360564,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.77834667095468,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.85804720942999,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.94432414890798,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.04097844582847,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.15177371230286,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.28491322224943,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.43898080515482,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.78958060672056,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.32786873190107,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.8471502540207,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2018,8.33008097515432,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2019,8.77970915650001,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2020,9.12370630072702,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2021,9.3044717570272,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2022,9.51346669072451,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2023,9.8244260298251,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2024,10.1385877257367,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.POP.65UP.TO.ZS,Ages 65+,2025,10.4430002937898,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2000,86,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2001,86.1451238111303,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2002,86.2942846645228,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2003,86.4475351790771,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2004,86.6049279736931,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2005,86.7665156672703,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2006,86.9323508787087,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2007,87.1024862269079,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2008,87.2769743307677,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2009,87.4558678091878,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2010,87.6392192810679,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2011,87.8270813653079,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2012,88.0195066808075,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2013,88.2165478464663,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2014,88.4182574811842,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2015,88.6246882038608,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2016,88.835892633396,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2017,89.0519233886895,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2018,89.272833088641,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2019,89.4986743521503,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2020,89.729499798117,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2021,89.965362045441,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2022,90.206313713022,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2023,90.4524074197598,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2024,90.703695784554,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.URB.TOTL.IN.ZS,Urban population,2025,90.9602314263044,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2000,73.895,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2001,74.354,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2002,74.836,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.275,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2004,75.693,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2005,76.074,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2006,75.677,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2007,76.732,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2008,76.956,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2009,77.262,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2010,77.529,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2011,77.768,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2012,77.941,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2013,78.037,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2014,78.148,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2015,78.275,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2016,78.306,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2017,78.192,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2018,78.263,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2019,78.208,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2020,76.299,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.65,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2022,78.003,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.817,years,World Bank WDI
+LB,LBN,422,Lebanon,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.945,years,World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2000,20,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2001,18.9,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2002,18,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2003,17,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2004,16.1,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2005,15.3,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2006,14.6,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2007,14.1,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2008,13.6,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2009,13.2,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2010,13,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2011,12.8,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2012,12.7,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2013,12.7,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2014,12.8,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2015,12.9,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2016,13.2,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2017,13.5,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2018,14,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2019,14.5,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2020,15.1,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2021,15.7,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2022,16.3,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2023,17,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.DYN.MORT,Under-five mortality,2024,17.6,"per 1,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2000,24,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2001,22,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2002,21,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2003,19,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2004,18,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2005,17,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2006,17,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2007,16,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2008,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2009,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2010,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2011,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2012,14,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2013,13,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2014,14,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2015,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2016,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2017,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2018,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2019,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2020,27,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2021,54,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2022,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.MMRT,Maternal mortality ratio,2023,15,"per 100,000 live births",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2000,28,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2001,24,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2002,19,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2003,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2004,15,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2005,14,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2006,13,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2007,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2008,17,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2009,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2010,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2011,15,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2012,18,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2013,18,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2014,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2015,15,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2016,14,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2017,14,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2018,15,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2019,18,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2020,16,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2021,11,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2022,12,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2023,12,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.TBS.INCD,Tuberculosis incidence,2024,13,"per 100,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2000,3.07,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2001,3,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2002,3,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2003,3,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2004,3,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2005,3.6,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2006,3.6,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2007,3.43,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2008,3.43,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2009,3.45,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2010,3.45,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2011,3.45,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2012,3.45,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2013,2.86,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2014,2.85,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2015,3.37,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2016,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2017,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2018,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2019,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2020,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.BEDS.ZS,Hospital beds,2021,2.73,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2001,2.614,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2006,2.475,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2007,2.309,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2010,2.298,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2011,2.675,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2013,2.315,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2014,2.045,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2015,2.123,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2016,2.136,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2017,2.242,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2018,2.412,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2019,2.611,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.MED.PHYS.ZS,Physicians,2020,2.68,"per 1,000 people",World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,10.82951355,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,10.56254768,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,9.28233719,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.67109871,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.99923086,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.54867649,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.66057873,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.55984211,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.81751728,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.0073576,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.43864489,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.17744446,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.00420094,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.06742191,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.52191401,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.41596651,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.92344952,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.80357552,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.07031727,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.68533897,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.48221779,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.40006208,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.91255951,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.57497263,% of GDP,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2000,76.9237295197972,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2001,76.9237295197972,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2002,76.9237295197972,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2003,78.2329078327086,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2004,79.54208614562,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2005,80.8512644585314,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2006,82.1604427714428,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2007,83.4696210843542,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2008,84.7787993972656,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2009,86.087977710177,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2010,87.3971560230884,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2011,88.7063343359999,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2012,90.0155126489113,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2013,91.3246909618227,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2014,92.6338692747341,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2015,93.9430475876455,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2016,95.2522259005569,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2017,96.5614042134683,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2018,97.8705825263797,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2019,99.0673793809694,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2020,99.2,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2021,99.2,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2022,99.2,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2023,99.2,% of population,World Bank WDI
+LB,LBN,422,Lebanon,SH.STA.BASS.ZS,Basic sanitation access,2024,99.2,% of population,World Bank WDI

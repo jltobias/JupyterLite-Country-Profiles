@@ -1,0 +1,312 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2000,77154011,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2001,77969361,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2002,78772224,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2003,79563777,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2004,80338971,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2005,81088313,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2006,82167897,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2007,83633375,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2008,85175788,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2009,86460018,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2010,87455152,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2011,88468314,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2012,89510356,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2013,90573104,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2014,91679578,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2015,92823254,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2016,94000117,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2017,95176977,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2018,96237319,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2019,97173776,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2020,98079191,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2021,98935098,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2022,99680655,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2023,100352192,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2024,100987686,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.TOTL,Population,2025,101598527,people,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2000,31.4961702476892,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2001,30.6394046245935,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2002,29.8825706634867,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.1880757495965,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2004,28.4837029560429,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2005,27.7250150709141,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2006,26.9399503247597,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2007,26.2228403061407,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2008,25.6084036792733,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2009,25.0612134100019,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2010,24.5835209604548,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2011,24.2245099188846,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2012,24.0066178711579,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2013,23.9358308841883,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2014,23.9697389313899,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.9927664031257,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2016,24.1320754107789,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2017,24.4196414223158,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2018,24.5830496141364,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2019,24.53947310095,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2020,24.3889440319711,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2021,24.1976460962436,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2022,23.9348788388279,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2023,23.6058472126142,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2024,23.2240051365074,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.0014.TO.ZS,Ages 0–14,2025,22.8560173908821,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.98422229781561,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2001,6.05538950101181,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.11113887047292,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.15245364734256,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.18019612063368,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.19913131008164,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.19102741665049,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.15470793714407,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.09930903192412,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.05455059039284,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.04689250352508,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.05483054644853,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.09139967051075,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.1660567578649,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.28236039655418,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.45078979885794,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.60876308594788,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.76773963938779,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.98161953689909,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.25022977006795,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.56724481954587,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.88570347458642,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2022,8.23004774597438,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.62116598619573,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2024,9.04718319297274,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.POP.65UP.TO.ZS,Ages 65+,2025,9.49453578200007,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2000,24.3672526919772,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2001,24.9489362725143,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2002,25.5540925665659,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2003,26.1745407830283,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2004,26.8021001307977,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2005,27.4285898187702,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2006,28.0458290558422,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2007,28.6456370509099,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2008,29.2198330128693,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2009,29.7581347355675,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2010,30.2504027258526,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2011,30.6996041680996,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2012,31.1222779403029,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2013,31.5334201724543,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2014,31.9480269945454,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2015,32.3810945365679,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2016,32.8476189285136,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2017,33.3625963003742,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2018,33.9410227821412,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2019,34.6239134999511,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2020,35.5706676299742,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2021,36.6540656426603,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2022,37.5478515625,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2023,38.1298904418945,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2024,38.4900703430176,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.URB.TOTL.IN.ZS,Urban population,2025,38.8299160351294,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.746,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.984,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.138,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.236,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.062,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.198,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.293,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.385,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.455,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.525,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.611,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.713,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.762,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.821,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.886,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2015,73.955,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.984,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.026,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.1,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.211,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.383,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2021,74.145,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.502,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.588,years,World Bank WDI
+VN,VNM,704,Vietnam,SP.DYN.LE00.IN,Life expectancy at birth,2024,74.736,years,World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2000,30.3,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2001,29,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2002,27.9,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2003,26.9,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2004,26.1,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2005,25.4,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2006,24.8,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2007,24.3,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2008,23.8,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2009,23.4,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2010,23.1,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2011,22.8,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2012,22.5,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2013,22.3,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2014,22,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2015,21.6,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2016,21.3,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2017,20.9,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2018,20.5,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2019,20,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2020,19.5,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2021,18.9,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2022,18.4,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2023,17.8,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.DYN.MORT,Under-five mortality,2024,17.3,"per 1,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2000,83,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2001,78,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2002,74,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2003,71,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2004,72,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2005,69,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2006,67,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2007,66,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2008,65,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2009,64,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2010,62,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2011,61,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2012,60,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2013,60,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2014,59,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2015,58,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2016,56,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2017,55,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2018,53,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2019,52,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2020,51,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2021,52,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2022,49,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.MMRT,Maternal mortality ratio,2023,48,"per 100,000 live births",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2000,296,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2001,290,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2002,284,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2003,278,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2004,272,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2005,266,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2006,260,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2007,253,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2008,246,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2009,239,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2010,231,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2011,225,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2012,218,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2013,212,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2014,205,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2015,199,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2016,193,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2017,188,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2018,182,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2019,176,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2020,171,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2021,171,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2022,178,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2023,185,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.TBS.INCD,Tuberculosis incidence,2024,182,"per 100,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.23,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.23,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.24,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.23,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.23,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.21,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.2,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.19,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.18,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.17,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.16,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.15,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.15,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.14,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.14,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.13,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.12,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.11,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.11,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2000,1.43,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2001,1.44,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2002,1.45,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2003,1.47,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2004,1.55,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2005,1.57,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2006,1.6,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2007,1.71,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2008,1.78,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2009,1.9,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2010,2.02,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2011,2.21,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2012,2.27,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2013,2.3,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2014,2.42,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2015,2.51,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2016,2.47,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.BEDS.ZS,Hospital beds,2017,2.52,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2001,0.543,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2002,0.571,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2005,0.635,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2006,0.643,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2007,0.655,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2008,0.673,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2009,0.703,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2010,0.714,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2012,0.824,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2014,0.783,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2015,0.795,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2016,0.825,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2018,0.881,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2019,0.99,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2020,0.856,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.MED.PHYS.ZS,Physicians,2021,1.107,"per 1,000 people",World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.10752726,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.80107498,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.87075853,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.94229889,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.08791971,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.31821251,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.56979847,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.62917614,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.36028337,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.48502922,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.07146072,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.97468519,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.00178242,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.41233158,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.69078779,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.71140909,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.86994743,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.99014759,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.02678823,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.97407484,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.33219814,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.53792429,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.53809595,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.56109476,% of GDP,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2000,49.1489172818795,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2001,51.1126663714229,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2002,53.0643186028264,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2003,55.0019694498601,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2004,56.9263485038899,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2005,58.966321324654,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2006,61.0003176611455,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2007,63.0278584517406,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2008,65.0481671536166,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2009,67.0613483120441,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2010,69.0697259411946,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2011,71.0691084361626,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2012,73.0592696760739,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2013,75.0388383321338,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2014,77.008286684504,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2015,78.9669212576084,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2016,80.9140981082283,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2017,82.8485783033642,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2018,84.7702960974693,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2019,86.6789932516384,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2020,88.5744092568809,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2021,90.4559668368841,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2022,92.3237168322338,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2023,94.0898634431677,% of population,World Bank WDI
+VN,VNM,704,Vietnam,SH.STA.BASS.ZS,Basic sanitation access,2024,95.447026934425,% of population,World Bank WDI

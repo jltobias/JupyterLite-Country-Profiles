@@ -1,0 +1,302 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2000,8011566,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2001,8042293,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2002,8081957,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2003,8121423,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2004,8171966,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2005,8227829,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2006,8268641,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2007,8295487,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2008,8321496,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2009,8343323,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2010,8363404,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2011,8391643,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2012,8429991,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2013,8479823,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2014,8546356,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2015,8642699,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2016,8736668,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2017,8797566,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2018,8840521,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2019,8879920,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2020,8916864,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2021,8955797,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2022,9041851,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2023,9131761,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2024,9177982,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.TOTL,Population,2025,9208163,people,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2000,17.0406747695724,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2001,16.8170840621681,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2002,16.6120500470418,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2003,16.430221497988,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2004,16.2284940425089,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2005,16.0138868829909,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2006,15.7674667953905,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2007,15.5027713791764,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2008,15.2486783261712,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2009,15.0168264107693,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.8209257483914,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.6458889086137,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.4901306406695,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.3738718336399,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.3011125354513,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.3039101457033,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.3661093998906,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2017,14.4153434951617,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2018,14.4299641791993,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.422845223827,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2020,14.3931589250796,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2021,14.3606656208757,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2022,14.3461537570506,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2023,14.3026357250026,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2024,14.2280024817963,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.14725441413,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2000,15.4406416730563,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2001,15.4633865658572,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2002,15.4618807713017,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2003,15.474203955826,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2004,15.733576999106,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2005,16.2126667286006,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2006,16.6795154741016,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2007,17.0280423461531,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2008,17.2809727927874,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2009,17.531366290654,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2010,17.6592449706019,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2011,17.7360671109115,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2012,17.9497049255533,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2013,18.1994460470678,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2014,18.3880563664351,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.4613708048616,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.4999156835518,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.6103296736393,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2018,18.7625828458159,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2019,18.9402993578561,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2020,19.169788839314,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2021,19.462852720957,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2022,19.7897509199721,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.1640196753077,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.6064031791903,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.POP.65UP.TO.ZS,Ages 65+,2025,21.094709934873,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2000,66.7690238969566,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2001,66.8408161285718,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2002,66.8887457136458,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2003,66.9263574955092,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2004,66.9558612872944,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2005,66.9797950654143,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2006,67.0006968062814,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2007,67.0211044863084,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2008,67.0435560819078,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2009,67.0705895694924,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2010,67.1047429254747,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2011,67.1484255415056,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2012,67.2085909812279,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2013,67.2981308784247,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2014,67.4154327591781,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2015,67.5576175537383,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2016,67.7218061923556,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2017,67.9051196052802,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2018,68.1046787227623,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2019,68.3176044750522,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2020,68.5410177924001,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2021,68.773601700253,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2022,68.998085127906,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2023,69.2265358276021,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2024,69.4658181096788,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.URB.TOTL.IN.ZS,Urban population,2025,69.7152152366353,% of population,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2000,78.1268292682927,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.5756097560976,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.6780487804878,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.6317073170732,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.1804878048781,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.3317073170732,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.8804878048781,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.1804878048781,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.4317073170732,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.3317073170732,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.5804878048781,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.9829268292683,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.9365853658537,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.1365853658537,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.490243902439,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.190243902439,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.6414634146342,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.6439024390244,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.6926829268293,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.8951219512195,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.1926829268293,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.190243902439,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.2951219512195,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.7926829268293,years,World Bank WDI
+AT,AUT,040,Austria,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.9951219512195,years,World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2000,5.5,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2001,5.4,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2002,5.3,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2003,5.2,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2004,5,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2005,4.9,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2006,4.8,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2007,4.6,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2008,4.5,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2009,4.4,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2010,4.3,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2011,4.2,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2012,4,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2013,3.9,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2014,3.8,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2015,3.7,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2016,3.6,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2017,3.6,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2018,3.5,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2019,3.5,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2020,3.4,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2021,3.4,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2022,3.3,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2023,3.3,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.DYN.MORT,Under-five mortality,2024,3.3,"per 1,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2000,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2001,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2002,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2003,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2004,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2005,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2006,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2007,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2008,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2009,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2010,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2013,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2014,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2015,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2016,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2017,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2018,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2019,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2020,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2021,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2022,7,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.STA.MMRT,Maternal mortality ratio,2023,6,"per 100,000 live births",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2000,22,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2001,18,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2002,18,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2003,16,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2004,15,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2005,15,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2006,13,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2007,13,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2008,12,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2009,10,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2010,9.8,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2011,9.9,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2012,9,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2013,8.9,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2014,7.9,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2015,7.8,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2016,8.4,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2017,7.6,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2018,6.3,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2019,6.2,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2020,5.1,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2021,5.1,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2022,4.7,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2023,5.3,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.TBS.INCD,Tuberculosis incidence,2024,4.9,"per 100,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2000,7.95,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2001,7.85,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2002,7.81,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2003,7.73,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2004,7.73,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2005,7.69,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2006,7.66,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2007,7.75,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2008,7.69,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2009,7.68,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2010,7.65,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2011,7.67,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2012,7.67,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2013,7.64,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2014,7.58,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2015,7.54,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2016,7.42,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2017,7.37,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2018,7.27,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2019,7.19,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2020,7.05,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2021,6.91,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.BEDS.ZS,Hospital beds,2022,6.7,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2000,3.876,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2001,3.989,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2002,4.06,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2003,4.144,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2004,4.232,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2005,4.348,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2006,4.477,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2007,4.562,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2008,4.627,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2009,4.722,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2010,4.827,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2011,4.875,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2012,4.927,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2013,5.018,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2014,5.076,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2015,5.124,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2016,5.129,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2017,5.182,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2018,5.241,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2019,5.318,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2020,5.344,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2021,5.432,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2022,5.432,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.MED.PHYS.ZS,Physicians,2023,5.515,"per 1,000 people",World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,9.38934517,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,9.45243549,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,9.59139919,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.69844246,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.81532383,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.71779728,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,9.64073944,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.60482597,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.83415222,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.31152916,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.31620026,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.1370182,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.30198097,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.40574837,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.51159096,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.51688385,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.51713753,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.57132816,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.5157156,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.62530422,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.41292953,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,12.185215,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,11.22519779,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,11.15297318,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,11.8325634,% of GDP,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9999792345879,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9999909725854,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2002,100,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2003,99.9983790003902,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2004,99.996535576376,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9947064734973,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9928944921009,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9911017476995,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9893276003394,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9875707536701,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9858335152594,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2011,99.9841152637766,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2012,99.982312100595,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9804519832307,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9785877606259,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9767095192409,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2016,99.9748167576783,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9729077052186,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9728166060806,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9727130295408,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2020,99.9726022326155,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2021,99.9724908948366,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2022,99.9723650796655,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2023,99.9722421586423,% of population,World Bank WDI
+AT,AUT,040,Austria,SH.STA.BASS.ZS,Basic sanitation access,2024,99.9721024074429,% of population,World Bank WDI

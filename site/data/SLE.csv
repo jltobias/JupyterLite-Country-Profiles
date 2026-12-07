@@ -1,0 +1,287 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2000,4423611,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2001,4692716,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2002,4971435,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2003,5177687,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2004,5355717,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2005,5501712,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2006,5624466,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2007,5749352,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2008,5894722,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2009,6055646,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2010,6222714,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2011,6387251,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2012,6551080,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2013,6714051,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2014,6876385,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2015,7037655,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2016,7205328,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2017,7379299,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2018,7554563,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2019,7731991,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2020,7912558,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2021,8094602,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2022,8276807,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2023,8460512,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2024,8642022,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.TOTL,Population,2025,8819794,people,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.8413386889875,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2001,43.8853154426259,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2002,43.9114806802745,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2003,43.9135370678065,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2004,43.8803939678286,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2005,43.81510302474,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2006,43.7307915098073,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.6268518933219,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.5022344139186,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.3603992571231,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.2027809730609,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.0185145377879,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2012,42.7966381115785,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.525954708569,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.2025890057058,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.8332811142348,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.4359733910813,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.0242626027215,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2018,40.6049231438006,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2019,40.2013918536636,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2020,39.8111457761194,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2021,39.4052666208913,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2022,38.9762343725204,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2023,38.5317106104217,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.0887344368752,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.6507206404141,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.53924615667538,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.50238577216113,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.46946137980899,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.43799267897036,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.4077886684256,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.37882068537751,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.35274495392096,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.32986192793014,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.31060537624969,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.29633673299787,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.2842502483643,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.26978695529579,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.25522661912234,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.22857964375162,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.18524922615589,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.15426090082563,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.1406826212018,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.13219453500935,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.12991631680085,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.13516272846153,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.14095012004967,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.15159411173026,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.17537929635059,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.20667945391485,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.24269579256476,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.28364812148674,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2000,35.5327867241975,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2001,35.763651295501,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2002,36.0082791496616,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2003,36.2690511597053,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2004,36.5491283814755,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2005,36.8485519672439,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2006,37.1703805343647,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2007,37.5122859420526,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2008,37.8725951588418,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2009,38.2496351532666,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2010,38.6417328938613,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2011,39.0472153491602,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2012,39.4644094876975,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2013,39.8916422780075,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2014,40.3272406886245,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2015,40.7669565187099,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2016,41.229411538771,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2017,41.7106682105058,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2018,42.2011025267803,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2019,42.7018444914441,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2020,43.2129659123546,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2021,43.7345385973699,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2022,44.2666343543487,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2023,44.809324991151,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2024,45.3626823156371,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.URB.TOTL.IN.ZS,Urban population,2025,45.9267781356681,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2000,44.834,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2001,45.448,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2002,46.174,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2003,46.784,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2004,47.485,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2005,48.306,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2006,49.547,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2007,50.024,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2008,50.693,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2009,51.312,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2010,51.927,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2011,52.594,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2012,53.159,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2013,54.051,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2014,54.281,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2015,55.454,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2016,56.937,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2017,57.761,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2018,59.059,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2019,59.593,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2020,59.694,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.26,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2022,61.275,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2023,61.786,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SP.DYN.LE00.IN,Life expectancy at birth,2024,61.964,years,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2000,222.8,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2001,217.3,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2002,211.6,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2003,205.7,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2004,199.6,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2005,193.2,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2006,186.5,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2007,179.6,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2008,172.4,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2009,165.2,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2010,157.9,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2011,150.8,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2012,144.1,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2013,137.9,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2014,135.9,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2015,136.8,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2016,121.8,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2017,117,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2018,112.4,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2019,108.3,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2020,104.4,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2021,100.6,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2022,97.1,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2023,93.8,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.DYN.MORT,Under-five mortality,2024,90.5,"per 1,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2000,1603,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2001,1518,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2002,1492,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2003,1433,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2004,1366,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2005,1294,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2006,1168,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2007,1132,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2008,1093,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2009,1054,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2010,1018,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2011,967,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2012,915,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2013,842,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2014,821,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2015,730,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2016,633,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2017,578,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2018,491,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2019,464,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2020,422,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2021,403,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2022,370,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.MMRT,Maternal mortality ratio,2023,354,"per 100,000 live births",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2000,604,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2001,592,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2002,580,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2003,569,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2004,557,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2005,546,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2006,535,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2007,525,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2008,514,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2009,504,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2010,494,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2011,484,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2012,474,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2013,465,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2014,455,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2015,446,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2016,437,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2017,429,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2018,420,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2019,412,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2020,403,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2021,395,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2022,388,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2023,380,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.TBS.INCD,Tuberculosis incidence,2024,372,"per 100,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.3,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.3,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.3,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.2,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.2,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.1,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.1,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.1,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2008,1,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.98,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.93,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.88,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.83,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.81,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.83,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.81,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.77,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.72,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.66,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.61,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.59,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.49,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.42,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.33,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.28,"per 1,000 uninfected population",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.BEDS.ZS,Hospital beds,2006,0.4,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2004,0.031,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2008,0.0155,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2010,0.022,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2011,0.026,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2018,0.075,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2019,0.033,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2020,0.073,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.MED.PHYS.ZS,Physicians,2022,0.134,"per 1,000 people",World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.29086494,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.22183514,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.55388832,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.06219816,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.23798943,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.23005009,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.29913139,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.31662989,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.60332584,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.27075481,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.64204741,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.60636759,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.92764187,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.45845032,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,15.11886978,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,12.3831234,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.05438519,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.00532055,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.29927444,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.7052846,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.66489744,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.07244635,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.80377436,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.71883011,% of GDP,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2000,7.69468734199492,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2001,7.92617092793216,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2002,8.15825825383365,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2003,8.39095201927437,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2004,8.94954704248469,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2005,9.53865069026283,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2006,10.156650697941,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2007,10.7956031143398,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2008,11.4555098785818,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2009,12.1362206469185,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2010,12.837725625722,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2011,13.5601796070667,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2012,14.3035861709667,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2013,15.0676033654272,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2014,15.8525627081666,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2015,16.6582857856538,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2016,17.4849469878374,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2017,18.3338579581936,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2018,19.205484723374,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2019,20.0997388519849,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2020,21.0167123808123,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2021,21.9564987659226,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2022,22.9191878036943,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2023,23.9048711595784,% of population,World Bank WDI
+SL,SLE,694,Sierra Leone,SH.STA.BASS.ZS,Basic sanitation access,2024,24.9136362418086,% of population,World Bank WDI

@@ -1,0 +1,317 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2000,281205,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2001,284968,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2002,287523,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2003,289521,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2004,292074,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2005,296734,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2006,303782,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2007,311566,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2008,317414,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2009,318499,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2010,318041,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2011,319014,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2012,320716,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2013,323764,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2014,327386,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2015,330815,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2016,335439,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2017,343400,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2018,352721,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2019,360563,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2020,366463,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2021,372520,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2022,382003,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2023,385663,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2024,386506,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.TOTL,Population,2025,392404,people,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2000,23.2856939704209,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2001,23.1825716315416,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2002,23.0267343979806,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2003,22.7834464183975,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2004,22.4841144750375,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2005,22.0643153002768,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2006,21.5393551274541,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2007,21.1032871758589,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2008,20.8902270604964,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2009,20.8989303604384,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2010,20.9296953086202,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2011,20.8333725014649,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2012,20.7043686816346,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2013,20.5906099532088,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2014,20.4447158505401,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2015,20.1928379233815,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2016,19.8878934123225,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2017,19.5541020255784,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2018,19.1787538188599,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.8726349773149,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2020,18.727735438363,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2021,18.6238321613016,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2022,18.3783329017196,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2023,18.0560303954897,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2024,17.7634212897707,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.0014.TO.ZS,Ages 0–14,2025,17.5179402710751,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2000,11.5722767349261,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2001,11.5992668017295,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2002,11.6676576022141,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2003,11.7252809861708,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2004,11.7569142464023,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2005,11.7210095187722,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2006,11.6173150713783,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2007,11.5446630119316,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2008,11.5783688618945,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2009,11.8021292355592,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2010,12.1351655466781,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2011,12.4507656586356,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2012,12.7719224973156,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2013,13.0702053657851,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2014,13.3619327506584,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2015,13.679345765165,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2016,13.9213912898367,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2017,14.0228770869629,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2018,14.1209962193995,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.299299000969,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.5643646996569,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2021,14.8686344991929,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2022,15.1109948456115,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2023,15.3483031550157,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2024,15.6448154592516,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.POP.65UP.TO.ZS,Ages 65+,2025,15.9770103398231,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2000,91.9674192031642,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2001,92.0452304560359,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2002,92.1674022598912,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2003,92.3235559316863,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2004,92.4377293375354,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2005,92.377441015064,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2006,92.1949009038813,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2007,92.3614571703229,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2008,93.0646442174216,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2009,93.4441340553707,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2010,93.4588348107886,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2011,93.41106112427,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2012,93.514892578125,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2013,93.6166725158692,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2014,93.6196716315805,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2015,93.727919768566,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2016,93.7822647094726,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2017,93.7718982310092,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2018,93.8526667025487,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2019,93.9770847416131,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2020,94.1367102874722,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2021,94.2108206403841,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2022,94.1787071228028,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2023,94.1518261784801,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2024,94.1819039916522,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.URB.TOTL.IN.ZS,Urban population,2025,94.2179320191117,% of population,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2000,79.6536585365854,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2001,80.690243902439,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2002,80.5024390243903,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2003,80.9634146341464,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.9975609756098,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2005,81.5024390243902,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2006,81.1585365853659,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.4536585365854,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.609756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.7512195121951,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.8975609756097,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2011,82.3585365853659,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.9170731707317,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.0609756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.8609756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.4682926829268,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.2048780487805,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.6609756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.8609756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.1634146341463,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.0634146341463,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.1658536585366,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.119512195122,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.4560975609756,years,World Bank WDI
+IS,ISL,352,Iceland,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.809756097561,years,World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2000,3.9,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2001,3.7,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2002,3.5,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2003,3.3,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2004,3.2,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2005,3.1,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2006,2.9,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2007,2.8,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2008,2.8,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2009,2.7,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2010,2.7,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2011,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2012,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2013,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2014,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2015,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2016,2.6,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2017,2.7,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2018,2.7,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2019,2.8,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2020,2.8,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2021,2.9,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2022,2.9,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2023,2.9,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.DYN.MORT,Under-five mortality,2024,2.8,"per 1,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2000,7,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2001,6,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2002,7,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2003,6,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2004,6,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2007,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2008,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2009,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2010,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2012,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2013,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2014,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2015,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2016,3,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2017,3,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2018,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2019,4,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2020,12,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2021,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2022,5,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2000,4.6,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2001,4.2,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2002,2.8,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2003,1.7,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2004,3.8,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2005,3.4,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2006,4.3,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2007,3.9,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2008,1.9,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2009,2.8,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2010,6.9,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2011,2.5,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2012,3.1,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2013,3.4,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2014,2.4,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2015,2.1,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2016,1.8,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2017,3.8,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2018,2.3,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2019,3.6,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2020,3.3,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2021,1.9,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2022,4.2,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2023,3.6,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.TBS.INCD,Tuberculosis incidence,2024,3,"per 100,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2007,4.12,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2008,3.91,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2009,3.7,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2010,3.58,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2011,3.29,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2012,3.24,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2013,3.22,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2014,3.16,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2015,3.12,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2016,3.13,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2017,3.06,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2018,2.87,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2019,2.8,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.BEDS.ZS,Hospital beds,2020,2.83,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2000,3.441,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2001,3.473,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2002,3.578,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2003,3.615,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2004,4.192,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2005,3.612,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2006,3.603,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2007,3.612,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2008,3.641,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2009,3.647,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2010,3.589,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2011,3.504,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2012,3.56,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2013,3.606,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2014,3.643,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2015,3.773,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2016,3.85,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2017,3.872,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2018,3.891,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2019,3.892,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2020,4.318,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2021,4.377,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2022,4.44,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.MED.PHYS.ZS,Physicians,2023,4.373,"per 1,000 people",World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,8.89924335,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.75266171,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,9.40382481,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.72930241,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.32854366,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.94694996,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.55709076,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.3535862,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.34370804,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.77518463,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.36173058,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.25498867,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.23091221,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.22651291,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.29044247,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.13121986,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.15569115,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.3243084,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.43817616,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.63996315,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.64908886,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.72073746,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.08145332,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.70510101,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,8.98358727,% of GDP,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2000,98.7980041291152,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2001,98.7971837425424,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2002,98.7963729510366,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2003,98.7949491900819,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2004,98.7933244677551,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2005,98.7917259201809,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2006,98.7901467233098,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2007,98.7886019021965,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2008,98.7870790817422,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2009,98.7855707233906,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2010,98.7847535507852,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2011,98.7845859292734,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2012,98.7844113664715,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2013,98.7839858955201,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2014,98.7835434602545,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2015,98.7831179489898,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2016,98.7826661232675,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2017,98.7821726872398,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2018,98.7816461491977,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2019,98.7811009775607,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2020,98.7805419679259,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2021,98.7799498182969,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2022,98.7793239094093,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2023,98.7786759933373,% of population,World Bank WDI
+IS,ISL,352,Iceland,SH.STA.BASS.ZS,Basic sanitation access,2024,98.7780018629454,% of population,World Bank WDI

@@ -1,0 +1,6 @@
+format: jb-book
+root: index
+chapters:
+  - file: guide
+  - file: methodology
+  - file: sources

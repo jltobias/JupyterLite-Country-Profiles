@@ -1,0 +1,186 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2000,68356,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2001,67984,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2002,66778,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2003,65421,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2004,63938,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2005,62354,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2006,60682,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2007,58941,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2008,57150,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2009,55325,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2010,54091,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2011,53608,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2012,53234,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2013,52758,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2014,52178,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2015,51514,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2016,50773,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2017,49959,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2018,49077,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2019,48129,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2020,47528,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2021,46979,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2022,46078,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2023,45143,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2024,44278,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.TOTL,Population,2025,43541,people,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2000,23.027802769305,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2001,23.5333053857865,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2002,24.2087529482236,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2003,24.7743444333198,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2004,25.2484809621746,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.6350835551849,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.9374613768385,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2007,26.1626032812473,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2008,26.3388131129756,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.4959196030763,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2010,26.4896193451776,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2011,26.261693574713,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.9740015779389,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2013,25.7032108874483,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2014,25.4721772377512,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2015,25.2574567831733,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2016,25.0182183443956,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2017,24.7285246754806,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2018,24.3647737229252,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2019,23.9107398865549,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2020,23.4998316781687,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2021,23.2263351710339,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2022,22.9480446199922,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2023,22.5860044746694,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2024,22.002145559257,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.0014.TO.ZS,Ages 0–14,2025,21.2250663175664,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2000,1.58068362189404,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2001,1.705535820665,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2002,1.85915914791659,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.0085447222201,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.15832401448267,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.30137601436957,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.42574053475055,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.5517042466195,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.68943735290772,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.84678855139131,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.05411251409661,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.30358058889915,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.58135777886313,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.89040524659767,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.20096399858179,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.50949751036136,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.82736887715912,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.13326060630323,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.43227988670864,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.71277192545035,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.18793132469281,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.92756337938228,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.78028560267373,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.73335843873912,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2024,9.75213144373553,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.POP.65UP.TO.ZS,Ages 65+,2025,10.7888058244623,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2000,90.1578212649113,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2001,90.2518305832026,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2002,90.3408350832433,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2003,90.4244081904616,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2004,90.5036416127499,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2005,90.5796270580004,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2006,90.6534562341057,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2007,90.726220848958,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2008,90.7990126104496,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2009,90.8729232264729,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2010,90.9488180328106,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2011,91.0253367901352,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2012,91.1011927559234,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2013,91.1764941872129,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2014,91.2512344351276,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2015,91.3254068507915,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2016,91.3990047853283,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2017,91.4720215898621,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2018,91.5444506155168,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2019,91.6162852134162,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2020,91.6908367362908,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2021,91.7842137303802,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2022,91.8785788645608,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2023,91.9754112887573,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2024,92.0747260922394,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.URB.TOTL.IN.ZS,Urban population,2025,92.1765383642716,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.9,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.419,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.934,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2003,76.505,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2004,76.789,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2005,77.307,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2006,77.688,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2007,77.863,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2008,77.938,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2009,77.903,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2010,77.8,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2011,77.688,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2012,77.566,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2013,77.452,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2014,77.377,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2015,77.36,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2016,77.392,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2017,77.47,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2018,77.51,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2019,77.844,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2020,78.03,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.16,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2022,78.531,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2023,78.808,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SP.DYN.LE00.IN,Life expectancy at birth,2024,78.947,years,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2000,264,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2001,200,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2002,182,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2003,154,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2004,181,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2005,195,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2006,172,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2007,147,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2008,93,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2009,126,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2010,104,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2011,107,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2012,102,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2013,104,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2014,82,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2015,88,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2016,87,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2017,128,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2018,149,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2019,164,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2020,133,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2021,115,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2022,77,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2023,75,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.TBS.INCD,Tuberculosis incidence,2024,35,"per 100,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2000,94.0133637810378,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2001,94.2745099221282,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2002,94.5356560632186,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2003,94.796802204309,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2004,95.0579483453994,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2005,95.3190944864897,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2006,95.5802406275802,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2007,95.8413867686706,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2008,96.102532909761,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2009,96.3636790508513,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2010,96.6248251919417,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2011,96.8859713330322,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2012,97.1471174741226,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2013,97.408263615213,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2014,97.6694097563033,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2015,97.9305558973937,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2016,98.1917020384842,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2017,98.4528481795746,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2018,98.713994320665,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2019,98.9751404617553,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2020,99.2362866028457,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2021,99.4974327439361,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2022,99.7585788850266,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2023,99.7585788850266,% of population,World Bank WDI
+MP,MNP,580,Northern Mariana Islands,SH.STA.BASS.ZS,Basic sanitation access,2024,99.7585788850266,% of population,World Bank WDI

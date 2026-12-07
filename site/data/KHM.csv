@@ -1,0 +1,298 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2000,12462336,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2001,12658484,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2002,12855241,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2003,13050968,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2004,13244731,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2005,13439202,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2006,13639028,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2007,13841770,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2008,14053479,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2009,14276810,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2010,14500726,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2011,14722584,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2012,14945085,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2013,15170208,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2014,15396772,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2015,15623251,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2016,15852803,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2017,16073372,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2018,16274522,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2019,16481304,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2020,16725474,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2021,16974305,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2022,17201724,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2023,17423880,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2024,17638801,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.TOTL,Population,2025,17847982,people,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2000,42.5479483722816,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.5094809141442,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2002,40.5081903948747,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2003,39.5306424780139,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2004,38.5493106655016,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2005,37.5876707560464,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2006,36.5978182828651,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2007,35.5854923178177,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2008,34.6590323058428,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2009,33.8924941916296,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2010,33.2731995625598,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2011,32.7744946131739,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2012,32.4283491051289,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2013,32.2070545178766,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2014,32.0491766731746,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2015,31.9296390978305,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2016,31.8263748057678,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2017,31.7040309990949,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.5280544500187,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.3236501189469,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2020,31.0778017734446,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.7812858676309,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2022,30.4544163844978,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.1105571746776,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.7931455146284,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.0014.TO.ZS,Ages 0–14,2025,29.4972991763802,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.81651839524635,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.91960711883034,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.02138248516694,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.12466094469008,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.23210792276566,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.34315236871951,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.45198732094352,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.56121001866091,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.66686769635947,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.76996331813619,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.8795195495729,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.99527012377718,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.12078606040762,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.25761809784078,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.40694011728368,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.56873555218231,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.7354180834771,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.90883602678903,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.09207597900805,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.27307790694231,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.4387369063124,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.59471490600897,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.7669541078253,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.96118643031327,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.16370427229448,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.POP.65UP.TO.ZS,Ages 65+,2025,6.37709648006975,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2000,18.6242216655572,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2001,18.7186818716995,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2002,18.803641734126,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2003,18.8881765274479,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2004,18.9813615262763,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2005,19.0922720052225,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2006,19.2299832388976,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2007,19.4035705019128,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2008,19.6574509865325,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2009,20.1979728726519,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2010,21.1232251168762,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2011,22.3824788531276,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2012,23.9411047582349,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2013,25.7644735090271,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2014,27.8179557823331,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2015,30.0669222549819,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2016,32.4767436038024,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2017,35.0127905056235,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2018,37.6404336372742,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2019,39.5830241256026,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2020,39.832658030922,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2021,40.1091858128847,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2022,40.374616187368,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2023,40.6290788072508,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2024,40.8727033252729,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.URB.TOTL.IN.ZS,Urban population,2025,41.10561939401,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2000,59.491,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2001,60.457,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2002,61.395,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2003,62.345,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2004,63.256,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2005,64.113,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2006,64.886,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2007,65.549,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2008,66.147,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2009,66.747,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2010,67.311,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2011,67.869,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2012,68.371,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2013,68.755,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2014,69.117,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2015,69.398,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2016,69.635,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2017,69.842,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2018,69.993,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2019,70.127,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.059,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2021,69.301,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2022,70.528,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2023,70.668,years,World Bank WDI
+KH,KHM,116,Cambodia,SP.DYN.LE00.IN,Life expectancy at birth,2024,70.817,years,World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2000,105.2,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2001,96,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2002,86.2,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2003,77.5,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2004,70.4,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2005,64.4,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2006,59.3,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2007,54.9,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2008,50.8,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2009,47,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2010,43.5,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2011,40.3,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2012,37.2,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2013,34.5,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2014,32,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2015,29.6,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2016,27.5,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2017,25.6,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2018,24.1,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2019,22.8,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2020,21.8,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2021,20.8,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2022,19.9,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2023,19.1,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.DYN.MORT,Under-five mortality,2024,18.4,"per 1,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2000,476,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2001,437,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2002,399,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2003,366,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2004,344,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2005,323,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2006,303,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2007,290,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2008,272,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2009,251,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2010,234,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2011,214,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2012,197,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2013,182,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2014,172,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2015,166,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2016,159,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2017,155,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2018,151,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2019,149,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2020,164,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2021,189,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2022,159,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.MMRT,Maternal mortality ratio,2023,137,"per 100,000 live births",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2000,853,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2001,815,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2002,773,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2003,728,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2004,683,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2005,640,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2006,593,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2007,549,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2008,509,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2009,473,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2010,442,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2011,416,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2012,393,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2013,373,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2014,355,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2015,339,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2016,326,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2017,313,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2018,303,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2019,293,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2020,285,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2021,279,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2022,277,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2023,276,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.TBS.INCD,Tuberculosis incidence,2024,272,"per 100,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.71,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.57,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.5,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.45,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.4,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.35,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.3,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.25,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.22,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.19,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.16,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.14,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.13,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.12,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.12,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.11,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.11,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2002,0.6,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2005,0.59,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2008,0.64,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2010,0.8,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2013,0.82,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2015,0.83,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.BEDS.ZS,Hospital beds,2018,0.73,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2000,0.164,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2008,0.241,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2009,0.235,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2010,0.227,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2011,0.224,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2012,0.163,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2013,0.14,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2014,0.167,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2015,0.15,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2016,0.197,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2017,0.195,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2018,0.211,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.MED.PHYS.ZS,Physicians,2019,0.211,"per 1,000 people",World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.48126554,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.76028347,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.91952753,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.45762444,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.48521805,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.15001392,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.36440325,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.42702723,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.61296654,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.3089695,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.62713194,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.00443649,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.77632856,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.00863695,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.40784645,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.53898621,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.49053288,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.26933241,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.49707794,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.05801058,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.13031435,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.33888054,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.46856117,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.61706829,% of GDP,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2000,10.447277669756,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2001,10.7958282120224,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2002,13.5213126606582,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2003,16.4957664710748,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2004,19.4886033113327,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2005,22.4997083184805,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2006,25.5284652809793,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2007,28.5752843908418,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2008,31.6569911125652,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2009,34.8431292661324,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2010,38.0399288332331,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2011,41.2469119068715,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2012,44.4635910579506,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2013,47.6891050739855,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2014,50.9237116921206,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2015,54.1665197831593,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2016,57.417022532982,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2017,60.6744151428492,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2018,63.9398472470947,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2019,67.2122392007629,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2020,70.4910427870757,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2021,73.7752065517154,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2022,77.0641162411033,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2023,80.3569034278216,% of population,World Bank WDI
+KH,KHM,116,Cambodia,SH.STA.BASS.ZS,Basic sanitation access,2024,83.3359328714314,% of population,World Bank WDI

@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2000,1988925,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2001,1992060,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2002,1994530,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2003,1995733,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2004,1997012,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2005,2000474,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2006,2006868,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2007,2018122,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2008,2021316,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2009,2039669,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2010,2048583,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2011,2052843,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2012,2057159,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2013,2059953,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2014,2061980,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2015,2063531,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2016,2065042,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2017,2066388,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2018,2073894,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2019,2088385,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2020,2102419,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2021,2108079,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2022,2112076,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2023,2120461,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2024,2127400,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.TOTL,Population,2025,2130986,people,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2000,15.9492373727612,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2001,15.5830915439124,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2002,15.2096723617505,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2003,14.8210781484474,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2004,14.5012527933907,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.2692710525519,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2006,14.0852941969354,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2007,13.9548173367773,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2008,13.9530405012529,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.0331046056019,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.1374989484557,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.2764266371991,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.4214908433703,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.5676402659643,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.7049128680254,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.8235852669996,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.9172663074562,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2017,15.0135763499983,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2018,15.0857183723161,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.1074701233225,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.1382490506771,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.1623094269489,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.09619766758,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2023,14.9298337043688,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2024,14.714920235154,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.4822660731425,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.9071257730963,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2001,14.2042259077972,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.4943829533612,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.7644655682086,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2004,15.0421485343948,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2005,15.3305839236402,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2006,15.6015833347478,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2007,15.8526331729271,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2008,16.1194428580917,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2009,16.3151255055001,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2010,16.3680688560959,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2011,16.4955993838356,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.7904579946341,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2013,17.1479957003396,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.5469496825326,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.0184247458794,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.5120548294753,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2017,19.0009988314642,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.4617683036878,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.8516683589804,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2020,20.1213887142885,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2021,20.4309073032618,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2022,20.8812714279501,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2023,21.3323429613727,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2024,21.7723491779025,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.POP.65UP.TO.ZS,Ages 65+,2025,22.2111482273631,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2000,50.6975029797519,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2001,50.7597503536323,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2002,50.7744556266555,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2003,50.7553842628349,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2004,50.7124410611224,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2005,50.648781400021,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2006,50.5672552816963,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2007,50.4707127083144,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2008,50.3620036820409,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2009,50.2439782050416,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2010,50.1194862794826,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2011,49.9463818748723,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2012,49.7619476318359,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2013,50.0466580754027,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2014,50.983470916748,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2015,53.6612160294144,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2016,53.647274017334,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2017,55.2451133728027,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2018,55.1913430955675,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2019,55.4523277282715,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2020,55.384391784668,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2021,55.3046289429588,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2022,55.3377817873563,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2023,55.5378927789875,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2024,55.7577708405917,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.URB.TOTL.IN.ZS,Urban population,2025,55.9906997845822,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2000,75.4121951219512,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.7585365853659,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2002,76.0073170731707,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2003,76.8585365853659,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2004,77.2073170731707,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2005,77.6121951219512,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.0865853658537,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2007,78.5609756097561,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.7658536585366,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.9707317073171,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.4219512195122,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.9707317073171,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.1243902439024,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.3219512195122,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.0780487804878,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.7756097560976,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.1756097560976,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.0292682926829,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.3780487804878,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.5292682926829,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2020,80.5317073170732,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.6756097560976,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.2829268292683,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.9292682926829,years,World Bank WDI
+SI,SVN,705,Slovenia,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.2853658536585,years,World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2000,5.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2001,5.2,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2002,4.9,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2003,4.7,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2004,4.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2005,4.2,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2006,4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2007,3.8,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2008,3.6,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2009,3.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2010,3.2,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2011,3.1,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2012,2.9,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2013,2.8,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2014,2.7,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2015,2.6,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2016,2.5,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2017,2.5,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2018,2.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2019,2.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2020,2.4,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2021,2.3,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2022,2.3,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2023,2.3,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.DYN.MORT,Under-five mortality,2024,2.3,"per 1,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2000,7,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2001,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2002,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2003,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2004,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2005,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2006,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2007,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2008,7,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2009,7,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2010,7,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2013,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2014,6,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2018,4,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2019,4,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2020,12,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2021,8,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2022,15,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2000,27,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2001,26,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2002,24,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2003,20,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2004,18,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2005,19,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2006,15,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2007,15,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2008,14,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2009,12,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2010,11,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2011,12,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2012,8.4,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2013,8.6,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2014,8.7,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2015,7.8,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2016,7,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2017,6.5,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2018,5.6,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2019,5.5,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2020,4.2,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2021,4.4,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2022,4,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2023,4.7,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.TBS.INCD,Tuberculosis incidence,2024,2.6,"per 100,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.01,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2000,5.41,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2001,5.17,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2002,5.09,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2003,4.97,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2004,4.81,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2005,4.84,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2006,4.78,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2007,4.67,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2008,4.73,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2009,4.61,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2010,4.58,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2011,4.63,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2012,4.55,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2013,4.56,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2014,4.55,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2015,4.52,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2016,4.5,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2017,4.51,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2018,4.44,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2019,4.44,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2020,4.28,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2021,4.24,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.BEDS.ZS,Hospital beds,2022,4.11,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2000,2.154,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2001,2.174,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2002,2.229,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2003,2.251,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2004,2.302,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2005,2.35,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2006,2.366,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2007,2.39,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2008,2.397,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2009,2.415,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2010,2.435,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2011,2.5,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2012,2.546,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2013,2.634,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2014,2.775,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2015,2.83,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2016,3.019,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2017,3.107,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2018,3.185,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2019,3.27,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2020,3.303,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2021,3.335,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.MED.PHYS.ZS,Physicians,2022,3.367,"per 1,000 people",World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.85456371,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.95505714,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.11632538,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.17447376,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.99959517,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.0534668,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.8671999,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.54076052,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.89287567,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.6420126,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.63941956,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.60054302,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.79263687,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.84043884,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.58487225,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.57742882,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.5691185,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.2588892,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.35228634,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.56564522,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.48984432,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.52724361,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.62683296,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.30008888,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,9.87630939,% of GDP,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2000,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2001,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2002,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2003,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2004,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2005,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2006,99.1116751269035,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2007,99.0583073018352,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2008,99.0049394767669,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2009,98.9515716516986,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2010,98.8982038266302,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2011,98.8448360015619,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2012,98.7914681764936,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2013,98.7381003514252,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2014,98.6847325263569,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2015,98.6313647012886,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2016,98.5779968762202,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2017,98.5246290511519,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2018,98.4712612260836,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2019,98.4178934010152,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2020,98.3645255759469,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2021,98.3111577508786,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2022,98.3111577508786,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2023,98.3111577508786,% of population,World Bank WDI
+SI,SVN,705,Slovenia,SH.STA.BASS.ZS,Basic sanitation access,2024,98.3111577508786,% of population,World Bank WDI

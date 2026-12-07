@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2000,15503635,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2001,15683849,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2002,15857925,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2003,16024752,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2004,16187322,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2005,16348778,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2006,16509195,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2007,16671581,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2008,16838988,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2009,17009731,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2010,17181464,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2011,17351816,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2012,17519119,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2013,17687006,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2014,17864195,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2015,18047625,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2016,18267221,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2017,18558868,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2018,18893191,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2019,19197744,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2020,19370624,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2021,19456334,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2022,19553036,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2023,19658835,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2024,19764771,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.TOTL,Population,2025,19859921,people,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2000,26.8137246523154,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2001,26.3463770914907,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2002,25.8357973746314,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2003,25.2821954836554,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2004,24.6970568910984,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2005,24.0937067006998,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2006,23.4879085106181,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2007,22.9216899981378,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2008,22.4201537527077,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2009,21.9669294584062,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2010,21.542975034025,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2011,21.1462080149481,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2012,20.7935085091893,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2013,20.4792936554866,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2014,20.1994688257713,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2015,19.9392518422991,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2016,19.659393739765,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2017,19.3360155192659,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2018,19.0082501150811,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.7029345739791,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2020,18.4128141664409,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2021,18.0965848962091,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2022,17.7575564797826,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2023,17.3843388990243,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.9661637626319,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.5470018737738,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2000,8.17687271404416,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2001,8.36361979766574,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2002,8.55085048797839,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2003,8.73221341373063,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2004,8.91060636560533,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2005,9.08977750782895,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2006,9.26621223100861,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2007,9.4414083895645,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2008,9.61801564322036,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2009,9.80308006643609,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2010,9.99766376136516,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2011,10.203500031452,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2012,10.4269940743025,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2013,10.6787544856729,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2014,10.9545770184439,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2015,11.2496571917453,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2016,11.5448975094543,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2017,11.8130834222508,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2018,12.0636582777361,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2019,12.3260602912509,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2020,12.6268157391316,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2021,12.9564336220791,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2022,13.300080015705,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2023,13.6933190598527,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2024,14.1350862568788,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.5897458504493,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2000,86.2710912457813,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2001,86.4906345913002,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2002,86.6114115090282,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2003,86.6792973033246,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2004,86.7336754490112,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2005,86.7768244484887,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2006,86.8125123390851,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2007,86.8445071581285,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2008,86.8765769429469,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2009,86.9124897308683,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2010,86.9560135592209,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2011,87.0109164653326,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2012,87.0824943735696,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2013,87.1827777654221,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2014,87.3133701497978,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2015,87.4653320342387,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2016,87.6306290578181,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2017,87.8000295757281,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2018,87.9620493753008,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2019,88.1273685623538,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2020,88.2953490438375,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2021,88.4660511664452,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2022,88.6395352768685,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2023,88.8158617217972,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2024,88.9950908479196,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.URB.TOTL.IN.ZS,Urban population,2025,89.1772830019223,% of population,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.128,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.58,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.84,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.884,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2004,78.276,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2005,78.459,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.533,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2007,78.652,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.752,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.89,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.095,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2011,79.236,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2012,79.221,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2013,79.551,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2014,79.714,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.008,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2016,80.295,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2017,80.61,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2018,80.559,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2019,80.324,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2020,79.349,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.876,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2022,79.176,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.167,years,World Bank WDI
+CL,CHL,152,Chile,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.359,years,World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2000,10.9,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2001,10.3,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2002,9.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2003,9.4,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2004,9.2,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2005,9.1,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2006,9,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2007,8.9,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2008,8.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2009,8.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2010,8.7,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2011,8.6,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2012,8.4,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2013,8.3,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2014,8.1,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2015,7.9,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2016,7.7,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2017,7.6,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2018,7.3,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2019,7,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2020,6.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2021,6.7,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2022,6.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2023,6.9,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.DYN.MORT,Under-five mortality,2024,6.8,"per 1,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2000,33,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2001,32,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2002,30,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2003,29,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2004,28,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2005,27,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2006,27,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2007,26,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2008,24,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2009,24,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2010,22,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2011,20,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2012,18,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2013,17,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2014,16,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2015,14,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2016,13,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2017,12,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2018,11,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2019,11,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2020,12,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2021,14,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2022,12,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.STA.MMRT,Maternal mortality ratio,2023,10,"per 100,000 live births",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2000,33,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2001,31,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2002,24,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2003,21,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2004,24,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2005,22,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2006,21,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2007,20,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2008,20,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2009,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2010,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2011,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2012,18,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2013,18,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2014,17,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2015,18,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2016,17,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2017,18,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2018,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2019,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2020,15,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2021,17,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2022,18,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2023,20,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.TBS.INCD,Tuberculosis incidence,2024,19,"per 100,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.12,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.12,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.13,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.13,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.14,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.14,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.15,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.16,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.16,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.17,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.17,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.18,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.18,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.18,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.19,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.19,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.19,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.19,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.19,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.2,"per 1,000 uninfected population",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2000,2.7,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2001,2.59,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2002,2.52,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2003,2.48,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2004,2.38,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2005,2.29,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2006,2.31,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2007,2.27,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2008,2.26,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2009,2.25,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2010,2.03,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2011,2.21,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2012,2.16,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2013,2.16,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2014,2.11,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2015,2.13,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2016,2.11,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2017,2.09,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2018,2.05,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2019,2.02,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2020,2.02,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2021,1.98,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2022,1.95,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.BEDS.ZS,Hospital beds,2023,1.94,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2002,0.882,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2003,0.936,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2004,0.974,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2005,0.97,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2006,1.031,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2007,1.028,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2008,1.031,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2009,1.022,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2010,1.423,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2011,1.575,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2012,1.735,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2013,1.868,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2014,2.016,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2015,2.138,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2016,2.286,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2017,2.43,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2018,2.569,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2019,2.627,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2020,2.798,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2021,2.979,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2022,3.178,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.MED.PHYS.ZS,Physicians,2023,3.334,"per 1,000 people",World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.00020742,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.09733105,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.20833778,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.25047779,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.91028595,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.62372065,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.07235622,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.21259642,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.73954487,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.25026846,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.81958389,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.79947519,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,7.01951265,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.47552681,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.84150171,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.3513937,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.55767059,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.090518,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.15040398,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.30968475,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.69734573,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.72450161,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,10.0053072,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.17470455,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,10.53092575,% of GDP,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2000,93.0315875725164,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2001,93.4409142723436,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2002,93.8324984055007,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2003,94.1786535457262,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2004,94.5235711330979,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2005,94.8666435594801,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2006,95.2084736344443,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2007,95.5487017791555,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2008,95.8876613172274,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2009,96.2250417785822,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2010,96.5608717645089,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2011,96.895427820741,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2012,97.2284642217627,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2013,97.5601040614425,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2014,97.8903546452322,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2015,98.2192140338201,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2016,98.5469573760897,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2017,98.8734482786872,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2018,99.1482997350228,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2019,99.2440906332437,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2020,99.3144814902357,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2022,99.9999982963226,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+CL,CHL,152,Chile,SH.STA.BASS.ZS,Basic sanitation access,2024,99.9999955987514,% of population,World Bank WDI

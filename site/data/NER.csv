@@ -1,0 +1,302 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NE,NER,562,Niger,SP.POP.TOTL,Population,2000,11509630,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2001,11920647,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2002,12349144,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2003,12796984,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2004,13265836,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2005,13756192,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2006,14268581,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2007,14803610,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2008,15361915,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2009,15943675,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2010,16548835,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2011,17176283,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2012,17836769,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2013,18519898,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2014,19215909,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2015,19939498,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2016,20685753,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2017,21435446,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2018,22188069,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2019,22947757,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2020,23717613,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2021,24502140,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2022,25311973,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2023,26159867,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2024,27032412,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.TOTL,Population,2025,27917831,people,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2000,47.3201571206025,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2001,47.5318308002984,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2002,47.7587312934403,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2003,47.9964380669695,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2004,48.2409684455255,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2005,48.4805950833121,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2006,48.7072470626196,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2007,48.9176643034255,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2008,49.1044654622964,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2009,49.2617088199017,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2010,49.3812509877962,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2011,49.4536128683953,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2012,49.4502634011164,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2013,49.4002059460531,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2014,49.3246975722044,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2015,49.1922991240803,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2016,49.0136097773765,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2017,48.8152696049509,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2018,48.5876170657302,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2019,48.3222707055363,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2020,48.0192473833845,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2021,47.681035207537,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2022,47.3266584157624,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2023,46.9657223410195,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2024,46.6010183145881,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.0014.TO.ZS,Ages 0–14,2025,46.2263651499287,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.25173181066637,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.25850567261552,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.2657157451561,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.2742936929514,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.28494448880024,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.29755088826729,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.31220259393699,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.32947579440001,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.34970387317284,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.37162378273441,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.39305070094211,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.4113686296389,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.42175019417053,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.42727572184048,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.43373602570662,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.44373504287821,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.45772773034349,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.47370634430218,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.49142005101931,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.5107464204291,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.52637349031765,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.53705390631186,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.55072569807182,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.57103562491354,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.59438183698921,% of population,World Bank WDI
+NE,NER,562,Niger,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.61799886961133,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2000,16.1307678222656,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2001,16.2687225341797,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2002,16.2687206268311,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2003,16.2687225341797,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2004,16.2687225341797,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2005,16.2687225341797,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2006,16.2675724894628,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2007,16.2641887037781,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2008,16.2586706998252,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2009,16.2511180003032,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2010,16.2416301279116,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2011,16.2303066053496,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2012,16.2141284004355,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2013,16.2162595696064,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2014,16.2450424611665,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2015,16.3035606587493,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2016,16.3898280543236,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2017,16.5036987906896,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2018,16.6449011799221,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2019,16.813146499685,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2020,17.0081420003794,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2021,17.2295936666686,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2022,17.477207007512,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2023,17.7506873295237,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2024,18.0497398450803,% of population,World Bank WDI
+NE,NER,562,Niger,SP.URB.TOTL.IN.ZS,Urban population,2025,18.3740697195469,% of population,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2000,49.172,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2001,49.872,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2002,50.645,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2003,51.545,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2004,52.402,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2005,53.32,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2006,54.223,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2007,55.063,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.852,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.487,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.08,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.6,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2012,57.987,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.364,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2014,58.693,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2015,58.85,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2016,59.228,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2017,59.524,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2018,59.765,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2019,60.031,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2020,59.89,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2021,59.542,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2022,60.398,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2023,61.183,years,World Bank WDI
+NE,NER,562,Niger,SP.DYN.LE00.IN,Life expectancy at birth,2024,61.433,years,World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2000,227.9,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2001,217.4,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2002,205.9,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2003,194.1,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2004,182.4,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2005,171.4,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2006,161.6,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2007,153.1,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2008,146,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2009,140.3,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2010,136,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2011,132.7,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2012,130.3,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2013,128.3,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2014,126.8,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2015,125.4,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2016,124.3,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2017,123.1,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2018,121.9,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2019,120.8,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2020,119.5,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2021,118,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2022,116,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2023,113.5,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.DYN.MORT,Under-five mortality,2024,110.7,"per 1,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2000,845,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2001,843,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2002,835,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2003,813,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2004,790,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2005,764,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2006,737,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2007,704,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2008,669,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2009,647,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2010,621,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2011,585,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2012,554,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2013,526,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2014,497,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2015,473,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2016,450,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2017,433,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2018,420,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2019,406,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2020,388,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2021,396,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2022,361,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.STA.MMRT,Maternal mortality ratio,2023,350,"per 100,000 live births",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2000,83,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2001,94,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2002,103,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2003,112,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2004,118,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2005,123,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2006,127,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2007,129,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2008,130,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2009,129,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2010,126,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2011,122,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2012,117,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2013,111,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2014,104,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2015,98,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2016,93,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2017,88,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2018,84,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2019,82,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2020,81,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2021,80,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2022,81,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2023,83,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.TBS.INCD,Tuberculosis incidence,2024,86,"per 100,000 people",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.43,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.39,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.34,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.31,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.29,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.25,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.21,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.18,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.16,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.13,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2012,0.44,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2013,0.32,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2014,0.29,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2015,0.26,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2016,0.3,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2017,0.18,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2018,0.24,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2019,0.29,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.BEDS.ZS,Hospital beds,2020,0.28,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2002,0.033,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2004,0.022,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2008,0.019,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2009,0.028,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2012,0.053,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2013,0.051,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2014,0.027,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2015,0.032,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2016,0.033,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2017,0.022,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2018,0.037,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2019,0.039,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2020,0.035,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2022,0.028,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.MED.PHYS.ZS,Physicians,2023,0.038,"per 1,000 people",World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.65891504,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.72659349,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.82717037,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.74740648,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.97818327,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.87749624,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.99335575,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.43105888,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.24640608,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.33850145,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.96100473,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.87323856,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.30732679,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.46636009,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.45377159,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.34745932,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.53239059,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.57609606,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.30310822,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.66642094,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.17012262,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.81452751,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.34980488,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.04895782,% of GDP,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2000,6.49095998473198,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2001,6.90942898388813,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2002,7.30986882133162,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2003,7.71048737435581,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2004,8.11105189403746,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2005,8.51225299855436,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2006,8.91225988238255,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2007,9.3108172797856,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2008,9.70763488348427,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2009,10.1032794598234,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2010,10.4974697713474,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2011,10.8898889805879,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2012,11.2811585980416,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2013,11.6709689397012,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2014,12.0644714438851,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2015,12.4627973884211,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2016,12.8657160959019,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2017,13.2744201872419,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2018,13.6886629942744,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2019,14.10969749241,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2020,14.5380631441061,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2021,14.973899415173,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2022,15.4185833482363,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2023,15.8722896113192,% of population,World Bank WDI
+NE,NER,562,Niger,SH.STA.BASS.ZS,Basic sanitation access,2024,16.336047650863,% of population,World Bank WDI

@@ -1,0 +1,310 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2000,45290841,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2001,45771139,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2002,46232653,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2003,46667192,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2004,47068772,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2005,47438365,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2006,47785135,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2007,48125043,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2008,48390793,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2009,48660459,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2010,49024382,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2011,49419820,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2012,49837446,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2013,50262658,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2014,50681634,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2015,51089056,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2016,51495696,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2017,51894938,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2018,52272247,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2019,52640713,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2020,53016522,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2021,53387102,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2022,53756787,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2023,54133798,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2024,54500091,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.TOTL,Population,2025,54850648,people,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2000,31.7967047686308,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2001,31.3660069871323,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2002,31.0127141092249,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2003,30.7099967650721,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2004,30.4029077877482,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2005,30.0707781560347,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2006,29.7249790157025,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2007,29.3745077796606,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2008,28.9959029086803,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2009,28.6103384269351,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2010,28.2447976600705,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2011,27.8730729897438,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2012,27.5018186124546,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2013,27.145420036734,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2014,26.8121872985803,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2015,26.5026567187174,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2016,26.2057454277344,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2017,25.9085442977117,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2018,25.6259533440944,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2019,25.3740911526027,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.145748198512,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2021,24.9363048400717,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2022,24.7280913131202,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2023,24.5157260581987,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2024,24.3005300670048,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.0786362268683,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.00086099085685,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.03500475523457,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.06515600564822,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.09178487846221,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.1145162113586,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.13423576044411,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.15260231918773,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.17140213256537,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.18567235315122,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.20709432683321,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.24473414065679,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.29008098370249,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.34058868104918,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.39638498024105,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.49074745193444,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.62985745547791,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.78481355024311,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.95130203257975,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.1297183774185,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.31825313612298,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.50781568157013,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.68644928507264,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.87716132590698,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.08914980516562,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2024,7.3044263357285,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.52222015681565,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2000,27.5346072708149,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2001,27.7107064116875,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2002,27.8849700456368,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2003,28.0568026064444,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2004,28.2256085278922,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2005,28.390792243762,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2006,28.5517581878355,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2007,28.7079107938945,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2008,28.8586544957208,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2009,29.0033937270962,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2010,29.1415329218024,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2011,29.2724765136213,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2012,29.3956289363345,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2013,29.5103946237239,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2014,29.6164342116462,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2015,29.7166821191682,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2016,29.8129165582094,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2017,29.9051727703437,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2018,29.993574050729,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2019,30.0782436945232,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2020,30.1593049968842,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2021,30.2368812529698,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2022,30.311095757938,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2023,30.3820718069466,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2024,30.4499084074136,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.URB.TOTL.IN.ZS,Urban population,2025,30.5836915476767,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2000,60.357,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2001,60.64,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2002,60.925,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2003,61.196,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2004,61.443,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2005,61.72,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2006,62.026,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2007,62.367,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2008,56.364,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2009,63.095,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2010,63.479,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2011,63.859,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2012,64.251,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2013,64.617,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2014,64.994,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.288,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.64,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.909,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2018,66.232,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.457,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.612,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2021,65.553,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.506,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.889,years,World Bank WDI
+MM,MMR,104,Myanmar,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.095,years,World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2000,88.9,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2001,86.5,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2002,84.1,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2003,81.6,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2004,79.1,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2005,76.3,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2006,73.6,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2007,70.8,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2008,101.7,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2009,65.1,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2010,62.4,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2011,59.7,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2012,57,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2013,54.6,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2014,52.4,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2015,50.5,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2016,48.7,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2017,46.8,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2018,45.2,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2019,43.6,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2020,42.1,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2021,40.8,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2022,39.5,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2023,38.1,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.DYN.MORT,Under-five mortality,2024,36.9,"per 1,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2000,375,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2001,361,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2002,347,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2003,335,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2004,324,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2005,312,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2006,301,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2007,290,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2008,286,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2009,268,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2010,259,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2011,249,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2012,243,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2013,237,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2014,228,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2015,222,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2016,215,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2017,209,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2018,201,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2019,195,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2020,198,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2021,231,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2022,193,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.MMRT,Maternal mortality ratio,2023,185,"per 100,000 live births",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2000,555,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2001,555,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2002,554,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2003,552,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2004,549,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2005,545,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2006,540,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2007,535,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2008,530,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2009,525,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2010,500,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2011,476,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2012,453,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2013,431,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2014,411,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2015,391,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2016,372,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2017,355,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2018,338,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2019,322,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2020,316,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2021,353,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2022,434,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2023,482,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.TBS.INCD,Tuberculosis incidence,2024,482,"per 100,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.57,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.57,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.55,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.53,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.51,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.48,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.45,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.43,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.4,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.38,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.36,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.35,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.34,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.33,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.31,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.3,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.28,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.26,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.24,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.22,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.21,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.22,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.22,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.2,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.2,"per 1,000 uninfected population",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2003,0.7,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2004,0.71,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2005,0.72,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2006,0.72,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2007,0.74,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2008,0.77,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2009,0.78,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2010,0.87,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2011,0.88,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2012,0.89,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2013,0.91,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2014,0.94,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2015,1.07,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2016,1.07,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2017,1.06,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2018,1.06,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2019,1.05,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.BEDS.ZS,Hospital beds,2020,1.07,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2000,0.302,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2004,0.378,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2005,0.392,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2006,0.429,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2007,0.453,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2008,0.49,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2009,0.504,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2010,0.539,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2011,0.568,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2012,0.599,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2016,0.638,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2017,0.889,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2018,0.696,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.MED.PHYS.ZS,Physicians,2019,0.757,"per 1,000 people",World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.00781965,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.16208982,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.59446764,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.3959713,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.33253765,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.3447094,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.26559186,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.03606868,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.12175322,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.17283702,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,1.96793783,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,1.95077813,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.43605232,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.11112022,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.14940882,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.19711542,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.76220942,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.6921258,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.53514671,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.814466,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.27808714,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.53530645,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.49158478,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.45748425,% of GDP,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2000,63.4598787059053,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2001,64.0138771425064,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2002,64.5659679367751,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2003,65.1163596898644,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2004,65.6650229848345,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2005,66.2119516928638,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2006,66.756940787588,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2007,67.3001769970488,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2008,67.8416392315072,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2009,68.3369194463673,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2010,68.829818100566,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2011,69.3199771322654,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2012,69.8075314320921,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2013,70.2923141744914,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2014,70.7745876052099,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2015,71.2558705695299,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2016,71.7359380963987,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2017,72.2144198606081,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2018,72.6910446469858,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2019,73.1653173340109,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2020,73.6368737740023,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2021,74.1054938787639,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2022,74.1301579655436,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2023,74.156188318795,% of population,World Bank WDI
+MM,MMR,104,Myanmar,SH.STA.BASS.ZS,Basic sanitation access,2024,74.1835210114319,% of population,World Bank WDI

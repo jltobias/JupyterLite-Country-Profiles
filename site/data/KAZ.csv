@@ -1,0 +1,323 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2000,15501103,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2001,15575550,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2002,15656677,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2003,15747380,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2004,15850159,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2005,15968117,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2006,16103716,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2007,16257214,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2008,16426525,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2009,16619846,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2010,16836810,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2011,17066002,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2012,17306106,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2013,17556502,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2014,17816285,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2015,18084169,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2016,18363600,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2017,18651931,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2018,18932727,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2019,19209555,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2020,19482117,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2021,19743603,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2022,20034609,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2023,20330104,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2024,20592571,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.TOTL,Population,2025,20843754,people,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2000,27.6362890962111,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2001,26.918667398583,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2002,26.2021300496226,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2003,25.5768602276423,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2004,25.1195074724642,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2005,24.8186566023613,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2006,24.6625724355351,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2007,24.6734526592318,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2008,24.865825243014,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2009,25.114288062597,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.3719046134064,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.7283479244773,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2012,26.1747818948988,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2013,26.6607664784249,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2014,27.1689552563848,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2015,27.6736907291676,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2016,28.1386337139405,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2017,28.5323675066137,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2018,28.8100897670497,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2019,29.0136809520054,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2020,29.2105318944548,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2021,29.4821416334192,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2022,29.6265252793304,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2023,29.5390864699954,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.3732798104715,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.0014.TO.ZS,Ages 0–14,2025,29.1373946090183,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2000,6.69336584284892,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2001,6.80757982864169,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2002,7.00442031842324,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2003,7.2156223061988,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2004,7.37855666373578,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2005,7.47120989504304,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2006,7.47502338823609,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2007,7.3509981476531,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.07717548294603,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.75226172372476,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.50426041202994,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.37924434852274,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.37915311509129,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.46346293811831,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.59698135722458,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.76146357623621,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.93973967358632,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.12369405612749,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.30176395882548,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.48037890518547,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.64879145320809,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.77663023309373,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.98541663578261,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.30816704134912,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.65323470294214,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.POP.65UP.TO.ZS,Ages 65+,2025,9.00270150466414,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2000,56.0239607657944,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2001,55.7813717131331,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2002,55.5045911261585,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2003,55.2115277236592,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2004,54.9200902244233,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2005,54.6481873472392,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2006,54.4137278108953,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2007,54.2346203341799,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2008,54.1287736358813,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2009,54.1167144748885,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2010,54.2054127497102,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2011,54.3996086425518,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2012,54.69208192838,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2013,55.0779764821252,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2014,55.5524361787178,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2015,56.1106048930882,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2016,56.7476265001667,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2017,57.4586448748837,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2018,58.2388038921695,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2019,59.0832474269546,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2020,59.9871193541692,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2021,61.030254280267,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2022,61.444157327248,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2023,61.7560919499181,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2024,62.072531584162,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.URB.TOTL.IN.ZS,Urban population,2025,62.3855569507987,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2000,63.793,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2001,64.108,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2002,64.441,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2003,64.753,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2004,65.04,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2005,65.356,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2006,65.722,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2007,66.18,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2008,66.759,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2009,67.46,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2010,68.257,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.108,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.939,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.719,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2014,71.415,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2015,72.024,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2016,72.549,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2017,72.996,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.369,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2019,73.658,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.195,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2021,70.131,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2022,73.503,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.402,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SP.DYN.LE00.IN,Life expectancy at birth,2024,74.531,years,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2000,42.1,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2001,39.6,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2002,37.2,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2003,35.1,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2004,33,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2005,31,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2006,28.9,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2007,26.8,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2008,24.7,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2009,22.5,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2010,20.4,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2011,18.3,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2012,16.3,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2013,14.5,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2014,13,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2015,11.9,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2016,11,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2017,10.5,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2018,10.3,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2019,10.2,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2020,10.1,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2021,10,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2022,9.8,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2023,9.6,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.DYN.MORT,Under-five mortality,2024,9.4,"per 1,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2000,58,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2001,53,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2002,48,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2003,45,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2004,41,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2005,38,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2006,35,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2007,32,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2008,28,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2009,25,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2010,22,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2011,19,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2012,17,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2013,15,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2014,14,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2015,13,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2016,12,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2017,12,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2018,11,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2019,11,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2020,18,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2021,23,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2022,14,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.MMRT,Maternal mortality ratio,2023,10,"per 100,000 live births",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2000,168,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2001,170,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2002,178,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2003,225,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2004,181,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2005,181,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2006,167,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2007,166,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2008,142,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2009,151,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2010,140,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2011,148,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2012,105,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2013,109,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2014,86,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2015,78,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2016,68,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2017,67,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2018,68,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2019,66,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2020,62,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2021,57,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2022,53,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2023,49,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.TBS.INCD,Tuberculosis incidence,2024,45,"per 100,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.11,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.12,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.12,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.13,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.14,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.15,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.16,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.16,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.16,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.16,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.16,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.15,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.14,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.14,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.14,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.13,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.12,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.12,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.11,"per 1,000 uninfected population",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2000,6.9,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2001,6.65,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2002,6.66,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2003,7.29,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2004,7.36,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2005,7.36,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2006,7.39,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2007,7.35,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2008,7.36,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2009,7.3,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2010,7.07,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2011,6.89,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2012,6.53,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2013,6.12,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2014,5.91,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2015,5.67,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2016,5.45,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2017,5.33,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2018,5.2,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2019,5.01,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.BEDS.ZS,Hospital beds,2020,6.54,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2000,3.158,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2001,3.293,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2002,3.427,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2003,3.468,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2004,3.455,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2005,3.476,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2006,3.572,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2007,3.53,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2008,3.588,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2009,3.65,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2010,3.791,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2011,3.815,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2012,3.786,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2013,3.832,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2014,3.865,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2015,3.726,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2016,3.707,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2017,3.6,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2018,3.531,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2019,3.62,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2020,3.663,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2021,3.711,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2022,3.719,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.MED.PHYS.ZS,Physicians,2023,3.754,"per 1,000 people",World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.16032028,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.47098041,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.6148138,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.72335005,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.98307681,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.90172958,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.39824843,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.70314813,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.02569842,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.47355628,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.73641396,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.60236669,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.03725982,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.66286755,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,2.97468448,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.04051113,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.42235589,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.0524447,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.90062451,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.87143755,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.83133817,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.98701859,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.74577999,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.76701546,% of GDP,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2000,96.845702173166,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2001,96.8453385380879,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2002,96.8978353203907,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2003,96.9502145771284,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2004,97.0024793846235,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2005,97.0648490891514,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2006,97.1271155183214,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2007,97.1892688223895,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2008,97.2513208704644,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2009,97.3132617625394,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2010,97.3751082146427,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2011,97.4368392211239,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2012,97.4984582188857,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2013,97.5599727804689,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2014,97.6213968243494,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2015,97.6826966507758,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2016,97.7438938717997,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2017,97.8049933636929,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2018,97.8553422711483,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2019,97.9051562762041,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2020,97.9463161907176,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2021,97.9538478987078,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2022,97.9526402205332,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2023,97.948876378574,% of population,World Bank WDI
+KZ,KAZ,398,Kazakhstan,SH.STA.BASS.ZS,Basic sanitation access,2024,97.9447423331533,% of population,World Bank WDI

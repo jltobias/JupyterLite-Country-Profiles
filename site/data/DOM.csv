@@ -1,0 +1,304 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2000,8584190,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2001,8720283,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2002,8852235,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2003,8980620,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2004,9104892,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2005,9225034,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2006,9341183,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2007,9455658,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2008,9573130,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2009,9695265,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2010,9820175,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2011,9945621,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2012,10070411,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2013,10193833,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2014,10315528,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2015,10434829,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2016,10551430,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2017,10666843,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2018,10782053,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2019,10894043,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2020,11008300,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2021,11123476,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2022,11230734,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2023,11331265,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2024,11427557,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.TOTL,Population,2025,11520487,people,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2000,35.3192205671123,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2001,34.9585939493825,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2002,34.5837350680365,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2003,34.1718166451759,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2004,33.7100923327811,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2005,33.2110429078093,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2006,32.6936712776996,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2007,32.1811237250755,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2008,31.7022018921711,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2009,31.2685831692068,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2010,30.8703969124787,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2011,30.4901408122157,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2012,30.1423348063947,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2013,29.8367468761136,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2014,29.5305305521215,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2015,29.1898698100371,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2016,28.8385095119102,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2017,28.5092271443388,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2018,28.2130950286975,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2019,27.9439906771072,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2020,27.6825804165948,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2021,27.4364069035797,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2022,27.1919594566107,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.9140017944156,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2024,26.5786510625149,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.0014.TO.ZS,Ages 0–14,2025,26.1990877642586,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.28668866835427,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.37566049314796,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.47022701046685,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.56478505938343,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.6501979375483,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.72540805811664,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.79469274901759,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.85893736850466,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.92057978947325,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.98448985148936,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.06185989557213,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.16228171361639,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.2855290613263,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.4281841495826,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.58025752924414,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.74422925378078,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.92926768832602,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.13304705056594,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.35280190364479,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.58282666119334,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.80997065850313,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.02934527971945,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.28713311557077,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.58086111388,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2024,7.87947502690208,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.1878526489375,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2000,61.3128549215919,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2001,62.2979450293469,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2002,63.2914022524877,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2003,64.426197134766,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2004,65.8914085229291,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2005,67.5759180469321,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2006,69.333853706035,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2007,71.0193434994977,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2008,72.4865154265802,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2009,73.5894974865426,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2010,74.1642773174177,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2011,74.2440389501301,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2012,74.2398679969568,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2013,74.2251359951216,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2014,74.1931533822153,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2015,74.1372305958285,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2016,74.0506780735522,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2017,73.926806252977,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2018,73.7589255716938,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2019,73.5403464672933,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2020,73.2643793773663,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2021,72.9243347395035,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2022,72.4203155643711,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2023,72.3577991823338,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2024,72.4121874752151,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.URB.TOTL.IN.ZS,Urban population,2025,72.517694062591,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.365,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.553,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.719,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2003,70.856,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2004,70.73,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2005,71.043,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2006,71.054,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2007,71.097,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2008,71.331,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2009,71.587,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2010,72.039,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2011,72.496,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2012,72.817,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.038,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2014,73.145,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2015,72.982,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2016,72.889,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2017,73.37,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.555,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2019,73.112,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2020,72.636,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.757,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.211,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2023,73.72,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.868,years,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2000,39.6,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2001,38.6,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2002,37.7,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2003,37,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2004,36.4,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2005,36,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2006,35.6,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2007,35.3,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2008,35.1,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2009,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2010,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2011,34.8,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2012,34.8,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2013,34.8,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2014,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2015,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2016,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2017,34.9,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2018,34.7,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2019,34.4,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2020,33.8,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2021,33,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2022,32.3,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2023,31.5,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.DYN.MORT,Under-five mortality,2024,30.6,"per 1,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2000,76,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2001,68,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2002,68,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2003,71,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2004,78,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2005,83,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2006,87,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2007,90,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2008,94,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2009,96,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2010,92,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2011,91,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2012,89,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2013,91,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2014,95,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2015,102,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2016,106,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2017,104,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2018,107,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2019,118,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2020,121,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2021,153,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2022,124,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.MMRT,Maternal mortality ratio,2023,124,"per 100,000 live births",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2000,145,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2001,124,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2002,100,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2003,113,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2004,103,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2005,108,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2006,92,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2007,78,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2008,75,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2009,70,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2010,61,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2011,64,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2012,61,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2013,62,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2014,60,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2015,59,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2016,55,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2017,50,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2018,49,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2019,45,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2020,46,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2021,47,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2022,49,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2023,50,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.TBS.INCD,Tuberculosis incidence,2024,51,"per 100,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.93,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.86,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.83,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.78,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.72,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.68,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.64,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.58,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.54,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.52,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.49,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.45,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.43,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.41,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.4,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.38,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.39,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.42,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.42,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.43,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.44,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.43,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.39,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.37,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.36,"per 1,000 uninfected population",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2007,1.2,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2008,1.58,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2009,1.45,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2010,1.6,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2011,1.58,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2012,1.73,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2013,1.72,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2014,1.52,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2015,1.51,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2016,1.37,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2017,1.48,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2018,1.24,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2019,1.25,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2020,1.42,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2021,1.51,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2022,1.51,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.BEDS.ZS,Hospital beds,2023,0.75,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2000,1.825,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2008,1.085,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2011,1.507,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2018,1.426,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2019,1.431,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2020,1.948,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2021,2.029,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2022,2.234,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.MED.PHYS.ZS,Physicians,2023,2.426,"per 1,000 people",World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.88427496,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.88183308,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.98649025,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.38888264,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.2877388,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.35391188,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.99365425,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.08935308,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.56442022,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.76706171,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.92896748,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.04506636,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.05897284,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.92594242,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.80942917,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.73534584,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.58582401,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.44562674,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.21765518,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.36808872,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.96490288,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.08839989,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.64506817,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.59880495,% of GDP,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2000,76.5972413927346,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2001,77.1486058727442,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2002,77.6989945887233,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2003,78.3032583035324,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2004,78.9271188808874,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2005,79.5457900352117,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2006,80.1598054522456,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2007,80.7688357715562,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2008,81.3729094599305,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2009,81.9711115493229,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2010,82.5643436966814,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2011,83.1400170777366,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2012,83.7029811065399,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2013,84.2618165680841,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2014,84.8168092520689,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2015,85.3681191078801,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2016,85.9156708340948,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2017,86.4591843551148,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2018,86.9970340675961,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2019,87.5294360450425,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2020,88.0566185078015,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2021,88.5790077931484,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2022,89.0968114947434,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2023,89.6102380882298,% of population,World Bank WDI
+DO,DOM,214,Dominican Republic,SH.STA.BASS.ZS,Basic sanitation access,2024,90.1198237574984,% of population,World Bank WDI

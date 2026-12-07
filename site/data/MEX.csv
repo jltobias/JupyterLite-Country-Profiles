@@ -1,0 +1,324 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2000,98625552,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2001,100099099,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2002,101548624,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2003,102978515,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2004,104394131,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2005,105811504,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2006,107253666,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2007,108774360,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2008,110374288,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2009,111999721,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2010,113623895,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2011,115243504,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2012,116818208,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2013,118343573,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2014,119784261,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2015,121072306,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2016,122251351,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2017,123400057,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2018,124573711,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2019,125762982,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2020,126799054,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2021,127648148,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2022,128613117,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2023,129739759,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2024,130861007,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.TOTL,Population,2025,131946900,people,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2000,34.3200781274208,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2001,33.8795595259076,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2002,33.4366958039727,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2003,32.9986287285332,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2004,32.5469201903697,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2005,32.0692922954767,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.5812288019191,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2007,31.1034912087738,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2008,30.6450452482194,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2009,30.2004247849867,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2010,29.7720329865474,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2011,29.3751716772477,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2012,29.0183118156619,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.6828647635981,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2014,28.3445326761251,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2015,27.9777528149171,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2016,27.5802572831292,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2017,27.1658495783116,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2018,26.7483787169189,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2019,26.3467733838135,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.9842947015035,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.6612568545109,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2022,25.3113209855908,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2023,24.9179721383635,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2024,24.5094927322392,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.0910608737303,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.01410425565983,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.14276005050375,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.28164517522168,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.41895411184093,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.55197255293978,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.67757783690514,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.79085663044309,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.88011090113516,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.95121664567386,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.02182660794307,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.09750132223508,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.18329821949573,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.28324051040382,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.39365899489954,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.51446394948331,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.65084837815842,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.8015894842814,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.96592017390268,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.14422403295026,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.33464157467799,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.48607987451515,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.58575873574664,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.74526983999124,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.98664578990007,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.24857017950351,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.52143438004228,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2000,74.9203113970256,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2001,75.2907557567987,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2002,75.6840752828994,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2003,76.046170340551,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2004,76.3274397419019,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2005,76.4748624380269,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2006,76.4982455683657,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2007,76.5047326234761,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2008,76.5090428271033,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2009,76.5143930040295,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2010,76.5244441414713,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2011,76.5667802279537,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2012,76.6585199140734,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2013,76.7955768077952,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2014,76.9741367091766,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2015,77.1903854182753,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2016,77.4405087351486,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2017,77.7206924598541,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2018,78.0271223924494,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2019,78.355984332992,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2020,78.677960602824,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2021,78.9324007418057,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2022,79.199683215791,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2023,79.4734935748046,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2024,79.7538805976118,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.URB.TOTL.IN.ZS,Urban population,2025,80.0408930629723,% of population,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.562,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.912,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2002,73.106,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.308,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.432,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.627,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.746,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.796,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.695,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.628,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.718,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.921,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2012,74.128,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2013,74.289,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.404,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.431,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.376,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.261,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.301,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.53,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.449,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2021,69.75,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2022,73.973,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.069,years,World Bank WDI
+MX,MEX,484,Mexico,SP.DYN.LE00.IN,Life expectancy at birth,2024,75.264,years,World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2000,27.4,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2001,26.2,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2002,25,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2003,23.9,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2004,23,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2005,22.1,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2006,21.3,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2007,20.7,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2008,20,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2009,19.5,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2010,18.9,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2011,18.4,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2012,17.9,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2013,17.5,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2014,17,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2015,16.6,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2016,16.2,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2017,15.8,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2018,15.4,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2019,15,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2020,14.6,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2021,14.2,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2022,13.8,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2023,13.4,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.DYN.MORT,Under-five mortality,2024,13.1,"per 1,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2000,56,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2001,55,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2002,55,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2003,54,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2004,53,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2005,52,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2006,51,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2007,50,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2008,51,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2009,51,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2010,50,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2011,47,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2012,46,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2013,45,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2014,44,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2015,43,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2016,43,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2017,44,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2018,44,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2019,43,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2020,61,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2021,104,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2022,45,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.STA.MMRT,Maternal mortality ratio,2023,42,"per 100,000 live births",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2000,37,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2001,36,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2002,33,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2003,34,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2004,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2005,31,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2006,29,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2007,28,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2008,28,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2009,27,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2010,28,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2011,27,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2012,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2013,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2014,25,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2015,25,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2016,25,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2017,25,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2018,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2019,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2020,26,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2021,27,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2022,27,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2023,28,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.TBS.INCD,Tuberculosis incidence,2024,28,"per 100,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.14,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.14,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.14,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.14,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.14,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.15,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.16,"per 1,000 uninfected population",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2000,1.06,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2001,1.08,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2002,1.09,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2003,1.06,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2004,1.07,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2005,1.05,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2006,1.02,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2007,1.06,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2008,1.03,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2009,1.02,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2010,1.05,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2011,1.03,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2012,1.02,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2013,1.02,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2014,1.01,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2015,1,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2016,1,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2017,0.99,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2018,0.98,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2019,0.96,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2020,1,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2021,1.01,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.BEDS.ZS,Hospital beds,2022,1.01,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2000,1.631,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2001,1.519,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2002,1.529,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2003,1.58,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2004,1.655,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2005,1.768,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2006,1.886,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2007,1.929,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2008,1.957,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2009,1.987,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2010,2.007,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2011,2.109,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2012,2.12,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2013,2.164,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2014,2.237,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2015,2.34,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2016,2.345,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2017,2.409,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2018,2.456,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2019,2.46,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2020,2.425,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2021,2.541,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.MED.PHYS.ZS,Physicians,2022,2.588,"per 1,000 people",World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.24436522,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.58201361,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.83042812,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.53978777,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.6835022,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.58110142,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.40647888,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.50668049,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.44587374,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.84786463,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.4897337,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.30093002,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.42140484,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.5773263,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.35336781,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.52738619,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.38499022,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.3117938,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.23821402,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.3013463,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.05248594,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.87678003,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.70919704,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.50398684,% of GDP,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2000,79.2052351502487,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2001,79.9105993233351,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2002,80.6059707016954,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2003,81.2915094361491,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2004,81.9676485346638,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2005,82.634046861873,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2006,83.2911380511861,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2007,83.9388749115264,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2008,84.5778681369926,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2009,85.2078679687607,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2010,85.8292495991465,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2011,86.4428801813735,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2012,87.0483009641919,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2013,87.6459487223264,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2014,88.2358926764479,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2015,88.8179258213353,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2016,89.3924181439649,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2017,89.9592224609298,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2018,90.5185596102805,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2019,91.0705197769802,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2020,91.6152077254503,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2021,92.1526440010022,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2022,92.6614618116548,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2023,92.9784568798496,% of population,World Bank WDI
+MX,MEX,484,Mexico,SH.STA.BASS.ZS,Basic sanitation access,2024,92.9912822357176,% of population,World Bank WDI

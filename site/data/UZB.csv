@@ -1,0 +1,300 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2000,24787054,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2001,25090283,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2002,25399980,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2003,25711259,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2004,26029350,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2005,26356975,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2006,26699043,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2007,27076008,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2008,27494774,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2009,27939328,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2010,28385506,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2011,28823196,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2012,29261903,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2013,29724065,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2014,30222994,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2015,30749346,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2016,31284568,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2017,31819178,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2018,32373490,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2019,32964701,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2020,33586372,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2021,34243696,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2022,34938955,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2023,35652307,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2024,36361859,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.TOTL,Population,2025,37053428,people,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2000,36.7361357921733,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2001,35.82906250657,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2002,34.8788332683497,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2003,33.9662810755397,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2004,33.1095839888434,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2005,32.2556122668784,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.3747138544495,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2007,30.5644964353682,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2008,29.9088214016813,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2009,29.3914902070749,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2010,28.9380568213571,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2011,28.5292465229957,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2012,28.2243383145655,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.0899971117679,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2014,28.1377620651641,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.3081007916705,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2016,28.529321549206,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2017,28.7533610823221,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2018,29.0174502499198,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2019,29.3439503667878,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2020,29.7356662994145,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.1776585415555,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2022,30.5682549668664,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.8710611630266,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2024,31.1034262577169,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.2904692650839,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.62465397007942,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.72033744538349,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.81945270861341,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.91084470037037,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.97370276245853,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.99995361758991,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.99799365471651,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.97107993172406,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.92288270994912,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.86205314490647,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.79886275765416,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.74186666776763,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.69778913558698,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.67240937603925,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.67172948966819,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.72878830124081,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.83118545859416,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.94336473656492,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.06720768957552,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.19811024525901,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.30865465314325,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.41000605498317,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.54495683192361,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.69504099692623,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.86451589287555,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.POP.65UP.TO.ZS,Ages 65+,2025,6.06931428854572,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2000,47.6731005044,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2001,48.4901886313987,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2002,49.2574592650723,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2003,49.9566881481443,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2004,50.5696510233382,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2005,51.0781236333777,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2006,51.4638817209862,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2007,51.7087010288873,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2008,51.7943572998047,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2009,51.6105041503906,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2010,51.3321647644043,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2011,51.3395500183105,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2012,51.3359680175781,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2013,51.1276969909668,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2014,50.8868713378906,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2015,50.6597328186035,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2016,50.6572189331055,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2017,50.6787376403809,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2018,50.5814971923828,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2019,50.5920104980469,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2020,50.7670402526855,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2021,50.9269905090332,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2022,50.9847412109375,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2023,50.9964841114568,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2024,50.9986686706543,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.URB.TOTL.IN.ZS,Urban population,2025,51.0173495084299,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2000,65.456,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2001,65.853,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2002,66.376,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2003,66.852,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2004,67.203,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2005,67.481,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2006,67.905,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2007,68.483,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2008,69.035,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.517,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.836,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.143,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2012,70.411,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.692,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.973,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2015,71.33,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2016,71.58,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.737,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2018,71.999,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2019,72.093,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.461,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.681,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.147,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.388,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.528,years,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2000,60.7,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2001,58,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2002,55,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2003,51.9,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2004,48.6,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2005,45.2,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2006,41.9,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2007,38.6,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2008,35.5,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2009,32.6,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2010,29.8,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2011,27.3,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2012,25,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2013,23,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2014,21.3,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2015,19.7,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2016,18.4,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2017,17.3,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2018,16.4,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2019,15.7,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2020,15.1,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2021,14.6,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2022,14.1,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2023,13.7,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.DYN.MORT,Under-five mortality,2024,13.4,"per 1,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2000,42,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2001,42,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2002,41,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2003,40,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2004,39,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2005,39,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2006,38,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2007,37,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2008,35,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2009,34,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2010,34,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2011,33,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2012,33,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2013,32,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2014,32,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2015,31,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2016,31,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2017,30,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2018,29,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2019,29,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2020,29,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2021,28,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2022,27,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.MMRT,Maternal mortality ratio,2023,26,"per 100,000 live births",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2000,156,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2001,163,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2002,166,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2003,167,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2004,165,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2005,160,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2006,153,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2007,142,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2008,127,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2009,113,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2010,103,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2011,94,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2012,87,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2013,82,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2014,81,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2015,79,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2016,76,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2017,73,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2018,70,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2019,67,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2020,63,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2021,60,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2022,57,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2023,54,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.TBS.INCD,Tuberculosis incidence,2024,51,"per 100,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2000,5.59,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2001,5.58,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2002,5.79,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2003,5.71,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2004,5.49,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2005,5.4,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2006,5.38,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2007,5.13,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2008,5,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2009,5,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2010,4.92,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2011,4.85,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2012,4.73,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2013,4.51,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2014,4.33,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2015,4.22,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2016,4.22,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2017,4.26,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2018,4.74,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2019,4.65,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2020,4.77,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2021,4.83,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2022,4.78,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.BEDS.ZS,Hospital beds,2023,4.89,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2000,2.961,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2001,2.911,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2002,2.849,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2003,2.786,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2004,2.726,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2005,2.677,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2006,2.662,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2007,2.645,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2008,2.617,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2009,2.582,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2010,2.555,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2011,2.517,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2012,2.461,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2013,2.421,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2014,2.39,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2015,2.363,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2016,2.298,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2017,2.27,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2018,2.329,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2019,2.322,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2020,2.31,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.MED.PHYS.ZS,Physicians,2021,2.805,"per 1,000 people",World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.13293362,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.23737431,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.14164925,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.1882515,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.84063768,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.781991,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.75141335,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.54267979,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.70447445,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.79649639,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.29938841,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.26245499,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.54822111,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.71896601,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.43092394,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.73596573,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.71504498,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.30888557,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.55261564,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.83520985,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.08597755,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.92742586,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.61703825,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.74312878,% of GDP,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2000,93.3766111569877,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2001,93.5376880221384,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2002,93.6957052425144,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2003,93.8505894484885,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2004,94.0022883501432,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2005,94.1508115621162,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2006,94.2961900036945,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2007,94.4383835544442,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2008,94.5773829040307,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2009,94.7131786514005,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2010,94.8458120621379,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2011,94.9701820730614,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2012,95.0891018078637,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2013,95.2086769326238,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2014,95.3289091117186,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2015,95.4497993116875,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2016,95.5713512500574,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2017,95.6935576486234,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2018,95.8162707017891,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2019,95.9392204824787,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2020,96.0621184881157,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2021,96.1847033375418,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2022,96.30669347504,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2023,96.4278294703949,% of population,World Bank WDI
+UZ,UZB,860,Uzbekistan,SH.STA.BASS.ZS,Basic sanitation access,2024,96.547826032469,% of population,World Bank WDI

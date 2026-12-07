@@ -1,0 +1,315 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2000,19028802,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2001,19274701,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2002,19495210,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2003,19720737,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2004,19932722,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2005,20176844,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2006,20450966,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2007,20827622,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2008,21249199,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2009,21691653,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2010,22031750,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2011,22340024,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2012,22733465,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2013,23128129,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2014,23475686,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2015,23815995,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2016,24190907,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2017,24592588,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2018,24963258,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2019,25334826,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2020,25649248,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2021,25685412,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2022,26018721,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2023,26659922,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2024,27194286,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.TOTL,Population,2025,27614411,people,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2000,20.7543003723879,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2001,20.5708929926844,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2002,20.3665358448469,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2003,20.1584054697368,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2004,19.9570257953475,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2005,19.7637363639096,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2006,19.5900966168501,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2007,19.4443965232656,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2008,19.3123413517601,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2009,19.1851461673503,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2010,19.0688510244334,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2011,18.9825343002766,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2012,18.945711489664,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2013,18.933376162926,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2014,18.9164776713354,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2015,18.9031260311403,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2016,18.8876222294296,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.8412690393086,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.7618242578521,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.661163799115,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2020,18.5597082418825,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2021,18.4234342046625,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2022,18.2355418743903,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2023,18.0302829475224,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2024,17.8418482544494,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.0014.TO.ZS,Ages 0–14,2025,17.6796059290519,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2000,12.3380926593329,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2001,12.4439665253031,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2002,12.5526508705762,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2003,12.6574144611296,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2004,12.7707524793261,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2005,12.8849948927024,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2006,12.9925124181303,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2007,13.0875642584234,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2008,13.1772880283573,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2009,13.314903986414,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.529289383836,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2011,13.7988147123359,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2012,14.0880460046549,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2013,14.366324406492,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2014,14.6343933904119,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2015,14.8994580007134,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2016,15.1508163000494,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2017,15.3876130191621,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2018,15.6409676060892,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2019,15.9450637793133,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2020,16.3387202762794,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2021,16.7491873637801,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2022,17.0750320469828,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2023,17.384024966198,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2024,17.7300159228367,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.POP.65UP.TO.ZS,Ages 65+,2025,18.0930147394386,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2000,85.1071608578257,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2001,85.1481094164726,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2002,85.2842102783464,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2003,85.4097077818668,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2004,85.518767609412,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2005,85.6190871221958,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2006,85.7492544263523,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2007,85.8968519574969,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2008,86.0253816967666,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2009,86.1278139101818,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2010,86.2198600512143,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2011,86.3268946146423,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2012,86.4451259136625,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2013,86.5740515760243,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2014,86.7221289343356,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2015,86.8778642539361,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2016,87.0166295249235,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2017,87.12809266445,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2018,87.2267680845925,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2019,87.3019647888406,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2020,87.2713470458985,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2021,87.2353407632761,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2022,87.3343268253813,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2023,87.4866955653765,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2024,87.6021469990446,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.URB.TOTL.IN.ZS,Urban population,2025,87.7192672666333,% of population,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2000,79.2341463414634,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.6341463414634,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.9365853658537,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2003,80.2390243902439,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.490243902439,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.8414634146341,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2006,81.0414634146342,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.2926829268293,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.3951219512195,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.5439024390244,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.6951219512195,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.8951219512195,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.0463414634146,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.1487804878049,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.3,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.4,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.4487804878049,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.5,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.7487804878049,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.9,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2020,83.2,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.3,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.2,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.0512195121951,years,World Bank WDI
+AU,AUS,036,Australia,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.0512195121951,years,World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2000,6.2,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2001,6.1,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2002,6,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2003,5.9,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2004,5.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2005,5.7,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2006,5.6,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2007,5.4,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2008,5.2,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2009,5,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2010,4.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2011,4.5,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2012,4.3,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2013,4.1,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2014,4,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2015,3.9,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2016,3.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2017,3.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2018,3.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2019,3.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2020,3.8,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2021,3.7,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2022,3.7,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2023,3.7,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.DYN.MORT,Under-five mortality,2024,3.6,"per 1,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2000,7,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2001,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2002,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2003,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2004,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2006,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2007,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2008,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2009,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2010,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2011,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2012,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2013,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2014,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2015,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2016,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2017,6,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2020,5,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2021,4,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2022,4,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.STA.MMRT,Maternal mortality ratio,2023,2,"per 100,000 live births",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2000,6.8,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2001,6.3,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2002,6.4,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2003,5.9,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2004,6.6,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2005,6.3,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2006,6.9,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2007,6.5,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2008,6.9,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2009,7.2,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2010,6.8,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2011,6.6,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2012,6.7,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2013,6.3,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2014,6.5,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2015,6,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2016,6.5,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2017,6.6,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2018,6.5,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2019,6.8,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2020,7.2,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2021,6.5,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2022,5.6,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2023,6.2,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.TBS.INCD,Tuberculosis incidence,2024,6.9,"per 100,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2000,4.02,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2001,3.94,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2002,3.91,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2003,3.95,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2004,3.97,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2005,3.88,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2006,3.9,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2008,3.8,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2009,3.76,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2010,3.76,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2011,3.76,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2012,3.73,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2013,3.72,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2014,3.77,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2015,3.79,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.BEDS.ZS,Hospital beds,2016,3.82,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2000,2.476,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2001,2.551,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2002,2.546,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2003,2.615,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2004,2.692,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2005,2.764,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2006,2.825,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2007,2.99,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2008,3,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2009,3.104,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2010,3.345,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2011,3.296,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2012,3.293,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2013,3.356,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2014,3.432,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2015,3.486,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2016,3.557,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2017,3.656,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2018,3.726,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2019,3.808,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2020,3.895,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2021,3.976,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.MED.PHYS.ZS,Physicians,2022,4.086,"per 1,000 people",World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.58869076,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.67391729,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.87221003,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.87659502,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.08257675,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.9648633,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.97161102,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.0517149,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.24737453,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.54273987,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.4193306,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.53425312,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.67020702,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.7465601,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.82833862,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.13642025,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.08958244,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.10880566,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.08907509,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,10.25421429,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.70324135,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.51612186,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.89226055,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.39852047,% of GDP,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9911608638651,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9916171040366,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2002,99.9920733442082,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2003,99.9925295843797,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2004,99.9929858245512,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9934420647228,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9938983048943,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9943545450659,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9948107852374,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2009,99.9952670254089,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9957232655805,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2011,99.996179505752,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9966357459236,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9970919860951,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9975482262667,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9980044664382,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2016,99.9984607066097,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9989169467813,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9993731869528,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9998294271244,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2020,100,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2021,100,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2022,100,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+AU,AUS,036,Australia,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

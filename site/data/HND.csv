@@ -1,0 +1,308 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2000,6577773,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2001,6757993,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2002,6938859,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2003,7119213,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2004,7298994,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2005,7478355,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2006,7656832,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2007,7834798,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2008,8012587,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2009,8189899,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2010,8365878,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2011,8540583,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2012,8715076,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2013,8889278,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2014,9063122,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2015,9237305,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2016,9412380,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2017,9588137,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2018,9765210,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2019,9943633,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2020,10119640,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2021,10289877,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2022,10463872,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2023,10644851,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2024,10825703,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.TOTL,Population,2025,11005850,people,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.0923538325474,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2001,42.7383988115998,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2002,42.3435857641426,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2003,41.9102223799176,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2004,41.4516067932371,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2005,40.9630353843215,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2006,40.43627965195,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2007,39.8765775533347,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2008,39.2919665022046,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2009,38.6887578643374,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2010,38.0690967564371,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2011,37.4398855441133,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.8121668237795,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2013,36.1855111396849,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2014,35.5523882635372,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2015,34.9120116744007,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2016,34.2836349573647,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2017,33.6887412898221,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2018,33.1413951598893,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2019,32.6392711477148,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2020,32.1804218242733,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2021,31.7752939017295,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2022,31.3863692139965,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.9961501574799,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2024,30.6212062800353,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.0014.TO.ZS,Ages 0–14,2025,30.2626526012372,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.95559781065703,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.9523558251688,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.95329556006943,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.95697010329653,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.96068862635806,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.96412131839966,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.96961589336164,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.97925977292205,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.99476311458459,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.01773581198839,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.04945297131114,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.09140488418648,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.1480962903768,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.22201663746013,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.31527020626721,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.4226865952786,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.53528544321415,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.6514707524241,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.76996993561992,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.88983564207188,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.99409445424469,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.0706416641638,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.16665073884696,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.29272330819849,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.41772213694935,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.54210281541647,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2000,45.3233354392127,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2001,45.8623033555915,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2002,46.4194190064116,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2003,46.990184604045,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2004,47.5739776096056,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2005,48.1703884178554,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2006,48.7790074235564,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2007,49.3994250214704,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2008,50.0312316063593,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2009,50.6740175729851,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2010,51.3273733161098,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2011,51.9908892304951,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2012,52.6641557109031,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2013,53.356379133253,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2014,53.8768089124249,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2015,54.3828473751434,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2016,54.8868414578857,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2017,55.3877322339915,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2018,55.8852577716247,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2019,56.3791561389766,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2020,56.8691654042685,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2021,57.3550236357547,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2022,57.8364689017254,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2023,58.3132392705102,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2024,58.7850728104829,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.URB.TOTL.IN.ZS,Urban population,2025,59.2517075900659,% of population,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.302,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.491,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2002,68.714,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.874,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2004,69.05,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2005,69.198,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2006,69.364,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2007,69.539,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2008,69.657,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.823,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.77,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.116,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2012,70.46,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.765,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2014,71.032,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2015,71.323,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2016,71.615,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.805,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2018,72.001,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2019,72.124,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.864,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2021,69.492,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.715,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.884,years,World Bank WDI
+HN,HND,340,Honduras,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.044,years,World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2000,37.3,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2001,35.6,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2002,34,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2003,32.5,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2004,31.1,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2005,29.8,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2006,28.6,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2007,27.4,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2008,26.4,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2009,25.4,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2010,24.4,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2011,23.5,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2012,22.7,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2013,21.9,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2014,21.1,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2015,20.3,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2016,19.6,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2017,18.9,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2018,18.2,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2019,17.7,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2020,17.1,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2021,16.5,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2022,16,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2023,15.5,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.DYN.MORT,Under-five mortality,2024,15,"per 1,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2000,82,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2001,78,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2002,75,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2003,75,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2004,74,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2005,73,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2006,72,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2007,72,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2008,72,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2009,71,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2010,72,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2011,68,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2012,64,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2013,62,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2014,60,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2015,57,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2016,55,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2017,53,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2018,52,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2019,51,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2020,57,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2021,88,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2022,48,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.STA.MMRT,Maternal mortality ratio,2023,47,"per 100,000 live births",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2000,280,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2001,200,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2002,161,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2003,133,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2004,108,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2005,92,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2006,84,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2007,69,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2008,67,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2009,66,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2010,62,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2011,66,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2012,59,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2013,55,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2014,49,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2015,49,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2016,48,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2017,46,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2018,45,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2019,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2020,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2021,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2022,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2023,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.TBS.INCD,Tuberculosis incidence,2024,38,"per 100,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.46,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.37,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.31,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.24,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.18,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.15,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.11,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2000,0.61,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2001,0.6,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2002,0.59,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2003,0.59,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2004,0.59,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2005,0.59,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2006,0.54,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2007,0.56,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2008,0.52,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2009,0.55,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2010,0.61,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2011,0.57,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2012,0.61,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2013,0.64,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2014,0.61,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2015,0.6,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2016,0.63,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2017,0.64,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2018,0.65,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2019,0.65,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2020,0.71,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2021,0.66,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2022,0.62,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.BEDS.ZS,Hospital beds,2023,0.53,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2000,0.559,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2005,0.358,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2010,0.293,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2016,0.589,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2017,0.304,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.MED.PHYS.ZS,Physicians,2020,0.489,"per 1,000 people",World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.26817989,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.92998314,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.2445755,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.89004707,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.85484362,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.50086403,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.86318684,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.08494949,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.60362625,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.99592495,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.72536373,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.79187012,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.65655136,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.47723007,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.91455746,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.4837904,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.709445,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.00668859,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.22820663,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.34316635,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.21912384,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.27311516,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.15452766,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,7.70976162,% of GDP,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2000,64.5085971386328,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2001,65.5099238868381,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2002,66.5348518759434,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2003,67.5560751753573,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2004,68.5719444585829,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2005,69.5815268362271,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2006,70.5856087424602,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2007,71.583847847539,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2008,72.5764555085287,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2009,73.5629624673739,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2010,74.5439099298489,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2011,75.5188630035409,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2012,76.4883396029045,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2013,77.4517887754502,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2014,78.409710520334,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2015,79.3614899844159,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2016,80.3074947960451,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2017,81.2476858869062,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2018,82.1820517802878,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2019,83.1107110257034,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2020,84.0337747326909,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2021,84.9512648992071,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2022,85.8633965875938,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2023,86.7701956081898,% of population,World Bank WDI
+HN,HND,340,Honduras,SH.STA.BASS.ZS,Basic sanitation access,2024,87.6717912057898,% of population,World Bank WDI

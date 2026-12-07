@@ -1,0 +1,244 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2000,6032267,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2001,6308391,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2002,6596806,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2003,6903127,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2004,7233041,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2005,7590143,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2006,7976526,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2007,8388788,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2008,8817647,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2009,9243556,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2010,9745953,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2011,10288109,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2012,10756240,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2013,11166275,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2014,11235073,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2015,11107561,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2016,10830102,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2017,10259154,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2018,10122977,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2019,10423384,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2020,10698467,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2021,10865780,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2022,11021177,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2023,11483374,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2024,11943408,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.TOTL,Population,2025,12188788,people,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.4819021205542,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.5171972126334,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.7209560413815,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.918860099116,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.7760504883078,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.3472615733327,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.8497538370869,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2007,44.3150812915454,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.8081213729695,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.392780873508,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2010,42.7802677285501,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2011,42.1674721758877,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2012,41.9126758049281,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2013,41.8593066237708,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.4640606458036,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2015,43.0822057568621,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2016,43.7448834738583,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2017,45.0467233968183,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2018,44.9096397235714,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2019,43.560891549232,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.425690521829,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.6344661865048,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2022,40.854105652504,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2023,39.8515366650951,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2024,38.917470670119,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.0014.TO.ZS,Ages 0–14,2025,37.9863157846375,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.43339672851046,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.44647942347903,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.45701461760323,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.46619412232993,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.47498251427028,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.48366203377196,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.49285199516356,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.50265607514793,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.51339161116339,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.52561892847298,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.53872543102119,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.55044440139582,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.56102039374354,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.56814817080234,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.55865282578283,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.53487680441832,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.51922835075791,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.52351716932591,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.56144511639214,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.62643590603589,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.69393736504492,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.76169313201629,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.83579045886885,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.91238881534295,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.99167528264649,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.07528935608692,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2000,16.0428540117317,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2001,16.2559618671544,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2002,16.447645411794,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2003,16.6154472307377,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2004,16.7569099090725,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2005,16.8695760318857,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2006,16.9509881842643,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2007,16.9986889512954,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2008,17.0301141193955,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2009,17.2937284639317,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2010,17.535620199576,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2011,17.7817678106789,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2012,18.0321885447664,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2013,18.2868996493633,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2014,18.5459183719929,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2015,18.8092619601773,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2016,19.0769476614377,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2017,19.3489927232944,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2018,19.6254143932663,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2019,19.9062299188719,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2020,20.1914565476286,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2021,20.4811115270532,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2022,20.7752121046616,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2023,21.0737755279692,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2024,21.3768190444906,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.URB.TOTL.IN.ZS,Urban population,2025,21.6843599017401,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2000,47.591,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2001,48.55,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2002,49.394,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2003,52.324,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2004,53.052,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2005,53.965,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2006,54.653,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2007,55.425,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2008,56.28,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.848,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.485,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.674,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2012,58.241,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.285,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2014,45.625,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2015,39.757,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2016,36.72,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2017,35.351,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2018,51.905,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2019,58.129,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2020,57.648,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2021,57.047,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2022,57.203,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2023,57.617,years,World Bank WDI
+SS,SSD,728,South Sudan,SP.DYN.LE00.IN,Life expectancy at birth,2024,57.738,years,World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2000,180.1,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2001,171.1,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2002,162.2,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2003,153.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2004,145.8,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2005,138.4,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2006,131.5,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2007,124.9,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2008,118.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2009,112.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2010,107.2,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2011,102.3,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2012,98.9,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2013,97.2,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2014,182.6,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2015,240.8,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2016,272.9,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2017,292,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2018,133.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2019,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2020,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2021,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2022,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2023,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.DYN.MORT,Under-five mortality,2024,96.7,"per 1,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2000,1658,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2001,1580,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2002,1521,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2003,1199,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2004,1150,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2005,1074,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2006,1005,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2007,933,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2008,858,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2009,823,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2010,776,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2011,770,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2012,755,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2013,771,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2014,1216,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2015,1436,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2016,1629,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2017,1662,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2018,913,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2019,745,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2020,729,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2021,749,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2022,704,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.MMRT,Maternal mortality ratio,2023,692,"per 100,000 live births",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2011,415,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2012,407,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2013,399,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2014,391,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2015,383,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2016,376,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2017,368,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2018,361,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2019,353,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2020,346,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2021,339,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2022,333,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2023,326,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.TBS.INCD,Tuberculosis incidence,2024,320,"per 100,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.8,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.7,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.6,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.6,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.6,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.5,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.4,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.4,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.3,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.3,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.2,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.2,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.2,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.1,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.2,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.99,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2016,1,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.9,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.72,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.72,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.66,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.65,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.6,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.52,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.5,"per 1,000 uninfected population",World Bank WDI
+SS,SSD,728,South Sudan,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.MED.PHYS.ZS,Physicians,2018,0.041,"per 1,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.MED.PHYS.ZS,Physicians,2019,0.033,"per 1,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.MED.PHYS.ZS,Physicians,2020,0.043,"per 1,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.MED.PHYS.ZS,Physicians,2022,0.041,"per 1,000 people",World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,22.11322403,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,11.69539356,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.06570053,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.35116673,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.30117083,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.57254314,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,11.61002254,% of GDP,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2011,6.98593579388276,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2012,7.58007556158214,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2013,8.20089254501599,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2014,8.84915620851998,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2015,9.52607939004663,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2016,10.2323689883362,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2017,10.968942628146,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2018,11.737005779493,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2019,12.5375975656084,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2020,13.0864589618101,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2021,13.6458281034803,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2022,14.2167630894524,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2023,14.3201319980044,% of population,World Bank WDI
+SS,SSD,728,South Sudan,SH.STA.BASS.ZS,Basic sanitation access,2024,14.4282401482886,% of population,World Bank WDI

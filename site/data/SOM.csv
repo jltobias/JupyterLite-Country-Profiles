@@ -1,0 +1,278 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2000,8838713,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2001,9198493,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2002,9550063,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2003,9909157,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2004,10280998,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2005,10644228,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2006,10975502,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2007,11322582,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2008,11663084,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2009,11961201,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2010,12261756,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2011,12348830,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2012,12461160,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2013,12869594,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2014,13339491,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2015,13806963,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2016,14348740,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2017,14916629,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2018,15452487,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2019,16030971,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2020,16651191,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2021,17271431,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2022,17801897,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2023,18358615,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2024,19009151,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.TOTL,Population,2025,19654739,people,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2000,47.3562497164463,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2001,47.4602796349359,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2002,47.5686495471286,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2003,47.69382501458,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2004,47.8764318405665,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2005,48.1778763100527,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2006,48.5765046818134,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2007,48.8729005836699,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2008,48.9157970567647,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2009,48.8240144112619,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2010,48.691722919143,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2011,48.3036733034628,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2012,47.9102528211558,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2013,47.786851403904,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2014,47.7036342691037,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2015,47.6216330984,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2016,47.5398292811773,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2017,47.4139147855084,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2018,47.2615588436204,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2019,47.1380616932062,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2020,47.0325890512153,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2021,46.9504424112153,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2022,46.8214482984594,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2023,46.6787118745069,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2024,46.5932329118749,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.0014.TO.ZS,Ages 0–14,2025,46.5538794486154,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.60195686860745,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.58653781657495,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.5766426881163,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.56789755172917,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.55403706916391,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.53413869000176,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.51171210718708,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.48819140758669,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.46540709129764,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.44545259292942,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.42614506331128,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.38376429183979,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.34904686445536,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.35034988864645,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.36260888815023,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.39233268053472,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.43113332599239,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.46189328494081,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.48885834651918,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.51777325278675,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.53722999565707,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.5370971711291,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.5418133808998,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.56456709833503,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.591583390547,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.61747052453864,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2000,33.0596136927225,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2001,33.5128183866634,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2002,33.9872055053711,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2003,34.4719665654476,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2004,34.9620706047618,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2005,35.4674928136211,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2006,35.9982083823331,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2007,36.5641925012053,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2008,37.1754203605454,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2009,37.8418671506609,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2010,38.5735080618592,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2011,39.380318284448,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2012,40.2722730087349,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2013,41.2593474250273,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2014,42.3515167236328,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2015,43.8618107408479,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2016,45.942842729174,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2017,48.3639630032265,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2018,50.9506215336872,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2019,51.6421170703225,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2020,52.286318011754,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2021,52.9060649733324,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2022,53.5010115886789,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2023,54.0714435506882,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2024,54.6176465524521,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.URB.TOTL.IN.ZS,Urban population,2025,55.1399062872976,% of population,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2000,50.747,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2001,50.829,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2002,50.82,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2003,50.721,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2004,50.685,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2005,50.894,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2006,50.915,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2007,50.885,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2008,51.456,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2009,52.101,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2010,48.9,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2011,32.453,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2012,49.138,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2013,54.016,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2014,54.442,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2015,55.056,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2016,55.283,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2017,52.19,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2018,54.767,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2019,57.249,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2020,57.095,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2021,55.703,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2022,53.931,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2023,58.816,years,World Bank WDI
+SO,SOM,706,Somalia,SP.DYN.LE00.IN,Life expectancy at birth,2024,58.967,years,World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2000,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2001,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2002,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2003,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2004,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2005,173.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2006,172.6,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2007,170.5,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2008,166.7,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2009,162.4,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2010,186.7,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2011,363.1,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2012,185.4,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2013,143.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2014,138.6,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2015,134.3,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2016,130.2,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2017,156.4,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2018,136.4,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2019,118.4,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2020,114.7,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2021,111,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2022,143.1,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2023,104.3,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.DYN.MORT,Under-five mortality,2024,101.1,"per 1,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2000,1150,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2001,1129,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2002,1121,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2003,1111,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2004,1104,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2005,1086,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2006,1085,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2007,1074,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2008,1035,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2009,995,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2010,1062,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2011,972,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2012,894,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2013,855,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2014,816,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2015,784,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2016,754,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2017,716,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2018,727,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2019,656,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2020,655,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2021,726,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2022,622,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.STA.MMRT,Maternal mortality ratio,2023,563,"per 100,000 live births",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2000,352,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2001,354,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2002,351,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2003,345,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2004,336,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2005,323,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2006,308,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2007,287,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2008,261,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2009,238,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2010,220,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2011,204,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2012,192,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2013,187,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2014,188,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2015,187,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2016,184,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2017,182,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2018,179,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2019,175,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2020,171,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2021,167,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2022,162,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2023,157,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.TBS.INCD,Tuberculosis incidence,2024,151,"per 100,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.15,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.14,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.13,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.12,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.11,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2000,0.42,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2001,0.42,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2002,0.42,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2003,0.42,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2004,0.42,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2011,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2013,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2014,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2015,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2016,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2017,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2018,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.BEDS.ZS,Hospital beds,2019,0.87,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.PHYS.ZS,Physicians,2006,0.027,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.MED.PHYS.ZS,Physicians,2014,0.048,"per 1,000 people",World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.36953735,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.02053761,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,2.94074512,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.2842648,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.44348097,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.50873256,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.40617251,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.47010517,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.73509169,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.8469162,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.74413586,% of GDP,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2000,20.1837885796287,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2001,20.9631310018359,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2002,21.7385524325851,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2003,22.6666436152902,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2004,23.5876311312832,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2005,24.6385730237392,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2006,25.6985522654712,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2007,25.4724809628705,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2008,26.8675518309153,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2009,28.2620333243978,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2010,29.6552314134568,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2011,31.0429095384234,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2012,32.0476374113968,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2013,33.058251557305,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2014,34.0748734228162,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2015,35.0972405875154,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2016,36.1250378584049,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2017,37.1573619625344,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2018,38.1938671112932,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2019,39.2334053088705,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2020,40.2756265135548,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2021,41.3196817201459,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2022,42.3649691614571,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2023,43.4108945004739,% of population,World Bank WDI
+SO,SOM,706,Somalia,SH.STA.BASS.ZS,Basic sanitation access,2024,44.4568438332571,% of population,World Bank WDI

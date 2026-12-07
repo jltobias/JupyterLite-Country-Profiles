@@ -1,0 +1,169 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2000,30773,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2001,30726,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2002,30960,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2003,31327,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2004,31690,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2005,32057,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2006,32428,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2007,32791,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2008,33145,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2009,33491,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2010,33794,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2011,34267,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2012,35023,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2013,35854,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2014,36672,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2015,37471,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2016,38249,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2017,38996,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2018,39712,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2019,40385,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2020,41008,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2021,41571,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2022,42139,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2023,42749,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2024,43350,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.TOTL,Population,2025,43923,people,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2000,25.9963930004712,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2001,25.8559526134219,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2002,25.4792396763618,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2003,24.9992019663549,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2004,24.5503313348059,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2005,24.1472354363254,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2006,23.8093035447215,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2007,23.5220566932496,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2008,23.2282395534771,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2009,22.8882386312741,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2010,22.4563168562932,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2011,21.8767327166078,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2012,21.2306374473553,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2013,20.6504155742734,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2014,20.1518890691682,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2015,19.6749529642528,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2016,19.2148814348088,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.7914300001282,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.3609488315874,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2019,17.860812935656,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.2822044747912,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.6221644896683,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.0387768904921,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.560597908723,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.1359269212581,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.8054550007968,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.9684631257413,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.01047972401224,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.09749519549103,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.23363232993903,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.36068160302935,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.50931919207674,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.75132984874416,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.03927966941645,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.34002111932418,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.6490101818399,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.02300670227404,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.48632795400823,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.98615175958312,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.50555028727618,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.0408900644915,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.64447646878294,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2016,8.35838845460012,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.09312374187427,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2018,9.83204069298952,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.6426970743726,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2020,11.4820459672011,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2021,12.3198864593106,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2022,12.9762568672354,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2023,13.4470981777352,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2024,13.942169063794,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.POP.65UP.TO.ZS,Ages 65+,2025,14.4798852537395,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2000,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2001,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2002,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2003,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2004,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2005,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2006,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2007,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2008,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2009,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2010,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2011,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2012,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2013,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2014,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2015,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2016,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2017,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2018,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2019,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2020,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2021,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2022,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2023,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2024,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.URB.TOTL.IN.ZS,Urban population,2025,100,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.409,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2001,74.525,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2002,74.585,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2003,74.588,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2004,74.618,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.681,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2006,74.779,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.812,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.852,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.796,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.821,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.868,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.125,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.391,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.735,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2015,75.899,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2016,75.952,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2017,75.455,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2018,75.693,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.68,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.002,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2021,74.505,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.18,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2023,76.371,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.528,years,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2010,8.9,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2011,5.8,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2012,2.9,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2013,5.6,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2014,0,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2015,5.3,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2016,0,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2017,13,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2018,5,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2019,17,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2020,2.4,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2021,2.4,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2022,4.7,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2023,7,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.TBS.INCD,Tuberculosis incidence,2024,6.9,"per 100,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+SX,SXM,534,Sint Maarten,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2000,98.3844236135577,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2001,98.4149315325455,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2002,98.4454394515333,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2003,98.4759473705211,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2004,98.5064552895088,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2005,98.5369632084966,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2006,98.5674711274844,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2007,98.5979790464721,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2008,98.6284869654599,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2009,98.6589948844477,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2010,98.6895028034355,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2011,98.7200107224233,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2012,98.750518641411,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2013,98.7810265603988,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2014,98.7810265603988,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2015,98.7810265603988,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2016,98.7810265603988,% of population,World Bank WDI
+SX,SXM,534,Sint Maarten,SH.STA.BASS.ZS,Basic sanitation access,2017,98.7810265603988,% of population,World Bank WDI

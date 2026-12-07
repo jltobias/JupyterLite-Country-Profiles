@@ -1,0 +1,255 @@
+/* Dependency-free country tour. All values come from the local, attributed snapshot. */
+const base = document.body.dataset.page === 'country' ? '../' : '';
+const $ = (selector) => document.querySelector(selector);
+const svg = (name, attrs = {}) => {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+  Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+  return node;
+};
+const flag = (iso2) => [...iso2].map(c => String.fromCodePoint(c.charCodeAt(0) + 127397)).join('');
+const num = (value, digits = 1) => Number(value).toLocaleString('en-US', { maximumFractionDigits: digits });
+const sourceUrl = code => `https://data.worldbank.org/indicator/${encodeURIComponent(code)}`;
+let db, geo;
+
+async function init() {
+  try {
+    db = await (await fetch(`${base}data/countries.json`)).json();
+    const page = document.body.dataset.page;
+    if (page === 'home') initHome();
+    if (page === 'country') await initCountry();
+    if (page === 'explore') await initExplore();
+  } catch (error) {
+    const main = $('main');
+    main.insertAdjacentHTML('afterbegin', '<p class="wrap">Data could not be loaded. Open this site through a web server or GitHub Pages.</p>');
+    console.error(error);
+  }
+}
+
+function initHome() {
+  const regions = [...new Set(db.countries.map(c => c.region))].sort();
+  const region = $('#region');
+  regions.forEach(r => region.add(new Option(r, r)));
+  const render = () => {
+    const query = $('#search').value.trim().toLowerCase();
+    const selected = region.value;
+    const matches = db.countries.filter(c => (!selected || c.region === selected) &&
+      (!query || c.name.toLowerCase().includes(query) || c.iso2.toLowerCase().includes(query) || c.iso3.toLowerCase().includes(query)));
+    const list = $('#country-list');
+    list.replaceChildren();
+    for (const c of matches) {
+      const a = document.createElement('a');
+      a.className = 'country-card'; a.href = `countries/${c.iso3}.html`;
+      const f = document.createElement('span'); f.className = 'flag'; f.textContent = flag(c.iso2); f.setAttribute('aria-hidden', 'true');
+      const label = document.createElement('span'); label.textContent = c.name;
+      const code = document.createElement('small'); code.textContent = `${c.iso2} · ${c.iso3}`;
+      label.append(code); a.append(f, label); list.append(a);
+    }
+    $('#count').textContent = `${matches.length} of ${db.countries.length} places`;
+  };
+  $('#search').addEventListener('input', render); region.addEventListener('change', render); render();
+}
+
+async function getGeo() {
+  if (!geo) geo = await (await fetch(`${base}data/world.geojson`)).json();
+  return geo;
+}
+function featureCode(feature) {
+  const p = feature.properties || {};
+  return [p.ADM0_A3, p.ISO_A3].find(code => db.countries.some(c => c.iso3 === code));
+}
+function rings(geometry) {
+  if (!geometry) return [];
+  if (geometry.type === 'Polygon') return geometry.coordinates;
+  if (geometry.type === 'MultiPolygon') return geometry.coordinates.flat();
+  return [];
+}
+function eqPath(feature, width, height) {
+  return rings(feature.geometry).map(ring => ring.map(([lon, lat], i) =>
+    `${i ? 'L' : 'M'}${((lon + 180) / 360 * width).toFixed(1)},${((90 - lat) / 180 * height).toFixed(1)}`).join('') + 'Z').join('');
+}
+function drawMap(target, selected, clickable = false) {
+  target.replaceChildren();
+  const width = Number(target.viewBox.baseVal.width), height = Number(target.viewBox.baseVal.height);
+  target.append(svg('rect', { width, height, fill: '#e5efeb' }));
+  for (const feature of geo.features) {
+    const code = featureCode(feature);
+    const path = svg('path', { d: eqPath(feature, width, height), fill: code === selected ? '#e59b76' : '#aecac0', stroke: '#e5efeb', 'stroke-width': 0.65 });
+    if (code) {
+      const name = db.countries.find(c => c.iso3 === code)?.name || code;
+      const title = svg('title'); title.textContent = name; path.append(title);
+      if (clickable) {
+        path.setAttribute('tabindex', '0'); path.setAttribute('role', 'link');
+        const open = () => { location.href = `countries/${code}.html`; };
+        path.addEventListener('click', open);
+        path.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+      }
+    }
+    target.append(path);
+  }
+}
+function link(label, href) {
+  const a = document.createElement('a'); a.textContent = `${label} ↗`; a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a;
+}
+function chart(target, series, highlight = null) {
+  target.replaceChildren();
+  if (!series.length) { const t = svg('text', { x: 24, y: 120 }); t.textContent = 'No observations available'; target.append(t); return; }
+  const width = 720, height = 250, left = 60, right = 22, top = 18, bottom = 36;
+  const years = series.map(p => p.year), vals = series.map(p => Number(p.value));
+  const minY = Math.min(...vals), maxY = Math.max(...vals), span = maxY - minY || 1;
+  const minX = Math.min(...years), maxX = Math.max(...years), yearSpan = maxX - minX || 1;
+  const x = p => left + (p.year - minX) / yearSpan * (width - left - right);
+  const y = p => height - bottom - (Number(p.value) - minY) / span * (height - top - bottom);
+  for (let i = 0; i < 4; i++) {
+    const yy = top + i * (height - top - bottom) / 3;
+    target.append(svg('line', { x1: left, x2: width - right, y1: yy, y2: yy, stroke: '#dce6e3' }));
+    const t = svg('text', { x: 4, y: yy + 4 }); t.textContent = num(maxY - i * span / 3); target.append(t);
+  }
+  const path = svg('path', { d: series.map((p, i) => `${i ? 'L' : 'M'}${x(p).toFixed(1)} ${y(p).toFixed(1)}`).join(' '), fill: 'none', stroke: '#177c80', 'stroke-width': 3 });
+  target.append(path);
+  if (highlight !== null) {
+    const p = series[highlight];
+    target.append(svg('circle', { cx: x(p), cy: y(p), r: 6, fill: '#e59b76', stroke: '#17303d' }));
+  }
+  for (const year of [minX, maxX]) { const t = svg('text', { x: left + (year - minX) / yearSpan * (width - left - right) - 16, y: height - 8 }); t.textContent = year; target.append(t); }
+}
+function latest(series) { return series.length ? series[series.length - 1] : null; }
+
+async function initCountry() {
+  const country = db.countries.find(c => c.iso3 === document.body.dataset.iso);
+  if (!country) throw new Error('Unknown ISO code');
+  $('#flag').textContent = flag(country.iso2); $('#flag').setAttribute('aria-label', `${country.name} flag emoji`);
+  $('#country-name').textContent = country.name; $('#region-label').textContent = `${country.region} · ${country.subregion}`;
+  $('#iso-label').textContent = country.iso3;
+  const pop = latest(country.indicators['SP.POP.TOTL']);
+  const life = latest(country.indicators['SP.DYN.LE00.IN']);
+  const child = latest(country.indicators['SH.DYN.MORT']);
+  const beds = latest(country.indicators['SH.MED.BEDS.ZS']);
+  const sentences = [`${country.name} is part of ${country.region}.`];
+  sentences.push(pop ? `The latest available population observation is ${num(pop.value, 0)} (${pop.year}).` : 'A recent population observation is unavailable in this snapshot.');
+  if (life) sentences.push(`Life expectancy at birth is ${num(life.value)} years (${life.year}).`);
+  if (child) sentences.push(`Under-five mortality is ${num(child.value)} per 1,000 live births (${child.year}).`);
+  if (beds) sentences.push(`Hospital bed density is ${num(beds.value)} per 1,000 people (${beds.year}).`);
+  sentences.push('These observations have different years and should not be treated as a single-year profile.');
+  $('#narrative').textContent = sentences.join(' ');
+  for (const [label, value] of [['ISO 2', country.iso2], ['ISO 3', country.iso3], ['ISO numeric', country.numeric]]) {
+    const pill = document.createElement('span'); pill.textContent = `${label}: ${value}`; $('#codes').append(pill);
+  }
+  $('#csv-link').href = `../data/${country.iso3}.csv`;
+  $('#geo-download').href = '../data/world.geojson';
+  await getGeo(); drawMap($('#country-map'), country.iso3); drawMap($('#detail-map'), country.iso3);
+  if (!country.has_geometry) { const note = document.createElement('p'); note.className = 'muted'; note.textContent = 'No separate outline is available for this ISO entry in the Natural Earth 1:110m layer.'; $('#maps').append(note); }
+  const groups = [...new Set(Object.values(db.indicators).map(i => i.group))];
+  for (const group of groups) {
+    const section = document.createElement('section'); section.className = 'stat-group';
+    const heading = document.createElement('h3'); heading.textContent = group; section.append(heading);
+    const grid = document.createElement('div'); grid.className = 'stat-grid';
+    for (const [code, info] of Object.entries(db.indicators).filter(([, i]) => i.group === group)) {
+      const point = latest(country.indicators[code]);
+      const card = document.createElement('div'); card.className = 'stat-card';
+      const label = document.createElement('div'); label.className = 'label'; label.textContent = info.label;
+      const value = document.createElement('strong'); value.textContent = point ? num(point.value, code === 'SP.POP.TOTL' ? 0 : 1) : 'No data';
+      const detail = document.createElement('small'); detail.textContent = point ? `${info.unit} · ${point.year}` : 'No observation, 2000–2026';
+      const source = link('Source & definition', sourceUrl(code)); source.style.display = 'block';
+      card.append(label, value, detail, source); grid.append(card);
+    }
+    section.append(grid); $('#stats').append(section);
+  }
+  chart($('#trend-chart'), country.indicators['SP.POP.TOTL']);
+  initAnimation(country);
+  const q = encodeURIComponent(country.name + ' global health');
+  $('#media-links').append(
+    link('Wikimedia Commons country photos', `https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=${encodeURIComponent(country.name)}`),
+    link('Wikimedia Commons country videos', `https://commons.wikimedia.org/wiki/Special:MediaSearch?type=video&search=${encodeURIComponent(country.name)}`),
+    link('PubMed publications', `https://pubmed.ncbi.nlm.nih.gov/?term=${q}`)
+  );
+  $('#news-links').append(
+    link('WHO news search', `https://www.who.int/search?query=${q}`),
+    link('ReliefWeb updates', `https://reliefweb.int/updates?search=${q}`),
+    link('Google News results', `https://news.google.com/search?q=${q}`)
+  );
+  for (const [code, info] of Object.entries(db.indicators)) {
+    const details = document.createElement('details'); details.className = 'source-detail';
+    const summary = document.createElement('summary'); summary.textContent = `${info.label} (${code})`;
+    const origin = document.createElement('p'); origin.textContent = `Original provider: ${info.source_organization}`;
+    const definition = document.createElement('p'); definition.textContent = info.definition;
+    details.append(summary, origin, definition, link('WDI indicator page', sourceUrl(code)));
+    $('#source-links').append(details);
+  }
+  const index = db.countries.findIndex(c => c.iso3 === country.iso3);
+  for (const [id, other] of [['#prev-country', db.countries[(index - 1 + db.countries.length) % db.countries.length]], ['#next-country', db.countries[(index + 1) % db.countries.length]]]) {
+    $(id).href = `${other.iso3}.html`; $(id).textContent = `${id === '#prev-country' ? '←' : ''} ${other.name} ${id === '#next-country' ? '→' : ''}`;
+  }
+  document.querySelectorAll('[data-tab]').forEach(button => button.addEventListener('click', () => {
+    document.querySelectorAll('[data-tab]').forEach(b => { const on = b === button; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
+    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== button.dataset.tab));
+  }));
+  if (location.hash && document.querySelector(`[data-tab="${location.hash.slice(1)}"]`)) document.querySelector(`[data-tab="${location.hash.slice(1)}"]`).click();
+}
+function initAnimation(country) {
+  const select = $('#animation-indicator'), slider = $('#year-slider'), play = $('#play');
+  for (const [code, info] of Object.entries(db.indicators)) if (country.indicators[code].length) select.add(new Option(info.label, code));
+  let timer;
+  const render = () => {
+    const series = country.indicators[select.value] || [];
+    slider.max = Math.max(0, series.length - 1); slider.value = Math.min(Number(slider.value), Number(slider.max));
+    const point = series[Number(slider.value)];
+    $('#animated-value').textContent = point ? `${point.year}: ${num(point.value)} ${db.indicators[select.value].unit}` : 'No observations';
+    chart($('#animation-chart'), series, point ? Number(slider.value) : null);
+  };
+  select.addEventListener('change', () => { slider.value = 0; render(); }); slider.addEventListener('input', render);
+  play.addEventListener('click', () => {
+    if (timer) { clearInterval(timer); timer = null; play.textContent = 'Play'; return; }
+    play.textContent = 'Pause'; timer = setInterval(() => { slider.value = Number(slider.value) >= Number(slider.max) ? 0 : Number(slider.value) + 1; render(); }, 450);
+  }); render();
+}
+
+async function initExplore() {
+  await getGeo(); drawMap($('#world-map'), null, true); drawGlobe();
+  const rows = db.countries.map(c => ({ c, p: latest(c.indicators['SP.POP.TOTL']) })).filter(x => x.p).sort((a, b) => b.p.value - a.p.value).slice(0, 12);
+  const max = rows[0]?.p.value || 1;
+  for (const { c, p } of rows) {
+    const wrap = document.createElement('div'); wrap.className = 'bar-wrap';
+    const bar = document.createElement('div'); bar.className = 'bar'; bar.style.height = `${Math.max(4, p.value / max * 260)}px`; bar.title = `${c.name}: ${num(p.value, 0)} (${p.year})`;
+    const a = document.createElement('a'); a.href = `countries/${c.iso3}.html`; a.textContent = `${flag(c.iso2)} ${c.iso3}`;
+    wrap.append(bar, a); $('#comparison').append(wrap);
+  }
+}
+function drawGlobe() {
+  const canvas = $('#globe-canvas'), ctx = canvas.getContext('2d');
+  const cx = 360, cy = 260, radius = 205;
+  let centerLon = 10, dragging = false, previousX = 0, automatic = true;
+  const project = ([lon, lat]) => {
+    const l = (lon - centerLon) * Math.PI / 180, b = lat * Math.PI / 180;
+    const visible = Math.cos(b) * Math.cos(l);
+    return [cx + radius * Math.cos(b) * Math.sin(l), cy - radius * Math.sin(b), visible];
+  };
+  const paint = () => {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const grad = ctx.createRadialGradient(cx - 65, cy - 90, 10, cx, cy, radius); grad.addColorStop(0, '#259ca6'); grad.addColorStop(1, '#0d596e');
+    ctx.beginPath(); ctx.arc(cx, cy, radius, 0, 2 * Math.PI); ctx.fillStyle = grad; ctx.fill();
+    ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, radius, 0, 2 * Math.PI); ctx.clip();
+    for (const feature of geo.features) {
+      ctx.fillStyle = '#9dd3af'; ctx.strokeStyle = '#6eaa9a'; ctx.lineWidth = .6;
+      for (const ring of rings(feature.geometry)) {
+        let started = false; ctx.beginPath();
+        for (const point of ring) {
+          const [x, y, visible] = project(point);
+          if (visible <= 0) { started = false; continue; }
+          if (!started) { ctx.moveTo(x, y); started = true; } else ctx.lineTo(x, y);
+        }
+        if (started) { ctx.closePath(); ctx.fill(); ctx.stroke(); }
+      }
+    }
+    ctx.restore();
+    ctx.beginPath(); ctx.arc(cx, cy, radius, 0, 2 * Math.PI); ctx.strokeStyle = '#8ad9d1'; ctx.lineWidth = 3; ctx.stroke();
+    ctx.fillStyle = '#c7e9e3'; ctx.font = '15px Arial'; ctx.fillText('Drag to rotate', 24, 486);
+  };
+  canvas.addEventListener('pointerdown', e => { dragging = true; automatic = false; previousX = e.clientX; canvas.setPointerCapture(e.pointerId); $('#auto-rotate').textContent = 'Resume rotation'; });
+  canvas.addEventListener('pointermove', e => { if (dragging) { centerLon += (e.clientX - previousX) * .6; previousX = e.clientX; paint(); } });
+  canvas.addEventListener('pointerup', () => { dragging = false; });
+  $('#rotate-left').addEventListener('click', () => { centerLon -= 20; paint(); });
+  $('#rotate-right').addEventListener('click', () => { centerLon += 20; paint(); });
+  $('#auto-rotate').addEventListener('click', () => { automatic = !automatic; $('#auto-rotate').textContent = automatic ? 'Pause rotation' : 'Resume rotation'; });
+  setInterval(() => { if (automatic) { centerLon += .25; paint(); } }, 50); paint();
+}
+init();

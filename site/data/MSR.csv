@@ -1,0 +1,14 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MS,MSR,500,Montserrat,SP.POP.TOTL,Population,,,people,World Bank WDI
+MS,MSR,500,Montserrat,SP.POP.0014.TO.ZS,Ages 0–14,,,% of population,World Bank WDI
+MS,MSR,500,Montserrat,SP.POP.65UP.TO.ZS,Ages 65+,,,% of population,World Bank WDI
+MS,MSR,500,Montserrat,SP.URB.TOTL.IN.ZS,Urban population,,,% of population,World Bank WDI
+MS,MSR,500,Montserrat,SP.DYN.LE00.IN,Life expectancy at birth,,,years,World Bank WDI
+MS,MSR,500,Montserrat,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+MS,MSR,500,Montserrat,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+MS,MSR,500,Montserrat,SH.TBS.INCD,Tuberculosis incidence,,,"per 100,000 people",World Bank WDI
+MS,MSR,500,Montserrat,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+MS,MSR,500,Montserrat,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+MS,MSR,500,Montserrat,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+MS,MSR,500,Montserrat,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+MS,MSR,500,Montserrat,SH.STA.BASS.ZS,Basic sanitation access,,,% of population,World Bank WDI

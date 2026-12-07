@@ -1,0 +1,312 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2000,39089934,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2001,39709262,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2002,40324680,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2003,40937429,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2004,41543171,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2005,42128977,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2006,42691084,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2007,43235374,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2008,43758808,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2009,44271541,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2010,44777319,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2011,45259614,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2012,45715810,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2013,46151584,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2014,46565429,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2015,46969940,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2016,47437512,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2017,48131078,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2018,49024465,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2019,49907985,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2020,50629997,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2021,51188173,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2022,51737944,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2023,52321152,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2024,52886363,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.TOTL,Population,2025,53425635,people,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2000,32.4817777896478,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2001,32.0999741559038,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2002,31.7051592225902,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2003,31.2981037475509,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2004,30.8615087319465,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2005,30.3831671488249,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2006,29.8540338054432,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2007,29.2805103210222,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2008,28.6812345450402,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2009,28.0682947999065,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2010,27.4594667000943,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2011,26.8609825086003,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2012,26.263594585768,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2013,25.658665088736,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2014,25.0633611156397,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2015,24.489485993707,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.9158548197047,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.3055636111038,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2018,22.6839423675104,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2019,22.1227454885225,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2020,21.6647057902778,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2021,21.2984499241802,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.9532806420881,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2023,20.5978461579186,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2024,20.2721132452225,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.9929217500838,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.55122154977289,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.62560466843221,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.70310489754661,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.78773471582693,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.88264599634623,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.98930462992254,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.11901624609738,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.27398589490617,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.45087739306247,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.64250977442269,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.84187164041688,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.05764887875535,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.29379201637245,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.54463120329054,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.81879691067376,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.10912759193297,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.38857678707939,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.65248494953718,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.91335297679074,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2019,8.19032265077422,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2020,8.46412544262915,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2021,8.71354982025291,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2022,9.00655628107831,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2023,9.37542803553496,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2024,9.77843560750778,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.POP.65UP.TO.ZS,Ages 65+,2025,10.2001032818786,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2000,74.3493570179247,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2001,74.7938371677676,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2002,75.192444355543,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2003,75.5341828570154,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2004,75.8080569479496,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2005,76.004938901378,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2006,76.1619191918164,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2007,76.3144038775849,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2008,76.4596761810047,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2009,76.5964145836792,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2010,76.7232975672119,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2011,76.839003613206,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2012,76.942211203265,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2013,77.0315988189922,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2014,77.1058449419909,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2015,77.1636280538646,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2016,77.2036266362166,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2017,77.2245191706503,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2018,77.2804816598084,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2019,77.4595528518377,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2020,77.6382533537045,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2021,77.8339570326128,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2022,78.0464633137335,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2023,78.275571579544,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2024,78.5210811866115,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.URB.TOTL.IN.ZS,Urban population,2025,78.7827914751151,% of population,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.905,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.185,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.537,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.309,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.76,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.156,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.497,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.751,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.206,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.531,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.876,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2011,75.18,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.611,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.834,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.95,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.067,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.228,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2017,76.418,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.579,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.793,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2020,74.757,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.698,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.508,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.725,years,World Bank WDI
+CO,COL,170,Colombia,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.913,years,World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2000,25,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2001,24.2,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2002,23.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2003,22.7,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2004,22.1,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2005,21.4,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2006,20.7,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2007,20.1,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2008,19.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2009,18.8,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2010,18.2,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2011,17.6,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2012,17.1,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2013,16.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2014,16,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2015,15.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2016,15,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2017,14.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2018,14,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2019,13.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2020,13.1,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2021,12.7,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2022,12.3,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2023,11.9,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.DYN.MORT,Under-five mortality,2024,11.5,"per 1,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2000,95,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2001,94,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2002,91,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2003,87,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2004,84,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2005,82,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2006,81,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2007,80,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2008,78,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2009,77,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2010,76,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2011,75,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2012,73,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2013,72,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2014,71,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2015,70,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2016,69,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2017,68,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2018,67,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2019,66,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2020,94,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2021,147,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2022,74,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.STA.MMRT,Maternal mortality ratio,2023,59,"per 100,000 live births",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2000,70,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2001,64,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2002,59,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2003,56,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2004,51,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2005,44,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2006,45,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2007,43,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2008,43,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2009,41,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2010,40,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2011,40,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2012,39,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2013,36,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2014,34,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2015,33,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2016,34,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2017,34,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2018,34,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2019,36,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2020,39,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2021,41,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2022,44,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2023,46,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.TBS.INCD,Tuberculosis incidence,2024,49,"per 100,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.34,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.31,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.3,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.3,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.29,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.28,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.27,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.27,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.28,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.28,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.27,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.23,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.25,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.26,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.25,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.23,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.25,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.24,"per 1,000 uninfected population",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2010,1.51,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2011,1.49,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2012,1.52,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2013,1.58,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2014,1.63,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2015,1.65,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2016,1.72,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2017,1.74,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2018,1.73,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2019,1.75,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.BEDS.ZS,Hospital beds,2020,1.7,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2000,1.264,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2001,1.29,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2002,1.321,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2003,1.352,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2004,1.391,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2005,1.432,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2006,1.469,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2007,1.511,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2008,1.563,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2009,1.617,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2010,1.666,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2011,1.754,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2012,1.814,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2013,1.884,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2014,1.96,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2015,2.022,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2016,2.088,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2017,2.163,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2018,2.242,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2019,2.317,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2020,2.394,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2021,2.467,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.MED.PHYS.ZS,Physicians,2023,2.535,"per 1,000 people",World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.63529348,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.94238281,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.73296595,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.77505445,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.79892111,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.06710577,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.33546638,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.49102163,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.84192181,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.31134558,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.07130194,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.78076792,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.74601603,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.01724052,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.18553209,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.52338505,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.53117037,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.67864323,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.71777487,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.83404827,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.69751263,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.14150524,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.59037256,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.15838146,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,8.14139366,% of GDP,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2000,75.4148773585247,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2001,76.3087852021203,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2002,77.201981016796,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2003,78.094433998105,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2004,78.9859213001689,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2005,79.8764166229858,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2006,80.7659057665672,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2007,81.654183644965,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2008,82.5414361223495,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2009,83.4276365451397,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2010,84.3126146543662,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2011,85.1963554743704,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2012,86.0790424953877,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2013,86.9605014574524,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2014,87.8407302764007,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2015,88.7199118898909,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2016,89.5980252896949,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2017,90.4749374427322,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2018,91.3506596764722,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2019,92.2252062631808,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2020,93.0987394041419,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2021,93.9711220297613,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2022,94.8425154559797,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2023,95.7128008202529,% of population,World Bank WDI
+CO,COL,170,Colombia,SH.STA.BASS.ZS,Basic sanitation access,2024,96.5820151977995,% of population,World Bank WDI

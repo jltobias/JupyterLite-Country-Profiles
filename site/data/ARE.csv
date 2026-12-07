@@ -1,0 +1,324 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2000,3493575,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2001,3723590,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2002,3956826,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2003,4192457,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2004,4428967,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2005,4664790,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2006,5009100,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2007,5624635,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2008,6302664,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2009,6707058,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2010,6869838,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2011,7104538,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2012,7391448,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2013,7693031,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2014,8059440,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2015,8505237,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2016,8935095,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2017,9223225,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2018,9346701,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2019,9445785,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2020,9401038,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2021,9575152,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2022,10074977,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2023,10483751,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2024,10986400,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.TOTL,Population,2025,11513149,people,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2000,20.8369190818976,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2001,19.7885884605195,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.9088425925224,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.2594359345844,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2004,17.8278704718279,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.4833593795219,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2006,17.2037491764988,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2007,16.994055347063,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2008,16.8605674631737,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2009,16.8659865473058,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.8739874232582,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2011,16.8194092207522,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2012,16.8004347270221,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2013,16.8283164877966,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2014,16.8423411088757,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.8311616180189,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.8110159449701,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.7637609107843,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.7091550433461,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.6494070201078,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2020,16.5795684066633,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.5083622023306,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.4756028959529,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.3389425432864,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.1109795668483,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.9773973206416,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2000,1.27509767571933,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2001,1.36704076347815,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2002,1.46110796886191,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2003,1.55695097170943,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2004,1.65902116678675,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2005,1.77435640189591,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2006,1.82537781238147,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2007,1.70081273725431,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2008,1.55490586560652,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2009,1.4728365253439,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2010,1.42194203445395,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2011,1.43143405857427,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2012,1.46759051494251,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2013,1.48322611511691,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2014,1.49656887451666,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2015,1.50462849552252,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2016,1.48522186061082,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2017,1.47888416773632,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2018,1.50109608885113,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2019,1.52798923207058,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2020,1.56409085694231,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2021,1.61923304492939,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2022,1.63973912932682,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2023,1.69563170962521,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2024,1.76696037563358,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.POP.65UP.TO.ZS,Ages 65+,2025,1.79231447206064,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2000,79.287092479995,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2001,79.7469002624215,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2002,80.2705602850306,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2003,80.8489432668434,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2004,81.4729199268812,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2005,82.2122832763517,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2006,82.5588968646829,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2007,82.758608500318,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2008,82.9658963549658,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2009,83.1701992996163,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2010,83.3714299144178,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2011,83.5695007795347,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2012,83.7643244751488,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2013,83.9558135814626,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2014,84.1438806787019,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2015,84.3284383471193,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2016,84.5093991669984,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2017,84.686675718659,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2018,84.8601805824625,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2019,85.0298263388195,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2020,85.1955255681984,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2021,85.3571908511355,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2022,85.5147347682487,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2023,85.6680699002526,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2024,85.8171088279791,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.URB.TOTL.IN.ZS,Urban population,2025,85.9617641324017,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.347,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.621,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.721,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.6,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2004,80.272,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.779,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2006,81.155,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.438,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.591,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.679,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.886,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.898,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.913,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.95,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.99,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.076,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.195,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.388,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.449,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.596,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.936,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2021,79.083,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.487,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.909,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.069,years,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2000,10.7,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2001,10.5,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2002,10.3,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2003,10.2,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2004,10,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2005,9.8,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2006,9.6,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2007,9.4,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2008,9.2,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2009,9,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2010,8.8,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2011,8.6,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2012,8.4,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2013,8.2,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2014,7.9,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2015,7.6,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2016,7.3,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2017,7,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2018,6.7,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2019,6.3,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2020,5.9,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2021,5.6,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2022,5.3,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2023,5,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.DYN.MORT,Under-five mortality,2024,4.8,"per 1,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2000,8,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2001,7,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2002,5,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2003,5,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2004,4,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2005,4,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2006,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2007,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2008,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2009,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2010,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2012,4,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2013,4,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2014,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2015,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2016,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2017,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2018,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2019,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2020,6,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2021,6,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2022,2,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2000,8.1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2001,4.6,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2002,4.9,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2003,5.7,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2004,4,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2005,4.1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2006,3.3,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2007,3.1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2008,2.6,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2009,3,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2010,3.2,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2011,2.4,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2012,1.7,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2013,1.6,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2014,1.1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2015,1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2016,1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2017,1,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2018,1.2,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2019,1.2,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2020,0.85,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2021,0.82,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2022,0.77,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2023,0.76,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.TBS.INCD,Tuberculosis incidence,2024,0.63,"per 100,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.01,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2000,1.97,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2001,1.98,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2002,1.95,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2003,1.95,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2004,1.76,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2005,1.31,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2007,1.48,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2008,1.4,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2009,1.37,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2010,1.27,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2011,1.26,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2012,1.29,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2013,1.25,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2014,1.29,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2015,1.43,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2016,1.39,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2017,1.46,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2018,1.6,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2019,1.83,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2020,1.91,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2021,1.88,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.BEDS.ZS,Hospital beds,2022,1.87,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2000,1.616,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2001,1.759,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2002,1.761,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2003,1.838,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2004,1.762,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2005,1.494,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2006,1.407,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2007,1.541,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2008,1.845,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2009,1.792,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2010,1.749,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2011,1.786,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2012,1.801,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2013,2.045,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2014,2.232,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2015,2.361,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2016,2.458,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2017,2.502,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2018,2.605,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2019,2.71,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2020,2.83,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2021,2.786,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2022,2.915,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.MED.PHYS.ZS,Physicians,2023,2.992,"per 1,000 people",World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.39504457,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.48436403,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.71770859,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.64634395,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.46225643,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.3202107,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.3254137,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.56602693,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.92857623,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.05000162,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.74433136,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.56666398,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.33596373,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.50222182,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.53405499,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.46609354,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.89580107,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.00854969,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.09854221,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.40291262,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.82477045,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.30494308,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.56536388,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.97095108,% of GDP,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2000,99.160856612895,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2001,99.1568733967511,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2002,99.1529487950729,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2003,99.1490944909121,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2004,99.1452977289426,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2005,99.1415716401996,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2006,99.1379008454285,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2007,99.1343292735579,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2008,99.1308669416224,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2009,99.1274862085327,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2010,99.1241974644732,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2011,99.120999868482,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2012,99.1178959002456,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2013,99.1148814743619,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1119382516612,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2015,99.1090951528049,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2016,99.1063234658359,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2017,99.1036305730769,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2018,99.1010218730891,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2019,99.0984768671773,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2020,99.0960113749665,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2021,99.0936250142386,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2022,99.0913042673601,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2023,99.0890518596042,% of population,World Bank WDI
+AE,ARE,784,United Arab Emirates,SH.STA.BASS.ZS,Basic sanitation access,2024,99.0868783474854,% of population,World Bank WDI

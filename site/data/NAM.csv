@@ -1,0 +1,287 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2000,1818647,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2001,1857048,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2002,1889970,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2003,1917464,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2004,1942082,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2005,1966582,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2006,1991888,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2007,2018600,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2008,2047056,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2009,2077394,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2010,2109811,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2011,2146325,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2012,2194654,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2013,2252508,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2014,2312139,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2015,2374300,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2016,2439213,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2017,2506853,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2018,2577327,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2019,2650494,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2020,2728762,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2021,2810548,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2022,2889662,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2023,2963095,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2024,3030131,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.TOTL,Population,2025,3092816,people,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2000,41.5218841259464,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.2893204699071,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2002,40.960268956579,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2003,40.5296111242795,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2004,40.015148690941,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2005,39.3786629234537,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2006,38.6827318309894,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2007,38.0587535915981,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2008,37.5290905573663,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2009,37.1094354536105,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.823093827621,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2011,36.6814438633478,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.6391467629977,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2013,36.6062266163376,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2014,36.5482214841369,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2015,36.5083891059237,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2016,36.5439180588165,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2017,36.66658954474,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2018,36.8285702257747,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2019,36.9756851032892,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2020,37.1394861734893,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2021,37.3547680656527,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2022,37.4728882698239,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2023,37.2923244107934,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2024,36.9797378397172,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.0014.TO.ZS,Ages 0–14,2025,36.6506386654365,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.14494786508872,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.13796412370601,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.14057812013468,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.15330643842764,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.1752006351946,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.20329973611569,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.23682938920998,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.27625582086595,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.32072009754496,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.36862034082614,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.41838757556662,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.46394418366277,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.49043630567734,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.50171975010072,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.51670109727423,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.53342112062947,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.544524401928,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.55212292064991,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.56049185076086,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.57099401639958,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.57521168486143,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.54528788430012,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.52321421619307,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.57118148422511,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.67296001393999,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.79304753450455,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2000,32.1168956399877,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2001,32.8575058425719,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2002,33.6459301456028,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2003,34.5460063719633,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2004,35.5356476670033,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2005,36.5870014553064,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2006,37.6722151614564,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2007,38.763436210037,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2008,39.8328120256318,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2009,40.8524900328246,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2010,41.7946176561991,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2011,42.6276075621535,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2012,43.3804079185694,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2013,44.1106769079132,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2014,44.8214248210559,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2015,45.5103554445325,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2016,46.1751725648784,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2017,46.8135799686288,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2018,47.4232814423189,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2019,48.0019807724839,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2020,48.547381745659,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2021,49.0571881483796,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2022,49.5291037671807,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2023,49.9545837830821,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2024,50.4088030252155,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.URB.TOTL.IN.ZS,Urban population,2025,50.8666984399326,% of population,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2000,52.946,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2001,51.98,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2002,51.988,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2003,51.918,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2004,52.175,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2005,52.557,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2006,53.183,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.026,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2008,54.74,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2009,55.347,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2010,56.093,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2011,56.647,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2012,57.733,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.468,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2014,59.311,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2015,60.008,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.81,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2017,61.661,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2018,62.579,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2019,63.546,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2020,64.071,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.85,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2022,64.19,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2023,67.385,years,World Bank WDI
+NA,NAM,516,Namibia,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.516,years,World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2000,78.2,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2001,77.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2002,76.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2003,75.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2004,74.4,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2005,71,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2006,66,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2007,62,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2008,57.5,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2009,53.2,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2010,50.3,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2011,50,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2012,52.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2013,50.8,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2014,50,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2015,51.8,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2016,51.4,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2017,49.8,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2018,48.5,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2019,46.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2020,44.8,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2021,43.2,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2022,41.6,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2023,41.1,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.DYN.MORT,Under-five mortality,2024,39.5,"per 1,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2000,384,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2001,376,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2002,313,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2003,290,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2004,282,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2005,344,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2006,408,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2007,489,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2008,537,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2009,547,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2010,531,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2011,498,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2012,439,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2013,402,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2014,369,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2015,307,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2016,250,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2017,213,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2018,198,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2019,175,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2020,143,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2021,254,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2022,127,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.STA.MMRT,Maternal mortality ratio,2023,139,"per 100,000 live births",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2000,985,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2001,1100,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2002,1190,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2003,1240,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2004,1260,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2005,1250,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2006,1210,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2007,1140,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2008,1060,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2009,974,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2010,892,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2011,815,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2012,754,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2013,710,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2014,674,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2015,639,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2016,604,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2017,565,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2018,524,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2019,486,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2020,450,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2021,441,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2022,441,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2023,432,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.TBS.INCD,Tuberculosis incidence,2024,422,"per 100,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2000,12,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2001,11.1,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2002,10.4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2003,9.8,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2004,9.2,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2005,8.4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2006,7.8,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2007,7,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2008,6.6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2009,6.4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2010,6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2011,5.7,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2012,5.1,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2013,4.4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2014,4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2015,3.6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2016,3.4,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2017,3,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2018,2.6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2019,2.1,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2020,1.8,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2021,1.9,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2022,1.6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2023,1.7,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.HIV.INCD.TL.P3,New HIV infections,2024,1.6,"per 1,000 uninfected population",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.BEDS.ZS,Hospital beds,2009,2.7,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2004,0.308,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2007,0.383,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2017,0.567,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2018,0.335,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2019,0.368,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2020,0.38,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2021,0.42,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.MED.PHYS.ZS,Physicians,2022,0.553,"per 1,000 people",World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,10.04545307,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,10.46567631,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,10.47871208,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,10.74474621,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,10.88543797,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,10.82506466,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,11.30290031,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,11.41372871,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,10.67726994,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.90435314,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.62278938,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.86068344,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.20360184,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.08887577,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.4089098,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.98106289,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.32231045,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.71348476,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.62148285,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.85805798,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.56060219,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.19644737,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.6219883,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.48251629,% of GDP,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2000,27.1488440827973,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2001,27.5998396163148,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2002,28.1968311809375,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2003,28.8122875122617,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2004,29.4178256763319,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2005,30.0109518702615,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2006,30.5926680157068,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2007,31.1618359120794,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2008,31.7185868742759,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2009,32.2603036353343,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2010,32.7891161090276,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2011,33.3028894118118,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2012,33.8118744896686,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2013,34.3053246503093,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2014,34.7830478360411,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2015,35.243867972916,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2016,35.68218646148,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2017,36.0971096744774,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2018,36.4891060185928,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2019,36.9123066913261,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2020,37.3147816708838,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2021,37.6969593429633,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2022,38.0587226800855,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2023,38.4005446833098,% of population,World Bank WDI
+NA,NAM,516,Namibia,SH.STA.BASS.ZS,Basic sanitation access,2024,38.7229020528394,% of population,World Bank WDI

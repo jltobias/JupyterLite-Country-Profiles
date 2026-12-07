@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2000,2388299,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2001,2417751,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2002,2449027,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2003,2480374,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2004,2508412,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2005,2536407,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2006,2567168,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2007,2601850,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2008,2643201,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2009,2691115,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2010,2738622,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2011,2786317,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2012,2839705,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2013,2899011,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2014,2963113,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2015,3026864,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2016,3088856,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2017,3148917,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2018,3208189,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2019,3267673,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2020,3327204,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2021,3383741,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2022,3433748,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2023,3481145,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2024,3524788,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.TOTL,Population,2025,3568978,people,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2000,35.1783289385471,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2001,34.0705359951842,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2002,32.9465581925659,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2003,31.8416768941294,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2004,30.7982464160957,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2005,29.8654046228907,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2006,29.0868323909167,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2007,28.4898324000068,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2008,28.0921749877772,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2009,27.9121390779214,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2010,27.9387444794672,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2011,28.0129849385131,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2012,28.1337161446474,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.4503155023501,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2014,28.933894969119,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2015,29.5319492475371,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2016,30.2067178109005,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2017,30.904816574345,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.6053636290742,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2019,32.3050691134454,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2020,32.7657940634538,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2021,32.9207581338777,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2022,32.8847775334722,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.6374717451465,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2024,32.1932994585014,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.5602200676694,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.42665024425888,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.45116508277134,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.47535643437826,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.50621875997549,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.54830368580999,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.60163466500953,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.65992063852848,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.71448548686706,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.75831680853196,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.78657244929888,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.79947011768747,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.7968541594988,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.79002160289241,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.79262034296318,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.8077594923651,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.83803196041828,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.8851300244803,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.95398220054092,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.04957088820743,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.17415725035646,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.30635785893672,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.43492388778066,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.61634103806392,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.8636009012415,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.13764767489369,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.43106536635296,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2000,56.7305447074496,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2001,57.2155913875612,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2002,58.1310120482033,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2003,59.3546986563236,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2004,60.7829994587671,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2005,62.3122627023789,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2006,63.8388366340039,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2007,65.2590695004873,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2008,66.4693095486742,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2009,67.3659050254095,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2010,67.8298018313254,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2011,67.9196058798676,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2012,67.9522782537785,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2013,67.9776750055915,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2014,67.9941357229626,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2015,67.9999999906095,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2016,67.9776754820979,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2017,67.9260583223672,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2018,67.8683444833372,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2019,67.8277299551557,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2020,68.0894771770775,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2021,69.2153244018555,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2022,69.783805847168,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2023,70.4464492797852,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2024,70.9566040039062,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.URB.TOTL.IN.ZS,Urban population,2025,71.1450719126123,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2000,63.2104878048781,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2001,63.3917073170732,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.540243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2003,63.5753658536585,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2004,64.630243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2005,65.2807317073171,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2006,65.9021951219512,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2007,66.5934146341464,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2008,67.2460975609756,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2009,67.9690243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2010,68.5056097560976,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.109268292683,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.500243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.0980487804878,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.5831707317073,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.810243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.2239024390244,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2017,70.5434146341463,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2018,70.8270731707317,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2019,71.0531707317073,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2020,71.3490243902439,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.6451219512195,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.9007317073171,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.1224390243902,years,World Bank WDI
+MN,MNG,496,Mongolia,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.3980487804878,years,World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2000,62.5,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2001,57.7,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2002,52.9,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2003,48.5,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2004,44.3,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2005,40.5,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2006,37,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2007,33.8,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2008,31,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2009,28.5,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2010,26.3,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2011,24.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2012,22.8,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2013,21.5,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2014,20.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2015,19.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2016,18.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2017,17.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2018,16.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2019,15.6,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2020,14.8,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2021,14.3,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2022,13.9,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2023,13.6,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.DYN.MORT,Under-five mortality,2024,13.4,"per 1,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2000,144,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2001,130,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2002,120,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2003,114,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2004,108,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2005,99,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2006,90,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2007,81,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2008,77,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2009,75,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2010,71,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2011,67,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2012,63,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2013,59,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2014,56,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2015,52,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2016,48,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2017,45,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2018,45,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2019,45,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2020,47,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2021,63,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2022,41,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.MMRT,Maternal mortality ratio,2023,41,"per 100,000 live births",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2000,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2001,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2002,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2003,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2004,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2005,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2006,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2007,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2008,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2009,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2010,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2011,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2012,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2013,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2014,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2015,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2016,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2017,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2018,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2019,428,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2020,418,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2021,421,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2022,440,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2023,448,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.TBS.INCD,Tuberculosis incidence,2024,446,"per 100,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2000,7.32,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2001,7.3,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2002,7.45,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2003,7.21,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2004,7.22,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2005,7.13,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2006,7.1,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2007,6.9,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2008,6.86,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2009,6.65,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2010,6.6,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2011,6.91,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2012,7,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2013,6.96,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2014,7.06,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2015,7.3,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2016,7.55,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2017,7.7,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2018,7.86,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2019,7.94,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2020,8.23,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2021,10.57,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2022,8.75,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.BEDS.ZS,Hospital beds,2023,8.58,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2000,2.647,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2001,2.68,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2002,2.729,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2003,2.632,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2004,2.592,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2005,2.648,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2006,2.739,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2007,2.813,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2008,2.879,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2009,2.679,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2010,2.775,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2011,2.893,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2012,3.075,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2013,3.125,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2014,3.193,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2015,3.243,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2016,3.289,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2017,3.407,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2018,3.526,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2019,3.647,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2020,3.778,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2021,3.884,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.MED.PHYS.ZS,Physicians,2022,4.13,"per 1,000 people",World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.07605076,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.4423995,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.49190998,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.29768944,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.30204487,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.86456275,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.74971509,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.07522774,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.55693007,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.45980072,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.73945642,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.58612084,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.85800076,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.08932018,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.20989752,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.23154545,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.58008575,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.33954191,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.53449297,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.49497986,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.6662488,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.21042728,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.85170174,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.07207489,% of GDP,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2000,43.3509577005442,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2001,43.9293436353835,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2002,44.4988380043393,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2003,45.0591791576731,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2004,46.565730094516,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2005,48.0796741751259,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2006,49.6017260697185,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2007,51.1306318210775,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2008,52.6658164646959,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2009,54.2047237331896,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2010,55.748796660386,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2011,57.1062265256697,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2012,58.3638961437545,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2013,59.6305788541198,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2014,60.9059101713151,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2015,62.1905023037508,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2016,63.4840050160805,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2017,64.7860401773072,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2018,66.102065585159,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2019,67.4319599015551,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2020,68.7755717433728,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2021,70.1321116661664,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2022,71.5023556683645,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2023,72.8851663037703,% of population,World Bank WDI
+MN,MNG,496,Mongolia,SH.STA.BASS.ZS,Basic sanitation access,2024,74.2806502878222,% of population,World Bank WDI

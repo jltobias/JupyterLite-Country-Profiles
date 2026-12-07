@@ -1,0 +1,290 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2000,2613441,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2001,2678760,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2002,2738655,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2003,2802046,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2004,2868664,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2005,2939059,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2006,3013660,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2007,3093059,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2008,3183269,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2009,3284448,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2010,3390965,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2011,3502811,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2012,3619034,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2013,3734318,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2014,3848514,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2015,3965959,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2016,4086657,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2017,4210600,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2018,4337685,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2019,4467708,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2020,4600131,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2021,4734874,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2022,4875637,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2023,5022441,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2024,5169395,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.TOTL,Population,2025,5315065,people,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2000,44.2140373143994,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2001,44.1334692420129,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.1631100235535,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2003,44.1750064060333,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2004,44.1886788046071,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2005,44.206282386009,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.2280151045573,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2007,44.2506844760018,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2008,44.1335061745498,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.9380614431921,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.8647617809033,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.9160086119393,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2012,44.0571848730904,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2013,44.17474031741,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2014,44.2277518319736,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2015,44.2531105658317,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2016,44.245265047356,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2017,44.2001786206453,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2018,44.1137841959478,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2019,43.9837384179987,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2020,43.8157848113456,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2021,43.6141760462711,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2022,43.3523205939736,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2023,43.0360811569433,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2024,42.7112125586057,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.0014.TO.ZS,Ages 0–14,2025,42.3845750131537,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.08267852944097,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.09115095998726,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.10276451447234,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.11459911793026,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.12370203057975,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.13624243954314,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.15279427672664,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.16658958548971,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.25443800923485,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.40777150258255,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.54540721378829,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.66571252835044,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.7682431278623,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.75036301804466,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.63322098259497,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.53342073549181,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.45096290818668,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.38544428174658,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.33540817279263,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.29913011324822,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.2601136793713,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.22146869996237,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.20850350338802,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.21532864046301,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.22841423141255,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.24673388253332,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2000,38.0555858542174,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2001,38.1070763150421,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2002,38.3900378438208,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2003,38.8866922319919,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2004,39.5685575664461,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2005,40.407151934074,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2006,41.3739934217664,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2007,42.4406001164139,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2008,43.5784901049073,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2009,44.7591814741371,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2010,45.9541923109942,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2011,47.1350407023691,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2012,48.2732447351525,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2013,49.3553973225913,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2014,50.4694791226856,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2015,51.6680350049622,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2016,52.9185627319946,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2017,54.1970448502004,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2018,55.1305077000081,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2019,56.0596215779146,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2020,56.9836701058893,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2021,57.901535141641,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2022,58.8120996197226,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2023,59.7142464747058,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2024,60.6068586411829,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.URB.TOTL.IN.ZS,Urban population,2025,61.4888190537696,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2000,61.044,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2001,61.662,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2002,62.249,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2003,62.805,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2004,63.369,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2005,63.92,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2006,64.493,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2007,64.885,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2008,65.233,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2009,65.485,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2010,65.661,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2011,65.754,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2012,65.808,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.89,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2014,66.207,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2015,66.498,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2016,66.823,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2017,67.088,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2018,67.419,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.64,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.794,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.762,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2022,68.281,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.484,years,World Bank WDI
+MR,MRT,478,Mauritania,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.713,years,World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2000,98,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2001,93.4,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2002,88.2,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2003,82.8,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2004,77.5,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2005,72.5,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2006,68.1,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2007,64.3,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2008,61.3,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2009,58.8,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2010,56.8,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2011,55.1,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2012,53.5,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2013,52.1,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2014,50.6,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2015,49.1,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2016,47.7,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2017,46.2,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2018,44.7,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2019,43.4,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2020,42,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2021,40.7,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2022,39.4,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2023,38.1,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.DYN.MORT,Under-five mortality,2024,36.9,"per 1,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2000,644,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2001,616,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2002,590,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2003,571,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2004,557,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2005,536,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2006,521,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2007,516,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2008,506,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2009,500,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2010,499,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2011,494,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2012,496,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2013,496,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2014,484,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2015,469,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2016,456,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2017,450,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2018,437,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2019,424,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2020,413,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2021,425,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2022,385,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.MMRT,Maternal mortality ratio,2023,381,"per 100,000 live births",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2000,229,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2001,224,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2002,217,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2003,210,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2004,203,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2005,195,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2006,186,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2007,176,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2008,165,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2009,155,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2010,145,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2011,134,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2012,125,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2013,118,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2014,112,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2015,107,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2016,102,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2017,98,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2018,94,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2019,89,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2020,84,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2021,79,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2022,75,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2023,70,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.TBS.INCD,Tuberculosis incidence,2024,65,"per 100,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.58,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.54,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.49,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.43,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.38,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.33,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.28,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.22,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.17,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.12,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.BEDS.ZS,Hospital beds,2006,0.4,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2004,0.109,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2009,0.136,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2010,0.161,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2014,0.162,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2015,0.175,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2017,0.188,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2018,0.196,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2019,0.201,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2020,0.203,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2021,0.219,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.MED.PHYS.ZS,Physicians,2022,0.261,"per 1,000 people",World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.37824655,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.5718379,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.00224972,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.03254652,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.70429492,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.40312648,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.70252752,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.87644005,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.01338983,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.11034036,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.63618922,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.47383666,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.64919329,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.86799884,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.46724391,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.67363763,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.18699503,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.41947556,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.88362551,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.09176588,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.00147843,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.78022528,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.66962671,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.34333467,% of GDP,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2000,18.1529733941699,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2001,19.3093273656577,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2002,20.5759918023257,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2003,21.8519258918573,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2004,23.1372199810227,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2005,24.4309798679279,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2006,25.9997164897389,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2007,27.6037678904985,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2008,29.2444593327866,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2009,30.9205985186658,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2010,32.634513910578,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2011,34.3867695026877,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2012,36.1778963960657,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2013,38.0075543396616,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2014,39.8731407401327,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2015,41.7742652183786,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2016,43.7104270690001,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2017,45.6828446170813,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2018,47.6904380054199,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2019,49.7339098436372,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2020,51.8124755125379,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2021,53.9267671870648,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2022,56.0758490078081,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2023,58.2608340232933,% of population,World Bank WDI
+MR,MRT,478,Mauritania,SH.STA.BASS.ZS,Basic sanitation access,2024,58.676920295931,% of population,World Bank WDI

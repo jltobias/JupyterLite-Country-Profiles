@@ -1,0 +1,299 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2000,65425961,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2001,66245128,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2002,67048795,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2003,67831730,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2004,68592617,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2005,69329557,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2006,70045349,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2007,70158112,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2008,71051678,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2009,72039206,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2010,73142150,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2011,74223629,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2012,75175827,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2013,76147624,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2014,77181884,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2015,78218479,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2016,79277962,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2017,80312698,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2018,81407204,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2019,82579440,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2020,83384680,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2021,84147318,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2022,84979913,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2023,85325965,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2024,85518661,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.TOTL,Population,2025,85878556,people,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2000,30.2153121586146,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2001,29.6854011664073,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2002,29.1901239299668,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2003,28.7279576145851,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2004,28.2947558335615,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2005,27.8896620375756,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2006,27.5032455937707,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2007,27.1284968579624,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2008,26.7395258471046,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.3209480547037,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.8951372486496,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.4938937511227,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.1085490904292,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2013,24.7039256858802,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2014,24.2758055452092,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.862729110196,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.5547704330919,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.3213655170857,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2018,23.1214938912891,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2019,22.9618328859766,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2020,22.769897603882,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2021,22.5061384445013,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2022,22.1897661942093,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2023,21.8397289718795,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2024,21.4489074757866,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.0014.TO.ZS,Ages 0–14,2025,21.0229035096437,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.81220499143906,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.97272602447081,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.13523624000076,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.29927252555163,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.4644909232724,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.62991980916537,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.7938571710603,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.95365830609516,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.06032056233042,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.1215356720268,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.19502518236352,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.2676052641128,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.3408379701805,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.43312133781708,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.52518633862966,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.61843212730696,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.75965087531105,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.94642994912766,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2018,8.17189463389264,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2019,8.52263227141434,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2020,8.96386441657962,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2021,9.38495985854274,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2022,9.71952040624191,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2023,10.0010276668343,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2024,10.2841810756946,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.POP.65UP.TO.ZS,Ages 65+,2025,10.5709408311479,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2000,58.9706120006403,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2001,59.8722461417316,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2002,60.7385342729423,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2003,61.5845060653258,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2004,62.4388481173262,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2005,63.3302470273874,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2006,64.2873893939536,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2007,65.3389618154687,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2008,66.513650890377,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2009,67.8401432171223,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2010,69.3471253941487,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2011,71.0028723528334,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2012,73.7788680234324,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2013,78.5218368384696,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2014,83.6024850744433,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2015,87.2167107972537,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2016,88.1020958581776,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2017,88.0320472717286,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2018,88.1655749576173,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2019,88.6618152857124,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2020,88.9303114965222,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2021,89.1762048153239,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2022,89.0381164550781,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2023,89.0218446796121,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2024,89.3443122873887,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.URB.TOTL.IN.ZS,Urban population,2025,89.494060002186,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2000,71.931,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2001,72.271,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2002,72.605,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.906,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.223,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.51,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2006,73.804,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2007,74.129,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2008,74.38,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.679,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.964,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.823,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.552,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.171,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2014,76.452,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.539,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.595,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2017,77.037,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2018,77.454,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2019,77.737,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2020,76.525,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2021,75.722,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.591,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.156,years,World Bank WDI
+TR,TUR,792,Türkiye,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.421,years,World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2000,37.2,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2001,34.5,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2002,32,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2003,29.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2004,27.4,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2005,25.3,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2006,23.5,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2007,21.8,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2008,20.3,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2009,18.9,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2010,17.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2011,16.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2012,15.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2013,14.7,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2014,14,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2015,13.3,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2016,12.7,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2017,12.2,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2018,11.7,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2019,11.3,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2020,10.9,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2021,10.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2022,10.2,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2023,13.8,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.DYN.MORT,Under-five mortality,2024,9.6,"per 1,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2000,32,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2001,31,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2002,30,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2003,29,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2004,28,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2005,27,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2006,26,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2007,25,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2008,24,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2009,23,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2010,23,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2011,23,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2012,21,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2013,20,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2014,20,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2015,19,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2016,19,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2017,18,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2018,17,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2019,17,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2020,19,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2021,20,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2022,21,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.MMRT,Maternal mortality ratio,2023,15,"per 100,000 live births",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2000,54,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2001,49,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2002,49,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2003,47,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2004,44,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2005,48,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2006,47,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2007,44,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2008,40,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2009,38,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2010,35,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2011,32,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2012,28,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2013,25,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2014,23,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2015,21,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2016,20,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2017,19,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2018,18,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2019,17,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2020,16,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2021,16,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2022,15,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2023,14,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.TBS.INCD,Tuberculosis incidence,2024,13,"per 100,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2002,2.45,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2003,2.44,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2004,2.43,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2005,2.47,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2006,2.49,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2007,2.52,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2008,2.56,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2009,2.6,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2010,2.73,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2011,2.62,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2012,2.66,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2013,2.64,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2014,2.65,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2015,2.62,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2016,2.67,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2017,2.72,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2018,2.75,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2019,2.78,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2020,2.92,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2021,2.94,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2022,3.01,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.BEDS.ZS,Hospital beds,2023,3.05,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2000,1.303,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2001,1.356,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2002,1.371,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2003,1.393,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2004,1.416,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2005,1.455,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2006,1.492,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2007,1.532,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2008,1.581,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2009,1.637,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2010,1.683,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2011,1.698,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2012,1.726,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2013,1.751,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2014,1.738,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2015,1.765,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2016,1.774,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2017,1.805,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2018,1.814,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2019,1.884,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2020,1.989,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2021,2.118,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.MED.PHYS.ZS,Physicians,2022,2.236,"per 1,000 people",World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.59957218,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.88784933,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.06227875,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.01427698,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.9096446,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.89389706,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.14591694,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.23760796,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.21761751,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.49438715,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.02053452,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.6530509,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.44444656,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.37099934,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.32517862,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.11690426,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.28469229,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.17974997,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.12101603,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.35954332,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.61640215,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.56065559,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.70338893,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.27524424,% of GDP,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2000,86.5326055844195,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2001,86.6924044195484,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2002,87.4876884090788,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2003,88.2670291386027,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2004,89.0308156718015,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2005,89.7785316915136,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2006,90.5110315275318,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2007,91.2280737248533,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2008,91.9302207848415,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2009,92.6170977664848,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2010,93.2892782391218,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2011,93.9467893956226,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2012,94.5901003264673,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2013,95.2181862351683,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2014,95.8319919153338,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2015,96.4317908505569,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2016,97.0180744384543,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2017,97.5910900486757,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2018,98.1513969936455,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2019,98.6993304992011,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2020,99.2307423449242,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2021,99.2429248259355,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2022,99.2548217497769,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2023,99.2664132586442,% of population,World Bank WDI
+TR,TUR,792,Türkiye,SH.STA.BASS.ZS,Basic sanitation access,2024,99.2777016762549,% of population,World Bank WDI

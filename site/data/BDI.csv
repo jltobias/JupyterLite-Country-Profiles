@@ -1,0 +1,294 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2000,6470194,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2001,6634365,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2002,6824132,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2003,7043154,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2004,7310656,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2005,7587299,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2006,7865547,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2007,8161874,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2008,8505637,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2009,8947646,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2010,9376444,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2011,9717978,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2012,10071028,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2013,10439341,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2014,10799785,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2015,11047580,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2016,11239451,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2017,11506762,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2018,11859446,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2019,12255336,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2020,12617036,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2021,12965481,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2022,13321097,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2023,13689450,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2024,14047786,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.TOTL,Population,2025,14390003,people,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2000,48.2623896796904,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2001,47.7367389343215,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2002,47.2286111091776,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.7258314438509,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2004,46.1585868627932,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.7664249161658,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.5619962325568,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.4411695157264,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.2445654570022,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.0387702552588,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.0970141187313,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2011,45.3899257643926,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2012,45.718155371932,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2013,46.0604910817882,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2014,46.4060513053708,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2015,47.0438910603046,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2016,47.7164543001255,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2017,47.9494144399615,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2018,47.7613751940858,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2019,47.3474188162847,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2020,46.9567456255177,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2021,46.5191285028635,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2022,45.9888909303456,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2023,45.3647423879244,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2024,44.698901307295,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.0014.TO.ZS,Ages 0–14,2025,43.9812536516238,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.39968866464349,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.38453114955237,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.37315145917814,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.36381297613165,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.3545698224619,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.34294180313706,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.32911978843428,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.31501981040139,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.30164419196352,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.28916087477985,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.27387364154931,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.25646219820625,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.24089845847407,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.22888601056743,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.21231245750205,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.22313846109284,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.26939910143298,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.31607727699591,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.36073843584262,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.40126821487113,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.43506478066639,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.4618792599411,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.48584998345669,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.51029451549531,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.53180465590806,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.54810935578364,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2000,8.04381449833197,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2001,8.24107308668089,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2002,8.45108277415092,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2003,8.67614339385788,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2004,8.9185547789176,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2005,9.1806167624459,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2006,9.4646291775586,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2007,9.77289185737152,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2008,10.1064353383035,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2009,10.4979900434482,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2010,10.9843097335487,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2011,11.5616652230006,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2012,12.2244596804615,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2013,12.9670962745892,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2014,13.7839781740413,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2015,14.6695085474754,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2016,15.6180905635494,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2017,16.6241273909209,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2018,17.6820221982475,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2019,18.786178154187,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2020,19.9309984273971,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2021,21.1108861865354,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2022,22.3202446002597,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2023,23.5534768372276,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2024,24.8302838651025,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.URB.TOTL.IN.ZS,Urban population,2025,25.6870184681663,% of population,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2000,47.617,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2001,48.509,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2002,49.924,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2003,50.997,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2004,52.217,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2005,53.053,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2006,53.962,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2007,54.832,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2008,55.581,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.422,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.088,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.804,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2012,58.501,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2013,59.179,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2014,59.764,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2015,60.107,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.789,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2017,61.345,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2018,61.806,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2019,62.18,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2020,62.569,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2021,62.101,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2022,62.882,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2023,63.651,years,World Bank WDI
+BI,BDI,108,Burundi,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.818,years,World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2000,152.4,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2001,147.5,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2002,142.3,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2003,136.6,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2004,130.4,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2005,123.7,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2006,116.6,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2007,109.5,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2008,102.6,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2009,96.1,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2010,90.2,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2011,84.7,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2012,79.6,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2013,74.9,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2014,70.6,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2015,66.9,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2016,63.7,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2017,60.9,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2018,58.5,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2019,56.2,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2020,54.3,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2021,52.3,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2022,50.3,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2023,48.7,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.DYN.MORT,Under-five mortality,2024,47.1,"per 1,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2000,860,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2001,799,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2002,743,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2003,705,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2004,687,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2005,685,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2006,670,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2007,655,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2008,635,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2009,612,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2010,614,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2011,597,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2012,575,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2013,555,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2014,533,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2015,525,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2016,501,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2017,482,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2018,464,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2019,449,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2020,441,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2021,447,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2022,412,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.STA.MMRT,Maternal mortality ratio,2023,392,"per 100,000 live births",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2000,213,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2001,209,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2002,205,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2003,200,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2004,194,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2005,188,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2006,182,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2007,175,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2008,168,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2009,160,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2010,154,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2011,148,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2012,142,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2013,136,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2014,130,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2015,124,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2016,118,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2017,112,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2018,106,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2019,102,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2020,97,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2021,93,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2022,89,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2023,86,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.TBS.INCD,Tuberculosis incidence,2024,83,"per 100,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.3,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.2,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2002,1,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.92,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.81,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.7,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.68,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.62,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.59,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.46,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.48,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.39,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.35,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.3,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.28,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.25,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.2,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.17,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.13,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.12,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.11,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.12,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.11,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.BEDS.ZS,Hospital beds,2012,0.99,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.BEDS.ZS,Hospital beds,2013,0.71,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.BEDS.ZS,Hospital beds,2014,0.69,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2000,0.052,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2004,0.027,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2010,0.045,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2011,0.037,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2012,0.049,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2013,0.053,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2014,0.056,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2015,0.046,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2017,0.094,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2018,0.094,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2020,0.069,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2021,0.076,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.MED.PHYS.ZS,Physicians,2022,0.078,"per 1,000 people",World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.22181606,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.68180418,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.34983587,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.27245188,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.09572744,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.56016588,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.71264839,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.1855402,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.74147511,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.23238468,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,11.28196716,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.06996346,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.63756466,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.62834644,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.21081543,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.29044485,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.06148243,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.95230389,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.29396152,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.05940628,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.70776176,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.94190311,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.6687746,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.09471226,% of GDP,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2000,45.8832028889367,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2001,45.9762261657477,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2002,46.0714530473161,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2003,46.1690271798233,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2004,46.0744530371063,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2005,45.9780778470214,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2006,45.8797490696037,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2007,45.7793823625363,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2008,45.6767816936833,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2009,45.5719158266356,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2010,45.4645083129414,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2011,45.354450786345,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2012,45.2416177840798,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2013,45.125751746761,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2014,45.0067757440714,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2015,44.8844503584829,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2016,44.7585847024572,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2017,44.6289841238283,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2018,44.4954380894811,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2019,44.3577388229315,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2020,44.4548070620661,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2021,44.5545225988873,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2022,44.6569603684061,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2023,44.6456125902738,% of population,World Bank WDI
+BI,BDI,108,Burundi,SH.STA.BASS.ZS,Basic sanitation access,2024,44.6339890793582,% of population,World Bank WDI

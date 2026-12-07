@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2000,40567864,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2001,40850412,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2002,41431558,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2003,42187645,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2004,42921895,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2005,43653155,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2006,44397319,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2007,45226803,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2008,45954106,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2009,46362946,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2010,46576897,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2011,46742697,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2012,46773055,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2013,46604197,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2014,46460733,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2015,46422303,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2016,46458139,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2017,46571232,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2018,46782011,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2019,47118501,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2020,47359424,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2021,47443821,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2022,47786102,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2023,48352528,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2024,48848840,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.TOTL,Population,2025,49355143,people,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2000,14.815829862741,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2001,14.6602318145479,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2002,14.5742351751512,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2003,14.5448266635092,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2004,14.5192818634978,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.5057421269898,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2006,14.543139992054,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2007,14.5948435805937,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.6850331352484,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.8118630613198,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.9215556038969,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.0089538303643,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2012,15.0600098504152,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2013,15.0721422735095,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2014,15.0512623691846,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.9967903134298,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.9182925617657,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2017,14.8205817262009,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2018,14.665685455539,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.4487958383745,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2020,14.1995072556252,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2021,13.9083161586305,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2022,13.5959103362946,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2023,13.2586507610337,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2024,12.9217448695747,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.0014.TO.ZS,Ages 0–14,2025,12.6191319691698,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2000,16.547877414587,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2001,16.8103108793461,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2002,16.9184155055798,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2003,16.8143513811509,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2004,16.6200037719819,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2005,16.5458746280758,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2006,16.5359190105435,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2007,16.4323340980449,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2008,16.4438826004183,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2009,16.624463548763,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2010,16.8924601879808,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2011,17.1687054838507,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2012,17.4565170843771,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2013,17.850818523935,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2014,18.2556448430349,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.5417546078088,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.7673388766097,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.9928200430073,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2018,19.2023408408683,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2019,19.3818276285973,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2020,19.5596160856506,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2021,19.8133822943511,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2022,20.1879992491906,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.6537075238774,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2024,21.1454438932121,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.POP.65UP.TO.ZS,Ages 65+,2025,21.64208099744,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2000,76.1650552349602,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2001,76.3156889510385,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2002,76.4934217249538,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2003,76.709335590859,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2004,76.9549627547133,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2005,77.2206801920294,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2006,77.4968648783202,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2007,77.7738937890987,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2008,78.0421438998777,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2009,78.2919921861701,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2010,78.5138156234888,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2011,78.695397956495,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2012,78.8455680301618,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2013,78.9858086902112,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2014,79.1196713833488,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2015,79.2454892743023,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2016,79.3615955277997,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2017,79.4663233085683,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2018,79.5580057813361,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2019,79.6349761108307,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2020,79.6955674617799,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2021,79.7846242983598,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2022,79.9548794567814,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2023,80.128491001856,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2024,80.315199821207,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.URB.TOTL.IN.ZS,Urban population,2025,80.5149251039138,% of population,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2000,78.9658536585366,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.3682926829268,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.5682926829268,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.619512195122,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.8707317073171,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.1707317073171,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.8219512195122,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.8731707317073,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2008,81.1756097560976,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.4756097560976,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.6268292682927,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2011,82.4756097560976,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.4268292682927,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2013,83.0780487804878,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2014,83.2292682926829,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.8317073170732,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2016,83.3292682926829,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2017,83.2829268292683,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2018,83.4317073170732,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.8317073170732,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.2317073170732,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2021,83.1780487804878,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.1341463414634,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.9341463414634,years,World Bank WDI
+ES,ESP,724,Spain,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.8878048780488,years,World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2000,5.4,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2001,5.3,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2002,5.1,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2003,5,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2004,4.9,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2005,4.7,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2006,4.5,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2007,4.4,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2008,4.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2009,4,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2010,3.8,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2011,3.7,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2012,3.6,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2013,3.5,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2014,3.4,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2015,3.3,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2016,3.3,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2017,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2018,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2019,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2020,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2021,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2022,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2023,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.DYN.MORT,Under-five mortality,2024,3.2,"per 1,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2000,5,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2001,5,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2002,5,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2003,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2004,5,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2005,5,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2006,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2007,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2008,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2009,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2010,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2012,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2013,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2014,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2015,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2016,3,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2017,3,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2018,3,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2019,3,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2020,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2021,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2022,4,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.STA.MMRT,Maternal mortality ratio,2023,3,"per 100,000 live births",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2000,30,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2001,25,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2002,26,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2003,33,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2004,20,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2005,23,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2006,24,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2007,22,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2008,22,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2009,20,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2010,19,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2011,17,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2012,15,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2013,14,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2014,12,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2015,10,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2016,12,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2017,11,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2018,11,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2019,10,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2020,7.2,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2021,8.2,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2022,6.3,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2023,9.7,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.TBS.INCD,Tuberculosis incidence,2024,7.9,"per 100,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2000,3.61,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2001,3.55,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2002,3.5,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2003,3.41,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2004,3.37,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2005,3.32,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2006,3.27,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2007,3.23,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2008,3.18,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2009,3.14,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2010,3.09,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2011,3.03,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2012,2.98,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2013,2.95,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2014,2.95,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2015,2.96,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2016,2.95,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2017,2.96,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2018,2.95,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2019,2.93,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2020,2.94,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2021,2.94,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2022,2.94,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.BEDS.ZS,Hospital beds,2023,2.91,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2000,3.101,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2001,3.106,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2002,3.105,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2003,3.2,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2004,3.419,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2005,3.521,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2006,3.601,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2007,3.538,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2008,3.523,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2009,3.577,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2010,3.737,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2011,3.814,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2012,3.804,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2013,3.791,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2014,3.781,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2015,3.826,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2016,3.803,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2017,3.854,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2018,3.996,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2019,4.376,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2020,4.546,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2021,4.457,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.MED.PHYS.ZS,Physicians,2022,4.294,"per 1,000 people",World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.80217838,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.76929569,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.79878616,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.59223175,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.68447876,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.77807474,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.87072468,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.96241188,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.4290638,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.1530304,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.16992569,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.21749687,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.2189045,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,9.13714981,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.1512289,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.17553329,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.88084984,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.0217495,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.07122517,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.21539497,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.79479218,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.34419918,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.6799593,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.2206583,% of GDP,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2000,99.81337600395,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2001,99.8132386621396,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2002,99.8203750851097,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2003,99.8274307046271,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2004,99.8345059516588,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2005,99.8416133982387,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2006,99.8487382179383,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2007,99.8558830962321,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2008,99.8630455498867,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2009,99.8702292600301,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2010,99.8774338307554,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2011,99.8846622975312,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2012,99.8919111266773,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2013,99.8991712740444,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9060955227569,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9124654207722,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2016,99.9188850913844,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9198350404292,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9195992102324,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9193505376925,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2020,99.9191055578582,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2021,99.9188670826466,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2022,99.9186101900368,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2023,99.9183686152338,% of population,World Bank WDI
+ES,ESP,724,Spain,SH.STA.BASS.ZS,Basic sanitation access,2024,99.9181189186239,% of population,World Bank WDI

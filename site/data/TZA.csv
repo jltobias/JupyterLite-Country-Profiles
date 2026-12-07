@@ -1,0 +1,294 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2000,34260139,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2001,35198299,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2002,36121304,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2003,37089555,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2004,38109668,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2005,39182076,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2006,40294902,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2007,41435512,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2008,42570728,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2009,43633982,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2010,44758488,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2011,46029367,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2012,47374260,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2013,48824128,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2014,50351512,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2015,52020962,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2016,53824013,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2017,55652890,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2018,57437145,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2019,59174891,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2020,60972798,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2021,62830412,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2022,64711821,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2023,66617606,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2024,68560157,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.TOTL,Population,2025,70545865,people,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2000,44.5504576696326,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2001,44.5289898810167,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.5771523721452,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2003,44.6334985685323,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2004,44.7154020770346,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2005,44.8245085329322,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.9374830972727,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.0290375918483,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.1218017695164,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2009,45.2656102446209,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2010,45.3286831910931,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2011,45.2374882756915,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2012,45.0987303537962,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2013,44.9363412600391,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2014,44.7713352160243,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2015,44.5263834221289,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2016,44.2195725911407,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2017,43.9599219375669,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2018,43.7638338723472,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2019,43.5911795764862,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2020,43.3726253088519,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2021,43.132862155989,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2022,42.9162231426002,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2023,42.7238946208612,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2024,42.5361081072203,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.0014.TO.ZS,Ages 0–14,2025,42.3404922457184,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.79254270965659,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.77342805685013,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.76032535758296,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.74891003680147,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.7386895270422,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.73058783306939,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.72752117963308,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.73174128110519,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.74595022194593,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.77438124687292,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.80859133142066,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.84310883527901,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.88114154309596,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.91360653780026,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.93573510697886,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.94766271335005,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.95556650523252,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.96645421288993,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.982650016663,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.00234097600619,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.01899055886357,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.02778931323895,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.03504980952398,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.04319999848689,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.04500104922455,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.04176368097549,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2000,22.1944164040635,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2001,22.5963228653037,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2002,23.0306918214565,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2003,23.5202087261949,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2004,24.0832469119457,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2005,24.7061884538741,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2006,25.3741033202009,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2007,26.0720614791471,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2008,26.7851328989335,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2009,27.498387547781,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2010,28.1968953939105,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2011,28.865726405543,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2012,29.4878764597911,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2013,30.0725108782502,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2014,30.6443077170742,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2015,31.2061566592472,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2016,31.7577303242916,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2017,32.2987013317296,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2018,32.8287423010834,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2019,33.3475258518752,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2020,33.8547246036273,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2021,34.3500111758619,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2022,34.8234736377147,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2023,35.4748019434954,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2024,36.1684458862992,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.URB.TOTL.IN.ZS,Urban population,2025,36.8833115936643,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2000,53.244,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2001,54.124,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2002,54.94,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2003,55.929,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2004,56.836,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2005,57.675,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2006,58.512,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2007,59.26,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2008,59.896,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.494,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2010,61.127,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.618,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2012,62.286,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.788,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2014,63.364,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.928,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.404,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2017,64.963,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.488,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.007,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.771,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2021,66.131,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.879,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.995,years,World Bank WDI
+TZ,TZA,834,Tanzania,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.212,years,World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2000,128,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2001,120.3,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2002,112.4,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2003,105,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2004,98.3,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2005,92.2,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2006,86.7,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2007,81.3,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2008,76.6,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2009,72,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2010,68.2,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2011,64.6,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2012,61.7,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2013,59,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2014,56.3,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2015,54.3,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2016,52,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2017,49.8,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2018,47.6,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2019,45.6,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2020,43.8,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2021,41.7,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2022,40.1,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2023,38.5,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.DYN.MORT,Under-five mortality,2024,37,"per 1,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2000,568,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2001,493,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2002,454,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2003,397,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2004,365,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2005,350,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2006,366,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2007,453,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2008,511,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2009,502,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2010,486,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2011,475,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2012,448,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2013,479,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2014,454,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2015,433,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2016,396,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2017,345,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2018,319,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2019,292,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2020,160,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2021,162,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2022,152,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.MMRT,Maternal mortality ratio,2023,276,"per 100,000 live births",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2000,503,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2001,506,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2002,509,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2003,510,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2004,510,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2005,510,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2006,504,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2007,492,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2008,474,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2009,452,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2010,426,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2011,401,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2012,378,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2013,336,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2014,327,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2015,306,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2016,287,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2017,269,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2018,253,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2019,237,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2020,222,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2021,208,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2022,195,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2023,183,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.TBS.INCD,Tuberculosis incidence,2024,172,"per 100,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2000,3.5,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2001,3.2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.1,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2003,3,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2004,2.8,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2005,2.6,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.5,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.1,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2009,2.1,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2010,2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2011,2.1,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2012,2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2013,2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2014,2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2015,2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2016,2.1,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2017,1.9,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.8,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2019,1.6,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2020,1.3,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2021,1.2,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.98,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.83,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.64,"per 1,000 uninfected population",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2009,0.63,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2010,0.74,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2011,0.76,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2013,1.01,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2014,0.68,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2016,0.46,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2018,0.44,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2019,0.62,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2020,0.64,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2021,0.64,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.BEDS.ZS,Hospital beds,2022,0.84,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.PHYS.ZS,Physicians,2002,0.023,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.PHYS.ZS,Physicians,2012,0.031,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.PHYS.ZS,Physicians,2014,0.06,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.PHYS.ZS,Physicians,2018,0.05,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.MED.PHYS.ZS,Physicians,2022,0.134,"per 1,000 people",World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.41529942,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.23551702,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.68907642,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.34231472,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.7373414,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.32282543,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,7.598279,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.88427973,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.55704737,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.06306362,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.22392178,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.0559845,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.01779366,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.64643383,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.01492071,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.64969945,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.96350336,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.02325726,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.32775831,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.02347755,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.05028677,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.46963334,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.13497496,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.05201221,% of GDP,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2000,3.44646184127631,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2001,4.73290413603406,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2002,6.02169752992319,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2003,7.3420470245643,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2004,8.68990145112376,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2005,10.0407875300945,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2006,11.3955838103187,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2007,12.7548704063114,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2008,14.1197491698762,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2009,15.4903054261921,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2010,16.8680409613497,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2011,18.2532282424589,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2012,19.6470733482155,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2013,21.049832968174,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2014,22.4616949820223,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2015,23.8834363913571,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2016,25.3153858621226,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2017,26.7585271322434,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2018,28.2133927251419,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2019,29.6802357492442,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2020,31.1602899873696,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2021,32.6535108479798,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2022,34.1608687863697,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2023,35.6824982712263,% of population,World Bank WDI
+TZ,TZA,834,Tanzania,SH.STA.BASS.ZS,Basic sanitation access,2024,37.2193614570345,% of population,World Bank WDI

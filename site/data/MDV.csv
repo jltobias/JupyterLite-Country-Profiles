@@ -1,0 +1,304 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2000,282019,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2001,286767,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2002,291616,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2003,296491,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2004,301413,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2005,306429,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2006,313851,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2007,324479,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2008,336170,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2009,348275,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2010,360792,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2011,373674,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2012,386818,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2013,400070,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2014,413617,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2015,428154,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2016,443308,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2017,458287,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2018,473099,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2019,487731,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2020,502118,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2021,516154,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2022,524106,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2023,525994,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2024,527799,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.TOTL,Population,2025,529676,people,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2000,40.1959445922874,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2001,38.6598899805592,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2002,37.134965159662,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2003,35.6447581882755,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2004,34.1749263882553,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2005,32.7392316001423,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.1832684936483,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2007,29.5136202959205,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2008,27.9825683433977,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.6971502404709,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.6643717155591,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2011,24.8636512039906,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2012,24.2745942536283,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2013,23.8514211870158,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2014,23.5287717864595,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.2102234242819,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2016,22.8470950219712,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2017,22.4629980776238,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2018,22.0713022763758,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2019,21.6703469740492,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2020,21.2431925929835,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.7675623627467,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.3824031947705,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2023,20.0489929542923,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.5920227207706,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.0365430942689,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.76092348551602,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.92565405772969,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.09545429606057,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.2667399684982,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.43428855803923,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.59404951881186,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.67610426603707,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.65654171764583,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.59856620162418,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.52630823343622,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.44383467482649,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.35566830981015,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.2628574678531,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.17576402159119,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.09799403796266,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.01479374243847,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.93214198706091,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.86766371291352,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.83165450746515,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.83285048520598,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.86970406388133,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.92790129292933,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.08161318358005,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.34510659817412,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.64021341457638,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.95821974187994,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2000,27.6038586493758,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2001,28.5499181889238,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2002,29.8881681908815,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2003,31.3913356462169,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2004,32.8541942827704,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2005,34.0715178283824,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2006,34.8678636610379,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2007,35.4340781469745,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2008,35.9335121678807,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2009,36.3718272129661,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2010,36.7646137762553,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2011,37.1274623517731,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2012,37.475963433544,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2013,37.8257075155926,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2014,38.1938859868107,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2015,38.5771510715291,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2016,38.9560872317815,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2017,39.32787719143,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2018,39.6923354428279,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2019,40.0492764783282,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2020,40.3985147902839,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2021,40.7398648710483,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2022,41.0641769690663,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2023,41.5096832933973,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2024,41.9982152717385,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.URB.TOTL.IN.ZS,Urban population,2025,42.5061567995467,% of population,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.892,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.659,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2002,72.36,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2003,73.263,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2004,73.008,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2005,74.785,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2006,75.256,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2007,75.711,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2008,75.999,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2009,76.371,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2010,76.756,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2011,77.141,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2012,77.512,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2013,77.847,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2014,78.187,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2015,78.607,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2016,78.913,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2017,79.228,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2018,79.433,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2019,79.707,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2020,78.713,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2021,78.052,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.76,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.041,years,World Bank WDI
+MV,MDV,462,Maldives,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.285,years,World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2000,39.5,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2001,35.1,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2002,31.1,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2003,27.4,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2004,27.2,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2005,21.6,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2006,19.4,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2007,17.6,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2008,16.1,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2009,14.9,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2010,13.8,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2011,12.9,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2012,12.1,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2013,11.3,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2014,10.6,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2015,9.9,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2016,9.2,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2017,8.6,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2018,8,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2019,7.4,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2020,6.9,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2021,6.4,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2022,6,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2023,5.7,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.DYN.MORT,Under-five mortality,2024,5.4,"per 1,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2000,94,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2001,81,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2002,76,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2003,70,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2004,65,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2005,54,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2006,52,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2007,51,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2008,53,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2009,52,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2010,49,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2011,48,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2012,47,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2013,47,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2014,43,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2015,41,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2016,41,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2017,41,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2018,40,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2019,39,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2020,48,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2021,60,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2022,34,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.STA.MMRT,Maternal mortality ratio,2023,32,"per 100,000 live births",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2000,139,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2001,141,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2002,122,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2003,129,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2004,108,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2005,107,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2006,78,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2007,89,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2008,75,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2009,57,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2010,49,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2011,42,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2012,49,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2013,48,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2014,50,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2015,57,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2016,57,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2017,42,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2018,43,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2019,48,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2020,33,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2021,27,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2022,34,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2023,36,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.TBS.INCD,Tuberculosis incidence,2024,40,"per 100,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.01,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2000,1.67,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2001,1.86,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2002,1.91,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2003,2.17,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2004,2.52,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2005,2.56,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2006,4.35,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2007,4.21,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2008,2.34,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2009,3.91,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2015,4.95,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2016,4.94,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2017,4.94,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2018,4.95,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2019,6.36,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2020,5.04,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.BEDS.ZS,Hospital beds,2021,4.56,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2004,1.002,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2007,1.701,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2009,1.51,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2010,1.455,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2014,1.862,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2016,1.32,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2017,1.894,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2018,1.862,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.MED.PHYS.ZS,Physicians,2019,2.235,"per 1,000 people",World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.73655844,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.21364975,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.78440189,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.77857542,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.48356962,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.82753372,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.04819012,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.30568123,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,11.47104168,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.0928812,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.48758984,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,7.92251587,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.67304802,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.15509319,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.91345072,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.68310642,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,10.23337078,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.14948273,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,7.2940383,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,7.50238085,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,11.43943214,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.85169506,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.4997015,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.24973583,% of GDP,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2000,76.1204180921548,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2001,77.3138917274855,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2002,78.4909414521848,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2003,79.6500594890905,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2004,80.7906424264184,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2005,81.9107386991057,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2006,82.9678419611105,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2007,83.8983717139846,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2008,84.9631631924184,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2009,86.0231687446511,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2010,87.0784721184559,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2011,88.128993363051,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2012,89.1747640869776,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2013,90.2153433449242,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2014,91.250996049753,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2015,92.2815312224762,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2016,93.3068469398135,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2017,94.3268032321981,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2018,95.3413870915622,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2019,96.3505180491116,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2020,97.1213636398167,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2021,97.8641004075029,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2022,98.5962212934826,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2023,99.3176875376915,% of population,World Bank WDI
+MV,MDV,462,Maldives,SH.STA.BASS.ZS,Basic sanitation access,2024,99.7013015304493,% of population,World Bank WDI

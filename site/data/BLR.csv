@@ -1,0 +1,302 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2000,9979610,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2001,9928549,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2002,9865548,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2003,9796749,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2004,9730146,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2005,9663915,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2006,9604924,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2007,9560953,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2008,9527985,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2009,9504583,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2010,9483836,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2011,9461643,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2012,9446836,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2013,9443211,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2014,9448515,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2015,9461076,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2016,9469379,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2017,9458989,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2018,9438785,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2019,9419758,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2020,9379952,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2021,9302585,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2022,9228071,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2023,9178298,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2024,9132629,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.TOTL,Population,2025,9085991,people,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.6206857897456,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2001,17.9460790405376,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2002,17.2676682045115,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2003,16.6272381202154,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2004,16.0276930128337,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2005,15.5310000265313,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2006,15.1708840391522,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2007,14.9331754074122,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.7981217622425,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.7760934528775,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.8481129234076,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.0051542664289,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2012,15.269320711927,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2013,15.5795955666957,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2014,15.874273537951,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.1689482974754,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.4679233905532,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.7137340186406,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.8691642464038,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.9734318649001,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.0467976281325,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2021,17.0730697578141,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2022,16.959852885083,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2023,16.6752836870096,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2024,16.2972291440499,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.8888261684807,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.5188087891952,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.7526369569931,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.0281671567774,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.2966415018642,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.5384978938564,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.7034003515884,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.7876423443875,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.7505835822537,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.5229825555929,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.2317086267164,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.9454868247262,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2011,13.7427575035088,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2012,13.7397758540787,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2013,13.8439326604506,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2014,14.0572639870913,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2015,14.3137668458221,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2016,14.5402754703135,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2017,14.797647947019,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2018,15.0511533137392,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2019,15.3719450417652,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2020,15.7337858081494,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2021,16.0697691637937,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2022,16.5067849004664,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2023,17.0619745317958,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2024,17.6665640538227,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.POP.65UP.TO.ZS,Ages 65+,2025,18.2845697904208,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2000,69.9172295434732,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2001,70.3147201538086,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2002,70.8804702758789,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2003,71.3092422485352,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2004,71.7658538818359,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2005,72.0310134887695,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2006,72.6113815307617,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2007,73.0913467407227,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2008,73.5531692504883,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2009,74.1909646620571,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2010,74.5501403808594,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2011,75.0597534179688,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2012,75.5281066894531,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2013,75.94970703125,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2014,76.3405227661133,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2015,76.6263885498047,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2016,76.8458709716797,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2017,77.0208206176758,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2018,77.2132720947266,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2019,77.4550771852757,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2020,77.7890385790408,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2021,78.131086803694,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2022,78.4732787892908,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2023,78.8146420666327,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2024,79.1551015210848,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.URB.TOTL.IN.ZS,Urban population,2025,79.4945820380127,% of population,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2000,68.9121951219512,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2001,68.5073170731707,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2002,68.0560975609756,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.5536585365854,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.9560975609756,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.8512195121951,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2006,69.4048780487805,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2007,70.2073170731707,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2008,70.4560975609756,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2009,70.4073170731707,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2010,70.4048780487805,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.5536585365854,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2012,71.9658536585366,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2013,72.4707317073171,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2014,72.9707317073171,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2015,73.6243902439025,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2016,73.8268292682927,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.1292682926829,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.1756097560976,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2019,74.2268292682927,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2020,72.1385609756098,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.0714634146342,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.1033658536585,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.1837804878049,years,World Bank WDI
+BY,BLR,112,Belarus,SP.DYN.LE00.IN,Life expectancy at birth,2024,74.3653414634147,years,World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2000,12.8,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2001,11.8,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2002,10.9,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2003,10.1,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2004,9.4,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2005,8.7,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2006,8,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2007,7.3,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2008,6.6,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2009,6.1,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2010,5.6,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2011,5.2,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2012,4.9,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2013,4.6,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2014,4.3,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2015,4.1,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2016,3.9,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2017,3.6,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2018,3.4,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2019,3.1,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2020,2.9,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2021,2.7,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2022,2.6,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2023,2.4,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.DYN.MORT,Under-five mortality,2024,2.3,"per 1,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2000,20,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2001,18,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2002,16,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2003,14,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2004,12,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2005,9,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2006,7,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2007,6,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2008,4,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2009,4,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2010,3,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2011,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2012,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2013,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2014,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2015,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2016,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2017,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2018,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2019,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2020,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2021,2,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2022,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.STA.MMRT,Maternal mortality ratio,2023,1,"per 100,000 live births",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2000,153,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2001,121,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2002,110,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2003,124,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2004,111,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2005,105,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2006,97,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2007,97,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2008,88,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2009,87,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2010,81,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2011,73,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2012,73,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2013,67,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2014,56,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2015,54,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2016,45,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2017,38,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2018,31,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2019,29,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2020,26,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2021,24,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2022,22,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2023,19,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.TBS.INCD,Tuberculosis incidence,2024,17,"per 100,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2000,12.01,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2001,11.99,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2002,11.4,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2003,10.83,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2004,10.26,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2005,10.69,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2006,10.76,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2007,10.82,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2008,10.72,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2009,10.68,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2010,10.88,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2011,10.68,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2012,10.71,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2013,10.49,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2014,10.31,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2015,10.25,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2016,10.06,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2017,10,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2018,9.93,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2019,9.93,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2020,10.09,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2021,10.02,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2022,9.93,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.BEDS.ZS,Hospital beds,2023,9.77,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2000,3.268,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2001,3.252,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2002,3.275,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2003,3.303,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2004,3.299,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2005,3.326,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2006,3.393,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2007,3.55,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2008,3.578,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2009,3.713,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2010,3.511,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2011,3.794,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2012,3.885,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2013,3.939,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2014,4.082,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2015,4.255,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2016,4.372,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2017,4.427,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2018,4.486,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2019,4.546,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2020,4.605,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2021,4.686,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2022,4.669,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.MED.PHYS.ZS,Physicians,2023,4.717,"per 1,000 people",World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.28088045,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.7064805,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.62404203,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.77103186,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.73650646,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.07036304,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.57366323,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.6917243,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.29448891,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.3906498,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.65694332,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.87452745,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.24538946,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.69563103,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.38792181,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.06528044,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.91054153,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.75974846,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.52699471,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.86133814,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.40607214,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.56549978,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.57784128,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,7.08167362,% of GDP,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2000,91.9136871793446,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2001,91.8950406947121,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2002,91.8772136566358,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2003,91.8592816297479,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2004,92.3080167229921,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2005,92.7606037607482,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2006,93.2164038239813,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2007,93.6735706995362,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2008,94.1325479318341,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2009,94.5970585071849,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2010,95.0666547452999,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2011,95.5392069475239,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2012,96.0160380409651,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2013,96.4967422557482,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2014,96.9807658359305,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2015,97.4677528685491,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2016,97.9567271053164,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2017,98.4471393205969,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2018,98.9391988814901,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2019,99.4338632205589,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2020,99.5940049296976,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2021,99.6591219571066,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2022,99.6897638568081,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2023,99.7199437262096,% of population,World Bank WDI
+BY,BLR,112,Belarus,SH.STA.BASS.ZS,Basic sanitation access,2024,99.7473526999237,% of population,World Bank WDI

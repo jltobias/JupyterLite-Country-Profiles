@@ -1,0 +1,293 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2000,11892055,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2001,11971901,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2002,12087653,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2003,12232323,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2004,12365896,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2005,12483432,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2006,12636445,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2007,12804058,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2008,12959149,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2009,13142790,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2010,13356548,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2011,13595424,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2012,13817887,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2013,14013808,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2014,14207359,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2015,14399013,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2016,14600294,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2017,14812482,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2018,15034452,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2019,15271368,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2020,15526888,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2021,15797210,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2022,16069056,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2023,16340822,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2024,16634373,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.TOTL,Population,2025,16950795,people,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2000,41.8530607199513,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.5134262506253,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2002,41.3940075877426,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2003,41.4942665221588,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2004,41.6805341076781,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2005,41.8934849764666,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2006,42.0224240282769,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2007,42.1321466991168,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2008,42.3582157146964,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2009,42.6758527936554,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.039097491324,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.3757527532793,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2012,43.679702982084,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2013,43.8937851905141,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2014,43.9315584244601,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2015,43.8226043687856,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2016,43.5952351370459,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2017,43.2827192633888,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.9204370069491,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2019,42.5422575941545,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.1837994135142,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.8719254855762,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.6115433791364,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.3232835325935,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.873763046968,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.2835855191453,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.43720240109888,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.40726575473412,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.35978373965566,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.30392695254724,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.25616518204585,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.22261951771834,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.18694063084989,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.15525359225958,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.13524433065611,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.11725300020973,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.10210029949731,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.09075686054367,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.08900340551345,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.09457989239685,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.13810621446626,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.22149163973947,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.30577932197804,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.38745728096075,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.46510135520736,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.53424144890757,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.58167381700461,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.59797394603224,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.6082270050035,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.61832175940481,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.60165374437779,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.56147602516578,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2000,32.3991568853313,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2001,32.4999278382836,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2002,32.5631884166934,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2003,32.6003372313948,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2004,32.6278168233873,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2005,32.6482709722903,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2006,32.6640794641194,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2007,32.67762208489,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2008,32.6912786206175,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2009,32.7074288573175,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2010,32.7284525810054,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2011,32.7567295776968,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2012,32.7931752128328,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2013,32.9019343169941,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2014,33.1628075970801,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2015,33.5612641766874,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2016,34.0799460726314,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2017,34.7014953017273,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2018,35.4085538807905,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2019,36.1837638266364,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2020,37.0097671560802,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2021,37.8692058859373,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2022,38.7055207169041,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2023,39.2919370795795,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2024,39.8933716820696,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.URB.TOTL.IN.ZS,Urban population,2025,40.4951287431452,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2000,46.034,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2001,44.525,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2002,45.938,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2003,45.373,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2004,46.043,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2005,46.57,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2006,47.056,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2007,47.576,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2008,48.456,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2009,49.75,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2010,51.925,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2011,53.911,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2012,55.386,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2013,56.842,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2014,58.106,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2015,58.989,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2016,59.76,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2017,60.263,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2018,60.906,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.06,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.53,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2021,60.135,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2022,62.36,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2023,62.775,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.064,years,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2000,99.4,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2001,96.3,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2002,93.8,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2003,91.9,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2004,91.2,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2005,91.6,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2006,87.6,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2007,90.6,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2008,91.1,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2009,89.8,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2010,85.2,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2011,77.2,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2012,68,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2013,62.6,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2014,59.8,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2015,59.2,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2016,57.5,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2017,56.7,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2018,56.3,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2019,58.6,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2020,61.7,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2021,62.4,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2022,64,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2023,64.2,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.DYN.MORT,Under-five mortality,2024,64.7,"per 1,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2000,405,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2001,467,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2002,418,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2003,455,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2004,451,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2005,454,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2006,480,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2007,519,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2008,526,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2009,540,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2010,567,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2011,564,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2012,558,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2013,525,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2014,468,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2015,428,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2016,411,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2017,389,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2018,386,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2019,388,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2020,380,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2021,446,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2022,368,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.MMRT,Maternal mortality ratio,2023,358,"per 100,000 live births",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2000,605,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2001,617,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2002,617,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2003,617,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2004,607,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2005,588,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2006,561,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2007,527,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2008,487,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2009,450,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2010,416,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2011,384,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2012,355,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2013,304,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2014,278,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2015,242,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2016,233,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2017,221,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2018,210,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2019,199,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2020,189,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2021,198,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2022,209,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2023,209,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.TBS.INCD,Tuberculosis incidence,2024,203,"per 100,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2000,13.6,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2001,12.7,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2002,11.7,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2003,10.8,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2004,10.2,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2005,9.5,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2006,9,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2007,8.4,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2008,7.8,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2009,7.4,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2010,6.8,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2011,5.5,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2012,4.7,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2013,4.2,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2014,3.6,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2015,3.3,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2016,2.9,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2017,2.3,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2018,1.7,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2019,1.5,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2020,1.2,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2021,1.4,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2022,1.1,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.95,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.91,"per 1,000 uninfected population",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.BEDS.ZS,Hospital beds,2009,1.81,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.BEDS.ZS,Hospital beds,2010,1.78,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.BEDS.ZS,Hospital beds,2011,1.75,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.BEDS.ZS,Hospital beds,2012,1.86,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.BEDS.ZS,Hospital beds,2014,1.95,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2000,0.126,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2004,0.169,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2005,0.121,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2007,0.0544,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2008,0.0596,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2009,0.115,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2010,0.121,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2011,0.078,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2012,0.077,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2013,0.08,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2014,0.119,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2015,0.174,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2016,0.172,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2017,0.179,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2018,0.201,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2019,0.123,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2020,0.128,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2021,0.136,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2022,0.127,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.MED.PHYS.ZS,Physicians,2023,0.136,"per 1,000 people",World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.47575283,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.081707,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.91838741,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,7.11022186,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.1335125,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,7.45204067,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.25845575,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.17448902,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.67327976,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.23268151,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.95440102,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.67111874,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.39519501,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.92601609,% of GDP,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2000,44.5170067494269,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2001,44.632782507168,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2002,44.8209715461033,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2003,44.8625993105655,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2004,44.881689855498,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2005,44.2555884952354,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2006,43.6313729086374,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2007,43.0093163519356,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2008,42.3891736287953,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2009,41.771197354799,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2010,41.1551654585239,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2011,40.5413099103148,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2012,39.929425197268,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2013,39.3197220289687,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2014,38.7170842481052,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2015,38.1206484665361,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2016,37.5291927779865,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2017,36.9416715486173,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2018,36.3571595127659,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2019,35.7743353702206,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2020,35.1923620543494,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2021,34.6099501611517,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2022,34.6178594063559,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2023,34.6283464803415,% of population,World Bank WDI
+ZW,ZWE,716,Zimbabwe,SH.STA.BASS.ZS,Basic sanitation access,2024,34.6414985324477,% of population,World Bank WDI

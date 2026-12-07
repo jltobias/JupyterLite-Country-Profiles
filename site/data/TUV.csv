@@ -1,0 +1,285 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2000,9544,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2001,9586,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2002,9623,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2003,9695,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2004,9816,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2005,9940,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2006,10056,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2007,10182,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2008,10321,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2009,10461,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2010,10614,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2011,10780,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2012,10934,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2013,11001,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2014,10984,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2015,10963,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2016,10930,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2017,10869,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2018,10751,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2019,10581,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2020,10399,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2021,10194,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2022,9992,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2023,9816,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2024,9646,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.TOTL,Population,2025,9492,people,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2000,36.2531433361274,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2001,36.2749700099098,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2002,36.2587685113016,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2003,36.0063947191996,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2004,35.5032599837001,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2005,34.9715780471855,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2006,34.4587539157675,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2007,33.9569829110194,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2008,33.4851274101347,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2009,33.0927687234144,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2010,32.8151498021481,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2011,32.6221067767522,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2012,32.5437834377429,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2013,32.3803463478933,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2014,32.1103423160961,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2015,31.9301286144304,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2016,31.7718102383458,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2017,31.622044346306,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.6031812473838,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.6699744825631,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2020,31.6649838934564,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2021,31.6476185804679,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2022,31.9855884707766,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.6014976312974,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2024,32.9480068425691,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.0014.TO.ZS,Ages 0–14,2025,33.0225453013064,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.97757753562448,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.81546967089136,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.65861262665627,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.60053633128771,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.67440912795436,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.74978620654962,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.75804286211526,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.74052249066981,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.66321092917353,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.54413802991923,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.42208403994724,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.33419917435874,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.32260277104577,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.37248306895141,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.41241806263656,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.41822493842926,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.4028089116611,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.40988131382832,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.49276777824287,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.61856157263019,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.72623683830953,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.75857163878942,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.88470776621297,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.27578829402476,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.66632108237002,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.POP.65UP.TO.ZS,Ages 65+,2025,7.04277286135693,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2000,45.5119494377121,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2001,46.0920220655498,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2002,46.7435481854875,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2003,47.4986511586165,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2004,48.4012126478499,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2005,49.4209790930126,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2006,50.5229861226256,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2007,51.6722693652096,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2008,52.8338644492855,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2009,53.9728070033742,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2010,55.0541326559964,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2011,56.0428770356731,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2012,56.8964903305448,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2013,57.6314336806359,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2014,58.2999596618832,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2015,58.9148502652344,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2016,59.4744768348285,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2017,59.9531274910912,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2018,60.5596409590777,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2019,61.2406529218636,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2020,61.9212610534937,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2021,62.6098296425994,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2022,63.3065768081154,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2023,64.0117206689787,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2024,64.7254793441291,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.URB.TOTL.IN.ZS,Urban population,2025,65.4480709525093,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2000,63.536,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2001,63.709,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.825,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2003,63.897,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2004,63.989,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2005,64.096,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2006,64.247,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2007,64.402,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2008,64.516,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2009,64.693,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2010,64.834,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2011,64.96,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2012,65.079,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2013,65.171,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2014,65.278,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2015,65.365,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2016,65.51,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.683,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.871,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2019,66.109,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2020,66.357,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2021,65.824,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.852,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2023,67.105,years,World Bank WDI
+TV,TUV,798,Tuvalu,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.259,years,World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2000,42.8,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2001,41.8,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2002,40.8,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2003,40,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2004,39.1,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2005,38.1,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2006,36.9,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2007,35.6,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2008,34.2,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2009,32.8,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2010,31.4,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2011,30.2,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2012,29,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2013,28,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2014,26.9,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2015,26,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2016,25.2,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2017,24.3,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2018,23.5,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2019,22.7,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2020,21.9,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2021,21.2,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2022,20.5,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2023,19.8,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.DYN.MORT,Under-five mortality,2024,19.2,"per 1,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2000,237,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2001,235,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2002,234,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2003,210,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2004,209,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2005,230,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2006,226,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2007,222,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2008,219,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2009,215,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2010,213,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2011,169,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2012,168,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2013,168,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2014,168,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2015,169,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2016,170,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2017,171,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2018,153,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2019,155,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2020,206,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2021,157,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2022,220,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.MMRT,Maternal mortality ratio,2023,170,"per 100,000 live births",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2000,168,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2001,167,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2002,135,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2003,320,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2004,173,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2005,121,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2006,90,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2007,177,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2008,165,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2009,172,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2010,132,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2011,111,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2012,174,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2013,164,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2014,137,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2015,182,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2016,183,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2017,212,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2018,251,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2019,284,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2020,288,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2021,216,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2022,260,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2023,163,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.TBS.INCD,Tuberculosis incidence,2024,223,"per 100,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.15,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.15,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.16,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.16,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.17,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.17,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.18,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.18,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.19,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.19,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.2,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.2,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.21,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.21,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.22,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.22,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.23,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.23,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.24,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.25,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.25,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.25,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.26,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.26,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.26,"per 1,000 uninfected population",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.BEDS.ZS,Hospital beds,2001,4.16,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2002,0.625,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2003,1.031,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2008,0.971,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2009,1.143,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2014,0.909,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.MED.PHYS.ZS,Physicians,2020,1.346,"per 1,000 people",World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,22.2817421,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,17.96548271,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,11.83691788,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,13.70337105,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.33149719,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,10.06694317,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,12.17554379,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,10.45884991,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,10.33977222,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,13.0113821,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,16.21352577,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,14.74390411,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,13.87374306,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,13.80392075,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,14.52762222,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,13.44188595,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,18.32539177,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,24.45763206,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,18.42199898,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,22.22294044,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,17.88715363,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,18.57411194,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,21.28792,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,27.08968544,% of GDP,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2000,78.9362425407756,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2001,79.3657428797952,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2002,79.792403408127,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2003,80.2316998514364,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2004,80.6725239368512,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2005,81.1061453638606,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2006,81.6022136044618,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2007,82.0929697634575,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2008,82.5784281170616,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2009,83.0584767783353,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2010,83.5331982349857,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2011,84.0026188953189,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2012,84.4667679679391,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2013,84.9256140127628,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2014,85.3791357361949,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2015,85.8275541717816,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2016,86.2711177988143,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2017,86.7100762257543,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2018,87.1446773088525,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2019,87.5751591368596,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2020,88.0017857400393,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2021,88.424780639943,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2022,88.8444072299231,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2023,89.2608901052421,% of population,World Bank WDI
+TV,TUV,798,Tuvalu,SH.STA.BASS.ZS,Basic sanitation access,2024,89.674451389507,% of population,World Bank WDI

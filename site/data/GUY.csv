@@ -1,0 +1,295 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2000,764832,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2001,764477,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2002,763652,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2003,763101,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2004,762418,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2005,760914,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2006,758966,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2007,756861,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2008,754606,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2009,752094,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2010,749256,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2011,746153,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2012,746288,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2013,750021,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2014,754229,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2015,758781,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2016,763548,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2017,768479,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2018,791556,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2019,807665,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2020,807481,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2021,815482,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2022,821637,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2023,826353,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2024,831087,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.TOTL,Population,2025,835986,people,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2000,36.5865967951132,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2001,36.5269743059802,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2002,36.3894810725304,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2003,36.1390326188587,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2004,35.7681744135107,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2005,35.3027411770581,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2006,34.7440236163256,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2007,34.1311906223142,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2008,33.5081264208564,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2009,32.8663704271009,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2010,32.2091967170121,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2011,31.566180126596,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2012,31.0768556664078,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2013,30.7520517745158,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2014,30.4814585490614,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2015,30.2723051842363,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2016,30.1262658012332,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2017,30.040853452634,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2018,29.5086067875215,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2019,29.2543319321748,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2020,29.4667432009278,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2021,29.4406866123348,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2022,29.4030088713142,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2023,29.3232432144616,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.1605627091765,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.0014.TO.ZS,Ages 0–14,2025,28.9333194575029,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.8441775448726,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.87388772069812,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.90668786305804,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.95589577533264,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.02436721063773,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.09599507960164,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.17297733167406,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.26108906462948,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.36267114052158,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.47876196326523,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.61337339082143,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.76946417155731,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.9117733959454,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.03398902564793,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.16799274490904,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.31233649761921,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.46390010844112,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.62383983416582,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.68355598565104,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.79881510279633,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.0011281992219,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.08125010729851,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.22245590205894,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.47955534741206,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.73491868776595,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.POP.65UP.TO.ZS,Ages 65+,2025,6.98073891189565,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2000,28.7610390578913,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2001,28.6194627210441,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2002,28.4796776810692,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2003,28.3083472486662,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2004,28.0668850172523,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2005,27.7758550706193,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2006,27.4604582346121,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2007,27.1458953350755,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2008,26.8573671978542,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2009,26.620074648793,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2010,26.4592185137368,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2011,26.3999996185303,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2012,26.3999996185303,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2013,26.4003891353669,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2014,26.4018152016157,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2015,26.4043918297579,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2016,26.4080892882899,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2017,26.412905546573,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2018,26.4188378517884,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2019,26.4258834773058,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2020,26.4340397353676,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2021,26.443303961947,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2022,26.4536735068183,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2023,26.4651457279878,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2024,26.477717988557,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.URB.TOTL.IN.ZS,Urban population,2025,26.4913876548981,% of population,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2000,64.075,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2001,64.38,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2002,64.183,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2003,64.117,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2004,64.214,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2005,64.392,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2006,64.848,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2007,65.462,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2008,65.721,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2009,66.03,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2010,66.204,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2011,66.469,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2012,66.443,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2013,66.71,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2014,67.334,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2015,67.719,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2016,68.069,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2017,68.543,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2018,68.829,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2019,69.067,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2020,67.751,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.323,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2022,69.888,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2023,70.18,years,World Bank WDI
+GY,GUY,328,Guyana,SP.DYN.LE00.IN,Life expectancy at birth,2024,70.319,years,World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2000,46.7,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2001,45.6,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2002,44.5,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2003,43.4,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2004,42.5,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2005,41.6,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2006,40.7,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2007,39.9,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2008,39.1,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2009,38.3,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2010,37.6,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2011,36.8,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2012,36,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2013,35.2,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2014,34.3,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2015,33.3,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2016,32.4,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2017,31.4,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2018,30.5,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2019,29.6,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2020,28.6,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2021,27.8,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2022,26.9,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2023,26,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.DYN.MORT,Under-five mortality,2024,25.2,"per 1,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2000,171,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2001,163,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2002,164,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2003,164,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2004,162,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2005,166,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2006,167,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2007,158,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2008,153,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2009,146,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2010,141,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2011,135,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2012,133,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2013,128,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2014,121,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2015,117,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2016,114,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2017,110,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2018,105,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2019,107,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2020,109,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2021,189,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2022,83,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.STA.MMRT,Maternal mortality ratio,2023,75,"per 100,000 live births",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2000,148,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2001,134,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2002,173,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2003,171,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2004,152,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2005,151,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2006,163,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2007,133,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2008,143,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2009,164,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2010,150,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2011,145,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2012,148,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2013,130,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2014,100,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2015,102,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2016,101,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2017,90,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2018,85,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2019,80,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2020,59,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2021,66,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2022,61,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2023,66,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.TBS.INCD,Tuberculosis incidence,2024,67,"per 100,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.89,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.89,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.9,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.86,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.8,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.77,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.73,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.7,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.66,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.65,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.62,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.6,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.63,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.61,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.63,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.62,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.63,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.64,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.62,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.72,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.66,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.71,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.74,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.74,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.69,"per 1,000 uninfected population",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2012,1.73,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2013,1.72,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2014,1.74,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2015,1.75,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2016,1.74,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2017,1.73,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2018,1.68,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2019,2.15,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2020,2.22,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2021,2.55,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2022,2.53,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.BEDS.ZS,Hospital beds,2023,3.24,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.PHYS.ZS,Physicians,2000,0.479,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.PHYS.ZS,Physicians,2009,0.214,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.PHYS.ZS,Physicians,2010,0.687,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.PHYS.ZS,Physicians,2018,1.79,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.MED.PHYS.ZS,Physicians,2020,1.387,"per 1,000 people",World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.18737936,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.05506778,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.19353795,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.26884198,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.43770432,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.79409742,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.93144464,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.28126192,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.20242214,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.35117149,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.21897697,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.17213488,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.7081871,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.80231309,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.94755435,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.02264786,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.01842117,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.3191123,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.90492535,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.90331507,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.37510586,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.64326477,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.52456355,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.46673751,% of GDP,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2000,77.3735224791758,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2001,77.9231007582273,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2002,78.4735839467328,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2003,79.0141225779314,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2004,79.6382981091298,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2005,80.2648830646045,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2006,80.8939339660195,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2007,81.525359867427,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2008,82.1591535902208,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2009,82.7953517398292,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2010,83.4338869756963,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2011,84.0747338507827,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2012,84.731495888913,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2013,85.3889557997963,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2014,86.0478440775297,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2015,86.7079635217248,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2016,87.3692388758564,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2017,88.0315709882197,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2018,88.6946981126402,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2019,89.3586157172433,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2020,90.0231335168154,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2021,90.6881198033659,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2022,91.3010008247863,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2023,91.3046762515848,% of population,World Bank WDI
+GY,GUY,328,Guyana,SH.STA.BASS.ZS,Basic sanitation access,2024,91.3087218189458,% of population,World Bank WDI

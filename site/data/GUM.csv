@@ -1,0 +1,186 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2000,160065,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2001,161329,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2002,162315,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2003,163137,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2004,163810,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2005,164365,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2006,164839,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2007,165267,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2008,165693,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2009,166173,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2010,166522,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2011,166543,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2012,166331,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2013,165966,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2014,165486,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2015,164905,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2016,164233,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2017,163490,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2018,162679,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2019,161808,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2020,162158,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2021,163730,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2022,165180,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2023,166506,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2024,167777,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.TOTL,Population,2025,168999,people,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2000,30.2689532377472,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2001,30.2086723134951,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.0964174598774,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.9197297968266,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2004,29.6600624505905,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2005,29.3355357419897,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2006,28.9879822129472,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2007,28.6385061748564,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2008,28.3195427688556,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2009,28.0674357446757,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2010,27.7783949820293,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2011,27.3836186450346,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2012,26.9725035396395,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2013,26.6011514371876,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2014,26.2901393471351,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2015,26.0523515125421,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2016,25.8881409700213,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2017,25.7905682304728,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2018,25.7524764951945,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2019,25.7638682883417,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2020,25.8275879080896,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.9158370487999,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2022,25.9871049763894,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.0200052250212,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2024,25.9830012457011,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.0014.TO.ZS,Ages 0–14,2025,25.867685216141,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.22225345953207,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.40663672793878,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.59898961895081,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.78350032028393,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.94989912062487,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.08339341285124,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.1778462621103,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.24232302879583,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.29809346200503,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.37227467759504,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.55230705944878,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.8708982064692,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.25904148667863,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2013,7.67534412065085,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.10823876339992,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.54676494577164,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2016,8.98476863733648,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.42748791975044,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2018,9.87647490925409,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.3310713932562,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2020,10.7712847963098,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2021,11.1937335857815,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2022,11.6412398595472,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2023,12.1169443835526,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2024,12.6021445132527,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.POP.65UP.TO.ZS,Ages 65+,2025,13.0950866427809,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2000,93.1395316242857,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2001,93.2781071591292,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2002,93.4166219465011,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2003,93.5502870629964,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2004,93.6758326459328,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2005,93.7899888326279,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2006,93.8894857603993,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2007,93.9710535665648,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2008,94.0314223884421,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2009,94.0673223633488,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2010,94.0765173267308,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2011,94.0771054436498,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2012,94.0777276704115,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2013,94.0782751403862,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2014,94.0787476782557,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2015,94.079145108702,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2016,94.079467256407,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2017,94.0797139460527,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2018,94.079885002321,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2019,94.0799802498939,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2020,94.0804991087801,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2021,94.0884327694075,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2022,94.1068261842046,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2023,94.1349341638921,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2024,94.1726346571831,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.URB.TOTL.IN.ZS,Urban population,2025,94.2197463433641,% of population,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2000,74.894,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2001,75.195,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2002,75.506,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2003,75.885,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2004,76.114,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2005,76.427,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2006,76.477,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2007,76.397,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2008,76.233,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2009,76.141,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2010,76.095,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2011,76.153,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2012,76.237,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2013,76.361,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2014,76.423,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2015,76.444,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.449,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2017,76.463,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.561,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.645,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.529,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2021,75.434,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.102,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.209,years,World Bank WDI
+GU,GUM,316,Guam,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.422,years,World Bank WDI
+GU,GUM,316,Guam,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+GU,GUM,316,Guam,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2000,81,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2001,92,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2002,72,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2003,30,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2004,67,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2005,82,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2006,55,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2007,63,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2008,102,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2009,112,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2010,107,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2011,85,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2012,69,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2013,48,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2014,55,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2015,74,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2016,72,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2017,80,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2018,68,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2019,76,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2020,54,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2021,55,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2022,55,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2023,42,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.TBS.INCD,Tuberculosis incidence,2024,55,"per 100,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+GU,GUM,316,Guam,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+GU,GUM,316,Guam,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2000,88.9735320691109,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2001,89.0373069363675,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2002,89.1010818036241,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2003,89.1648566708808,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2004,89.2286315381374,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2005,89.292406405394,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2006,89.3561812726507,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2007,89.4199561399073,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2008,89.483731007164,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2009,89.5475058744206,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2010,89.6112807416772,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2011,89.6750556089339,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2012,89.7388304761905,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2013,89.8026053434471,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2014,89.8663802107038,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2015,89.9301550779604,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2016,89.993929945217,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2017,90.0577048124737,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2018,90.1214796797303,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2019,90.1852545469869,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2020,90.2490294142436,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2021,90.3128042815002,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2022,90.3765791487569,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2023,90.3765791487569,% of population,World Bank WDI
+GU,GUM,316,Guam,SH.STA.BASS.ZS,Basic sanitation access,2024,90.3765791487569,% of population,World Bank WDI

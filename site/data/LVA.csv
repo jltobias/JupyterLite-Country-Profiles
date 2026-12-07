@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2000,2367550,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2001,2337170,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2002,2310173,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2003,2287955,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2004,2263122,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2005,2238799,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2006,2218357,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2007,2200325,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2008,2177322,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2009,2141669,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2010,2097555,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2011,2059709,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2012,2034319,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2013,2012647,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2014,1993782,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2015,1977527,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2016,1959537,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2017,1942248,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2018,1927174,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2019,1913822,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2020,1900449,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2021,1884490,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2022,1879383,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2023,1883710,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2024,1866124,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.TOTL,Population,2025,1847785,people,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2000,17.6667141688438,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2001,17.0342697539795,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2002,16.3803983038491,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2003,15.7704029385963,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2004,15.2241833004001,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.74124619634,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2006,14.36202812758,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2007,14.1060244204771,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.0435498457899,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.1192109867101,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.1773336365036,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.2408170329109,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.3633730595707,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.5728039105618,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.8463580203886,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2015,15.1171438726669,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2016,15.4056431495467,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2017,15.6721888361644,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2018,15.8327920696746,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.9402077979881,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.9978297043827,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2021,16.0040878516876,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.9259950357856,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.6920488568824,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.4132909230147,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.1872424886394,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2000,14.9901670493231,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2001,15.2967902763588,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2002,15.67299817293,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2003,16.0776790051831,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2004,16.4790780213888,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2005,16.8562497223504,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2006,17.2223969730946,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2007,17.5124592416493,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2008,17.7238123599017,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2009,17.9832099503161,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2010,18.2544494766261,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2011,18.4754761239579,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2012,18.6755010177509,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2013,18.9296873835699,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2014,19.2414909818675,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2015,19.5243158412573,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2016,19.7753873612594,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2017,20.0107948444194,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2018,20.1981958800325,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2019,20.4072272200842,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2020,20.6721709557533,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2021,20.8461609037398,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2022,21.0117630297337,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2023,21.3320948408305,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2024,21.7358403074143,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.POP.65UP.TO.ZS,Ages 65+,2025,22.1950582635891,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2000,68.0520561441955,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2001,68.0163660524785,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2002,67.9813450702046,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2003,67.9493840506358,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2004,67.9206702831277,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2005,67.8953910570353,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2006,67.873733661714,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2007,67.8558853865191,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2008,67.8420335208058,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2009,67.8323653539295,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2010,67.8270681752453,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2011,67.8266897008267,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2012,67.8331638942219,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2013,67.847334482933,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2014,67.8686035364944,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2015,67.8965395668259,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2016,67.9307110858472,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2017,67.9706866054779,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2018,68.0160346376376,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2019,68.066323694246,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2020,68.1211222872228,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2021,68.1808791463693,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2022,68.2570218109034,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2023,68.3586316343061,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2024,68.4839492628509,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.URB.TOTL.IN.ZS,Urban population,2025,68.6325719753517,% of population,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.3146341463415,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.7609756097561,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2002,70.9609756097561,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2003,71.2658536585366,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.0268292682927,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2005,71.3560975609756,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2006,70.8658536585366,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2007,71.019512195122,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.419512195122,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2009,73.0804878048781,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.4829268292683,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.5756097560976,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.7780487804878,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.9829268292683,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2014,74.1243902439024,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2015,74.4804878048781,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2016,74.580487804878,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2017,74.6292682926829,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2018,74.7829268292683,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2019,75.3878048780488,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2020,75.1853658536585,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.9804878048781,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.2780487804878,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2023,75.4268292682927,years,World Bank WDI
+LV,LVA,428,Latvia,SP.DYN.LE00.IN,Life expectancy at birth,2024,76.4292682926829,years,World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2000,14.3,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2001,13.4,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2002,12.6,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2003,11.9,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2004,11.1,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2005,10.5,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2006,9.9,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2007,9.3,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2008,8.8,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2009,8.3,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2010,7.7,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2011,7.2,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2012,6.6,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2013,6.1,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2014,5.6,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2015,5.1,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2016,4.8,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2017,4.5,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2018,4.2,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2019,3.9,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2020,3.6,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2021,3.3,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2022,3,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2023,2.8,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.DYN.MORT,Under-five mortality,2024,2.5,"per 1,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2000,34,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2001,32,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2002,29,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2003,30,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2004,28,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2005,27,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2006,28,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2007,27,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2008,25,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2009,24,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2010,22,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2011,22,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2012,20,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2013,24,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2014,22,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2015,22,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2016,23,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2017,23,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2018,23,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2019,22,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2020,21,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2021,42,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2022,29,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.STA.MMRT,Maternal mortality ratio,2023,19,"per 100,000 live births",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2000,196,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2001,193,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2002,170,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2003,156,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2004,143,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2005,125,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2006,111,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2007,103,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2008,86,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2009,76,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2010,73,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2011,69,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2012,76,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2013,68,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2014,57,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2015,53,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2016,47,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2017,38,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2018,33,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2019,28,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2020,23,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2021,19,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2022,22,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2023,22,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.TBS.INCD,Tuberculosis incidence,2024,21,"per 100,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.26,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.25,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.23,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.2,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.18,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.16,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.15,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.14,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.13,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.11,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2000,8.77,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2001,8.27,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2002,7.86,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2003,7.95,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2004,7.91,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2005,7.9,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2006,7.84,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2007,7.83,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2008,7.76,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2009,6.74,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2010,5.68,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2011,5.88,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2012,5.88,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2013,5.8,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2014,5.66,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2015,5.69,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2016,5.72,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2017,5.57,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2018,5.49,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2019,5.42,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2020,5.28,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2021,5.16,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2022,5.02,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.BEDS.ZS,Hospital beds,2023,4.95,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2000,2.879,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2001,2.686,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2002,2.788,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2003,2.83,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2004,2.916,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2005,2.959,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2006,3.028,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2007,3.143,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2008,3.233,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2009,3.153,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2010,3.107,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2011,3.134,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2012,3.144,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2013,3.19,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2014,3.216,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2015,3.197,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2016,3.212,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2017,3.205,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2018,3.303,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2019,3.267,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2020,3.338,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2021,3.356,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.MED.PHYS.ZS,Physicians,2022,3.398,"per 1,000 people",World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.57169294,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.89092207,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.95477772,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.73644829,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.47518539,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.08161736,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.02127075,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.81969213,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.86603212,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.2683239,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.22420359,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.91758251,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.62075043,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.60404825,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.66363621,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.84916782,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.35184479,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.18721867,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.40854263,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.86276913,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,7.50587368,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.4105072,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.1044302,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,7.27783823,% of GDP,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2000,89.1822298525204,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2001,89.1580310942879,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2002,89.3860553955735,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2003,89.5263556907713,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2004,89.6130829805605,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2005,89.6980083736191,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2006,89.7567394506575,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2007,89.8089264081031,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2008,89.8611624895794,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2009,89.9210042199692,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2010,89.987937726115,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2011,90.0539577656872,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2012,90.1188989835072,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2013,90.182767248935,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2014,90.2454171956005,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2015,90.4930837616034,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2016,90.7423211464844,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2017,90.9929787461015,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2018,91.2449187722214,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2019,91.4979934262128,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2020,91.7520645595703,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2021,92.0069797523466,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2022,92.2626087395691,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2023,92.5186835470802,% of population,World Bank WDI
+LV,LVA,428,Latvia,SH.STA.BASS.ZS,Basic sanitation access,2024,92.5346142806387,% of population,World Bank WDI

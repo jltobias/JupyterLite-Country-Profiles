@@ -1,0 +1,303 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2000,19637087,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2001,20167069,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2002,20729388,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2003,21296705,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2004,21868298,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2005,22449438,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2006,23040702,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2007,23642279,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2008,24249946,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2009,24862664,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2010,25474995,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2011,26095088,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2012,26734268,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2013,27386193,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2014,28041592,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2015,28696068,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2016,29356742,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2017,30008354,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2018,30637585,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2019,31258945,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2020,31887809,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2021,32518665,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2022,33149152,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2023,33787914,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2024,34427414,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.TOTL,Population,2025,35064272,people,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2000,42.2680716340463,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2001,41.8729400358808,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2002,41.4616003135259,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2003,41.0787302542811,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2004,40.7206381584886,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2005,40.3933697582986,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2006,40.0928951730724,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2007,39.794579448115,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2008,39.5119910782482,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2009,39.2739020389388,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2010,39.1081006906596,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2011,39.0092744657539,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2012,38.9368742219373,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2013,38.8606393532069,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2014,38.7566594158302,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2015,38.6068195581154,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2016,38.4001405605591,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2017,38.1355621837839,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2018,37.8459029627483,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2019,37.5512865197466,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2020,37.2244577857325,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2021,36.8759587762905,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2022,36.5291305189345,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2023,36.1789188879787,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2024,35.8181308043952,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.0014.TO.ZS,Ages 0–14,2025,35.4296770309437,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.14081207665882,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.19159921532473,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.23691900600249,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.27808456754226,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.31253717138846,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.33811029033333,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.35961985880465,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.37850889924783,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.38781991514538,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.38595245895708,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.37978679445839,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.36998097113143,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.35645054211975,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.34807585976035,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.35054259133107,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.35879820466689,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.36936577242403,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.38515734651757,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.40728721613155,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.43641156155462,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.46870648905354,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.50669069594339,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.56150287042033,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.6318149146467,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.70833260535242,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.78769586621254,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2000,43.9373786640616,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2001,44.6410507317701,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2002,45.3484692124806,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2003,46.0547973581418,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2004,46.7572004525685,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2005,47.4528437795757,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2006,48.1388926229785,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2007,48.8125122665918,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2008,49.4708679942306,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2009,50.1111250897099,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2010,50.7296926788704,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2011,51.3304086646488,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2012,51.9197918381031,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2013,52.4985794475913,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2014,53.0663398797148,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2015,53.6226415210752,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2016,54.167052758274,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2017,54.6991419779128,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2018,55.218477566593,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2019,55.7246279109161,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2020,56.2171613974837,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2021,56.6952556826536,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2022,57.250609602871,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2023,57.8074737774654,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2024,58.3654868038581,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.URB.TOTL.IN.ZS,Urban population,2025,58.9246861473125,% of population,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.139,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.403,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2002,58.709,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.014,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2004,59.316,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2005,59.638,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2006,59.975,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2007,60.282,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2008,60.578,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.928,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2010,61.297,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.617,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.995,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.397,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.832,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.175,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.522,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.829,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.138,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2019,64.455,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2020,64.309,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.286,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2022,65.246,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2023,65.498,years,World Bank WDI
+GH,GHA,288,Ghana,SP.DYN.LE00.IN,Life expectancy at birth,2024,65.695,years,World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2000,99.9,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2001,95.8,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2002,91.9,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2003,88.2,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2004,85,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2005,82,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2006,79.1,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2007,76.2,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2008,73.1,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2009,69.8,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2010,66.5,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2011,63.3,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2012,60.3,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2013,57.5,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2014,54.9,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2015,52.5,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2016,50.3,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2017,48.2,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2018,46.1,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2019,44.1,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2020,42.2,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2021,40.3,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2022,38.6,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2023,37.2,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.DYN.MORT,Under-five mortality,2024,35.9,"per 1,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2000,472,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2001,460,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2002,434,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2003,410,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2004,403,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2005,390,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2006,385,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2007,377,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2008,380,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2009,369,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2010,363,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2011,356,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2012,351,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2013,338,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2014,317,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2015,310,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2016,296,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2017,287,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2018,276,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2019,260,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2020,253,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2021,264,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2022,239,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.STA.MMRT,Maternal mortality ratio,2023,234,"per 100,000 live births",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2000,216,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2001,214,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2002,212,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2003,209,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2004,206,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2005,203,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2006,199,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2007,196,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2008,191,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2009,187,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2010,183,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2011,178,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2012,173,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2013,168,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2014,165,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2015,160,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2016,156,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2017,152,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2018,148,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2019,144,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2020,140,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2021,136,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2022,133,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2023,129,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.TBS.INCD,Tuberculosis incidence,2024,126,"per 100,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.6,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.5,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.5,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.4,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.3,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.2,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.2,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.1,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2008,1,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.98,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.94,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.87,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.82,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.82,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.79,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.78,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.74,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.71,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.68,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.66,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.64,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.58,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.55,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.52,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.47,"per 1,000 uninfected population",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2010,0.7,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2011,0.68,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2012,0.72,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2013,0.73,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2014,0.71,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.BEDS.ZS,Hospital beds,2015,0.69,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2002,0.09,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2004,0.148,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2007,0.07,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2008,0.077,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2009,0.082,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2010,0.091,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2011,0.095,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2012,0.093,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2013,0.1,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2014,0.108,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2015,0.114,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2016,0.123,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2017,0.089,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2018,0.144,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2019,0.104,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2020,0.166,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2021,0.128,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2022,0.143,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.MED.PHYS.ZS,Physicians,2023,0.266,"per 1,000 people",World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,1.66343236,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,1.86866331,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,1.94694591,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.14935279,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.36955285,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.27344108,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.67208791,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.70900321,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.72533512,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.17717743,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.52302933,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.46374655,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.93023658,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.59225416,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.01644135,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.54299259,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.39035821,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.68786979,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.43001175,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.25450468,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.4331708,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.86030865,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.67459154,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.94686937,% of GDP,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2000,5.7234427408028,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2001,5.81107386081924,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2002,6.75045552246998,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2003,7.7086235468762,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2004,8.68540857696259,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2005,9.68014854216275,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2006,10.6928566524772,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2007,11.7231535267872,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2008,12.7707576406742,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2009,13.8350497335121,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2010,14.9161840108112,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2011,16.0135300837222,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2012,17.126673080362,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2013,18.2550635017005,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2014,19.3983890713711,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2015,20.556338766229,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2016,21.7286047018582,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2017,22.9147548943672,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2018,24.1144852694417,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2019,25.327363008811,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2020,26.5532224510153,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2021,27.7916388048117,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2022,29.0423190138112,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2023,30.3048454596217,% of population,World Bank WDI
+GH,GHA,288,Ghana,SH.STA.BASS.ZS,Basic sanitation access,2024,31.5789404731982,% of population,World Bank WDI

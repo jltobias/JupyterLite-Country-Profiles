@@ -1,0 +1,281 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2000,66418659,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2001,67452005,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2002,68011317,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2003,68769340,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2004,70256316,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2005,71828455,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2006,73392747,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2007,74602648,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2008,75514204,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2009,76457825,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2010,77420842,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2011,78383598,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2012,79370580,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2013,80414686,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2014,81502045,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2015,82619362,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2016,83812228,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2017,85026754,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2018,86117998,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2019,87051648,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2020,87723443,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2021,88455488,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2022,89524246,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2023,90608707,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2024,91567738,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.TOTL,Population,2025,92417681,people,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2000,33.5545023575378,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2001,31.7379046034288,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.1345664281137,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2003,28.6990081626492,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2004,27.3806827559817,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2005,26.2479632897575,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.3087481519121,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2007,24.568496044326,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2008,24.022978008369,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2009,23.6607789980947,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2010,23.4440887155161,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2011,23.3284122570617,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2012,23.2783168730676,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2013,23.3021591559915,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2014,23.4123786500549,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.5910518166432,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.7667032309414,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.8955194032222,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2018,23.9619208286751,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2019,23.9130747065987,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2020,23.7741603461688,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2021,23.5503936372517,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2022,23.2212381703766,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2023,22.838783032187,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2024,22.4405719317898,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.0014.TO.ZS,Ages 0–14,2025,22.0217357542222,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.19808912432273,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.29987440699502,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.43629403618224,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.55840349783784,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.6275198944391,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.68743550171029,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.74588721961858,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.82830988002135,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.93334608236979,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.04251657694945,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.1594491496266,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.28817773019186,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.42934551712577,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.57949828703863,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.77067909295602,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.00659988151446,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.25108188270571,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.50077915475875,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.75643435185291,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.01598841078797,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.22935544150952,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.40518218273343,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.62900026195697,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2023,7.91608360551928,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.23901267627149,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.58114314727287,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2000,64.4780120849609,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2001,65.2168655395508,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2002,65.9271621704102,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2003,66.6049270629883,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2004,67.2567367553711,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2005,67.8708801269531,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2006,68.3101850492144,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2007,68.806189933608,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2008,69.3790072996746,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2009,69.99007683587,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2010,70.6092626774386,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2011,71.204050944517,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2012,71.7633634041294,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2013,72.3030873515412,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2014,72.8324070385223,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2015,73.3561403575949,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2016,73.8796100096595,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2017,74.4011840820312,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2018,74.8034286499023,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2019,75.2038879394531,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2020,75.5986404418945,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2021,75.9926376342773,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2022,76.3342208862305,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2023,76.6759567260742,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2024,77.0201263427734,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.URB.TOTL.IN.ZS,Urban population,2025,77.3761530941751,% of population,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2000,70.166,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2001,70.619,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2002,71.112,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2003,70.464,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.04,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2005,72.446,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.895,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.299,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2008,73.683,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2009,74.041,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.39,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.721,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.039,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.349,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.635,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2015,75.907,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.155,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2017,76.396,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.621,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.855,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2020,74.141,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2021,73.752,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2022,76.799,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.654,years,World Bank WDI
+IR,IRN,364,Iran,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.854,years,World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2000,36.4,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2001,34.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2002,32.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2003,30.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2004,28.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2005,26.5,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2006,24.7,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2007,23.1,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2008,21.7,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2009,20.4,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2010,19.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2011,18.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2012,17.5,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2013,16.8,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2014,16.1,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2015,15.5,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2016,14.9,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2017,14.4,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2018,13.9,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2019,13.4,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2020,13,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2021,12.6,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2022,12.1,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2023,11.7,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.DYN.MORT,Under-five mortality,2024,11.3,"per 1,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2000,43,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2001,40,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2002,38,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2003,37,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2004,34,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2005,33,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2006,32,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2007,31,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2008,30,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2009,28,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2010,27,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2011,26,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2012,25,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2013,24,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2014,23,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2015,22,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2016,21,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2017,20,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2018,19,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2019,18,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2020,34,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2021,51,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2022,21,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.STA.MMRT,Maternal mortality ratio,2023,16,"per 100,000 live births",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2000,43,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2001,42,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2002,40,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2003,38,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2004,35,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2005,31,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2006,30,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2007,28,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2008,28,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2009,29,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2010,29,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2011,28,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2012,26,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2013,24,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2014,21,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2015,20,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2016,17,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2017,16,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2018,15,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2019,14,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2020,13,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2021,12,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2022,12,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2023,11,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.TBS.INCD,Tuberculosis incidence,2024,10,"per 100,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2001,1.62,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2002,1.63,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2003,1.62,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2004,1.6,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2005,1.58,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2006,1.59,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2007,1.61,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2008,1.6,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2009,1.5,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2010,1.64,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2011,1.32,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2012,1.65,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2013,1.72,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2014,1.78,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2015,1.79,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2016,1.88,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2017,1.9,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2018,1.93,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.BEDS.ZS,Hospital beds,2019,1.85,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2004,0.865,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2005,0.861,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2006,0.515,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2014,1.43,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2015,1.095,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2017,1.071,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2018,1.505,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.MED.PHYS.ZS,Physicians,2023,1.811,"per 1,000 people",World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.72250843,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,5.16087341,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.65182209,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,4.95589161,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.12801409,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.29996157,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.15990877,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.91188192,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.03990459,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.11493444,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.29153061,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,6.09787989,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.12235355,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.73697805,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,6.81539536,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.38232708,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,7.80285025,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,7.71801233,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.63571692,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.23426771,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.96098137,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.85886621,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.62794113,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.02542305,% of GDP,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2000,78.218293196505,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2001,78.9731471753929,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2002,79.7155487867345,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2003,80.4456337712598,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2004,81.1633098268727,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2005,81.8685049537412,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2006,82.5614052358839,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2007,83.2321134946783,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2008,83.8869750183033,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2009,84.5313775424274,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2010,85.16566965163,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2011,85.7898043501208,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2012,86.4018915038268,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2013,87.0030127281938,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2014,87.5950808163193,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2015,88.1779155269033,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2016,88.7518172769829,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2017,89.3166613162414,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2018,89.6988576017474,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2019,90.0210887632991,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2020,90.2667726388145,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2021,90.3162236149744,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2022,90.3647309306855,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2023,90.4119852074826,% of population,World Bank WDI
+IR,IRN,364,Iran,SH.STA.BASS.ZS,Basic sanitation access,2024,90.458288016159,% of population,World Bank WDI

@@ -1,0 +1,312 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2000,4783722,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2001,4904144,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2002,5027130,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2003,5154112,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2004,5281320,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2005,5413154,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2006,5569664,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2007,5748443,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2008,5936138,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2009,6130946,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2010,6325788,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2011,6500582,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2012,6653718,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2013,6798848,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2014,6937644,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2015,7071502,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2016,7200884,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2017,7324386,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2018,7458206,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2019,7619925,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2020,7788054,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2021,7936176,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2022,8068616,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2023,8223850,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2024,8406558,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.TOTL,Population,2025,8591626,people,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.6040388634624,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2001,43.1309928909102,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2002,42.6670684863928,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2003,42.2175536736493,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2004,41.7921277256443,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2005,41.527767360766,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2006,41.6368384161055,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2007,42.027049759387,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2008,42.517812085905,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.0771042511221,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.5930195574053,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.7711115712409,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2012,43.6067173270644,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2013,43.2724338005497,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.7650654890911,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2015,42.100108293825,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.311400100321,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2017,40.4289588233061,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2018,39.875688603935,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2019,40.0985049065444,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2020,40.686646497315,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.1502970700247,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.2971815736429,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.1263216133563,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.8122563360652,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.4253513828465,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.01614516897094,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.06977119758311,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.12388977408581,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.17839426073783,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.23398317087395,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.2990193886965,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.37519462574403,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.44722910186289,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.50074408647508,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.52784056489814,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.53374156705852,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.5012095840034,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.44959013892684,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.42406537107463,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.42702796511323,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.4612448670735,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.52480334358948,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.60684158371773,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.65692500314419,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.63365781159263,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.5890095266417,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.57621857176555,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.61433732873147,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.60486876584568,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.52969669631733,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.4768505984781,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2000,33.0994844063309,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2001,33.5503635916513,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2002,34.0011370438307,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2003,34.4513989657696,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2004,34.9007435603688,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2005,35.3487650305291,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2006,35.795057579151,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2007,36.2392154091353,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2008,36.6808327233827,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2009,37.1195037247939,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2010,37.5545882975638,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2011,37.9872305648732,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2012,38.4194359598204,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2013,38.8516767884103,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2014,39.2839506458368,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2015,39.7162551272934,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2016,40.1485878279739,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2017,40.5809463430719,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2018,41.013328267781,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2019,41.445731197295,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2020,41.8781527268075,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2021,42.3105904515122,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2022,42.7332327975627,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2023,43.2496853032436,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2024,43.8148491605996,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.URB.TOTL.IN.ZS,Urban population,2025,44.3949892074399,% of population,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2000,54.587,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2001,54.757,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2002,55.044,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2003,55.312,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2004,55.608,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2005,55.931,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2006,56.154,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2007,56.395,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2008,56.663,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.94,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2010,57.24,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.624,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2012,57.953,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.356,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2014,58.776,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2015,59.23,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2016,59.677,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2017,60.145,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2018,60.608,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.061,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.14,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.337,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2022,62.292,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2023,62.74,years,World Bank WDI
+TG,TGO,768,Togo,SP.DYN.LE00.IN,Life expectancy at birth,2024,62.935,years,World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2000,119.2,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2001,115.7,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2002,112.2,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2003,108.8,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2004,105.5,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2005,102.4,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2006,99.3,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2007,96.5,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2008,93.7,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2009,90.9,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2010,88.3,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2011,85.6,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2012,82.9,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2013,80.2,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2014,77.7,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2015,75.2,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2016,72.8,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2017,70.4,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2018,68.1,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2019,66,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2020,63.9,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2021,62,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2022,60,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2023,58.1,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.DYN.MORT,Under-five mortality,2024,56.1,"per 1,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2000,496,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2001,478,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2002,447,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2003,431,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2004,431,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2005,434,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2006,453,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2007,448,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2008,457,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2009,471,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2010,497,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2011,501,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2012,506,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2013,500,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2014,490,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2015,470,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2016,460,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2017,443,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2018,435,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2019,416,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2020,398,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2021,397,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2022,362,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.STA.MMRT,Maternal mortality ratio,2023,349,"per 100,000 live births",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2000,51,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2001,61,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2002,69,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2003,76,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2004,82,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2005,86,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2006,90,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2007,91,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2008,91,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2009,90,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2010,86,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2011,81,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2012,76,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2013,72,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2014,66,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2015,62,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2016,58,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2017,54,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2018,51,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2019,49,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2020,48,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2021,47,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2022,47,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2023,47,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.TBS.INCD,Tuberculosis incidence,2024,48,"per 100,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2000,2.6,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2001,2.3,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2002,2.1,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.9,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.7,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.6,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.4,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.4,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.3,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.2,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.1,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.81,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.69,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.62,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.59,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.56,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.52,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.56,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.47,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.45,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.42,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.42,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.4,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.39,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.37,"per 1,000 uninfected population",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2002,0.92,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2003,0.81,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2004,0.78,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2005,0.7,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2006,0.84,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2007,0.64,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2008,0.62,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2009,0.63,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2010,0.57,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2011,0.56,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2012,0.63,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2013,0.62,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2014,0.61,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2015,0.64,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2016,0.65,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2017,0.64,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2018,0.63,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2019,0.56,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2020,0.37,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2021,0.41,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.BEDS.ZS,Hospital beds,2022,0.33,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2001,0.057,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2004,0.043,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2007,0.047,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2008,0.055,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2010,0.0506,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2015,0.047,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2016,0.044,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2017,0.072,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2018,0.074,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2019,0.074,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2020,0.079,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2021,0.057,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.MED.PHYS.ZS,Physicians,2022,0.08,"per 1,000 people",World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.33427,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.4422195,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.44502354,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.44513917,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.48131895,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.98242044,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.30967808,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.67734432,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.74071932,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.92726755,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.33284378,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.38927078,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.64366484,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,4.78670263,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.90473413,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.24738503,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.58550072,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.50210476,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.16073656,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.91268635,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.18928432,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.6165967,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,6.24094057,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.10829544,% of GDP,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2000,8.03359662210635,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2001,8.26404186167869,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2002,8.49612982372265,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2003,8.7296739646634,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2004,8.96468393915561,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2005,9.61445795262473,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2006,10.2925202802465,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2007,10.9986369472506,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2008,11.7327806563873,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2009,12.493855912589,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2010,13.2824677060048,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2011,14.1028173218821,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2012,14.9528006713975,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2013,15.8290583040509,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2014,16.7317561082878,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2015,17.6606158910418,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2016,18.6162879264339,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2017,19.5982705218929,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2018,20.6062840876452,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2019,21.6400439153227,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2020,22.6992561746885,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2021,23.7836212231427,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2022,24.8925910881783,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2023,25.0297462105085,% of population,World Bank WDI
+TG,TGO,768,Togo,SH.STA.BASS.ZS,Basic sanitation access,2024,25.1681056691569,% of population,World Bank WDI

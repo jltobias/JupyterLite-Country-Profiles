@@ -1,0 +1,306 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2000,8606326,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2001,8752736,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2002,8900355,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2003,9050700,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2004,9204287,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2005,9360754,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2006,9521689,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2007,9685960,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2008,9850858,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2009,10016275,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2010,10182345,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2011,10348929,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2012,10515807,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2013,10682608,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2014,10848888,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2015,11014705,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2016,11180020,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2017,11344587,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2018,11508368,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2019,11671386,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2020,11816299,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2021,11937360,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2022,12077154,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2023,12244159,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2024,12413315,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.TOTL,Population,2025,12581843,people,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.0343620514934,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2001,37.7297453047824,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2002,37.4157358096539,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2003,37.0902140165954,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2004,36.7296530806598,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2005,36.3444139406085,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2006,35.9507436128191,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2007,35.5628474391205,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2008,35.1824092471138,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2009,34.8074291686566,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2010,34.4364485783972,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2011,34.0647761715246,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2012,33.6999861256487,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2013,33.3429034063079,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2014,32.9798900597052,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2015,32.6203561511634,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2016,32.2772200889274,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2017,31.9477327844666,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2018,31.6221465980233,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2019,31.2971112127176,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2020,31.0202276101753,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2021,30.7897110747146,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2022,30.4985263912342,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2023,30.1423997294384,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2024,29.7865638630777,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.0014.TO.ZS,Ages 0–14,2025,29.4403184589221,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.25496624546678,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.34946444174713,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.38843645065638,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.38118598561437,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.37593544051459,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.37399580065857,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.37477121968592,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.38086082230676,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.39546937918856,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.41918999731986,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.45220182580732,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.49154893226149,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.53104008089916,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.55753826956574,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.56754270264645,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.57956840423779,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.60108593728302,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.62693883757342,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.65831749558234,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.69637597867023,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2020,5.65359738892874,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2021,5.5207644538141,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2022,5.47908058471391,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2023,5.55046673477261,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2024,5.64147449734418,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.POP.65UP.TO.ZS,Ages 65+,2025,5.74004562527309,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2000,61.8587201575591,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2001,62.3374810379005,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2002,62.8187632085055,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2003,63.2918711090474,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2004,63.7564671612252,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2005,64.2133062205259,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2006,64.6631431424362,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2007,65.1067327824433,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2008,65.5448299960338,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2009,65.9781896386949,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2010,66.4075665659133,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2011,66.833715633176,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2012,67.2581444827699,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2013,67.6697055519889,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2014,68.037425413,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2015,68.3958051297665,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2016,68.7446327876947,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2017,69.0838016274736,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2018,69.4133879813999,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2019,69.7334986708387,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2020,70.0442635528254,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2021,70.3450412826165,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2022,70.6352598708131,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2023,70.9151414044538,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2024,71.2361453773988,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.URB.TOTL.IN.ZS,Urban population,2025,71.5631037265869,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2000,62.057,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2001,62.538,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.068,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2003,63.455,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2004,63.819,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2005,64.182,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2006,64.529,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2007,64.939,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2008,65.299,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2009,65.656,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2010,66.003,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2011,66.282,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2012,66.586,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2013,66.777,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2014,66.97,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2015,67.205,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2016,67.392,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2017,67.536,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2018,67.699,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2019,67.82,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2020,62.906,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.427,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2022,67.434,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2023,68.581,years,World Bank WDI
+BO,BOL,068,Bolivia,SP.DYN.LE00.IN,Life expectancy at birth,2024,68.739,years,World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2000,70.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2001,66.3,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2002,62.1,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2003,58.2,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2004,54.5,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2005,51,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2006,47.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2007,44.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2008,41.8,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2009,39.1,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2010,36.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2011,34.4,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2012,32.3,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2013,30.3,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2014,28.4,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2015,26.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2016,25,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2017,23.4,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2018,22,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2019,20.6,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2020,19.3,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2021,18.2,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2022,17.3,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2023,16.4,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.DYN.MORT,Under-five mortality,2024,15.7,"per 1,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2000,287,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2001,276,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2002,262,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2003,256,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2004,251,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2005,242,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2006,236,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2007,224,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2008,214,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2009,205,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2010,196,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2011,187,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2012,180,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2013,175,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2014,171,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2015,166,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2016,162,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2017,160,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2018,157,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2019,156,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2020,218,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2021,270,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2022,164,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.MMRT,Maternal mortality ratio,2023,146,"per 100,000 live births",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2000,402,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2001,382,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2002,362,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2003,342,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2004,321,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2005,300,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2006,279,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2007,257,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2008,235,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2009,214,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2010,195,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2011,177,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2012,161,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2013,147,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2014,134,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2015,123,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2016,113,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2017,104,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2018,98,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2019,95,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2020,94,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2021,96,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2022,99,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2023,105,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.TBS.INCD,Tuberculosis incidence,2024,114,"per 100,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.23,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.22,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.21,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.21,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.2,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.2,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.2,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.19,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.19,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.19,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.18,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.18,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.17,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.17,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.17,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.17,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.17,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.16,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.16,"per 1,000 uninfected population",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2005,1.06,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2006,1.09,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2007,1.09,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2008,1.08,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2009,1.05,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2010,1.06,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2011,1.04,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2012,1.07,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2013,1.09,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2014,1.12,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2015,1.18,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2016,1.23,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2017,1.26,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2018,1.26,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2019,1.28,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2020,1.37,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2021,1.37,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2022,1.39,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.BEDS.ZS,Hospital beds,2023,1.49,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2001,1.18,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2007,0.327,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2010,0.433,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2011,0.461,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2016,1.569,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2017,1.016,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2019,1.088,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2020,0.961,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.MED.PHYS.ZS,Physicians,2021,1.284,"per 1,000 people",World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.39554119,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.82522202,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.89645052,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.19709635,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.86315727,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.07408142,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.66087532,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.6968894,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.60677242,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,5.17444515,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,5.20230532,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.17306805,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.2539444,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.57465124,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.89613628,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.55064964,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.83333063,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.4901948,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.60399437,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.88792992,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.0225811,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,8.16016769,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.15933084,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.91864729,% of GDP,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2000,34.9158555656195,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2001,36.1069276710251,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2002,37.2788771085079,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2003,38.442320447364,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2004,39.6007187610011,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2005,40.7534588124944,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2006,41.9015542609366,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2007,43.4810447232478,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2008,45.0792272443347,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2009,46.6950103282874,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2010,48.3285858519966,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2011,49.9801309822713,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2012,51.6491998600636,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2013,53.3191514172046,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2014,54.9966309177459,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2015,56.6920160774471,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2016,58.4055072099322,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2017,60.1364043539165,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2018,61.8863758501478,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2019,63.6552770936558,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2020,65.4426819747995,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2021,67.2484529429256,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2022,69.0727323107113,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2023,70.4335419312464,% of population,World Bank WDI
+BO,BOL,068,Bolivia,SH.STA.BASS.ZS,Basic sanitation access,2024,71.5839204142996,% of population,World Bank WDI

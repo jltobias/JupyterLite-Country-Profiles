@@ -1,0 +1,324 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2000,10805808,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2001,10862132,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2002,10902022,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2003,10928070,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2004,10955141,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2005,10987314,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2006,11020362,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2007,11048473,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2008,11077841,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2009,11107017,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2010,11121341,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2011,11104899,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2012,11045011,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2013,10965211,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2014,10892413,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2015,10820883,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2016,10775971,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2017,10754679,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2018,10732882,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2019,10721582,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2020,10698599,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2021,10570130,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2022,10437805,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2023,10407351,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2024,10405134,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.TOTL,Population,2025,10413962,people,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2000,15.8227232953726,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2001,15.7373214929388,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2002,15.6210964349833,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2003,15.4178822291143,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2004,15.1961949201386,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2005,14.9986839030069,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2006,14.8285507666118,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2007,14.6936965226357,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2008,14.6347813714919,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2009,14.633956630986,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2010,14.6332295699558,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.64750133531,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.6705906498264,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.6602330759572,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.5872735902825,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.4843972117852,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.4375010208339,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2017,14.4200136634158,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2018,14.3685256429283,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.2956683003259,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2020,14.1702935939493,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2021,14.0226990515013,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2022,13.8482474876302,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2023,13.5868147216194,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2024,13.2194094109899,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.0014.TO.ZS,Ages 0–14,2025,12.8514587384882,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2000,17.0253560470145,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2001,17.2643804550213,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2002,17.5345403019967,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2003,17.8326525756216,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2004,18.1032230996581,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2005,18.324814559179,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2006,18.489341535326,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2007,18.6048300174461,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2008,18.7114015581294,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2009,18.8829939749204,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2010,19.1578896272878,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2011,19.5073861649055,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2012,19.8890960349321,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2013,20.2915184129021,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2014,20.6970672852563,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2015,21.0794802004731,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2016,21.3988876993596,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2017,21.6563374262051,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2018,21.8966337548395,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2019,22.1273853041386,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2020,22.3934327342108,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2021,22.8389533365326,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2022,23.2281742678017,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2023,23.4829980176041,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2024,23.939763430194,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.POP.65UP.TO.ZS,Ages 65+,2025,24.3998585549859,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2000,72.665642910984,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2001,72.8460703788502,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2002,73.0977109642516,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2003,73.432268024093,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2004,73.8267602923728,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2005,74.2617376694311,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2006,74.717750055608,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2007,75.1753473512439,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2008,75.615079456679,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2009,76.0174962722535,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2010,76.3631476983077,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2011,76.6352609929407,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2012,76.8679797449322,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2013,77.0951999650171,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2014,77.3130486275866,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2015,77.5194426317545,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2016,77.7122988766348,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2017,77.8895342613411,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2018,78.0490656849874,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2019,78.1888100466875,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2020,78.3066842455552,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2021,78.3884898647442,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2022,78.5502190980809,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2023,78.7746303842088,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2024,78.9967856500534,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.URB.TOTL.IN.ZS,Urban population,2025,79.2246082848537,% of population,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.8878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.3878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.6414634146341,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.8414634146341,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.0390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.2390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.4390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.4390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.9390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.1878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.3878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.7317073170732,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.6341463414634,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.2853658536585,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.3853658536585,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.0365853658537,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.3878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.2878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.7878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.6390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.2878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.0829268292683,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2022,80.7878048780488,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.7365853658537,years,World Bank WDI
+GR,GRC,300,Greece,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.8390243902439,years,World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2000,6.4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2001,6,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2002,5.6,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2003,5.2,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2004,4.9,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2005,4.6,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2006,4.3,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2007,4.1,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2008,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2009,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2010,3.9,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2011,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2012,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2013,4.1,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2014,4.2,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2015,4.3,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2016,4.3,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2017,4.3,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2018,4.2,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2019,4.1,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2020,4.1,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2021,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2022,4,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2023,3.9,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.DYN.MORT,Under-five mortality,2024,3.8,"per 1,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2000,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2001,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2002,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2003,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2004,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2005,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2006,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2007,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2008,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2009,3,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2010,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2011,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2012,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2013,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2014,4,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2015,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2016,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2017,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2018,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2019,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2020,7,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2021,9,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2022,10,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.STA.MMRT,Maternal mortality ratio,2023,5,"per 100,000 live births",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2000,9.7,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2001,6.8,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2002,7.6,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2003,7.8,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2004,9.5,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2005,8.9,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2006,7.8,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2007,7.7,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2008,7.3,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2009,6.7,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2010,5.4,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2011,5.5,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2012,6.3,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2013,6,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2014,5.8,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2015,5.3,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2016,4.9,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2017,5.2,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2018,4.8,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2019,5.1,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2020,4.4,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2021,2.3,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2022,3.6,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2023,5.6,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.TBS.INCD,Tuberculosis incidence,2024,3.6,"per 100,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2000,4.78,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2001,4.82,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2002,4.75,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2003,4.74,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2004,4.74,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2005,4.78,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2006,4.87,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2007,4.88,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2008,4.84,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2009,4.92,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2010,4.48,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2011,4.47,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2012,4.44,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2013,4.24,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2014,4.24,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2015,4.25,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2016,4.2,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2017,4.21,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2018,4.2,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2019,4.15,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2020,4.2,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2021,4.23,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.BEDS.ZS,Hospital beds,2022,4.27,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2000,4.382,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2001,4.422,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2002,4.623,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2003,4.783,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2004,4.928,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2005,5.059,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2006,5.41,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2007,5.632,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2008,5.71,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2009,5.791,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2010,5.756,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2011,5.774,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2012,5.778,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2013,5.811,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2014,5.867,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2015,5.902,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2016,6.122,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2017,6.067,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2018,6.105,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2019,6.163,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2020,6.186,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2021,6.366,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.MED.PHYS.ZS,Physicians,2022,6.576,"per 1,000 people",World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.51388931,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.24545956,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.46998692,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.68253994,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.30002213,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.76117897,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.39596939,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.52304935,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.948102,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.53581333,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.61952496,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.18577003,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.04327774,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.52183914,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,7.94358587,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.26719952,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.45097542,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.11336899,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.07267761,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.11709499,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.38074493,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.03178692,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.44938278,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.39367008,% of GDP,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2000,97.8758799190344,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2001,97.9452945342735,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2002,98.0197252313027,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2003,98.0930878671239,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2004,98.1654410547609,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2005,98.2367240021803,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2006,98.3069816511148,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2007,98.37623995926,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2008,98.444518449364,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2009,98.5117822479045,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2010,98.5780776451811,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2011,98.6434297836442,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2012,98.7078706841622,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2013,98.7713762312749,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2014,98.8339628930007,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2015,98.8956496305224,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2016,98.9564489293753,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2017,98.9831881851134,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2018,98.9867526034177,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2019,98.9902600193741,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2020,98.9937448356397,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2021,98.9971863349773,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2022,99.0005834270921,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2023,99.0039477070011,% of population,World Bank WDI
+GR,GRC,300,Greece,SH.STA.BASS.ZS,Basic sanitation access,2024,99.0072631280035,% of population,World Bank WDI

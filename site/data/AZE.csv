@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2000,8048600,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2001,8111200,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2002,8171950,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2003,8234100,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2004,8306500,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2005,8391850,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2006,8484550,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2007,8581300,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2008,8763400,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2009,8947243,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2010,9054332,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2011,9173082,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2012,9295784,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2013,9416801,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2014,9535079,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2015,9649341,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2016,9757812,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2017,9854033,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2018,9939771,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2019,10024283,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2020,10093121,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2021,10137750,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2022,10141756,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2023,10153958,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2024,10202830,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.TOTL,Population,2025,10246996,people,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2000,30.3347653586752,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2001,29.2144516137476,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2002,28.0689530140251,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2003,26.9529601108501,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2004,25.9803914639958,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.1393469165947,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2006,24.3857460012076,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2007,23.7520844161423,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2008,23.1820340272057,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2009,22.6723172785092,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2010,22.3113628018737,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2011,22.1632428169379,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2012,22.2809383842387,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2013,22.6562640559765,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2014,23.0824332493211,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2015,23.4529342704953,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.7644384698353,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.9150145766526,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2018,23.7619094314226,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2019,23.5467769812991,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2020,23.3899641809398,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2021,23.1453170471012,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2022,22.7976026739958,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2023,22.3444393003552,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2024,21.8116344602457,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.0014.TO.ZS,Ages 0–14,2025,21.2004793746471,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2000,5.53451830632131,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2001,5.78604312856253,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.04989098481306,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.29424572021051,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.46555531919555,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.5616695016824,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.58699884518871,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.5061421994455,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.32768505626164,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.09540702445719,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.88788457841308,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.74281423702079,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.67836231395076,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.68448285422061,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.71573681116396,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.79496249814157,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.94640301373228,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2017,6.14013559399226,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2018,6.3688767423245,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2019,6.62764113456588,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.88336854345971,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.14668283701474,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.52651403008595,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.01054873196477,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.5557671289167,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.POP.65UP.TO.ZS,Ages 65+,2025,9.16837192948103,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2000,51.1320838928223,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2001,51.1584815979004,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2002,51.2144165039062,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2003,51.7257995605469,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2004,52.2831993103027,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2005,52.5028533935547,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2006,52.6540145874023,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2007,52.8281555175781,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2008,53.063304901123,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2009,53.1358125434574,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2010,53.2848367714869,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2011,53.5085461893249,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2012,53.8076442276208,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2013,54.1821087431318,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2014,54.6319175926151,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2015,55.1570486328276,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2016,55.7574797205266,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2017,56.4331887124691,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2018,57.1841534654123,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2019,58.1308191977779,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2020,58.2934691761937,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2021,58.3659969744818,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2022,58.4382815854684,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2023,58.5075350483702,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2024,58.573795837717,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.URB.TOTL.IN.ZS,Urban population,2025,58.6371024281175,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2000,65.377,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2001,66.043,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2002,66.769,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2003,67.036,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2004,67.488,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2005,67.71,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2006,68.489,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2007,68.659,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2008,69.355,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.874,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2010,70.309,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.565,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2012,71.08,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2013,71.485,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2014,71.93,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2015,72.349,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2016,72.568,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2017,72.694,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2018,73.016,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2019,73.29,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.312,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2021,70.999,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2022,74.125,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2023,74.429,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SP.DYN.LE00.IN,Life expectancy at birth,2024,74.576,years,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2000,74.3,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2001,69.3,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2002,64.4,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2003,59.9,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2004,55.8,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2005,52.1,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2006,48.7,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2007,45.7,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2008,42.9,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2009,40.2,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2010,37.8,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2011,35.5,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2012,33.4,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2013,31.4,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2014,29.6,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2015,27.9,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2016,26.5,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2017,25.1,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2018,23.8,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2019,22.7,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2020,21.5,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2021,20.5,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2022,19.6,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2023,18.7,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.DYN.MORT,Under-five mortality,2024,17.9,"per 1,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2000,46,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2001,45,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2002,40,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2003,41,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2004,40,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2005,40,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2006,33,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2007,33,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2008,30,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2009,29,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2010,28,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2011,27,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2012,28,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2013,24,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2014,23,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2015,21,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2016,22,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2017,22,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2018,21,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2019,21,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2020,21,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2021,55,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2022,32,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.MMRT,Maternal mortality ratio,2023,18,"per 100,000 live births",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2000,183,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2001,176,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2002,189,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2003,145,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2004,208,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2005,237,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2006,200,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2007,175,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2008,219,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2009,249,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2010,183,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2011,206,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2012,134,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2013,115,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2014,107,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2015,95,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2016,86,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2017,84,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2018,78,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2019,73,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2020,69,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2021,67,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2022,67,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2023,66,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.TBS.INCD,Tuberculosis incidence,2024,64,"per 100,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.11,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.11,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.11,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2000,7.64,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2001,7.48,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2002,7.36,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2003,7.23,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2004,7.19,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2005,7.15,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2006,7,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2007,6.87,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2008,6.75,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2009,6.63,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2010,4.5,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2011,4.12,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2012,4.15,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2013,4.18,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2014,4.33,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2015,4.13,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2016,4.12,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2017,3.98,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2018,3.95,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2019,3.94,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2020,4.35,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2021,4.35,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2022,3.8,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.BEDS.ZS,Hospital beds,2023,3.68,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2000,3.552,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2001,3.525,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2002,3.541,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2003,3.534,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2004,3.54,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2005,3.557,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2006,3.532,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2007,3.669,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2008,3.635,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2009,3.626,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2010,3.617,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2011,3.397,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2012,3.449,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2013,3.413,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2014,3.401,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2015,3.328,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2016,3.262,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2017,3.197,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2018,3.236,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2019,3.148,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2020,3.125,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2021,3.123,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.MED.PHYS.ZS,Physicians,2022,3.185,"per 1,000 people",World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.94891715,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.774194,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.73097301,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.72699213,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.65944242,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.22960997,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.07059145,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,1.99422264,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.04814458,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.76541352,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.64634848,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.59547186,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.15682149,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.22551084,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.58703041,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.34131384,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.42241955,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.07396507,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.83661342,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,4.18188763,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.84817696,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.68526697,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.41549611,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.27113533,% of GDP,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2000,68.3537161993918,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2001,69.4110838151646,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2002,70.4645166968746,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2003,71.514349403103,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2004,72.5604073968308,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2005,73.9007809135916,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2006,75.2446071207106,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2007,76.5920244999871,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2008,77.9427910031062,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2009,79.2970479678594,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2010,80.6565618814243,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2011,82.0209823776921,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2012,83.3900771954371,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2013,84.7637227824749,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2014,86.1415854877427,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2015,87.5234598194959,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2016,88.9091129023182,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2017,90.2983404004094,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2018,91.6909287439115,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2019,93.0865984611418,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2020,94.4852164889199,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2021,95.8663117734363,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2022,96.9106527966691,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2023,97.9482163589564,% of population,World Bank WDI
+AZ,AZE,031,Azerbaijan,SH.STA.BASS.ZS,Basic sanitation access,2024,98.9785069136854,% of population,World Bank WDI

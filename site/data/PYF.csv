@@ -1,0 +1,186 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2000,240337,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2001,244097,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2002,247775,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2003,251637,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2004,255654,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2005,259507,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2006,263223,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2007,266438,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2008,268379,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2009,269481,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2010,270580,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2011,271727,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2012,273084,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2013,274728,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2014,276387,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2015,277866,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2016,279178,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2017,280087,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2018,279815,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2019,279034,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2020,279209,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2021,279792,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2022,280378,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2023,281118,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2024,281807,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.TOTL,Population,2025,282465,people,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2000,32.0780820264878,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2001,31.3098249674823,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2002,30.539742629921,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2003,29.8374245440853,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2004,29.2072488597871,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2005,28.5819430341822,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2006,27.9627920052579,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2007,27.3778515076678,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2008,26.8234474381379,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2009,26.3300078112969,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.9156256929559,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.5681253611161,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.2635183011789,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2013,24.9328880436068,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2014,24.5526660937995,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2015,24.1468909474351,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2016,23.720572037503,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2017,23.2510313778065,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2018,22.5843457564002,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2019,21.8328623624045,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2020,21.3067988496073,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.8571009893063,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.3140046651306,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2023,19.7333153100917,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.1014046872588,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.0014.TO.ZS,Ages 0–14,2025,18.4527286566477,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.2165792200119,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.36854125912801,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.52788915772544,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.71055528400037,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.9072183498009,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.12280039228304,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.35040630947903,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.57015140482964,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.78864218139273,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.00486489796145,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.21294995934659,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.41342229517126,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.61226328210968,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.83040467372214,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.0737641897698,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.31521668718015,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.55684107780892,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.87488865047048,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2018,8.30422188906619,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2019,8.77511123216388,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2020,9.20636512433338,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2021,9.65288500028593,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2022,10.1726954325946,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2023,10.7255481229446,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2024,11.324082304702,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.POP.65UP.TO.ZS,Ages 65+,2025,11.9487370116652,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2000,55.954253994428,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2001,55.8931875849702,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2002,55.8631794440685,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2003,55.9283550220738,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2004,56.2729949941787,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2005,56.8472850820701,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2006,57.5825834325129,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2007,58.4102481922721,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2008,59.2616375081129,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2009,60.0681095268001,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2010,60.7610223950988,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2011,61.2717342597741,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2012,61.5286539604592,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2013,61.6130486661995,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2014,61.6824807401268,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2015,61.7374742154907,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2016,61.7744381369651,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2017,61.7896941062846,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2018,61.7888025236875,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2019,61.7824142427508,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2020,61.7673100921,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2021,61.7399813226008,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2022,61.6913806937112,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2023,61.6967135028569,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2024,61.7191984724331,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.URB.TOTL.IN.ZS,Urban population,2025,61.7583766473831,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2000,79,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.316,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.544,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.71,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.829,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.951,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.1,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.328,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.587,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.867,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.141,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.434,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.695,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.935,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.151,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.339,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.555,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.774,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.985,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2019,83.195,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.459,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2021,79.571,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2022,83.859,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2023,84.07,years,World Bank WDI
+PF,PYF,258,French Polynesia,SP.DYN.LE00.IN,Life expectancy at birth,2024,84.192,years,World Bank WDI
+PF,PYF,258,French Polynesia,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2000,62,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2001,60,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2002,61,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2003,45,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2004,53,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2005,52,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2006,54,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2007,47,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2008,35,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2009,36,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2010,27,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2011,41,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2012,31,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2013,32,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2014,33,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2015,27,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2016,31,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2017,29,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2018,30,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2019,27,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2020,35,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2021,19,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2022,30,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2023,19,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.TBS.INCD,Tuberculosis incidence,2024,24,"per 100,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+PF,PYF,258,French Polynesia,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.MED.PHYS.ZS,Physicians,2000,1.697,"per 1,000 people",World Bank WDI
+PF,PYF,258,French Polynesia,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2000,97.7746162663413,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2001,97.763585986455,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2002,97.7525557065687,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2003,97.7415254266824,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2004,97.7304951467961,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2005,97.7194648669098,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2006,97.7084345870236,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2007,97.6974043071373,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2008,97.686374027251,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2009,97.6753437473647,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2010,97.6643134674784,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2011,97.6532831875921,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2012,97.6422529077059,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2013,97.6312226278196,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2014,97.6201923479333,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2015,97.609162068047,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2016,97.5981317881607,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2017,97.5871015082744,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2018,97.5760712283881,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2019,97.5650409485018,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2020,97.5540106686156,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2021,97.5429803887293,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2022,97.531950108843,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2023,97.5209198289567,% of population,World Bank WDI
+PF,PYF,258,French Polynesia,SH.STA.BASS.ZS,Basic sanitation access,2024,97.5098895490704,% of population,World Bank WDI

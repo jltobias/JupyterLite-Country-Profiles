@@ -1,0 +1,318 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2000,30685730,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2001,31020855,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2002,31359199,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2003,31642461,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2004,31938807,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2005,32242732,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2006,32571193,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2007,32888886,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2008,33247298,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2009,33630069,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2010,34005902,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2011,34339221,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2012,34713395,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2013,35080992,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2014,35434066,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2015,35704498,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2016,36110803,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2017,36545075,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2018,37072620,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2019,37618495,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2020,38028638,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2021,38239864,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2022,38950132,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2023,40049088,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2024,41262329,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.TOTL,Population,2025,41651653,people,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2000,19.206853999425,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.9068718397766,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.6192975219813,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.3367323688591,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.0338628799296,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.7072452727055,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2006,17.3943580562524,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2007,17.1350178697098,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2008,16.9248874819745,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2009,16.7366419048712,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.5629523390842,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2011,16.4219828983574,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2012,16.327506299947,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2013,16.2714380359575,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2014,16.2409277800845,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.2326789820677,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.2216897081515,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.1718572232365,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.0849877885792,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2019,15.9834514706633,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.8763047751721,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.7430879139749,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.5479076554421,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.3045433897864,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.1113205709867,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.980307512278,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2000,12.5363093892577,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2001,12.6230053671836,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2002,12.7070290689936,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2003,12.8045900297652,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2004,12.9167916368003,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2005,13.0466474392723,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2006,13.2121185240005,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2007,13.4074353506841,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2008,13.6209286442365,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2009,13.8518496981519,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2010,14.1094023482861,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2011,14.4296808152056,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2012,14.8206990584527,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2013,15.2286887935879,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2014,15.6232441846315,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2015,16.0101997556659,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2016,16.3881021891164,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2017,16.7582136912329,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2018,17.1296813071885,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2019,17.5318595224519,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2020,17.9854084818723,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2021,18.4822592321013,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2022,18.9407471303288,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2023,19.3581192161771,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2024,19.7995907648324,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.2603673865917,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2000,78.6292995508947,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2001,78.8414764949736,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2002,79.0990234802234,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2003,79.391380674239,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2004,79.6923063348315,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2005,79.9760615882965,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2006,80.219066099279,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2007,80.4425615136782,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2008,80.6628944916604,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2009,80.8591838893921,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2010,81.0120892252937,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2011,81.1031425434213,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2012,81.1513483248791,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2013,81.183439957458,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2014,81.211183161556,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2015,81.2465670276699,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2016,81.3023011093703,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2017,81.4018945832226,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2018,81.5500341646653,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2019,81.7363672047941,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2020,81.9509888710566,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2021,82.1779279079275,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2022,82.3500897353968,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2023,82.5250564408346,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2024,82.7002565766633,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.URB.TOTL.IN.ZS,Urban population,2025,82.8757020253886,% of population,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2000,79.1668292682927,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.3980487804878,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.5307317073171,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.7151219512195,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.9921951219512,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.1126829268293,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.5436585365854,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2007,80.5436585365854,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.7246341463415,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.0660975609756,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.3221951219512,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.4826829268293,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.6636585365854,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.7448780487805,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.7843902439025,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.8258536585366,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.94,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.8078048780488,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.8036585365854,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.1585365853659,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.53,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.4514634146342,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.0948780487805,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.6263414634146,years,World Bank WDI
+CA,CAN,124,Canada,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.1080487804878,years,World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2000,6.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2001,6.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2002,6.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2003,6.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2004,6.1,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2005,6.1,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2006,6,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2007,6,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2008,5.9,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2009,5.8,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2010,5.7,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2011,5.6,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2012,5.6,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2013,5.5,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2014,5.4,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2015,5.3,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2016,5.3,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2017,5.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2018,5.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2019,5.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2020,5.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2021,5.2,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2022,5.3,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2023,5.4,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.DYN.MORT,Under-five mortality,2024,5.4,"per 1,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2000,9,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2001,10,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2002,10,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2003,10,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2004,10,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2005,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2006,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2007,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2008,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2009,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2010,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2011,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2012,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2013,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2014,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2015,11,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2016,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2017,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2018,13,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2019,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2020,17,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2021,14,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2022,15,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.STA.MMRT,Maternal mortality ratio,2023,12,"per 100,000 live births",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2000,8,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2001,8,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2002,7.3,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2003,6.9,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2004,6.4,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2005,6.3,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2006,6,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2007,5.8,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2008,5.9,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2009,5.7,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2010,4.9,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2011,5,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2012,5.6,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2013,5.4,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2014,5,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2015,5.1,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2016,5.3,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2017,5.4,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2018,5.3,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2019,5.6,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2020,5.1,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2021,5.4,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2022,5.6,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2023,6.2,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.TBS.INCD,Tuberculosis incidence,2024,6.2,"per 100,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2000,3.75,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2001,3.66,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2002,3.62,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2003,3.48,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2004,3.42,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2005,3.08,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2006,3,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2007,2.95,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2008,2.83,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2009,2.79,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2010,2.77,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2011,2.78,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2012,2.77,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2013,2.7,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2014,2.66,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2015,2.6,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2016,2.58,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2017,2.51,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2018,2.54,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2019,2.51,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2020,2.54,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2021,2.57,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.BEDS.ZS,Hospital beds,2022,2.54,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2001,1.8871,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2002,1.8969,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2004,1.8971,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2006,1.9086,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2008,1.959,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2010,2.0384,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2012,2.3962,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2013,2.4509,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2014,2.4961,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2015,2.5388,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2016,2.3105,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2017,2.6102,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2018,2.411,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2019,2.418,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2020,2.415,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2021,2.444,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2022,2.814,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.MED.PHYS.ZS,Physicians,2023,2.819,"per 1,000 people",World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,8.24808502,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.62476349,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.85665226,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.01086521,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.06623363,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.03529835,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,9.33188725,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.4346962,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.59427929,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.70402527,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.70066547,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,10.40518665,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,10.5407114,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.43559265,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,10.28115654,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,10.76397896,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,11.05626965,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.9242115,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,10.92262077,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,11.04823494,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,13.01732922,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,12.38106632,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,11.08119678,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,11.18692875,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,11.3095665,% of GDP,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2000,99.8666796985606,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2001,99.8688346973746,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2002,99.869342983024,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2003,99.8698601366665,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2004,99.8703662409249,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2005,99.8639583203514,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2006,99.8430162755526,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2007,99.7607606816524,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2008,99.6782742849719,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2009,99.5955583039344,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2010,99.5126181540999,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2011,99.4293838454061,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2012,99.3455544247407,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2013,99.2616780948354,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1777500183005,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2015,99.0937780508687,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2016,99.0097526693879,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2017,98.9256763278337,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2018,98.84154412867,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2019,98.7573247700797,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2020,98.6730086081464,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2021,98.5885671606396,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2022,98.5883597851291,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2023,98.5881318805776,% of population,World Bank WDI
+CA,CAN,124,Canada,SH.STA.BASS.ZS,Basic sanitation access,2024,98.5878834990178,% of population,World Bank WDI

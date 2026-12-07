@@ -1,0 +1,146 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2000,45754,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2001,46635,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2002,47335,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2003,48032,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2004,48384,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2005,48359,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2006,48335,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2007,48378,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2008,48547,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2009,48790,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2010,48656,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2011,48542,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2012,48290,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2013,48245,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2014,48427,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2015,48898,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2016,49463,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2017,50179,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2018,50997,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2019,51790,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2020,52561,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2021,53291,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2022,53903,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2023,54398,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2024,54640,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.TOTL,Population,2025,54900,people,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2000,23.7744319737202,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2001,23.6937716262976,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2002,23.5996326905418,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2003,23.4767573038683,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2004,23.2456916749102,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2005,22.8781753703953,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2006,22.496515409633,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2007,22.2284111069852,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2008,22.087508763248,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2009,21.9753137341844,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2010,21.6879975918372,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2011,21.3981724871699,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2012,21.2513775966397,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2013,21.170476081981,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2014,21.1742506264114,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2015,21.0621043697015,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2016,20.9329092836589,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2017,20.9511772784268,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2018,20.9526982011992,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2019,20.8742030998331,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2020,20.7505728656594,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2021,20.6238273921201,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2022,20.4347262594657,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2023,20.1568168733494,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2024,19.9658841686297,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.0014.TO.ZS,Ages 0–14,2025,19.8700034820496,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2000,13.5209416917602,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.4364186851211,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2002,13.3886433040767,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2003,13.3562474300716,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2004,13.2857812255948,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2005,13.338364987955,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2006,13.5243405090083,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2007,13.7774889631555,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.107798259722,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.4467244810625,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2010,14.8621015372798,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2011,15.3054199524346,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2012,15.6869268678131,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2013,16.0844664919894,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2014,16.5310730967922,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2015,16.8959064088273,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2016,17.1386743399465,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2017,17.3078836852895,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2018,17.3942861621664,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2019,17.4879199097248,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2020,17.6860981430595,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2021,17.8358348968105,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2022,17.792671863139,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2023,17.7259725661857,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2024,17.7375247069017,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.POP.65UP.TO.ZS,Ages 65+,2025,17.7816665625028,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2000,35.6986770629883,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2001,35.9342155456543,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2002,35.9365425109863,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2003,36.1276473999023,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2004,36.317985534668,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2005,36.3320579528809,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2006,36.4584197998047,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2007,36.2929878234863,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2008,36.4679222106934,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2009,36.8888092041016,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2010,37.2536926269531,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2011,37.2975959777832,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2012,37.3244972229004,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2013,37.7414817810059,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2014,37.9093894958496,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2015,38.1431503295898,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2016,38.3200225830078,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2017,38.3324699401855,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2018,38.4058837890625,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2019,38.3945655822754,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2020,38.6689987182617,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2021,38.8083763122559,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2022,38.9959824546757,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2023,39.1975270123645,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2024,39.4132325882965,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.URB.TOTL.IN.ZS,Urban population,2025,39.643321785446,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2000,78.4119073170732,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.6017292682927,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.7876585365854,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.9848073170732,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.2049804878049,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.4453463414634,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.6898609756098,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.9238243902439,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.1460804878049,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.3695317073171,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.604956097561,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.8518097560976,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.1060951219512,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.356643902439,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.5912048780488,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.7995975609756,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.962112195122,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.1062926829268,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.2486024390244,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.3912829268293,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.5341926829268,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2021,82.6763219512195,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.8162292682927,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.9521195121951,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.0832463414634,years,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.TBS.INCD,Tuberculosis incidence,,,"per 100,000 people",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+FO,FRO,234,Faroe Islands,SH.XPD.CHEX.GD.ZS,Current health expenditure,,,% of GDP,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2007,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2008,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2009,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2010,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2011,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2012,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2013,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2014,90.8834757181354,% of population,World Bank WDI
+FO,FRO,234,Faroe Islands,SH.STA.BASS.ZS,Basic sanitation access,2015,90.8834757181354,% of population,World Bank WDI

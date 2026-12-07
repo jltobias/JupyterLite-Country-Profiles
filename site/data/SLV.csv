@@ -1,0 +1,299 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2000,5943366,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2001,5968060,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2002,5986631,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2003,5998599,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2004,6004671,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2005,6005578,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2006,6002319,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2007,6009824,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2008,6029297,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2009,6048279,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2010,6068249,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2011,6090127,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2012,6113975,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2013,6138839,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2014,6162955,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2015,6183676,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2016,6200800,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2017,6213533,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2018,6219807,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2019,6222318,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2020,6234673,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2021,6255782,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2022,6280319,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2023,6309624,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2024,6338193,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.TOTL,Population,2025,6365503,people,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2000,37.0934837262252,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2001,36.709315925108,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2002,36.307051186807,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2003,35.8682448908691,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2004,35.4070772570221,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2005,34.9312451633502,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2006,34.4481079356072,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2007,33.9364485601867,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2008,33.3505492722078,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2009,32.6953749984086,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2010,32.003487991059,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2011,31.2984113467584,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2012,30.5907040836771,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2013,29.8840301887702,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2014,29.2039695243597,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.5774166873057,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2016,27.9984943876995,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2017,27.4802252212851,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2018,27.0434896899944,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2019,26.6748281488368,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2020,26.3333356590365,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2021,25.9958408074195,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2022,25.617058623933,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2023,25.2103928855349,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2024,24.8061237642969,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.3842866777378,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.66835628160877,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.93639474133973,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2002,5.21416847089527,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2003,5.50501921407142,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.81040992920345,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.1311922125724,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.46564215716941,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.63861315750568,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2008,6.65049396724809,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2009,6.67535343524993,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2010,6.71912056351671,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2011,6.78140209555564,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.85510653870845,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.93865729334162,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2014,7.03019087434518,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2015,7.13082257779818,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2016,7.2450899275166,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.37013810257883,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.49958097577779,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.62636268560709,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2020,7.70973010856142,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2021,7.76244342933013,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2022,7.86163091397109,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2023,8.00031824400313,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2024,8.14861585944133,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.POP.65UP.TO.ZS,Ages 65+,2025,8.30913126582456,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2000,56.5638569810457,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2001,57.4526760394716,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2002,58.3486233966841,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2003,59.2468576589718,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2004,60.1425374326239,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2005,61.0308213239291,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2006,61.9068679391763,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2007,62.7676878093683,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2008,63.6372503452723,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2009,64.5299047495248,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2010,65.4327927543162,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2011,66.334413642034,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2012,67.2232666950659,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2013,68.0878511957995,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2014,68.9166664266223,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2015,69.6982116699219,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2016,70.3990173339844,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2017,71.0856704711914,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2018,71.7577209472656,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2019,72.4148941040039,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2020,73.0570220947266,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2021,73.6838531494141,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2022,74.1465021298679,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2023,74.6080675149903,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2024,75.0674905102199,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.URB.TOTL.IN.ZS,Urban population,2025,75.5237123209951,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2000,67.711,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.965,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2002,68.526,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.792,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2004,69.295,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2005,69.336,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2006,69.612,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2007,69.82,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2008,70.138,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2009,70.359,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2010,70.909,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2011,71.192,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2012,71.42,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2013,71.225,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2014,71.144,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.952,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2016,70.908,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.007,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2018,71.384,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2019,71.725,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2020,70.244,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2021,69.941,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.969,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.099,years,World Bank WDI
+SV,SLV,222,El Salvador,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.302,years,World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2000,32.2,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2001,30.3,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2002,28.6,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2003,26.9,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2004,25.4,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2005,24,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2006,22.7,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2007,21.5,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2008,20.4,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2009,19.4,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2010,18.4,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2011,17.6,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2012,16.7,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2013,16,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2014,15.3,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2015,14.6,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2016,13.9,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2017,13.3,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2018,12.7,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2019,12.2,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2020,11.7,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2021,11.2,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2022,10.8,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2023,10.4,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.DYN.MORT,Under-five mortality,2024,10,"per 1,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2000,48,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2001,45,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2002,40,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2003,38,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2004,35,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2005,34,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2006,33,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2007,33,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2008,33,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2009,35,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2010,34,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2011,35,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2012,36,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2013,39,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2014,41,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2015,43,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2016,43,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2017,44,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2018,43,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2019,40,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2020,48,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2021,58,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2022,39,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.MMRT,Maternal mortality ratio,2023,39,"per 100,000 live births",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2000,58,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2001,53,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2002,52,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2003,43,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2004,41,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2005,50,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2006,44,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2007,43,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2008,43,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2009,40,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2010,39,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2011,43,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2012,46,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2013,48,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2014,48,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2015,53,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2016,65,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2017,77,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2018,76,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2019,63,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2020,42,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2021,39,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2022,51,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2023,86,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.TBS.INCD,Tuberculosis incidence,2024,116,"per 100,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.43,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.42,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.39,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.36,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.33,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.29,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.24,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.2,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.16,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.13,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.11,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.11,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.11,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.12,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.12,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.13,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.13,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.14,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.14,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.15,"per 1,000 uninfected population",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2011,1.05,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2012,1.09,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2013,1.09,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2014,1.38,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2015,1.04,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2016,1.08,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2017,1.07,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2018,1.08,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2019,1.07,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2020,1.09,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2021,1.17,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2022,1.2,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.BEDS.ZS,Hospital beds,2023,1.21,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2002,1.326,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2005,1.724,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2008,1.914,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2016,1.5662,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2018,2.963,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2021,2.94,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2022,1.566,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.MED.PHYS.ZS,Physicians,2023,1.616,"per 1,000 people",World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.84342813,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.88604879,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.88565731,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.77182293,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.1302166,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.20057869,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.69338894,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.47836304,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,8.49585915,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.83749676,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,8.90416241,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.87645435,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.60625362,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,9.05235958,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.5989418,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.75833225,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.71456337,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.42286873,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.322752,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.80846119,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,8.95105076,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.12668991,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.82036304,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,9.28738594,% of GDP,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2000,80.6037786224969,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2001,80.6919918345083,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2002,80.7798862617498,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2003,81.1318629459244,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2004,81.4794904202867,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2005,81.8222708575253,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2006,82.160813551355,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2007,82.5029332594397,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2008,82.8897095830639,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2009,83.2704470759254,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2010,83.6456953805782,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2011,84.015819833389,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2012,84.3807461910215,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2013,84.7403911391232,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2014,85.0952739178549,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2015,85.445452477435,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2016,85.789208776824,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2017,86.1264645689972,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2018,86.456582332616,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2019,86.7364561760088,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2020,87.0096574927862,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2021,87.2765374387919,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2022,87.5371472547157,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2023,87.7919676704677,% of population,World Bank WDI
+SV,SLV,222,El Salvador,SH.STA.BASS.ZS,Basic sanitation access,2024,88.0411163426053,% of population,World Bank WDI

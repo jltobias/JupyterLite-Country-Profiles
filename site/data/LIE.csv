@@ -1,0 +1,172 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2000,32645,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2001,33194,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2002,33694,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2003,34079,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2004,34447,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2005,34753,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2006,35037,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2007,35262,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2008,35473,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2009,35742,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2010,36022,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2011,36312,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2012,36657,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2013,36984,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2014,37248,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2015,37494,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2016,37716,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2017,37962,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2018,38246,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2019,38563,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2020,38901,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2021,39182,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2022,39493,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2023,39846,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2024,40450,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.TOTL,Population,2025,41024,people,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.4247878476731,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.3127018299246,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.2233088834556,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.0167351732237,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2004,17.7719295694782,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.5105576454649,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2006,17.2006118568712,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2007,16.8951910520638,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2008,16.5996586115931,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2009,16.3731556401713,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2010,16.1076155950942,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.8411337349564,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2012,15.5920809935648,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2013,15.2912489840152,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2014,15.1173898419105,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.9679144385027,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.84647082281,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2017,14.7395675090157,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2018,14.6688172889046,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2019,14.6488033298647,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2020,14.5755410529574,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2021,14.4939043130827,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2022,14.4072538596536,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2023,14.3466841759685,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2024,14.2626034612491,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.0014.TO.ZS,Ages 0–14,2025,14.2269736842105,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2000,10.4339685319965,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2001,10.5086114101184,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2002,10.7046010224494,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2003,10.9277745155608,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2004,11.160707794757,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2005,11.4613510903561,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2006,11.8325685122443,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2007,12.2537330380969,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2008,12.7583336860073,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2009,13.332586723409,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.8311318527161,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2011,14.2612939246474,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2012,14.7654766296403,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2013,15.3657545380656,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2014,15.9031281533804,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2015,16.370320855615,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2016,16.864282865878,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2017,17.3749356019075,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2018,17.855409995148,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2019,18.2791363163372,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2020,18.6550416591431,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2021,19.0797561725233,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2022,19.6263702724012,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2023,20.1626344764887,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.7261098570354,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.POP.65UP.TO.ZS,Ages 65+,2025,21.3753488835726,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2000,14.9899997711182,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2001,14.8957603808328,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2002,14.8086674998164,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2003,14.7291064332791,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2004,14.6574624864307,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2005,14.594120964481,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2006,14.5394671726401,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2007,14.4938864161177,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2008,14.4577640001239,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2009,14.4314852298684,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2010,14.4154354105611,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2011,14.4099998474121,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2012,14.4124545370445,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2013,14.4201755971624,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2014,14.4336985145967,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2015,14.4535587761782,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2016,14.4802918687379,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2017,14.5144332791067,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2018,14.5565184941154,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2019,14.6070830005951,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2020,14.6666622853765,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2021,14.6989159370696,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2022,14.6923070071538,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2023,14.6783761234077,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2024,14.657584904886,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.URB.TOTL.IN.ZS,Urban population,2025,14.6298998993293,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.8268292682927,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2001,79.2756097560976,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2002,79.6365853658537,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2003,79.9609756097561,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2004,81.7707317073171,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2005,80.6682926829268,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2006,80.9487804878049,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2007,81.2951219512195,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2008,82.6829268292683,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2009,81.5,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.8414634146342,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2011,81.7926829268293,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2012,82.3829268292683,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2013,82.2609756097561,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.0731707317073,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.6560975609756,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.2585365853659,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2017,83.7463414634147,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2018,83.0414634146342,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2019,84.1609756097561,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.6585365853659,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2021,84.4024390243902,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2022,84.1219512195122,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2023,84.5951219512195,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SP.DYN.LE00.IN,Life expectancy at birth,2024,84.2,years,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.DYN.MORT,Under-five mortality,,,"per 1,000 live births",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.MMRT,Maternal mortality ratio,,,"per 100,000 live births",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.TBS.INCD,Tuberculosis incidence,,,"per 100,000 people",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.HIV.INCD.TL.P3,New HIV infections,,,"per 1,000 uninfected population",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.MED.BEDS.ZS,Hospital beds,,,"per 1,000 people",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.MED.PHYS.ZS,Physicians,,,"per 1,000 people",World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.7494297,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.63615656,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.75139189,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.85200214,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.67968512,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.54688025,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.78483772,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.05532694,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.38460207,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.64409113,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.71460724,% of GDP,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2000,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2001,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2002,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2003,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2004,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2005,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2006,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2007,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2008,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2009,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2010,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2011,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2012,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2013,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2014,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2015,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2016,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2017,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2018,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2019,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2020,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2021,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2022,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2023,99.95,% of population,World Bank WDI
+LI,LIE,438,Liechtenstein,SH.STA.BASS.ZS,Basic sanitation access,2024,99.95,% of population,World Bank WDI

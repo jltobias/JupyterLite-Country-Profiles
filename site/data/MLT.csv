@@ -1,0 +1,324 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2000,390087,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2001,393028,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2002,395969,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2003,398582,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2004,401268,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2005,403834,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2006,405308,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2007,406724,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2008,409379,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2009,412477,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2010,414508,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2011,416268,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2012,420028,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2013,424810,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2014,433481,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2015,444220,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2016,454505,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2017,467106,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2018,483903,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2019,503912,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2020,515490,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2021,518150,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2022,531113,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2023,552747,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2024,568847,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.TOTL,Population,2025,579704,people,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2000,19.7970717313295,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2001,19.3673043525756,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.928185282489,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.4450299037422,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2004,17.9079716892143,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2005,17.3679199747411,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2006,16.8535904653819,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2007,16.3623136819221,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2008,15.9164520525385,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2009,15.5360870923931,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2010,15.1987280270578,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2011,14.903497998839,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.6722830310084,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.4818853898624,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.3422837868785,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.2302864957004,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.1552576608555,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2017,14.0299528213677,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2018,13.7973305541654,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2019,13.5549402746543,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2020,13.3328123055191,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2021,13.2261838583537,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2022,13.2114837028959,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2023,13.1518361740932,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2024,13.0305018281824,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.0014.TO.ZS,Ages 0–14,2025,12.8992216793025,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2000,12.155565836032,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2001,12.4043998713953,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2002,12.6888571361645,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2003,12.9668211152387,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2004,13.2405869071745,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2005,13.4790398227037,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2006,13.6329008351095,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2007,13.7097267115136,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2008,13.8815759638541,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.3886148702039,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2010,15.096989119852,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2011,15.8139408918619,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.5765962159862,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2013,17.3519818416277,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.9435630039737,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2015,18.3273199612118,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2016,18.6555640731084,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.8131074315696,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2018,18.7496839900321,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2019,18.5815714000859,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2020,18.4997679496494,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2021,18.7721036316463,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2022,19.2843700775476,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2023,19.800039778143,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2024,20.2123026573043,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.POP.65UP.TO.ZS,Ages 65+,2025,20.5407907884966,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2000,93.278338811526,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2001,93.3621924014528,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2002,93.4431095912187,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2003,93.5241031580205,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2004,93.6081858790552,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2005,93.6985189936163,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2006,93.7986874969541,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2007,93.9118231189546,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2008,94.0294765354989,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2009,94.1423744490362,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2010,94.2412435620154,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2011,94.3155916422812,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2012,94.3626256493653,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2013,94.3906567856206,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2014,94.412512773898,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2015,94.4387696268011,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2016,94.4800033569336,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2017,94.5691806330314,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2018,94.7242373261706,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2019,94.9332032524644,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2020,95.1841082280263,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2021,95.5145343617045,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2022,95.6003155132879,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2023,95.6272277147965,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2024,95.6546264490509,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.URB.TOTL.IN.ZS,Urban population,2025,95.6805856649593,% of population,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2000,78.3487804878049,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2001,78.8439024390244,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.7390243902439,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.5463414634146,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.2536585365854,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.3,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.4390243902439,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.7926829268293,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.6365853658537,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.2414634146342,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2010,81.3975609756098,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.7463414634146,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.7463414634146,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.7463414634146,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.8951219512195,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.7975609756098,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.3536585365854,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.1951219512195,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.2487804878049,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.6585365853659,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.0975609756098,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2021,82.2585365853659,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.2975609756098,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.3560975609756,years,World Bank WDI
+MT,MLT,470,Malta,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.9560975609756,years,World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2000,7.6,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2001,7.4,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2002,7.2,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2003,7.1,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2004,7,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2005,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2006,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2007,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2008,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2009,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2010,6.9,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2011,6.8,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2012,6.8,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2013,6.7,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2014,6.7,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2015,6.6,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2016,6.5,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2017,6.4,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2018,6.3,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2019,6.1,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2020,6,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2021,5.8,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2022,5.6,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2023,5.5,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.DYN.MORT,Under-five mortality,2024,5.3,"per 1,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2000,13,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2001,12,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2002,13,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2003,13,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2004,11,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2005,11,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2006,12,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2007,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2008,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2009,11,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2010,9,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2011,11,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2012,9,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2013,7,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2014,8,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2015,7,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2016,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2017,7,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2018,9,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2019,8,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2020,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2021,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2022,10,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.STA.MMRT,Maternal mortality ratio,2023,8,"per 100,000 live births",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2000,4,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2001,4,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2002,5.9,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2003,1.7,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2004,4.4,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2005,5.3,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2006,7.2,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2007,9.1,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2008,11,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2009,10,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2010,6.9,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2011,7.1,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2012,9.8,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2013,12,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2014,10,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2015,7.2,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2016,11,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2017,9,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2018,11,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2019,19,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2020,27,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2021,10,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2022,11,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2023,13,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.TBS.INCD,Tuberculosis incidence,2024,15,"per 100,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2000,5.28,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2001,7.38,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2002,7.31,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2003,7.25,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2004,7.28,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2005,7.28,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2006,7.38,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2007,7.65,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2008,7.22,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2009,4.74,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2010,4.43,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2011,4.3,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2012,4.63,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2013,4.75,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2014,4.59,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2015,4.59,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2016,4.67,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2017,4.49,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2018,4.31,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2019,4.1,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2020,4.36,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2021,4.1,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.BEDS.ZS,Hospital beds,2022,4.09,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2000,2.561,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2001,3.031,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2002,3.21,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2003,3.072,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2004,3.369,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2005,3.404,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2006,3.764,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2007,3.253,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2008,3.279,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2009,2.987,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2010,3.026,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2011,3.107,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2012,3.237,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2013,3.421,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2014,3.604,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2015,3.676,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2016,3.828,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2017,3.965,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2018,3.972,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2019,4.026,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2020,4.164,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2021,4.294,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.MED.PHYS.ZS,Physicians,2022,4.513,"per 1,000 people",World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,6.62621355,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.0297122,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.73333311,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,7.93917513,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.03966808,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.69497585,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.84659672,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.18593979,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.82490158,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,7.88854265,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.89857197,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.31816673,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,8.24921417,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,8.30319595,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,8.88463974,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,8.70199776,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,8.69928074,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,8.31366253,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,8.11269569,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,8.89282227,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,9.85403538,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,9.52782059,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,9.09105396,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,8.84301376,% of GDP,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2000,99.9492010508807,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2001,99.9490461275994,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2002,99.9488990899102,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2003,99.9487652290629,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2004,99.9486253040546,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2005,99.9484979431454,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2006,99.9484166203892,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2007,99.9483801402341,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2008,99.9483390179808,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2009,99.948299467383,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2010,99.9482592767257,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2011,99.9529309076339,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2012,99.9576050642504,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2013,99.9622878778312,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2014,99.9669760572969,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2015,99.9716734306493,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2016,99.9763785453032,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2017,99.9810896682043,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2018,99.9858051675868,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2019,99.9905343490211,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2020,99.9952644133915,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2021,99.9999977128228,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2022,99.9999984486759,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2023,100,% of population,World Bank WDI
+MT,MLT,470,Malta,SH.STA.BASS.ZS,Basic sanitation access,2024,100,% of population,World Bank WDI

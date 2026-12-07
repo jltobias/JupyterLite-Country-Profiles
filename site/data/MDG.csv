@@ -1,0 +1,305 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2000,16516338,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2001,17032939,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2002,17549913,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2003,18071854,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2004,18606608,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2005,19159707,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2006,19730909,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2007,20318583,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2008,20923840,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2009,21547280,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2010,22183340,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2011,22822300,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2012,23462438,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2013,24109290,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2014,24764348,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2015,25426702,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2016,26099952,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2017,26788375,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2018,27494926,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2019,28219554,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2020,28953556,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2021,29691083,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2022,30437261,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2023,31195932,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2024,31964956,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.TOTL,Population,2025,32740678,people,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2000,45.4421797374212,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2001,45.4452017940063,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2002,45.4419346694197,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2003,45.4031098691675,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.319625156826,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.1815167419188,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.9960769673612,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2007,44.7879780789832,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2008,44.5598717883555,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.3071432753262,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2010,44.0154132782662,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.6623662747043,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2012,43.2554259706515,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2013,42.8208494978316,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2014,42.3854910292813,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2015,41.9714963039348,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2016,41.5878734183113,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2017,41.2409159055171,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2018,40.9322941985732,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2019,40.6510269439411,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2020,40.3891452851397,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2021,40.1348984137763,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2022,39.8661354559159,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2023,39.5721333221887,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2024,39.2568567902925,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.0014.TO.ZS,Ages 0–14,2025,38.9376603624397,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.79742095372473,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.78897846108649,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.78090837259421,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.77173284964932,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.75964861515866,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.74446531840141,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.72749724809942,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.70985678479646,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.69295925860265,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.67787402117284,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.66588794415341,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.65931791842448,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.65892231659813,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.66844849706382,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.71282934644595,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.78825380522701,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.86662404589863,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.94338687851329,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.01848784753958,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.09198189312276,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.15356422621173,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.20730301417432,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.26762489022296,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.33516236451659,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.40515250513719,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.47289998087395,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2000,25.0095755608264,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2001,25.3079943968146,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2002,25.6037489918904,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2003,25.8967668078478,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2004,26.1869753064804,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2005,26.4743019495822,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2006,26.7586741989468,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2007,27.0400195163682,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2008,27.31826536364,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2009,27.5933392025561,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2010,27.8651684949103,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2011,28.1336807024963,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2012,28.3988032871081,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2013,28.6604637105393,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2014,28.9185894345838,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2015,29.1731079210354,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2016,29.4239466316878,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2017,29.671033028335,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2018,29.9181125346909,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2019,30.3046972370204,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2020,30.7019474167548,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2021,31.1137123216036,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2022,31.5397813465886,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2023,31.9799438860946,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2024,32.4339893339844,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.URB.TOTL.IN.ZS,Urban population,2025,32.9017070836898,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2000,57.974,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2001,58.674,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.17,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2003,59.693,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2004,60.168,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2005,60.664,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2006,61.14,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.533,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2008,61.992,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2009,62.304,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2010,62.597,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2011,62.86,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2012,63.007,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2013,63.161,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2014,63.261,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2015,63.362,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.431,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.433,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2018,63.491,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2019,63.504,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2020,62.706,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2021,62.516,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2022,63.068,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2023,63.632,years,World Bank WDI
+MG,MDG,450,Madagascar,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.835,years,World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2000,104.4,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2001,99.8,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2002,95.6,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2003,91.6,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2004,87.8,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2005,84.1,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2006,80.8,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2007,77.6,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2008,74.8,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2009,72.4,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2010,70.3,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2011,68.6,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2012,67.3,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2013,66.4,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2014,65.7,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2015,65.3,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2016,64.9,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2017,64.9,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2018,64.9,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2019,65,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2020,65.1,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2021,65,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2022,64.5,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2023,63.6,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.DYN.MORT,Under-five mortality,2024,62.4,"per 1,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2000,638,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2001,611,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2002,593,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2003,571,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2004,555,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2005,540,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2006,528,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2007,522,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2008,510,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2009,507,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2010,500,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2011,492,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2012,487,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2013,481,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2014,477,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2015,474,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2016,470,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2017,469,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2018,466,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2019,462,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2020,447,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2021,467,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2022,439,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.MMRT,Maternal mortality ratio,2023,445,"per 100,000 live births",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2000,207,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2001,215,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2002,221,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2003,226,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2004,231,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2005,234,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2006,236,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2007,236,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2008,236,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2009,235,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2010,233,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2011,230,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2012,227,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2013,225,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2014,221,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2015,219,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2016,217,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2017,215,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2018,214,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2019,214,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2020,214,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2021,216,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2022,218,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2023,220,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.TBS.INCD,Tuberculosis incidence,2024,224,"per 100,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.11,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.13,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.14,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.16,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.17,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.18,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.19,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.19,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.19,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.19,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.19,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.2,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.21,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.22,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.23,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.24,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.26,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.27,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.29,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.3,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.45,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.51,"per 1,000 uninfected population",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2000,0.43,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2001,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2003,0.39,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2005,0.38,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2006,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2007,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2008,0.29,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2010,0.33,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2011,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2013,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.BEDS.ZS,Hospital beds,2014,0.32,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2001,0.087,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2002,0.13,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2003,0.141,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2004,0.149,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2005,0.172,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2006,0.163,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2007,0.173,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2008,0.178,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2009,0.173,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2010,0.186,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2011,0.137,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2012,0.136,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2013,0.146,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2014,0.173,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2018,0.195,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.MED.PHYS.ZS,Physicians,2022,0.172,"per 1,000 people",World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.99177623,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.11513853,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.92866945,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.00276566,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.25090027,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.21557808,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.07203865,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.60865784,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.08111811,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.38469839,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.69762659,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.521595,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.91105914,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.75156307,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.46240282,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.0062542,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.33248854,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,4.80225945,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.22160387,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.10129309,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.72316122,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.55335546,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.14948058,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.42822957,% of GDP,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2000,3.82452281975997,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2001,4.27623527366861,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2002,4.72902485932566,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2003,5.18344484506749,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2004,5.63879503752012,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2005,6.12117413127887,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2006,6.60626042533301,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2007,7.09404608313975,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2008,7.58477414006482,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2009,8.07809172690129,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2010,8.57423264106828,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2011,9.07317377918647,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2012,9.57497737668474,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2013,10.0796108433394,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2014,10.5872297277492,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2015,11.0976984755033,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2016,11.6111708038341,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2017,12.1276026442495,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2018,12.647045200372,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2019,13.1693375483997,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2020,13.6947390405503,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2021,14.2229663442332,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2022,14.7542849047499,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2023,15.2883891812498,% of population,World Bank WDI
+MG,MDG,450,Madagascar,SH.STA.BASS.ZS,Basic sanitation access,2024,15.3671469967754,% of population,World Bank WDI

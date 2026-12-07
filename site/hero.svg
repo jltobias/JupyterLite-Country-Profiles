@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc">
+  <title id="title">Global health country profiles</title>
+  <desc id="desc">A stylized globe with pathways, data points, and a horizon.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091c29"/><stop offset="1" stop-color="#164459"/></linearGradient>
+    <radialGradient id="globe"><stop stop-color="#2999a4"/><stop offset=".7" stop-color="#147286"/><stop offset="1" stop-color="#0c495e"/></radialGradient>
+    <clipPath id="clip"><circle cx="1120" cy="305" r="250"/></clipPath>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" fill="none" stroke="#a9e9dd" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1600" height="640" fill="url(#bg)"/><rect width="1600" height="640" fill="url(#grid)"/>
+  <path d="M0 520C280 440 430 600 710 520S1250 420 1600 510V640H0Z" fill="#235d68" opacity=".55"/>
+  <path d="M0 560C270 480 470 630 750 555S1260 470 1600 555V640H0Z" fill="#38a99e" opacity=".28"/>
+  <circle cx="1120" cy="305" r="258" fill="#74d6ca" opacity=".12"/><circle cx="1120" cy="305" r="250" fill="url(#globe)" stroke="#9ce0d0" stroke-width="3"/>
+  <g clip-path="url(#clip)" fill="none" stroke="#c2f4e3" opacity=".42"><ellipse cx="1120" cy="305" rx="102" ry="250"/><ellipse cx="1120" cy="305" rx="190" ry="250"/><path d="M870 305h500M895 205h450M895 405h450"/></g>
+  <g clip-path="url(#clip)" fill="#a0d9a8" opacity=".9"><path d="M907 180l70-35 59 12 18 33 69 9 22 36-42 20-40-13-17 31-50-9-13-36-56-8z"/><path d="M1013 309l39-21 61 15 23 44-33 53-11 67-33 25-26-44-27-24 8-41-28-38z"/><path d="M1205 136l97 10 76 65-18 41-51 4-28 38-43-16-18 44-41-5-6-43-41-29 18-64z"/><path d="M1240 400l55 4 43 29 18 52-50 29-71-16-23-52z"/></g>
+  <g fill="none" stroke="#ffbc85" stroke-width="3" stroke-linecap="round" opacity=".95"><path d="M713 180C833 130 914 147 1006 189"/><path d="M712 350C836 392 915 383 1015 343"/><path d="M633 474C839 508 1065 493 1278 418"/></g>
+  <g fill="#ffbc85"><circle cx="713" cy="180" r="7"/><circle cx="1006" cy="189" r="7"/><circle cx="712" cy="350" r="7"/><circle cx="1015" cy="343" r="7"/><circle cx="1278" cy="418" r="7"/></g>
+  <g fill="#a9e5d4" opacity=".8"><circle cx="106" cy="96" r="3"/><circle cx="530" cy="85" r="4"/><circle cx="650" cy="280" r="3"/><circle cx="1450" cy="89" r="3"/><circle cx="1500" cy="430" r="4"/></g>
+</svg>

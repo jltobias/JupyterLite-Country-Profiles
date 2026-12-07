@@ -1,0 +1,323 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2000,19293054,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2001,19600362,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2002,19805752,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2003,19951521,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2004,20087605,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2005,20216524,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2006,20352411,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2007,20492545,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2008,20629378,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2009,20756435,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2010,20879089,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2011,21009048,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2012,21169458,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2013,20585000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2014,20778000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2015,20970000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2016,21209000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2017,21453000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2018,21670000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2019,21803000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2020,21919000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2021,22156000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2022,22181000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2023,22037000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2024,21916000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.TOTL,Population,2025,21756000,people,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2000,27.0013168211035,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2001,26.625948882323,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2002,26.3292426361796,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2003,26.1135974015816,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2004,25.9547566770653,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2005,25.8375073321826,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2006,25.7452470864508,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2007,25.6652772996229,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2008,25.5872135359583,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2009,25.5083423526246,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2010,25.4195405747827,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2011,25.3135625183968,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2012,25.178419778154,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2013,25.0269759664236,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2014,24.8722308563944,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2015,24.6928809823796,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2016,24.4783427877771,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2017,24.2290828278519,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2018,23.9530298630511,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2019,23.6544870392859,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2020,23.3374525364923,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2021,23.0159928656676,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2022,22.6903041016266,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2023,22.3612730440352,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2024,22.0302867118189,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.0014.TO.ZS,Ages 0–14,2025,21.7008153500529,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2000,6.20541999740995,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2001,6.26889936346841,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2002,6.35100853529823,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2003,6.44049627994537,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2004,6.52675617625894,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2005,6.62129388263546,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2006,6.73593659247546,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2007,6.87105969512328,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2008,7.03175830119551,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2009,7.21487095447749,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2010,7.42722778757253,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2011,7.68004813925886,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2012,7.97040481622156,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2013,8.29233506128403,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2014,8.63567606310462,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2015,8.99054561576392,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2016,9.34550801437968,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2017,9.69368587386127,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2018,10.0359733858419,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2019,10.3754608627101,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2020,10.7157108470966,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2021,11.0456449788576,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2022,11.3824347880542,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2023,11.7387099915518,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2024,12.1039396323455,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.POP.65UP.TO.ZS,Ages 65+,2025,12.4747139630238,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2000,14.6196895000898,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2001,14.5739539539707,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2002,14.6107836754127,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2003,14.7256630416211,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2004,14.9130061059922,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2005,15.167273918248,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2006,15.4829275281105,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2007,15.8544279853018,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2008,16.2762363395441,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2009,16.7428136405592,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2010,17.2486209380693,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2011,17.7881192817964,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2012,18.2617686748284,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2013,18.4323136480916,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2014,18.6153877203724,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2015,18.796256612131,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2016,18.9747679368162,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2017,19.1507693078088,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2018,19.3241083384127,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2019,19.4946326418437,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2020,19.6621898312161,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2021,19.8266275195269,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2022,19.9877933196367,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2023,20.1455348442463,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2024,20.2996997058686,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.URB.TOTL.IN.ZS,Urban population,2025,20.4501355167937,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2000,71.179,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.804,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2002,72.271,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.442,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.022,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.073,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.825,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2007,72.983,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.556,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2009,70.298,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2010,74.463,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2011,74.74,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2012,75.187,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2013,75.546,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2014,75.757,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2015,75.99,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2016,76.136,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2017,76.239,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2018,76.485,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2019,76.698,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2020,76.928,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2021,76.278,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2022,77.3,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2023,77.483,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SP.DYN.LE00.IN,Life expectancy at birth,2024,77.672,years,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2000,16.3,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2001,15.8,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2002,15.5,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2003,15.2,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2004,29,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2005,14,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2006,13.3,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2007,12.6,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2008,12,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2009,21.5,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2010,11.2,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2011,10.8,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2012,10.3,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2013,9.8,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2014,9.2,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2015,8.7,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2016,8.3,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2017,7.9,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2018,7.6,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2019,7.2,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2020,6.9,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2021,6.6,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2022,6.3,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2023,6.1,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.DYN.MORT,Under-five mortality,2024,5.9,"per 1,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2000,39,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2001,37,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2002,36,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2003,35,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2004,37,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2005,32,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2006,32,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2007,31,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2008,30,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2009,28,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2010,26,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2011,25,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2012,24,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2013,23,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2014,23,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2015,22,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2016,22,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2017,21,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2018,21,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2019,20,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2020,23,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2021,34,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2022,22,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.MMRT,Maternal mortality ratio,2023,18,"per 100,000 live births",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2000,148,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2001,140,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2002,132,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2003,125,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2004,118,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2005,112,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2006,106,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2007,101,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2008,96,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2009,92,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2010,88,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2011,85,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2012,82,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2013,78,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2014,74,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2015,70,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2016,66,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2017,61,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2018,58,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2019,57,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2020,55,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2021,55,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2022,56,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2023,57,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.TBS.INCD,Tuberculosis incidence,2024,59,"per 100,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2000,2.96,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2001,3.02,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2002,2.9,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2003,3.09,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2004,2.86,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2005,3.05,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2006,3.29,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2007,3.35,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2008,3.29,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2009,3.41,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2010,3.47,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2011,3.52,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2012,3.59,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2013,3.66,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2014,3.72,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2015,3.71,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2016,3.72,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2017,3.77,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2018,3.81,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2019,3.86,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2020,3.87,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2021,3.98,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2022,3.94,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.BEDS.ZS,Hospital beds,2023,3.93,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2000,0.413,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2001,0.428,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2004,0.522,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2005,0.504,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2006,0.505,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2007,0.538,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2008,0.605,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2009,0.662,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2010,0.703,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2011,0.718,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2012,0.742,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2013,0.772,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2014,0.807,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2015,0.83,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2016,0.856,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2017,0.887,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2018,0.958,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2019,1.098,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2020,1.167,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2021,1.144,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.MED.PHYS.ZS,Physicians,2023,1.136,"per 1,000 people",World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.10818672,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.05662823,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.03715754,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.64646697,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.03912592,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.87908745,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.85019565,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.82258177,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.85482955,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.05676842,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.7414515,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.5819521,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.30659294,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.69365358,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.46786141,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.6826396,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.61788416,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.33093429,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.6418879,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.70119572,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.27431631,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.19427729,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.98300457,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.68313766,% of GDP,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2000,76.8072668848757,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2001,77.6040116337401,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2002,78.4039232794379,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2003,79.2069755512289,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2004,80.0131764124299,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2005,80.8225453170759,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2006,81.6350563894259,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2007,82.4507307606243,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2008,83.2695498205745,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2009,84.0915264944886,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2010,84.916653598686,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2011,85.744932124631,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2012,86.576365798464,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2013,87.410942249761,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2014,88.2487200055783,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2015,89.0897723399477,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2016,89.9341591246989,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2017,90.7819310655448,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2018,91.6331770755008,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2019,92.4879479800339,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2020,93.3463184770693,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2021,94.2083491070029,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2022,94.9480533011818,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2023,95.3491933910345,% of population,World Bank WDI
+LK,LKA,144,Sri Lanka,SH.STA.BASS.ZS,Basic sanitation access,2024,95.3530207374149,% of population,World Bank WDI

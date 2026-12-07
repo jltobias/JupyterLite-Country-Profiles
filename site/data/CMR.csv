@@ -1,0 +1,289 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2000,14912631,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2001,15309490,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2002,15725528,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2003,16160340,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2004,16610487,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2005,17074594,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2006,17550407,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2007,18049896,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2008,18574056,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2009,19113974,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2010,19668066,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2011,20232304,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2012,20809529,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2013,21402376,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2014,22059893,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2015,22763414,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2016,23454161,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2017,24128601,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2018,24806383,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2019,25506095,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2020,26210558,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2021,26915758,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2022,27632771,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2023,28372687,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2024,29123744,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.TOTL,Population,2025,29879337,people,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2000,44.9056239640074,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2001,44.7131927741162,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2002,44.5041477940883,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2003,44.3194047897507,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2004,44.1794288096602,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2005,44.0761783266999,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2006,43.993109219436,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.9055576829916,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2008,43.8210603052704,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2009,43.7552819668814,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2010,43.7017371204673,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2011,43.6568530123127,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2012,43.6077866058381,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2013,43.5350939540544,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2014,43.3606160283733,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2015,43.159531273307,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2016,43.0445872047057,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2017,42.981955315188,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.8972212514819,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2019,42.7437265484975,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.5437699571295,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2021,42.3158091569294,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2022,42.0582007128746,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.7605547898935,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2024,41.4422273702555,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.0014.TO.ZS,Ages 0–14,2025,41.1173982876528,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.32752148162185,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.2979673621405,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.26921624727692,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.23956055380023,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.20704615081285,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.17184115768726,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.13651424541078,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.10213698738209,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.06889612401039,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.03722300336976,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.00754786972954,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.97918623057429,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.9492089897854,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.91454789879404,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.87719437261096,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.84572861421998,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.82198107998873,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.80367063138058,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.79116064603211,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.78429920377855,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.77685236613429,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.76610261605669,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.76317198222408,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.77483940805466,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2024,2.79479868376124,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.POP.65UP.TO.ZS,Ages 65+,2025,2.81759096595751,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2000,46.2449829402599,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2001,46.7627509050978,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2002,47.2589242513436,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2003,47.7325523560061,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2004,48.1826845960942,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2005,48.5837852394685,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2006,49.2044173412861,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2007,49.7027028593758,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2008,50.0858325268669,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2009,50.4714131335678,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2010,50.8505075371362,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2011,51.2229843034125,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2012,51.5887119982861,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2013,51.9475591877024,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2014,52.2993944376709,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2015,52.6440863142742,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2016,52.9815033836792,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2017,53.3115142121504,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2018,53.6339873660653,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2019,53.9487914119331,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2020,54.2557949164174,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2021,54.5548664463635,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2022,54.8458745688318,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2023,55.1286878511388,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2024,55.4031748609078,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.URB.TOTL.IN.ZS,Urban population,2025,55.6692041661323,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2000,53.338,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2001,53.598,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2002,53.922,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2003,54.253,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2004,54.578,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2005,54.904,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2006,55.301,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2007,55.71,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2008,56.116,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2009,56.486,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2010,56.965,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2011,57.482,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2012,58.17,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2013,58.73,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2014,59.13,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2015,59.687,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2016,60.293,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2017,60.817,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2018,61.189,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2019,61.695,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2020,61.674,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2021,61.146,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2022,62.443,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2023,63.7,years,World Bank WDI
+CM,CMR,120,Cameroon,SP.DYN.LE00.IN,Life expectancy at birth,2024,63.968,years,World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2000,143.9,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2001,141,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2002,137.6,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2003,134.3,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2004,130.9,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2005,127.6,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2006,124.2,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2007,120.8,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2008,117.2,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2009,113.7,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2010,109.5,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2011,105.2,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2012,100.8,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2013,96.5,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2014,92.4,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2015,88.5,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2016,85.1,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2017,81.9,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2018,78.9,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2019,76.6,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2020,74.4,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2021,71.9,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2022,69.4,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2023,67,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.DYN.MORT,Under-five mortality,2024,64.8,"per 1,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2000,678,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2001,672,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2002,658,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2003,645,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2004,633,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2005,629,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2006,615,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2007,605,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2008,592,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2009,579,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2010,562,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2011,541,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2012,500,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2013,469,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2014,440,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2015,417,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2016,393,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2017,372,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2018,354,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2019,336,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2020,316,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2021,342,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2022,276,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.MMRT,Maternal mortality ratio,2023,258,"per 100,000 live births",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2000,84,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2001,131,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2002,172,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2003,206,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2004,234,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2005,255,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2006,271,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2007,279,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2008,280,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2009,278,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2010,271,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2011,259,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2012,248,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2013,238,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2014,226,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2015,214,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2016,202,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2017,189,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2018,177,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2019,168,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2020,158,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2021,150,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2022,143,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2023,137,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.TBS.INCD,Tuberculosis incidence,2024,132,"per 100,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2000,4.5,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2001,4.1,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2002,3.8,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2003,3.5,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2004,3.2,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2005,3,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2006,2.7,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2007,2.6,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2008,2.3,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2009,2.2,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.8,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.7,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.4,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2013,1.2,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2014,1.1,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2015,1,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.98,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.87,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.8,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.78,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.75,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.64,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.52,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.46,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.46,"per 1,000 uninfected population",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.BEDS.ZS,Hospital beds,2016,2.65,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2004,0.188,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2005,0.061,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2007,0.073,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2009,0.07,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2010,0.087,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2011,0.091,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2018,0.131,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2020,0.098,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2021,0.126,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.MED.PHYS.ZS,Physicians,2022,0.136,"per 1,000 people",World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.29573393,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.16830397,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,4.02669907,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.90227985,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,3.72798991,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.77274442,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,3.73662829,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.79498792,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.65843678,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.49997187,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.57742167,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.85282946,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.9310236,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.63136435,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,4.34148788,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.12600517,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.02253723,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.79293942,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.61970162,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.65157914,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.25051928,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.34109783,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.49439144,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.5545516,% of GDP,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2000,37.5661811000038,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2001,37.7799954148968,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2002,37.9947075137207,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2003,38.3633336781567,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2004,38.736762781943,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2005,39.1141100533379,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2006,39.4959944299355,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2007,39.8824343932762,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2008,40.2734502147764,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2009,40.6687438087427,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2010,41.0686436848584,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2011,41.47285114669,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2012,41.8813685431632,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2013,42.2938755253473,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2014,42.7103744161323,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2015,43.1308620153925,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2016,43.555339313602,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2017,43.9831129823405,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2018,44.4148640176423,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2019,44.8498829146317,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2020,45.2885112207418,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2021,45.7300133468788,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2022,46.1747220268822,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2023,46.6226225275107,% of population,World Bank WDI
+CM,CMR,120,Cameroon,SH.STA.BASS.ZS,Basic sanitation access,2024,47.0729484414837,% of population,World Bank WDI

@@ -1,0 +1,287 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2000,5537064,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2001,5728435,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2002,5924003,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2003,6123997,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2004,6328041,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2005,6535905,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2006,6747720,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2007,6963345,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2008,7183002,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2009,7406438,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2010,7633523,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2011,7859346,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2012,8081390,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2013,8302698,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2014,8523441,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2015,8743246,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2016,8961718,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2017,9178714,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2018,9394513,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2019,9609010,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2020,9815746,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2021,10012896,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2022,10203169,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2023,10389635,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2024,10576502,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.TOTL,Population,2025,10762817,people,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2000,39.978501239872,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.766189215188,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2002,39.5310873803501,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2003,39.2816652261587,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2004,39.0139855288548,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2005,38.7519555440295,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2006,38.5078663607856,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2007,38.263272770721,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2008,38.0091943458455,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2009,37.7489962111342,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2010,37.4912147379395,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2011,37.2406749874608,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.9893421799963,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2013,36.7319356149011,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2014,36.4665984078496,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2015,36.1945723590529,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2016,35.9139696157572,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2017,35.6185408979951,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2018,35.3123554508703,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2019,35.00210739712,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2020,34.699081185428,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2021,34.4072534060076,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2022,34.1151247168833,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2023,33.8042289262327,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2024,33.4795064322546,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.0014.TO.ZS,Ages 0–14,2025,33.145602122567,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2000,2.51492510425427,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.53968120964267,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.56751198745916,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.59136312444307,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.61185886753894,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.62947518362032,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.64505640423728,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.66007950633492,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.67563636176325,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.69266413895587,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.71175576467117,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.73316634742891,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.75529333443875,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.77963878606923,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.80850187148594,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.84453851578693,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.88799552094785,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.93653337493684,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.99107558895945,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.05067327435397,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.11055843898968,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.17095573548352,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.24702044791082,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.34830819369497,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.46461445686932,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.58807085542753,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2000,13.2228772276955,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2001,13.1864094716078,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2002,13.1530694608835,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2003,13.1226067833938,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2004,13.0951673752744,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2005,13.0708971726612,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2006,13.04994211169,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2007,13.0324481284965,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2008,13.0185611592166,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2009,13.008427139986,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2010,13.0021920069407,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2011,13.0000025015364,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2012,13.0143796071362,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2013,13.0582475733094,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2014,13.1316404025265,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2015,13.2341359836319,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2016,13.3653651942392,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2017,13.5249644881888,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2018,13.7125720532162,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2019,13.9278267446947,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2020,14.1703677185729,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2021,14.4398342822353,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2022,14.7358658260841,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2023,15.0581017891206,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2024,15.4061816403333,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.URB.TOTL.IN.ZS,Urban population,2025,15.7797448680276,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2000,61.609,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2001,61.647,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2002,61.643,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2003,61.741,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2004,61.795,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2005,61.868,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2006,62.018,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2007,62.211,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2008,62.511,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2009,62.772,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2010,63.056,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2011,63.382,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2012,63.639,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2013,63.927,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2014,64.198,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2015,64.473,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.7,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2017,64.923,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.114,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2019,65.331,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2020,65.075,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2021,64.358,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2022,65.274,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.134,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.256,years,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2000,72,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2001,70.8,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2002,69.6,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2003,68.4,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2004,67.2,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2005,65.9,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2006,64.6,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2007,63.2,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2008,61.8,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2009,60.3,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2010,58.9,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2011,57.5,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2012,56.1,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2013,54.7,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2014,53.3,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2015,57.3,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2016,50.4,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2017,48.9,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2018,47.5,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2019,46.1,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2020,44.7,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2021,43.2,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2022,41.9,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2023,40.6,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.DYN.MORT,Under-five mortality,2024,39.4,"per 1,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2000,323,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2001,325,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2002,329,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2003,328,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2004,326,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2005,326,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2006,325,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2007,326,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2008,315,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2009,302,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2010,289,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2011,271,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2012,257,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2013,243,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2014,232,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2015,221,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2016,214,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2017,207,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2018,205,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2019,199,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2020,194,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2021,223,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2022,189,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.MMRT,Maternal mortality ratio,2023,189,"per 100,000 live births",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2000,1060,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2001,972,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2002,887,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2003,810,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2004,741,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2005,679,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2006,628,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2007,584,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2008,549,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2009,527,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2010,528,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2011,547,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2012,563,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2013,582,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2014,611,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2015,629,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2016,626,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2017,616,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2018,611,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2019,614,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2020,616,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2021,622,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2022,632,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2023,647,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.TBS.INCD,Tuberculosis incidence,2024,664,"per 100,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.74,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.77,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.79,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.82,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.81,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.82,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.81,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.79,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.77,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.77,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.79,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.79,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.78,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.77,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.74,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.76,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.77,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.8,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.87,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.89,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.95,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.98,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2022,1,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2023,1,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.HIV.INCD.TL.P3,New HIV infections,2024,1.1,"per 1,000 uninfected population",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.BEDS.ZS,Hospital beds,2019,0.17,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.BEDS.ZS,Hospital beds,2023,0.62,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2000,0.05,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2008,0.046,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2010,0.049,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2018,0.064,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2019,0.06,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2021,0.063,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.MED.PHYS.ZS,Physicians,2023,0.061,"per 1,000 people",World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,2.0184176,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,2.3006382,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.77562952,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,2.4531486,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,2.59372902,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,2.44874048,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,2.42600322,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,2.42102122,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,2.13526058,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,2.32937527,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,2.10756016,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,2.29397798,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,2.66693544,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,2.99727893,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.27119064,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,1.81881714,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,2.33063054,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,2.22970986,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.30051899,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.3253386,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,2.30193973,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,2.33994722,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,2.61463141,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.87081432,% of GDP,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2000,16.2164700300816,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2001,16.2062854132542,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2002,16.197953472063,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2003,16.1896215101361,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2004,16.1808266451098,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2005,16.6059135071294,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2006,17.0313208013981,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2007,17.4570499950418,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2008,17.8830999336479,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2009,18.2486172804539,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2010,18.6101507749501,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2011,18.9672978280348,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2012,19.3208666166654,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2013,19.6757982283776,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2014,20.0317273970696,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2015,20.3882856738352,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2016,20.745116008719,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2017,21.1018609699395,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2018,21.4585108450562,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2019,21.8143659983838,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2020,22.169086312378,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2021,22.5229636359759,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2022,22.8753163799614,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2023,23.2257913219562,% of population,World Bank WDI
+PG,PNG,598,Papua New Guinea,SH.STA.BASS.ZS,Basic sanitation access,2024,23.5743391458237,% of population,World Bank WDI

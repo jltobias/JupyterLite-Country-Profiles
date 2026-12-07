@@ -1,0 +1,325 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2000,10289898,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2001,10362722,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2002,10419631,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2003,10458821,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2004,10483861,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2005,10503330,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2006,10522288,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2007,10542964,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2008,10558177,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2009,10568247,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2010,10573100,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2011,10557560,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2012,10514844,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2013,10457295,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2014,10401062,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2015,10358076,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2016,10325452,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2017,10300300,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2018,10283822,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2019,10286263,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2020,10297081,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2021,10361831,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2022,10434332,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2023,10578174,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2024,10694681,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.TOTL,Population,2025,10804871,people,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2000,16.3868519779024,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2001,16.2174606368576,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2002,16.1446019050721,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2003,16.0874171209877,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2004,16.0123166969927,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2005,15.9228985526841,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2006,15.8017820017256,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2007,15.648549001645,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2008,15.4999197516528,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2009,15.3598949421379,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2010,15.1871456309211,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2011,15.0484995693637,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2012,14.9441080931976,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2013,14.7779358925294,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2014,14.5556516147563,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2015,14.2987543136546,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2016,14.082772202662,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2017,13.903346135127,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2018,13.7175842801694,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2019,13.5319073483259,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2020,13.3376979493505,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2021,13.1454802207554,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2022,13.0022182335776,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2023,12.8936466432193,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2024,12.8014201999608,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.0014.TO.ZS,Ages 0–14,2025,12.7139902880698,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2000,16.1309006351084,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2001,16.3877131724044,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2002,16.6060663913453,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2003,16.8062925634515,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2004,17.041398598076,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2005,17.2680626718468,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2006,17.4641870294143,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2007,17.6626196823508,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2008,17.8926883414037,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2009,18.1758554317889,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2010,18.5177045107792,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2011,18.8655829835079,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2012,19.2003728663626,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2013,19.6276592820198,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2014,20.1141031472732,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2015,20.5742532955034,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2016,21.026998642616,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2017,21.4882830483163,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2018,21.9323930135851,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2019,22.3900784021367,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2020,22.8627033998973,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2021,23.2908706037669,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2022,23.688003515383,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2023,24.1115106141099,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2024,24.5306498594644,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.POP.65UP.TO.ZS,Ages 65+,2025,24.9426193763087,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2000,54.4051635389142,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2001,55.0679833009212,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2002,55.789299869679,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2003,56.5865509520713,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2004,57.4171857647664,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2005,58.2450763389585,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2006,59.0340947058419,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2007,59.7481128966109,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2008,60.3510029424595,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2009,60.8066368745822,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2010,61.0788867241731,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2011,61.1410698395502,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2012,61.1409793914666,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2013,61.1405315215642,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2014,61.1394537361116,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2015,61.137469211538,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2016,61.1343011242723,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2017,61.1296726507436,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2018,61.1233069673808,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2019,61.114927250613,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2020,61.1042566768691,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2021,61.0951249296597,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2022,61.1259255772782,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2023,61.2048652633664,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2024,61.3281907341332,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.URB.TOTL.IN.ZS,Urban population,2025,61.4953199318985,% of population,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2000,76.3146341463415,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2001,76.8146341463415,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.0658536585366,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.219512195122,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2004,77.6707317073171,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2005,78.0707317073171,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2006,78.419512195122,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2007,78.3219512195122,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2008,78.5243902439025,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2009,78.7268292682927,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2010,79.0268292682927,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.4707317073171,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.3731707317073,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2013,80.7219512195122,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.1219512195122,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2015,81.1243902439025,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.1243902439025,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.4243902439025,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.3243902439024,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.6756097560976,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2020,81.3292682926829,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2021,81.3780487804878,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.6317073170732,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2023,82.3292682926829,years,World Bank WDI
+PT,PRT,620,Portugal,SP.DYN.LE00.IN,Life expectancy at birth,2024,82.3829268292683,years,World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2000,7.2,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2001,6.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2002,6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2003,5.5,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2004,5,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2005,4.7,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2006,4.4,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2007,4.2,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2008,4,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2009,3.9,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2010,3.8,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2011,3.7,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2012,3.7,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2013,3.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2014,3.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2015,3.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2016,3.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2017,3.6,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2018,3.5,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2019,3.5,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2020,3.4,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2021,3.3,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2022,3.3,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2023,3.2,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.DYN.MORT,Under-five mortality,2024,3.2,"per 1,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2000,9,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2001,9,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2002,9,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2003,8,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2004,8,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2005,8,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2006,8,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2007,8,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2008,9,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2009,9,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2010,10,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2011,10,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2012,10,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2013,10,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2014,11,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2015,11,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2016,12,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2017,13,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2018,14,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2019,15,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2020,14,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2021,19,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2022,16,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.STA.MMRT,Maternal mortality ratio,2023,15,"per 100,000 live births",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2000,59,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2001,59,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2002,58,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2003,52,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2004,46,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2005,41,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2006,39,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2007,35,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2008,33,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2009,32,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2010,30,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2011,28,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2012,28,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2013,26,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2014,24,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2015,23,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2016,20,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2017,19,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2018,20,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2019,19,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2020,15,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2021,16,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2022,16,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2023,16,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.TBS.INCD,Tuberculosis incidence,2024,15,"per 100,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.23,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.22,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.21,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.2,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.19,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.18,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.17,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.16,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.16,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.15,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.14,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.14,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.13,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.12,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.12,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.11,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.11,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2000,3.71,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2001,3.65,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2002,3.57,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2003,3.58,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2004,3.59,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2005,3.56,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2006,3.48,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2007,3.43,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2008,3.39,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2009,3.37,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2010,3.37,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2011,3.37,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2012,3.41,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2013,3.39,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2014,3.32,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2015,3.36,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2016,3.39,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2017,3.38,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2018,3.43,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2019,3.49,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2020,3.47,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2021,3.49,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.BEDS.ZS,Hospital beds,2022,3.48,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2000,3.207,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2001,3.258,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2002,3.291,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2003,3.342,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2004,3.417,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2005,3.502,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2006,3.572,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2007,3.657,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2008,3.752,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2009,3.858,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2010,3.982,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2011,4.123,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2012,4.241,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2013,4.399,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2014,4.562,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2015,4.748,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2016,4.93,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2017,5.103,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2018,5.276,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2019,5.422,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2020,5.576,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2021,5.711,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.MED.PHYS.ZS,Physicians,2022,5.851,"per 1,000 people",World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,8.60104179,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.62751579,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,8.78642941,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,9.12415695,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,9.5325079,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,9.65306759,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,9.35422611,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,9.25186634,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.58307838,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,10.13070393,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,10.01858425,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.71847439,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.64000225,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,9.39476109,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.33570766,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.33309937,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.39989281,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.32668972,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.42121029,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.50868607,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.52074051,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,11.22031498,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,10.5492239,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.02761173,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,10.24061108,% of GDP,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2000,97.6509233684472,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2001,97.7681484102338,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2002,97.8834679572702,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2003,97.9973101774028,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2004,98.1096749031417,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2005,98.2205201292001,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2006,98.3299181904217,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2007,98.4378342320443,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2008,98.5442996404821,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2009,98.649279909145,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2010,98.7528330142709,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2011,98.8549411407512,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2012,98.9556231886088,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2013,99.0548734178937,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1527262690652,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2015,99.2491933162673,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2016,99.3443014964216,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2017,99.43806801438,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2018,99.5305100855018,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2019,99.6200248701138,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2020,99.6529221881304,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2021,99.6623109186367,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2022,99.6612544387821,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2023,99.6602104639564,% of population,World Bank WDI
+PT,PRT,620,Portugal,SH.STA.BASS.ZS,Basic sanitation access,2024,99.6591815840337,% of population,World Bank WDI

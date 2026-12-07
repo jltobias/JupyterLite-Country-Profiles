@@ -1,0 +1,299 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2000,1455084,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2001,1495011,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2002,1535691,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2003,1577611,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2004,1621312,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2005,1667037,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2006,1715275,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2007,1765774,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2008,1817852,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2009,1871422,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2010,1926630,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2011,1983784,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2012,2043094,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2013,2103820,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2014,2164528,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2015,2224529,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2016,2283769,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2017,2342189,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2018,2399632,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2019,2456844,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2020,2515733,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2021,2576010,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2022,2636470,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2023,2697845,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2024,2759988,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.TOTL,Population,2025,2822093,people,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2000,46.8326753532183,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2001,46.7148736698258,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.557771062017,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.3643932615856,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2004,46.1401464185013,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.8893233923422,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2006,45.6231958073207,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2007,45.3491345294286,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2008,45.0636795514706,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.7724658648702,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2010,44.4988514916854,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2011,44.2673809919278,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2012,44.0829584730418,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2013,43.920664296533,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2014,43.7463964430121,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2015,43.5509269602689,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2016,43.3273585622367,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2017,43.0679377283387,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2018,42.76526567407,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2019,42.4245698953617,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.0440797882606,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2021,41.6239924581024,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.1843866988815,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2023,40.7308535644461,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2024,40.247990253579,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.0014.TO.ZS,Ages 0–14,2025,39.723265675511,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.02332957295607,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2001,2.95228596980223,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2002,2.88710424167362,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2003,2.82864317355699,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2004,2.77867639870562,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2005,2.73692185596361,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2006,2.70297686873042,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2007,2.67772168967311,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2008,2.66253798439037,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2009,2.65621472436075,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2010,2.65655643703161,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2011,2.66082463131688,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2012,2.6626276953905,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.65258022373117,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.62946471470917,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.6148231827951,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.61985721413654,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.63862139221045,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.6705969915387,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.71508895151666,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.76623100181319,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.82128229728966,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2022,2.88979203252834,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2023,2.97785770163636,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.07823857897907,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.18495882311462,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2000,46.9722332873784,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2001,48.3491979765917,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2002,49.5731153377033,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2003,50.6010077995371,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2004,51.5062022597801,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2005,52.3582132660613,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2006,53.1603285370566,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2007,53.9196109423854,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2008,54.6431233516671,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2009,55.3379286345209,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2010,56.0110896605662,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2011,56.6696692994225,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2012,57.3207304207091,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2013,57.970305611505,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2014,58.6141799655551,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2015,59.2458499408388,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2016,59.8652472486563,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2017,60.471712657237,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2018,61.0645869348107,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2019,61.643210849607,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2020,62.2069251698555,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2021,62.7550706637859,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2022,63.2869880996278,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2023,63.8020182456108,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2024,64.2994103409645,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.URB.TOTL.IN.ZS,Urban population,2025,64.9884861325581,% of population,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2000,56.899,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2001,57.283,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2002,57.736,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2003,58.223,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2004,58.749,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2005,59.11,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2006,59.667,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2007,60.001,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2008,60.473,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2009,60.735,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2010,61.167,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2011,61.561,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2012,61.9,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2013,62.252,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2014,62.576,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2015,62.971,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2016,63.386,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2017,63.708,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2018,64.034,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2019,64.427,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2020,64.418,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2021,63.847,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2022,64.859,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2023,65.86,years,World Bank WDI
+GM,GMB,270,Gambia,SP.DYN.LE00.IN,Life expectancy at birth,2024,66.057,years,World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2000,112.8,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2001,108.1,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2002,103.6,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2003,99.2,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2004,94.9,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2005,90.7,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2006,86.8,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2007,83,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2008,79.4,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2009,76,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2010,72.7,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2011,69.7,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2012,66.8,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2013,64,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2014,61.4,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2015,58.9,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2016,56.6,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2017,54.3,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2018,52.3,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2019,50.4,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2020,48.6,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2021,47,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2022,45.3,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2023,43.8,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.DYN.MORT,Under-five mortality,2024,42.4,"per 1,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2000,810,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2001,794,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2002,772,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2003,749,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2004,719,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2005,707,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2006,682,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2007,675,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2008,653,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2009,634,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2010,632,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2011,634,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2012,628,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2013,606,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2014,561,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2015,527,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2016,490,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2017,469,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2018,450,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2019,422,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2020,400,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2021,420,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2022,365,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.STA.MMRT,Maternal mortality ratio,2023,354,"per 100,000 live births",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2000,187,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2001,189,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2002,190,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2003,191,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2004,191,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2005,190,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2006,188,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2007,186,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2008,183,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2009,180,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2010,179,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2011,178,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2012,177,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2013,176,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2014,175,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2015,173,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2016,170,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2017,166,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2018,162,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2019,158,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2020,153,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2021,149,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2022,145,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2023,142,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.TBS.INCD,Tuberculosis incidence,2024,138,"per 100,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.7,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.6,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.6,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.6,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.5,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.5,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.5,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.4,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2008,1.4,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2009,1.3,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2010,1.2,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2011,1.1,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2012,1.1,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2013,1,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.96,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.88,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.82,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.75,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.68,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.64,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.62,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.55,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.5,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.46,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.41,"per 1,000 uninfected population",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2014,1.05,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2015,1.02,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2016,1.08,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2019,0.96,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2020,1.14,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2021,1.18,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.BEDS.ZS,Hospital beds,2023,1.11,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2003,0.099,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2004,0.102,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2005,0.1,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2006,0.102,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2007,0.09,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2008,0.096,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2015,0.096,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2017,0.099,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2018,0.124,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2019,0.077,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2020,0.078,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2021,0.104,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2022,0.104,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.MED.PHYS.ZS,Physicians,2023,0.09,"per 1,000 people",World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,10.78532791,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,8.29925728,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.2326026,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.29709053,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.42000151,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,5.386024,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.43720818,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,4.95501947,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,4.65938759,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.46430635,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.11944056,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,4.36967373,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,4.26872253,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.91374874,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.05234575,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.1761291,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.19523716,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.35449266,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.18501234,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.14534926,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.01436949,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,3.74321485,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.53697729,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,2.89250112,% of GDP,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2000,51.0627069646761,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2001,49.9139746844975,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2002,48.7879556235198,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2003,47.7243148779708,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2004,46.6954252889106,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2005,46.5783414763304,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2006,46.4862604097152,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2007,46.4185276331036,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2008,46.3744960730948,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2009,46.3534874804285,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2010,46.3547731022519,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2011,46.3775424677641,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2012,46.4212058311807,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2013,46.4844347761008,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2014,46.5660263360159,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2015,46.6646737011035,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2016,46.7787647028692,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2017,46.9072182092037,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2018,47.0485303132535,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2019,47.2014093425827,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2020,47.3645750957407,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2021,47.5364188505618,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2022,47.7159912011406,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2023,47.9457928819298,% of population,World Bank WDI
+GM,GMB,270,Gambia,SH.STA.BASS.ZS,Basic sanitation access,2024,48.1711442175538,% of population,World Bank WDI

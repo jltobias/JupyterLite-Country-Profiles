@@ -1,0 +1,288 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2000,536080,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2001,547220,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2002,558923,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2003,569798,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2004,580704,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2005,592677,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2006,604753,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2007,616927,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2008,629307,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2009,641947,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2010,654836,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2011,668056,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2012,681630,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2013,696192,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2014,711503,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2015,726682,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2016,741741,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2017,756669,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2018,771590,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2019,786578,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2020,802163,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2021,818174,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2022,834188,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2023,850387,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2024,866628,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.TOTL,Population,2025,882847,people,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2000,47.0078598416839,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2001,46.7408903183363,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2002,46.5512722224061,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2003,46.2879356262532,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2004,45.7443895685237,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2005,45.0295860983301,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.3208218892672,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2007,43.617837781324,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2008,42.9222938883566,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2009,42.2472242667819,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2010,41.6116401663928,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2011,41.0268001484905,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2012,40.4986873367423,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2013,40.1513230895191,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2014,39.9669010298629,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2015,39.7896879240163,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2016,39.5888187386163,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2017,39.2775181238308,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2018,38.9013595303205,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2019,38.5632448403083,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2020,38.2677596275572,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2021,38.0040565918395,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2022,37.7186557466662,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2023,37.4013831349727,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2024,37.1214061858144,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.0014.TO.ZS,Ages 0–14,2025,36.8698444521846,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.18342801767275,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.11562077409451,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.03105255012538,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.99106700187347,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.01521256957073,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.06967032633289,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.13838376990275,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.19790688193812,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.22973207035676,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.22822738619591,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.20540410117953,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.17726957021567,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.15577670860783,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.16371908631593,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.21207233987231,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.28516187273113,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.36446144948169,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.41209801637307,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.43234101012196,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.45791771445426,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.46773008245825,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.45565096443363,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.45529065390536,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.47290468927676,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.47216106564754,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.45428004270273,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2000,28.0360512192055,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2001,27.9902886596605,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2002,27.9586267103537,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2003,27.9448864609618,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2004,27.9596300229124,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2005,28.016895208368,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2006,28.1143215973031,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2007,28.2493321448949,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2008,28.4193498063202,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2009,28.6217975367563,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2010,28.8540982913801,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2011,29.1136750253686,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2012,29.397950693899,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2013,29.7043482521482,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2014,30.0302906552932,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2015,30.3732008585112,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2016,30.7305018169792,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2017,31.0996559689293,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2018,31.4073645195839,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2019,31.7287584068243,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2020,32.0638072194881,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2021,32.4124444313246,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2022,32.7746035528748,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2023,33.1502180946901,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2024,33.5392215673301,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.URB.TOTL.IN.ZS,Urban population,2025,33.941547481361,% of population,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2000,58.941,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2001,59.587,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2002,59.723,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2003,60.24,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2004,60.557,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2005,60.883,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2006,61.229,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2007,61.475,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2008,61.955,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2009,62.302,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2010,62.747,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2011,63.105,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2012,63.463,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2013,63.839,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2014,64.143,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2015,64.473,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2016,64.792,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2017,65.127,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2018,65.401,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2019,65.662,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2020,65.756,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2021,65.201,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2022,66.481,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2023,66.777,years,World Bank WDI
+KM,COM,174,Comoros,SP.DYN.LE00.IN,Life expectancy at birth,2024,67.023,years,World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2000,79.9,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2001,76.8,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2002,73.8,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2003,71,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2004,68.3,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2005,65.8,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2006,63.4,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2007,61.2,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2008,59.2,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2009,57.3,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2010,55.6,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2011,54,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2012,52.5,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2013,51.2,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2014,50,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2015,48.9,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2016,47.9,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2017,46.9,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2018,45.8,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2019,44.8,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2020,43.7,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2021,42.6,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2022,41.4,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2023,40.2,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.DYN.MORT,Under-five mortality,2024,39,"per 1,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2000,476,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2001,440,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2002,428,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2003,400,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2004,385,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2005,373,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2006,360,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2007,352,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2008,334,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2009,320,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2010,305,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2011,291,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2012,274,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2013,260,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2014,247,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2015,237,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2016,225,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2017,219,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2018,209,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2019,202,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2020,198,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2021,215,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2022,186,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.STA.MMRT,Maternal mortality ratio,2023,179,"per 100,000 live births",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2000,51,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2001,49,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2002,47,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2003,45,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2004,44,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2005,43,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2006,43,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2007,43,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2008,44,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2009,44,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2010,44,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2011,43,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2012,43,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2013,42,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2014,42,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2015,42,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2016,41,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2017,40,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2018,39,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2019,37,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2020,35,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2021,32,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2022,29,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2023,26,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.TBS.INCD,Tuberculosis incidence,2024,22,"per 100,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.01,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+KM,COM,174,Comoros,SH.MED.BEDS.ZS,Hospital beds,2006,2.2,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.BEDS.ZS,Hospital beds,2010,2.16,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2004,0.198,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2005,0.196,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2009,0.199,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2012,0.181,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2016,0.291,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2018,0.285,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2020,0.441,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.MED.PHYS.ZS,Physicians,2022,0.424,"per 1,000 people",World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.51525021,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.6571784,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.68594599,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.66024828,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.58576155,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.13142872,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.77341843,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,5.41753864,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,5.06897497,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,4.92694378,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,4.99181557,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.3021183,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.17354631,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.10299301,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.23849726,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,4.60089922,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,4.65263557,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.26807451,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,4.90318584,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.18044472,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.902421,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,6.46315002,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,8.47119522,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.55212021,% of GDP,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2000,24.4251137817351,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2001,26.1545650647282,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2002,27.7107884685143,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2003,29.2480866735385,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2004,30.7668527595674,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2005,32.2696522597859,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2006,33.75605986205,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2007,35.2256531986229,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2008,36.6778613088967,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2009,38.1124210259684,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2010,39.5290364231299,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2011,40.9270162396415,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2012,42.3060704892515,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2013,43.665877233981,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2014,45.005792347169,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2015,46.3255872493184,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2016,47.6248040673008,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2017,48.9029223957365,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2018,50.159514854681,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2019,51.3942491790653,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2020,52.6066035113726,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2021,53.7961210274577,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2022,54.9623663372908,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2023,56.104836588019,% of population,World Bank WDI
+KM,COM,174,Comoros,SH.STA.BASS.ZS,Basic sanitation access,2024,57.2230888156822,% of population,World Bank WDI

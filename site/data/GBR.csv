@@ -1,0 +1,309 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2000,58892514,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2001,59119673,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2002,59370479,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2003,59647577,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2004,59987905,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2005,60401206,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2006,60846820,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2007,61322463,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2008,61806995,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2009,62276270,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2010,62766365,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2011,63258810,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2012,63711000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2013,64138000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2014,64619000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2015,65087000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2016,65606000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2017,65964000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2018,66287000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2019,66628000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2020,66740000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2021,66978000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2022,67636000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2023,68526000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2024,69281000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.TOTL,Population,2025,69487000,people,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.9345716869257,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.6810808039186,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.493238825307,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.4207599131968,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.3430389782331,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2005,18.1779735754646,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.0189849012453,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2007,17.8946966601398,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2008,17.8234202383107,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2009,17.7873498376574,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2010,17.7585543062291,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2011,17.7446524729049,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2012,17.7651954603721,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2013,17.802240953121,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2014,17.8347306632136,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2015,17.8806022014279,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2016,17.9502325560643,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2017,18.020639483359,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2018,18.0517860948227,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2019,18.0221596598278,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2020,17.9663259938257,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2021,17.8347922924352,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2022,17.6292573661875,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2023,17.4091420415944,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2024,17.1850467046133,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.0014.TO.ZS,Ages 0–14,2025,16.9647729892849,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2000,15.8897578485505,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2001,15.9091370627726,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2002,15.931456068173,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2003,15.944049006037,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2004,15.9607524797213,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2005,15.9578367640377,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2006,15.9311877692873,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2007,15.9485662135398,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2008,16.0367055435496,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2009,16.1801963230047,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2010,16.3383853690104,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2011,16.5874649936032,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2012,16.9733440416117,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2013,17.3279065798855,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2014,17.5840843935351,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2015,17.7699801979471,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2016,17.9162025708266,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2017,18.0734136212163,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2018,18.2557500676941,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2019,18.457958087858,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2020,18.6057953275723,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2021,18.7186487679579,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2022,18.9303147227989,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2023,19.238129106618,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2024,19.4997673608515,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.POP.65UP.TO.ZS,Ages 65+,2025,19.7026932546935,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2000,79.8241408315172,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2001,79.9838301298823,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2002,80.1146062677742,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2003,80.2331593332802,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2004,80.3423284929998,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2005,80.4455938127627,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2006,80.5464353583991,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2007,80.6483331957387,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2008,80.7547673906116,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2009,80.8692180088478,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2010,80.995165116277,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2011,81.1359685592627,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2012,81.2905667759508,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2013,81.4573768694887,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2014,81.6355750750722,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2015,81.8243772295647,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2016,82.0229991698295,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2017,82.23065673273,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2018,82.4465657551295,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2019,82.6699420738913,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2020,82.9000015258789,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2021,82.9886431523641,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2022,83.0753982997505,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2023,83.1601932891335,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2024,83.2429544416085,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.URB.TOTL.IN.ZS,Urban population,2025,83.323608078271,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.7414634146342,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.9926829268293,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2002,78.1439024390244,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2003,78.4463414634146,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2004,78.7463414634146,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.0487804878049,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.2487804878049,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.4487804878049,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2008,79.6,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.0512195121951,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.4024390243902,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.9512195121951,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2012,80.9048780487805,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.0048780487805,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2014,81.3048780487805,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2015,80.9560975609756,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2016,81.1560975609756,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2017,81.2560975609756,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2018,81.2560975609756,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2019,81.3691219512195,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2020,80.331756097561,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2021,80.6473170731707,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2022,81.0112195121951,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2023,81.2380975609756,years,World Bank WDI
+GB,GBR,826,United Kingdom,SP.DYN.LE00.IN,Life expectancy at birth,2024,81.3868536585366,years,World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2000,6.5,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2001,6.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2002,6.3,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2003,6.2,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2004,6.1,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2005,6,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2006,5.9,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2007,5.8,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2008,5.6,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2009,5.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2010,5.2,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2011,5,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2012,4.8,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2013,4.6,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2014,4.5,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2015,4.5,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2016,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2017,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2018,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2019,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2020,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2021,4.4,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2022,4.5,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2023,4.6,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.DYN.MORT,Under-five mortality,2024,4.7,"per 1,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2000,12,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2001,13,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2002,13,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2003,14,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2004,13,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2005,12,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2006,12,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2007,11,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2008,11,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2009,11,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2010,10,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2011,10,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2012,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2013,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2014,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2015,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2016,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2017,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2018,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2019,9,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2020,14,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2021,13,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2022,15,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.MMRT,Maternal mortality ratio,2023,8,"per 100,000 live births",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2000,12,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2001,11,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2002,13,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2003,13,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2004,13,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2005,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2006,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2007,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2008,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2009,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2010,14,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2011,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2012,15,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2013,13,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2014,11,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2015,10,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2016,9.9,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2017,8.9,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2018,8,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2019,8.1,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2020,7,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2021,7.9,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2022,7.8,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2023,8.6,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.TBS.INCD,Tuberculosis incidence,2024,9.7,"per 100,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2000,4.07,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2001,4.03,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2002,3.97,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2003,3.94,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2004,3.85,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2005,3.71,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2006,3.53,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2007,3.38,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2008,3.32,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2009,3.25,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2010,2.92,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2011,2.87,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2012,2.8,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2013,2.75,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2014,2.72,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2015,2.6,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2016,2.56,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2017,2.53,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2018,2.48,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2019,2.44,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2020,2.42,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2021,2.41,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.BEDS.ZS,Hospital beds,2022,2.42,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2000,1.987,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2001,2.036,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2002,2.107,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2003,2.194,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2004,2.324,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2005,2.4,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2006,2.45,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2007,2.481,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2008,2.559,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2009,2.642,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2010,2.645,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2011,2.682,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2012,2.69,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2013,2.702,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2014,2.738,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2015,2.767,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2016,2.773,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2017,2.802,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2018,2.828,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2019,2.932,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2020,3.028,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2021,3.16,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2022,3.143,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.MED.PHYS.ZS,Physicians,2023,3.301,"per 1,000 people",World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,7.14559078,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,7.43276882,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,7.85946798,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,8.05214596,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,8.32219028,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,8.38108349,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,8.53970814,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,8.76035309,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,9.03295708,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,9.83944035,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,9.78799534,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,9.79682636,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.89332199,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,9.99087143,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.97686195,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.94044876,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.87085724,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,9.70468903,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,9.79496574,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,9.97954082,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,12.10388088,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,12.08347321,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,11.09679794,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,10.99128914,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,11.133358,% of GDP,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2000,99.129987387211,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2001,99.1295456734681,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2002,99.1282510737863,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2003,99.1269711322852,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2004,99.1256998824208,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2005,99.1244438943876,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2006,99.1231962812761,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2007,99.1219715621849,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2008,99.120754731585,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2009,99.1195549793574,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2010,99.1183667076519,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2011,99.1171899348744,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2012,99.1160182938712,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2013,99.1148585484301,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2014,99.1137061018797,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2015,99.1125609623652,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2016,99.1114197755495,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2017,99.1102920996894,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2018,99.1091755535877,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2019,99.1080626668205,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2020,99.1069628063769,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2021,99.105873619579,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2022,99.1047944059839,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2023,99.1037240160958,% of population,World Bank WDI
+GB,GBR,826,United Kingdom,SH.STA.BASS.ZS,Basic sanitation access,2024,99.1026610062551,% of population,World Bank WDI

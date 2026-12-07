@@ -1,0 +1,293 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2000,126382494,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2001,129862595,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2002,133471989,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2003,137202644,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2004,141057045,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2005,145017253,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2006,149077334,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2007,153267261,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2008,157595014,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2009,162049464,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2010,166642886,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2011,171379598,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2012,176200625,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2013,181049443,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2014,185896915,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2015,190671878,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2016,195443700,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2017,200254579,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2018,204938755,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2019,209485641,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2020,213996181,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2021,218529286,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2022,223150896,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2023,227882945,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2024,232679478,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.TOTL,Population,2025,237527782,people,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.7373767129489,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2001,43.741225268682,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2002,43.7819674050934,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2003,43.8459139903823,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2004,43.9136942787934,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2005,43.9921105663472,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2006,44.0888218596961,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2007,44.1836870823965,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2008,44.274882643178,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2009,44.3601791240729,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2010,44.4190640229883,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2011,44.4508967877579,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2012,44.4632626713534,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2013,44.4528313185697,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2014,44.4126646749356,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2015,44.3206336384855,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2016,44.1420861864568,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2017,43.8805787404257,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2018,43.5736689811882,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2019,43.2268011629494,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2020,42.8257357546021,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2021,42.3946991196532,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2022,41.9524339305195,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2023,41.4922288282697,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2024,41.0138455377957,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.0014.TO.ZS,Ages 0–14,2025,40.5197233739162,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.03726044526388,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.02937309634608,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.02336171458178,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.01958829955351,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.01684967241445,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.01410100833278,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.01149067708539,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.01012523476883,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.01060603351322,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.01243205593077,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.01437051148517,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.01413037219906,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.00965845895739,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2013,2.99780844948526,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2014,2.98148896123424,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2015,2.97028437512951,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2016,2.96529179502844,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2017,2.96343761248884,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2018,2.96648528719345,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2019,2.97488504235954,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2020,2.98131138144003,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2021,2.99033900886324,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.00794221997644,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.02816298955589,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.04866208065127,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.06953631021894,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2000,43.2785051250243,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2001,44.1262421418539,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2002,44.9793025536893,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2003,45.8372080921761,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2004,46.6994804889599,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2005,47.5656414756863,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2006,48.424271994461,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2007,49.2357987173198,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2008,50.0505212312351,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2009,50.86453484762,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2010,51.6778188255446,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2011,52.490352424079,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2012,53.302114902293,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2013,54.1130855192568,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2014,54.9232435340404,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2015,55.7325682057138,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2016,56.541038793347,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2017,57.3486345560101,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2018,58.1553347527729,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2019,58.9611186427056,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2020,59.7659654848781,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2021,60.5698545383604,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2022,61.3727650622225,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2023,62.1746763155343,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2024,62.9755675573659,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.URB.TOTL.IN.ZS,Urban population,2025,63.7754180467872,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2000,47.143,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2001,47.549,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2002,48.02,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2003,48.618,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2004,49.148,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2005,49.538,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2006,49.876,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2007,50.381,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2008,50.748,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2009,51.08,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2010,51.315,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2011,51.49,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2012,51.688,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2013,51.827,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2014,51.94,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2015,51.939,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2016,52.189,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2017,52.397,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2018,52.669,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2019,53.009,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2020,53.072,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2021,53.455,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2022,54.079,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2023,54.462,years,World Bank WDI
+NG,NGA,566,Nigeria,SP.DYN.LE00.IN,Life expectancy at birth,2024,54.635,years,World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2000,177.3,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2001,170.5,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2002,163.9,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2003,157.4,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2004,151.4,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2005,145.8,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2006,140.9,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2007,136.5,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2008,132.5,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2009,129.2,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2010,126.3,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2011,123.8,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2012,121.6,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2013,119.9,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2014,118.7,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2015,117.8,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2016,117.4,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2017,117.2,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2018,117.2,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2019,117.4,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2020,117.4,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2021,117.6,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2022,117.5,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2023,116.8,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.DYN.MORT,Under-five mortality,2024,115.6,"per 1,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2000,1136,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2001,1130,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2002,1117,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2003,1090,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2004,1075,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2005,1060,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2006,1067,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2007,1063,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2008,1081,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2009,1088,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2010,1094,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2011,1108,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2012,1124,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2013,1146,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2014,1155,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2015,1168,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2016,1155,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2017,1142,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2018,1118,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2019,1091,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2020,1065,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2021,1046,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2022,1016,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.MMRT,Maternal mortality ratio,2023,993,"per 100,000 live births",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2000,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2001,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2002,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2003,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2004,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2005,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2006,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2007,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2008,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2009,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2010,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2011,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2012,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2013,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2014,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2015,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2016,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2017,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2018,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2019,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2020,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2021,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2022,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2023,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.TBS.INCD,Tuberculosis incidence,2024,219,"per 100,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2000,1.6,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2001,1.5,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2002,1.4,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2003,1.3,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2004,1.3,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2005,1.2,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2006,1.1,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2007,1.1,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2008,1,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.93,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.88,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.84,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.76,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.67,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.62,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.59,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.52,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.48,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.46,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.42,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.37,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.33,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.28,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.26,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.21,"per 1,000 uninfected population",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.BEDS.ZS,Hospital beds,2004,0.5,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2000,0.269,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2003,0.255,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2005,0.27,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2006,0.333,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2007,0.361,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2008,0.359,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2009,0.36,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2013,0.363,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2016,0.428,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2018,0.364,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2019,0.356,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2021,0.386,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2022,0.386,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.MED.PHYS.ZS,Physicians,2023,0.38,"per 1,000 people",World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,3.1973834,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,3.18946862,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,2.49063969,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.05360985,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.63368416,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.46591949,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.25775146,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.90997243,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.69581532,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.5801971,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.29653287,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.32077932,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.35984254,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.4206934,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.34840417,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.58194995,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.64773679,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.74762511,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.09069347,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.98547053,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,3.38063431,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.07625723,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.21020174,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.19086456,% of GDP,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2000,27.9946368630353,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2001,28.0339074690086,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2002,28.6863485385753,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2003,29.3592592810807,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2004,30.053264298702,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2005,30.7689136757313,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2006,31.5068491941473,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2007,32.2676921129548,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2008,33.0520750926105,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2009,33.8602860424374,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2010,34.6931346813428,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2011,35.5499413895312,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2012,36.4309338253294,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2013,37.3360751927047,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2014,38.2655103767243,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2015,39.2193808312227,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2016,40.1973286058844,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2017,41.1997192224782,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2018,42.2262627362671,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2019,43.2767522763627,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2020,44.3511472247714,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2021,45.4491559568794,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2022,46.5706755484283,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2023,47.7155813553496,% of population,World Bank WDI
+NG,NGA,566,Nigeria,SH.STA.BASS.ZS,Basic sanitation access,2024,47.9019370619136,% of population,World Bank WDI

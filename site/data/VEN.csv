@@ -1,0 +1,270 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2000,24526708,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2001,24979922,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2002,25435671,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2003,25892703,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2004,26340838,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2005,26785804,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2006,27224686,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2007,27649363,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2008,28053696,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2009,28438298,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2010,28813101,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2011,29185212,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2012,29553826,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2013,29912198,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2014,30254079,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2015,30573972,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2016,30765720,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2017,30565323,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2018,29807592,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2019,28938098,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2020,28444077,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2021,28237826,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2022,28213017,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2023,28300854,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2024,28405543,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.TOTL,Population,2025,28516896,people,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2000,34.0311060090086,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2001,33.5866047457355,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2002,33.1367452425375,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2003,32.6827092427795,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2004,32.232854550793,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2005,31.7984151567452,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2006,31.3953593440894,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2007,31.0066257222635,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2008,30.6279482746231,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2009,30.2586937516444,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2010,29.8949755529611,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2011,29.547394234234,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2012,29.2134607340948,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2013,28.8779881705784,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2014,28.5371453548462,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2015,28.198406801707,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2016,27.9084297733252,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2017,27.7920942011296,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2018,27.9217220901306,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2019,28.0354811155868,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2020,27.831238330721,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2021,27.37666844466,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2022,26.7906588435873,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2023,26.1537708367387,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2024,25.5270054158092,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.0014.TO.ZS,Ages 0–14,2025,24.9159954154898,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.659577632677,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.74232875391542,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.82781641577295,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.92089209610731,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2004,5.01411534439413,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2005,5.11497816371273,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2006,5.22270670082292,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2007,5.3400380327026,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2008,5.4647861729164,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.59728996439942,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.73832368824168,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.88567261196651,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2012,6.03898449495195,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2013,6.19484064661514,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2014,6.35919539973436,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2015,6.53595483112237,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2016,6.7356443025607,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2017,7.00354275654894,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2018,7.39106835600809,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2019,7.84708794613938,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2020,8.26505974749928,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2021,8.63156214646269,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2022,8.98203848567557,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2023,9.33356816723623,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2024,9.67921120184184,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.POP.65UP.TO.ZS,Ages 65+,2025,10.0182554931645,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2000,88.219476430842,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2001,88.372774123042,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2002,88.4553810951083,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2003,88.522274342774,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2004,88.5835546444319,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2005,88.638673298371,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2006,88.6870816028803,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2007,88.7282308562487,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2008,88.7615723567652,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2009,88.7865574027187,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2010,88.8026372923982,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2011,88.8079278904659,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2012,88.8401868543141,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2013,88.8786817039721,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2014,88.9163913525251,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2015,88.9539804079292,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2016,88.9914428378712,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2017,89.0287726100378,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2018,89.0659636921159,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2019,89.1030100517924,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2020,89.1399056567545,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2021,89.1766444746891,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2022,89.2132204732836,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2023,89.249627620225,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2024,89.285859883201,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.URB.TOTL.IN.ZS,Urban population,2025,89.3219112298988,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2000,72.388,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2001,71.019,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2002,72.823,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2003,72.056,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2004,72.752,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2005,73.075,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2006,72.972,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2007,73.348,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2008,72.578,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2009,72.785,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2010,73.092,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2011,73.09,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2012,73.086,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2013,73.076,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2014,72.837,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2015,73.004,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2016,72.002,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.903,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2018,72.641,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2019,72.766,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2020,72.369,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2021,71.536,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.566,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.514,years,World Bank WDI
+VE,VEN,862,Venezuela,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.673,years,World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2000,21.5,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2001,20.9,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2002,20.3,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2003,19.8,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2004,19.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2005,18.5,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2006,17.9,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2007,17.4,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2008,17.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2009,17.1,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2010,17.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2011,17.4,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2012,17.6,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2013,17.9,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2014,18.3,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2015,19.1,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2016,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2017,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2018,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2019,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2020,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2021,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2022,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2023,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.DYN.MORT,Under-five mortality,2024,24.2,"per 1,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2000,86,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2001,101,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2002,87,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2003,97,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2004,94,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2005,93,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2006,96,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2007,92,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2008,103,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2009,109,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2010,110,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2011,104,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2012,113,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2013,123,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2014,133,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2015,136,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2016,162,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2017,195,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2018,205,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2019,202,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2020,207,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2021,251,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2022,219,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.MMRT,Maternal mortality ratio,2023,227,"per 100,000 live births",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2000,62,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2001,56,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2002,51,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2003,52,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2004,49,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2005,46,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2006,43,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2007,39,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2008,37,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2009,36,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2010,34,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2011,32,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2012,32,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2013,30,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2014,29,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2015,31,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2016,36,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2017,47,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2018,50,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2019,48,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2020,47,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2021,48,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2022,48,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2023,47,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.TBS.INCD,Tuberculosis incidence,2024,46,"per 100,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.39,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.44,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.51,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.56,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.56,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.41,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.19,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.11,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.12,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.13,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.14,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.15,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.16,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.18,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.19,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.2,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.21,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.23,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.24,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.26,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.29,"per 1,000 uninfected population",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2011,0.94,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2014,0.79,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2015,0.75,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2016,0.88,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2017,0.91,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2018,1.09,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2019,0.93,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.BEDS.ZS,Hospital beds,2020,0.99,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.PHYS.ZS,Physicians,2001,1.922,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.MED.PHYS.ZS,Physicians,2017,1.664,"per 1,000 people",World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,2.41691327,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,2.18563724,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.11615133,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.1022191,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,4.55045986,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,3.77611423,% of GDP,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2000,86.3991591939645,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2001,86.9444513205468,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2002,87.4897434471292,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2003,88.0350355737115,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2004,88.5803277002941,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2005,89.1256198268765,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2006,89.6709119534588,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2007,90.2162040800412,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2008,90.7614962066235,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2009,91.3067883332061,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2010,91.8520804597885,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2011,92.3973725863708,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2012,92.9426647129532,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2013,93.4879568395357,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2014,94.0332489661181,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2015,94.5785410927004,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2016,95.1238332192828,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2017,95.6691253458652,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2018,96.2144174724477,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2019,96.7597095990301,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2020,96.9860648116858,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2021,97.0023571451138,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2022,98.3955859787771,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2023,98.3955859787771,% of population,World Bank WDI
+VE,VEN,862,Venezuela,SH.STA.BASS.ZS,Basic sanitation access,2024,98.3955859787771,% of population,World Bank WDI

@@ -1,0 +1,293 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2000,11697592,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2001,11969422,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2002,12246915,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2003,12525842,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2004,12807402,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2005,13087629,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2006,13367459,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2007,13652040,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2008,13935174,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2009,14215611,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2010,14500112,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2011,14792126,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2012,15089647,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2013,15387337,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2014,15681725,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2015,15971743,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2016,16268760,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2017,16567357,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2018,16845685,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2019,17103803,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2020,17357325,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2021,17598650,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2022,17847877,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2023,18124838,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2024,18406359,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.TOTL,Population,2025,18687881,people,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2000,43.8407964647767,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2001,43.6185389737282,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2002,43.3294530365626,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2003,42.9637042748785,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2004,42.5358046854467,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2005,42.0651801050129,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2006,41.5615653491649,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2007,41.0279379492003,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2008,40.4655801212098,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2009,39.879914412402,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2010,39.2796021410179,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2011,38.6764836466538,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2012,38.0849047722887,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2013,37.5045032969479,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2014,36.9435760415388,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2015,36.4121874487963,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2016,35.8878857392942,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2017,35.3681791247693,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2018,34.8649698721067,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2019,34.3505691205216,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2020,33.8046722693539,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2021,33.2663206192998,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2022,32.7140281166214,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2023,32.1377474418736,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2024,31.5771277741567,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.0014.TO.ZS,Ages 0–14,2025,31.0259646070637,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.73815397220214,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.75274595548557,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2002,3.76116337211602,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2003,3.76724390133789,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2004,3.77312276135316,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2005,3.78118923531486,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2006,3.79306956516828,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2007,3.810862698908,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2008,3.835542347731,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2009,3.86545115788551,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2010,3.89839389177153,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2011,3.93468132757527,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2012,3.97674988608911,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2013,4.02901411631479,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2014,4.08970314171432,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2015,4.15188561448804,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2016,4.21599740853021,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2017,4.28938967150886,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2018,4.37433087464238,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2019,4.46874605807685,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2020,4.54512130915561,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2021,4.5768111594693,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2022,4.62989239560537,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2023,4.734740380431,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2024,4.84933494994855,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.POP.65UP.TO.ZS,Ages 65+,2025,4.9632752647752,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2000,43.2434755105047,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2001,44.678095600504,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2002,45.7754731938848,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2003,46.5865389722105,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2004,47.326819486636,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2005,48.0557951573834,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2006,48.7676356188334,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2007,49.4565105053665,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2008,50.1165894513633,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2009,50.7420420912045,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2010,51.3270380592706,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2011,51.8657469899423,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2012,52.3523385176,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2013,52.7809822766245,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2014,53.1458479013964,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2015,53.4411050262961,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2016,53.6609232857043,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2017,53.7994723140017,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2018,53.845962303542,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2019,54.1882267267974,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2020,54.5483167911628,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2021,54.9047071553758,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2022,55.2581228215265,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2023,55.6082319565539,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2024,55.9547027274763,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.URB.TOTL.IN.ZS,Urban population,2025,56.2972033013999,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2000,67.102,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2001,67.436,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2002,67.835,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2003,68.204,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2004,68.245,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2005,68.167,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2006,68.79,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2007,69.299,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2008,69.493,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2009,69.676,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2010,69.885,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2011,70.321,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2012,70.722,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.878,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.942,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.915,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2016,71.215,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.583,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2018,71.496,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2019,71.639,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2020,69.971,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2021,67.858,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2022,71.206,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.602,years,World Bank WDI
+GT,GTM,320,Guatemala,SP.DYN.LE00.IN,Life expectancy at birth,2024,72.746,years,World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2000,51.8,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2001,49.7,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2002,47.7,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2003,45.9,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2004,44.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2005,42.4,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2006,40.7,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2007,39.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2008,37.5,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2009,36,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2010,34.5,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2011,33.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2012,31.8,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2013,30.4,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2014,29.2,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2015,28.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2016,27,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2017,26.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2018,25.1,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2019,24.3,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2020,23.5,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2021,22.7,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2022,21.9,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2023,21.2,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.DYN.MORT,Under-five mortality,2024,20.5,"per 1,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2000,166,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2001,162,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2002,153,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2003,150,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2004,148,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2005,153,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2006,142,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2007,135,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2008,133,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2009,130,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2010,127,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2011,120,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2012,115,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2013,111,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2014,111,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2015,112,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2016,110,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2017,107,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2018,107,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2019,106,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2020,102,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2021,125,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2022,97,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.MMRT,Maternal mortality ratio,2023,94,"per 100,000 live births",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2000,28,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2001,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2002,27,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2003,24,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2004,29,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2005,33,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2006,31,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2007,26,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2008,26,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2009,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2010,26,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2011,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2012,26,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2013,24,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2014,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2015,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2016,22,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2017,23,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2018,24,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2019,24,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2020,18,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2021,20,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2022,26,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2023,29,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.TBS.INCD,Tuberculosis incidence,2024,28,"per 100,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.23,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.2,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.19,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.16,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.14,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.13,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.11,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2011,0.65,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2012,0.62,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2014,0.62,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2015,0.59,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2017,0.45,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2018,0.44,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2019,0.47,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2020,0.43,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2021,0.44,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2022,0.44,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.BEDS.ZS,Hospital beds,2023,0.45,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.PHYS.ZS,Physicians,2009,0.91,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.PHYS.ZS,Physicians,2017,0.286,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.PHYS.ZS,Physicians,2018,0.363,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.MED.PHYS.ZS,Physicians,2020,1.281,"per 1,000 people",World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.39686108,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.07023716,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.01301289,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.15306854,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,6.26182795,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,6.14826393,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.36362219,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.1918335,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.08129978,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.33938646,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.1247797,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.96306896,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,6.07316971,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.77188921,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.8885684,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,6.00602007,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,6.07008219,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,6.13563824,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,6.10662699,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,6.17443275,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,6.4591527,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,7.35698891,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,7.1678791,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,6.80241346,% of GDP,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2000,61.0672448487816,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2001,61.5616929942508,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2002,62.0451166230721,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2003,62.5094447172638,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2004,62.9581205196871,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2005,63.3959543094237,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2006,63.8233780145297,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2007,64.2408036159459,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2008,64.6483174313352,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2009,65.0451401830532,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2010,65.4325572317079,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2011,65.8097996494068,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2012,66.1775447968584,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2013,66.5388660847847,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2014,66.8936926813794,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2015,67.2424899275787,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2016,67.5843983621211,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2017,67.9199018955355,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2018,68.2489426363097,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2019,68.5709973645284,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2020,68.8862996420965,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2021,69.4621730094076,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2022,70.0349423501554,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2023,70.6041253212475,% of population,World Bank WDI
+GT,GTM,320,Guatemala,SH.STA.BASS.ZS,Basic sanitation access,2024,71.1696950985045,% of population,World Bank WDI

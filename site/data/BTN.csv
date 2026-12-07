@@ -1,0 +1,316 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2000,596863,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2001,610794,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2002,624409,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2003,637663,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2004,650544,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2005,661865,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2006,670799,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2007,678641,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2008,686351,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2009,693988,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2010,701632,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2011,709377,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2012,717279,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2013,725273,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2014,733139,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2015,740618,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2016,747866,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2017,754335,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2018,759759,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2019,764824,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2020,770006,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2021,775442,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2022,780914,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2023,786385,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2024,791524,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.TOTL,Population,2025,796682,people,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2000,38.5958754354014,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2001,37.6563639652944,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2002,36.6259427922586,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2003,35.5123823144966,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2004,34.3176369948558,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2005,33.2242729074109,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2006,32.3613836921465,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2007,31.5833408237934,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2008,30.8135117356049,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2009,30.0883444670513,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2010,29.4217624053635,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2011,28.8199363666992,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2012,28.2989406500534,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2013,27.8494442782235,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2014,27.419201939058,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2015,26.9546513857346,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2016,26.4632300438849,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2017,25.8193811896446,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2018,25.0023362671584,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2019,24.1635330481261,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2020,23.3734542328242,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2021,22.6702465627646,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2022,22.0389043871,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2023,21.461497866821,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2024,20.9093969927652,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.0014.TO.ZS,Ages 0–14,2025,20.3610853270724,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2000,3.76166725027351,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2001,3.9609885157774,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.15961666120817,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.35551039066843,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.54496195110404,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.69219199369056,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.78168215688891,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.85344976209808,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.93296802003055,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2009,5.02076404779333,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2010,5.11486078172033,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2011,5.21210865308574,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2012,5.31020334472127,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2013,5.41099696252308,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2014,5.51675363283522,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2015,5.63326843257928,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2016,5.76252965103374,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2017,5.83666795035889,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2018,5.86666298128749,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2019,5.92796512661737,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2020,6.01800505450607,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2021,6.12663882446322,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2022,6.24575417667363,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2023,6.36869980988956,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2024,6.49423991297806,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.POP.65UP.TO.ZS,Ages 65+,2025,6.62730338284496,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2000,27.5915239884015,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2001,28.282501830034,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2002,28.9630875013322,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2003,29.6328608739429,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2004,30.2914018195132,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2005,30.9379917831613,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2006,31.5664945864425,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2007,32.1738216649326,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2008,32.76371954591,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2009,33.3396804958817,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2010,33.9051967813552,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2011,34.4637606688377,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2012,35.0188644248365,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2013,35.5740003158589,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2014,36.1326606084122,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2015,36.6983375690037,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2016,37.2745234641407,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2017,37.8645544995016,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2018,38.4661892776975,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2019,39.0746823405146,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2020,39.6888839873439,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2021,40.3075199874379,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2022,40.9365143617581,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2023,41.7352457989939,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2024,42.5645249803412,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.URB.TOTL.IN.ZS,Urban population,2025,43.4301832473753,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2000,61.842,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2001,63.323,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2002,63.984,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2003,64.662,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2004,65.29,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2005,65.875,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2006,66.499,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2007,67.152,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2008,67.733,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2009,68.156,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2010,68.765,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2011,69.28,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2012,69.759,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2013,70.161,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2014,70.504,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2015,70.797,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2016,71.119,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2017,71.413,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2018,71.711,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2019,72.005,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2020,72.253,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2021,72.448,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2022,72.754,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2023,72.975,years,World Bank WDI
+BT,BTN,064,Bhutan,SP.DYN.LE00.IN,Life expectancy at birth,2024,73.262,years,World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2000,77.7,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2001,73.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2002,68.8,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2003,64.6,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2004,60.6,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2005,56.7,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2006,52.9,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2007,49.5,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2008,46.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2009,43.3,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2010,40.5,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2011,37.9,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2012,35.5,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2013,33.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2014,31.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2015,29.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2016,27.4,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2017,25.8,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2018,24.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2019,22.7,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2020,21.3,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2021,20,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2022,19,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2023,18,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.DYN.MORT,Under-five mortality,2024,17.2,"per 1,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2000,324,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2001,286,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2002,257,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2003,229,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2004,207,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2005,186,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2006,167,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2007,149,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2008,133,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2009,121,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2010,107,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2011,96,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2012,86,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2013,79,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2014,73,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2015,68,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2016,63,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2017,58,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2018,55,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2019,52,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2020,51,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2021,50,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2022,49,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.MMRT,Maternal mortality ratio,2023,47,"per 100,000 live births",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2000,667,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2001,587,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2002,598,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2003,547,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2004,512,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2005,508,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2006,429,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2007,436,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2008,393,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2009,432,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2010,474,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2011,421,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2012,363,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2013,328,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2014,307,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2015,264,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2016,298,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2017,216,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2018,213,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2019,226,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2020,201,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2021,185,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2022,171,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2023,179,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.TBS.INCD,Tuberculosis incidence,2024,191,"per 100,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.11,"per 1,000 uninfected population",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2000,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2001,1.67,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2002,1.64,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2003,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2004,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2005,1.63,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2006,1.69,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2007,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2008,1.7,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2009,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2010,1.69,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2011,1.8,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2012,1.78,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2013,1.76,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2014,1.74,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2015,1.72,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2016,1.71,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2017,1.69,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2018,1.72,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2019,2.09,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2020,2.13,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2021,2.21,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2022,2.19,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.BEDS.ZS,Hospital beds,2023,2.16,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2004,0.181,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2007,0.212,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2008,0.249,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2012,0.271,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2013,0.28,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2014,0.333,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2015,0.339,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2016,0.4,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2017,0.31,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2018,0.421,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2019,0.336,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2020,0.486,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2021,0.561,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.MED.PHYS.ZS,Physicians,2022,0.553,"per 1,000 people",World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,4.13867903,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,4.60037947,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,3.95161104,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,3.83481455,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,4.26397753,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,3.83308983,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,4.08523893,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,3.83774948,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,3.14842224,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,3.29665017,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,3.25758624,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,3.02062726,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,3.25988412,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,3.34862685,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,3.23226452,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,3.43653083,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,3.27756715,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,3.11215067,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,3.06896734,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,3.37511158,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,4.08451509,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,4.78581429,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,3.91757464,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,4.41551638,% of GDP,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2000,44.0519313998862,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2001,44.4113711801723,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2002,46.6649669760176,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2003,48.8831966104405,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2004,51.0646518155056,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2005,53.1957068456674,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2006,55.1902160222257,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2007,57.1569433731048,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2008,59.0952861405735,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2009,61.0391347142958,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2010,62.9550752421624,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2011,64.8429159627493,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2012,66.7004803420863,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2013,68.5280843950493,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2014,70.3262594115748,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2015,72.0956866215508,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2016,73.8369686889029,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2017,75.5507698570494,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2018,77.2378421749847,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2019,78.8989372535781,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2020,80.5347803811223,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2021,82.1461906791953,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2022,83.7339782184806,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2023,85.2990010822165,% of population,World Bank WDI
+BT,BTN,064,Bhutan,SH.STA.BASS.ZS,Basic sanitation access,2024,86.8421082075035,% of population,World Bank WDI

@@ -1,0 +1,317 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2000,436300,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2001,441525,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2002,446175,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2003,451630,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2004,458095,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2005,465158,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2006,472637,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2007,479993,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2008,488650,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2009,497783,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2010,506953,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2011,518347,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2012,530946,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2013,543360,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2014,556319,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2015,569604,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2016,582014,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2017,596336,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2018,607950,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2019,620001,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2020,630419,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2021,640064,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2022,653103,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2023,666430,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2024,677012,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.TOTL,Population,2025,686970,people,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2000,18.9417206926794,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2001,18.911763740474,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2002,18.8650693286229,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2003,18.7724361386161,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2004,18.6584856277227,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2005,18.5200386364638,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2006,18.3788853501838,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2007,18.2315156058051,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2008,18.0411480386633,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2009,17.8380987842906,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2010,17.6569243806783,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2011,17.3590970797402,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2012,17.0661882766187,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2013,16.9137587224523,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2014,16.746902183976,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2015,16.5619030228116,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2016,16.351674190154,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2017,16.1825193987214,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2018,16.0943659030326,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2019,16.0193368517632,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2020,15.9743861769085,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2021,15.9352870802188,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2022,15.8788481775567,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2023,15.8199242818352,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2024,15.7772392561468,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.0014.TO.ZS,Ages 0–14,2025,15.7458959355783,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2000,14.0341524651339,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2001,13.9484529197977,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2002,14.0202984619899,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2003,14.0392131693217,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2004,14.0654883148536,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2005,14.1069293143962,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2006,14.0849627590057,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2007,14.0545942907115,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2008,14.030027168217,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2009,14.0208536361383,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2010,13.9918409176011,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2011,13.958297980655,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2012,13.9654108927907,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2013,14.0256757341215,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2014,14.1251062865936,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2015,14.1954152151927,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2016,14.2424413802086,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2017,14.3068137144371,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2018,14.3776280584969,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2019,14.4700667405182,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2020,14.5852263807154,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2021,14.7153406197971,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2022,14.8424375777289,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2023,15.1061948765445,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2024,15.4763638200631,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.POP.65UP.TO.ZS,Ages 65+,2025,15.8123957037476,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2000,84.4182155177842,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2001,84.8173254067976,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2002,85.203425653095,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2003,85.5906295073034,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2004,85.9799097226846,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2005,86.3735649102561,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2006,86.7738936810355,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2007,87.1831946460401,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2008,87.6037664162874,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2009,88.0379076027949,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2010,88.48791681658,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2011,88.9562814837254,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2012,89.4405768017292,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2013,89.9413746679705,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2014,90.4577807676859,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2015,90.9893679353068,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2016,91.5357090052649,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2017,92.0963768119916,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2018,92.6709441899184,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2019,93.2589839734767,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2020,93.8600689970981,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2021,94.5861743396533,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2022,94.7605400940185,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2023,94.8015300320787,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2024,94.8438702866393,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.URB.TOTL.IN.ZS,Urban population,2025,94.8841729598587,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2000,77.8731707317073,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2001,77.8243902439025,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2002,77.9658536585366,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2003,77.7268292682927,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2004,79.1219512195122,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2005,79.4317073170732,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2006,79.2878048780488,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2007,79.3829268292683,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2008,80.5390243902439,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2009,80.6365853658537,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2010,80.6317073170732,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2011,80.9878048780488,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2012,81.3926829268293,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2013,81.8,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2014,82.2292682926829,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2015,82.2926829268293,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2016,82.6853658536585,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2017,82.0951219512195,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2018,82.2951219512195,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2019,82.6390243902439,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2020,82.1439024390244,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2021,82.5975609756098,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2022,82.9463414634147,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2023,83.309756097561,years,World Bank WDI
+LU,LUX,442,Luxembourg,SP.DYN.LE00.IN,Life expectancy at birth,2024,83.1951219512195,years,World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2000,4.7,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2001,4.4,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2002,4.2,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2003,3.9,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2004,3.7,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2005,3.5,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2006,3.3,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2007,3.1,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2008,3,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2009,2.9,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2010,2.8,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2011,2.7,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2012,2.7,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2013,2.6,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2014,2.6,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2015,2.5,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2016,2.5,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2017,2.5,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2018,2.4,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2019,2.4,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2020,2.4,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2021,2.3,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2022,2.3,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2023,2.2,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.DYN.MORT,Under-five mortality,2024,2.2,"per 1,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2000,18,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2001,19,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2002,17,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2003,15,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2004,17,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2005,17,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2006,16,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2007,14,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2008,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2009,15,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2010,17,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2011,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2012,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2013,15,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2014,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2015,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2016,13,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2017,15,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2018,9,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2019,12,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2020,6,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2021,6,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2022,6,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.MMRT,Maternal mortality ratio,2023,11,"per 100,000 live births",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2000,14,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2001,9.7,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2002,9.5,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2003,16,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2004,9.2,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2005,11,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2006,9.4,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2007,11,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2008,7.6,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2009,7.1,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2010,7.5,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2011,6.2,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2012,11,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2013,8.7,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2014,5.3,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2015,6.3,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2016,5.9,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2017,6.3,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2018,8.1,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2019,9,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2020,6,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2021,6.4,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2022,8.7,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2023,7.6,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.TBS.INCD,Tuberculosis incidence,2024,7.5,"per 100,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2000,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2001,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2002,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2003,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2004,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2005,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2006,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2007,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2008,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2009,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2010,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2011,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2012,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2013,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2014,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2015,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2016,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2017,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2018,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2019,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2020,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2021,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2022,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2023,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.HIV.INCD.TL.P3,New HIV infections,2024,0.1,"per 1,000 uninfected population",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2004,6.39,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2005,5.78,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2006,5.65,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2007,5.67,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2008,5.56,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2009,5.46,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2010,5.36,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2011,5.28,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2012,5.15,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2013,5.17,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2014,5.05,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2015,4.96,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2016,4.81,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2017,4.66,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2018,4.51,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2019,4.26,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2020,4.19,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2021,4.14,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2022,3.99,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.BEDS.ZS,Hospital beds,2023,3.95,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2000,2.151,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2001,2.209,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2002,2.256,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2003,2.377,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2004,2.422,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2005,2.557,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2006,2.605,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2007,2.711,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2008,2.716,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2009,2.708,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2010,2.771,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2011,2.777,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2012,2.807,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2013,2.83,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2014,2.882,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2015,2.908,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2016,2.884,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.MED.PHYS.ZS,Physicians,2017,2.984,"per 1,000 people",World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.92533875,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.38193941,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,6.76099968,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,6.96221447,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,7.2793355,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,7.12328196,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,6.6364212,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,6.15803099,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,6.23101091,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,6.94993162,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,6.66263008,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,5.95225334,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,5.29404306,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,5.23557377,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,5.23040915,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,5.08113575,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,5.07103872,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,5.13535357,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,5.27355194,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,5.46640301,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,5.7671175,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,5.60806084,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,5.60926914,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,5.78777981,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.XPD.CHEX.GD.ZS,Current health expenditure,2024,5.89136267,% of GDP,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2000,97.6901859875283,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2001,97.68316460089,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2002,97.6782432463947,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2003,97.6734276628199,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2004,97.6687093721814,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2005,97.6641072754687,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2006,97.6595985810241,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2007,97.6551965026452,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2008,97.6508653485568,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2009,97.646673581353,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2010,97.642561725648,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2011,97.6385453220137,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2012,97.6347032194608,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2013,97.6310682676105,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2014,97.6276041187324,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2015,97.6243035577451,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2016,97.6211680150003,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2017,97.618188396035,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2018,97.6153595742426,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2019,97.6126777405437,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2020,97.6101288941599,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2021,97.6077017276341,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2022,97.6053918019199,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2023,97.6032304799558,% of population,World Bank WDI
+LU,LUX,442,Luxembourg,SH.STA.BASS.ZS,Basic sanitation access,2024,97.6011739095936,% of population,World Bank WDI

@@ -1,0 +1,283 @@
+iso2,iso3,numeric,country,indicator_code,indicator,year,value,unit,source
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2000,2003913,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2001,2000853,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2002,1994679,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2003,1985059,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2004,1971129,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2005,1953076,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2006,1945063,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2007,1953268,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2008,1966541,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2009,1980883,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2010,1996251,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2011,2014009,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2012,2034354,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2013,2056504,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2014,2080089,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2015,2104611,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2016,2130422,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2017,2157110,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2018,2183603,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2019,2209405,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2020,2235727,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2021,2261542,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2022,2286110,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2023,2311472,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2024,2337423,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.TOTL,Population,2025,2363325,people,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2000,39.6045886223603,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2001,39.0842805543436,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2002,38.5932272811816,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2003,38.1340902547708,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2004,37.7305594915401,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2005,37.3854371258466,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2006,37.0727418784743,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2007,36.8191828209998,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2008,36.673462865372,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2009,36.595927169853,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2010,36.5415972239964,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2011,36.5198715596604,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2012,36.5173572255966,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2013,36.5339187280939,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2014,36.5848288222283,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2015,36.6271637306933,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2016,36.6129809023752,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2017,36.4940970803304,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2018,36.2917847246042,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2019,36.0717170297621,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2020,35.8421971560475,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2021,35.5971058684738,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2022,35.2967409055687,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2023,34.9236330788346,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2024,34.5192835270474,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.0014.TO.ZS,Ages 0–14,2025,34.1020668130847,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2000,4.52913874005508,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2001,4.58464464905718,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2002,4.62776216122995,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2003,4.65845213125961,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2004,4.68109900468209,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2005,4.69738504799608,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2006,4.67092959737798,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2007,4.58452076609027,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2008,4.47092241425997,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2009,4.35081223878442,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2010,4.23461278165922,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2011,4.12731522053774,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2012,4.03518659112755,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2013,3.97003847305913,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2014,3.93997564527287,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2015,3.89919944844927,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2016,3.8399903868811,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2017,3.80087158261016,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2018,3.78136501919076,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2019,3.77981769304005,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2020,3.78888025883309,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2021,3.78511652668843,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2022,3.7929706372461,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2023,3.82680387216458,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2024,3.8564059343144,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.POP.65UP.TO.ZS,Ages 65+,2025,3.88046584377219,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2000,19.3273988558381,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2001,19.8975236019886,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2002,20.4926272688562,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2003,21.1231084926925,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2004,21.7993659097494,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2005,22.5317981562788,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2006,23.3329886243114,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2007,24.2187949905661,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2008,25.1966303659683,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2009,26.2591028264855,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2010,27.4004815007995,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2011,28.6150355175921,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2012,29.8970340055453,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2013,31.2407460933407,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2014,32.6404409096604,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2015,34.0903875831861,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2016,35.5077950709441,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2017,36.5283648068846,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2018,37.569092747415,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2019,38.6040920446259,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2020,39.6329305425532,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2021,40.6551760851997,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2022,41.6703965165322,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2023,42.6781596804785,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2024,43.6780334209246,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.URB.TOTL.IN.ZS,Urban population,2025,44.6695855817109,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2000,48.783,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2001,47.153,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2002,45.95,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2003,44.921,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2004,44.039,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2005,43.611,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2006,43.182,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2007,43.66,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2008,44.304,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2009,45.055,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2010,46.045,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2011,46.93,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2012,48.235,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2013,49.547,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2014,50.786,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2015,51.83,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2016,52.908,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2017,53.874,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2018,54.638,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2019,55.249,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2020,55.133,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2021,54.209,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2022,56.812,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2023,57.375,years,World Bank WDI
+LS,LSO,426,Lesotho,SP.DYN.LE00.IN,Life expectancy at birth,2024,57.798,years,World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2000,108.3,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2001,110.3,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2002,112.1,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2003,113.2,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2004,113.9,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2005,114.6,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2006,114.7,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2007,111.9,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2008,111.6,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2009,99.1,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2010,90.9,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2011,85.2,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2012,81.4,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2013,79.3,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2014,77.6,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2015,75.1,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2016,71.4,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2017,70.1,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2018,68.8,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2019,68.1,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2020,66.3,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2021,64,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2022,62,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2023,61.3,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.DYN.MORT,Under-five mortality,2024,60,"per 1,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2000,413,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2001,465,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2002,484,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2003,508,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2004,499,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2005,549,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2006,696,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2007,891,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2008,1205,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2009,1387,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2010,1311,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2011,1210,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2012,1000,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2013,855,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2014,707,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2015,594,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2016,518,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2017,468,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2018,491,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2019,467,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2020,529,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2021,577,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2022,477,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.MMRT,Maternal mortality ratio,2023,478,"per 100,000 live births",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2000,827,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2001,923,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2002,1010,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2003,1080,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2004,1150,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2005,1200,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2006,1230,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2007,1230,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2008,1240,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2009,1230,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2010,1180,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2011,1120,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2012,1040,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2013,948,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2014,853,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2015,780,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2016,721,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2017,681,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2018,659,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2019,654,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2020,599,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2021,606,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2022,611,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2023,584,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.TBS.INCD,Tuberculosis incidence,2024,548,"per 100,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2000,18,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2001,17.4,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2002,16.9,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2003,16.9,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2004,16.6,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2005,16.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2006,16.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2007,15.8,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2008,15.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2009,14.1,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2010,12.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2011,11.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2012,11,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2013,10.8,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2014,9.9,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2015,8.7,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2016,7.1,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2017,5.9,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2018,4.7,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2019,4.2,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2020,3.7,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2021,3.1,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2022,2.5,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2023,2.3,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.HIV.INCD.TL.P3,New HIV infections,2024,1.9,"per 1,000 uninfected population",World Bank WDI
+LS,LSO,426,Lesotho,SH.MED.BEDS.ZS,Hospital beds,2006,1.3,"per 1,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.MED.PHYS.ZS,Physicians,2003,0.045,"per 1,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.MED.PHYS.ZS,Physicians,2010,0.069,"per 1,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.MED.PHYS.ZS,Physicians,2018,0.457,"per 1,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.MED.PHYS.ZS,Physicians,2022,0.235,"per 1,000 people",World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2000,5.15633392,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2001,6.59075689,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2002,5.8607502,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2003,5.33754826,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2004,5.24658537,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2005,4.67452669,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2006,5.40532398,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2007,7.22251844,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2008,7.66648197,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2009,8.9529829,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2010,7.4048481,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2011,8.99487114,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2012,9.98601341,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2013,10.97986031,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2014,9.98823929,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2015,9.25280476,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2016,9.19744301,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2017,10.52956581,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2018,11.12637329,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2019,21.92373085,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2020,10.40836906,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2021,10.66165733,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2022,12.89569187,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.XPD.CHEX.GD.ZS,Current health expenditure,2023,12.61182117,% of GDP,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2000,13.9109680595621,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2001,15.4957394207867,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2002,17.0718164332742,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2003,18.6189165343031,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2004,20.1519465673748,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2005,21.6703679710685,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2006,23.1744368605151,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2007,24.6557826139107,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2008,26.1239917400803,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2009,27.5788226829742,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2010,29.020495938413,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2011,30.4489318304881,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2012,31.8586043360402,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2013,33.2568347766841,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2014,34.6437079655808,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2015,36.0192915871812,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2016,37.3835722556357,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2017,38.7366301247734,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2018,40.0785080651777,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2019,41.4091356196007,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2020,42.7284382834052,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2021,44.0363729437393,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2022,45.3328485039477,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2023,46.6178621737328,% of population,World Bank WDI
+LS,LSO,426,Lesotho,SH.STA.BASS.ZS,Basic sanitation access,2024,47.8913481422717,% of population,World Bank WDI
