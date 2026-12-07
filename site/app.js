@@ -187,6 +187,8 @@ async function initCountry() {
   if (countrySources.unaids) more.append(link('UNAIDS country page', countrySources.unaids));
   else more.append(link('UNAIDS countries directory', sourceIndex.directories.unaids));
   more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
+  more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
+  more.append(link('City Population tables', 'https://www.citypopulation.de/'));
   more.append(link('CDC 2025 Global Health Annual Report', 'https://www.cdc.gov/global-health/media/pdfs/CDC-Global-Annual-Report-FINAL_508.pdf'));
   more.append(link('Our World in Data: burden of disease', 'https://ourworldindata.org/burden-of-disease'));
   more.append(link('IHME GBD visualizations', 'https://www.healthdata.org/data-tools-practices/interactive-data-visuals'));
