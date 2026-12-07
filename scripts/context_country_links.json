@@ -22,7 +22,8 @@
       "unhcr": "https://data.unhcr.org/en/country/arm"
     },
     "AUS": {
-      "icrc": "https://www.icrc.org/en/where-we-work/australia"
+      "icrc": "https://www.icrc.org/en/where-we-work/australia",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/australia"
     },
     "AZE": {
       "icrc": "https://www.icrc.org/en/where-we-work/azerbaijan",
@@ -70,7 +71,8 @@
     },
     "BRA": {
       "icrc": "https://www.icrc.org/en/where-we-work/brazil",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/brazil"
     },
     "BTN": {
       "wfp": "https://www.wfp.org/countries/bhutan"
@@ -82,11 +84,13 @@
       "unhcr": "https://data.unhcr.org/en/country/caf"
     },
     "CHE": {
-      "icrc": "https://www.icrc.org/en/where-we-work/switzerland"
+      "icrc": "https://www.icrc.org/en/where-we-work/switzerland",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/switzerland"
     },
     "CHN": {
       "wfp": "https://www.wfp.org/countries/china",
-      "icrc": "https://www.icrc.org/en/where-we-work/china"
+      "icrc": "https://www.icrc.org/en/where-we-work/china",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/china"
     },
     "CIV": {
       "wfp": "https://www.wfp.org/countries/cote-divoire",
@@ -151,14 +155,16 @@
       "wfp": "https://www.wfp.org/countries/ethiopia",
       "icrc": "https://www.icrc.org/en/where-we-work/ethiopia",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ethiopia",
-      "unhcr": "https://data.unhcr.org/en/country/eth"
+      "unhcr": "https://data.unhcr.org/en/country/eth",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/ethiopia"
     },
     "FJI": {
       "icrc": "https://www.icrc.org/en/where-we-work/fiji"
     },
     "FRA": {
       "icrc": "https://www.icrc.org/en/where-we-work/france",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/france"
     },
     "GAB": {
       "unhcr": "https://data.unhcr.org/en/country/gab"
@@ -216,12 +222,14 @@
     },
     "IDN": {
       "wfp": "https://www.wfp.org/countries/indonesia",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/indonesia"
     },
     "IND": {
       "wfp": "https://www.wfp.org/countries/india",
       "icrc": "https://www.icrc.org/en/where-we-work/india",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/india"
     },
     "IRL": {
       "icrc": "https://www.icrc.org/en/where-we-work/ireland"
@@ -230,7 +238,8 @@
       "wfp": "https://www.wfp.org/countries/iran-islamic-republic",
       "icrc": "https://www.icrc.org/en/where-we-work/iran",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iran",
-      "unhcr": "https://data.unhcr.org/en/country/irn"
+      "unhcr": "https://data.unhcr.org/en/country/irn",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/iran"
     },
     "IRQ": {
       "wfp": "https://www.wfp.org/countries/iraq",
@@ -239,7 +248,8 @@
       "unhcr": "https://data.unhcr.org/en/country/irq"
     },
     "ITA": {
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/italy"
     },
     "JAM": {
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/jamaica"
@@ -251,7 +261,8 @@
       "unhcr": "https://data.unhcr.org/en/country/jor"
     },
     "JPN": {
-      "icrc": "https://www.icrc.org/en/where-we-work/japan"
+      "icrc": "https://www.icrc.org/en/where-we-work/japan",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/japan"
     },
     "KAZ": {
       "icrc": "https://www.icrc.org/en/where-we-work/kazakhstan",
@@ -328,7 +339,8 @@
     "MEX": {
       "icrc": "https://www.icrc.org/en/where-we-work/mexico",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mexico",
-      "unhcr": "https://data.unhcr.org/en/country/mex"
+      "unhcr": "https://data.unhcr.org/en/country/mex",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/mexico"
     },
     "MLI": {
       "wfp": "https://www.wfp.org/countries/mali",
@@ -371,7 +383,8 @@
       "wfp": "https://www.wfp.org/countries/nigeria",
       "icrc": "https://www.icrc.org/en/where-we-work/nigeria",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nigeria",
-      "unhcr": "https://data.unhcr.org/en/country/nga"
+      "unhcr": "https://data.unhcr.org/en/country/nga",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/nigeria"
     },
     "NIC": {
       "wfp": "https://www.wfp.org/countries/nicaragua",
@@ -385,7 +398,8 @@
       "wfp": "https://www.wfp.org/countries/pakistan",
       "icrc": "https://www.icrc.org/en/where-we-work/pakistan",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/pakistan",
-      "unhcr": "https://data.unhcr.org/en/country/pak"
+      "unhcr": "https://data.unhcr.org/en/country/pak",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/pakistan"
     },
     "PAN": {
       "icrc": "https://www.icrc.org/en/where-we-work/panama",
@@ -398,7 +412,8 @@
     "PHL": {
       "wfp": "https://www.wfp.org/countries/philippines",
       "icrc": "https://www.icrc.org/en/where-we-work/philippines",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/philippines"
     },
     "PNG": {
       "icrc": "https://www.icrc.org/en/where-we-work/papua-new-guinea",
@@ -510,7 +525,8 @@
     },
     "TUR": {
       "wfp": "https://www.wfp.org/countries/turkiye",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/turkiye"
     },
     "TZA": {
       "wfp": "https://www.wfp.org/countries/tanzania",
@@ -531,7 +547,8 @@
     },
     "USA": {
       "icrc": "https://www.icrc.org/en/where-we-work/united-states-america",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/united-states"
     },
     "UZB": {
       "icrc": "https://www.icrc.org/en/where-we-work/uzbekistan",
@@ -561,6 +578,45 @@
       "wfp": "https://www.wfp.org/countries/zimbabwe",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/zimbabwe",
       "unhcr": "https://data.unhcr.org/en/country/zwe"
+    },
+    "CAN": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/canada"
+    },
+    "CHL": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/chile"
+    },
+    "ISR": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/israel"
+    },
+    "SGP": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/singapore"
+    },
+    "TWN": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/taiwan"
+    },
+    "VNM": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/vietnam"
+    },
+    "DNK": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/denmark"
+    },
+    "DEU": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/germany"
+    },
+    "NLD": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/netherlands"
+    },
+    "NOR": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/norway"
+    },
+    "ESP": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/spain"
+    },
+    "SWE": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/sweden"
+    },
+    "NZL": {
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/new-zealand"
     }
   }
 }

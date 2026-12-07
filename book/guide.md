@@ -3,7 +3,7 @@
 1. Open the [map tour](https://jltobias.github.io/JupyterLite-Country-Profiles/countries/AFG.html) and use Previous/Next at the top of the story pane to move through the 249 stops. The [country index](https://jltobias.github.io/JupyterLite-Country-Profiles/#tour) lets you jump by name, ISO-2, or ISO-3 code.
 2. Read the country narrative in the left pane beside its focused map. The flag beside the name is a CC BY 4.0 Twemoji SVG selected by its ISO-2 code.
 3. Read the Statistics tab. Every observation has its own year and indicator definition link.
-4. Use Maps and Animations to explore location and time trends. The Context tab links to Healthsites, WFP, UNHCR, ICRC, Doctors Without Borders, UNODC, local mapping groups, NGO directories, and external trade views. These are research leads rather than health statistics in the CSV.
+4. Use Maps and Animations to explore location and time trends. The Context tab links to Healthsites, Commonwealth Fund health system profiles, WFP, UNHCR, ICRC, Doctors Without Borders, UNODC, local mapping groups, NGO directories, and external trade views. These are research leads rather than health statistics in the CSV.
 5. Download the country CSV to inspect all available annual observations since 2000.
 
 Every country-tour stop has a simplified Natural Earth 1:10m outline on an OpenStreetMap basemap. The map switcher opens an embedded RustGIS view using that country's ISO-coded GeoJSON file. Where Healthsites lists a country view, the **Healthsites facilities** button opens its live facility map in the same map frame; its coverage varies and no records are bundled here. The separate global 2D map is a navigation aid at 1:110m scale, where small islands and some territories are absent.

@@ -253,6 +253,11 @@ async function initCountry() {
     link(healthsitesCountry ? `${country.name}: Healthsites facility map` : 'Healthsites global health facility map', healthsitesCountry ? `https://healthsites.io/map?country=${encodeURIComponent(healthsitesCountry)}` : 'https://healthsites.io/map'),
     link('Healthsites data license and project information', 'https://healthsites.io/about')
   );
+  $('#health-system-links').append(
+    link(countrySources.commonwealth_fund ? `${country.name}: Commonwealth Fund health system profile` : 'Commonwealth Fund health system profile directory', countrySources.commonwealth_fund || 'https://www.commonwealthfund.org/international-health-policy-center/system-profiles'),
+    link('Commonwealth Fund country comparison tool', 'https://www.commonwealthfund.org/international-health-policy-center/country-comparison-tool')
+  );
+  if (country.iso3 === 'GBR') $('#health-system-links').append(link('England health system profile (subnational)', 'https://www.commonwealthfund.org/international-health-policy-center/countries/england'));
   $('#food-security-links').append(
     link(countrySources.wfp ? `${country.name}: WFP country page` : 'WFP countries directory', countrySources.wfp || 'https://www.wfp.org/countries')
   );
@@ -324,6 +329,7 @@ async function initCountry() {
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
   more.append(link('Healthsites health facility map (ODbL)', 'https://healthsites.io/map'));
+  more.append(link('Commonwealth Fund international health system profiles', 'https://www.commonwealthfund.org/international-health-policy-center/system-profiles'));
   more.append(link('UNODC country profiles', 'https://data.unodc.org/countryprofile'));
   more.append(link('Amnesty International countries', 'https://www.amnesty.org/en/countries/'));
   more.append(link('Human Rights Watch countries', 'https://www.hrw.org/countries'));

@@ -123,7 +123,8 @@
       },
       "who": "https://data.who.int/countries/036",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/australia",
-      "icrc": "https://www.icrc.org/en/where-we-work/australia"
+      "icrc": "https://www.icrc.org/en/where-we-work/australia",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/australia"
     },
     "AUT": {
       "nso": {
@@ -290,7 +291,8 @@
       "who": "https://data.who.int/countries/076",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/brazil",
       "icrc": "https://www.icrc.org/en/where-we-work/brazil",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/brazil",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/brazil"
     },
     "IOT": {
       "nso": null,
@@ -379,7 +381,8 @@
         "url": "http://www.statcan.gc.ca/"
       },
       "who": "https://data.who.int/countries/124",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/canada"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/canada",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/canada"
     },
     "CPV": {
       "nso": {
@@ -438,7 +441,8 @@
         "url": "http://www.ine.cl/"
       },
       "who": "https://data.who.int/countries/152",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/chile"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/chile",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/chile"
     },
     "CHN": {
       "nso": {
@@ -449,7 +453,8 @@
       "who": "https://data.who.int/countries/156",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/china",
       "wfp": "https://www.wfp.org/countries/china",
-      "icrc": "https://www.icrc.org/en/where-we-work/china"
+      "icrc": "https://www.icrc.org/en/where-we-work/china",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/china"
     },
     "CXR": {
       "nso": null,
@@ -583,7 +588,8 @@
         "url": "http://www.dst.dk/"
       },
       "who": "https://data.who.int/countries/208",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/denmark"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/denmark",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/denmark"
     },
     "DJI": {
       "nso": {
@@ -694,7 +700,8 @@
       "wfp": "https://www.wfp.org/countries/ethiopia",
       "icrc": "https://www.icrc.org/en/where-we-work/ethiopia",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/ethiopia",
-      "unhcr": "https://data.unhcr.org/en/country/eth"
+      "unhcr": "https://data.unhcr.org/en/country/eth",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/ethiopia"
     },
     "FLK": {
       "nso": null,
@@ -738,7 +745,8 @@
       "who": "https://data.who.int/countries/250",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/france",
       "icrc": "https://www.icrc.org/en/where-we-work/france",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/france",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/france"
     },
     "GUF": {
       "nso": null,
@@ -793,7 +801,8 @@
         "url": "http://www.destatis.de"
       },
       "who": "https://data.who.int/countries/276",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/germany"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/germany",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/germany"
     },
     "GHA": {
       "nso": {
@@ -969,7 +978,8 @@
       "unaids": "https://www.unaids.org/en/regionscountries/countries/india",
       "wfp": "https://www.wfp.org/countries/india",
       "icrc": "https://www.icrc.org/en/where-we-work/india",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/india",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/india"
     },
     "IDN": {
       "nso": {
@@ -980,7 +990,8 @@
       "who": "https://data.who.int/countries/360",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/indonesia",
       "wfp": "https://www.wfp.org/countries/indonesia",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/indonesia",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/indonesia"
     },
     "IRN": {
       "nso": {
@@ -993,7 +1004,8 @@
       "wfp": "https://www.wfp.org/countries/iran-islamic-republic",
       "icrc": "https://www.icrc.org/en/where-we-work/iran",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/iran",
-      "unhcr": "https://data.unhcr.org/en/country/irn"
+      "unhcr": "https://data.unhcr.org/en/country/irn",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/iran"
     },
     "IRQ": {
       "nso": {
@@ -1030,7 +1042,8 @@
         "url": "http://www.cbs.gov.il"
       },
       "who": "https://data.who.int/countries/376",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/israel"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/israel",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/israel"
     },
     "ITA": {
       "nso": {
@@ -1040,7 +1053,8 @@
       },
       "who": "https://data.who.int/countries/380",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/italy",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/italy",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/italy"
     },
     "JAM": {
       "nso": {
@@ -1060,7 +1074,8 @@
       },
       "who": "https://data.who.int/countries/392",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/japan",
-      "icrc": "https://www.icrc.org/en/where-we-work/japan"
+      "icrc": "https://www.icrc.org/en/where-we-work/japan",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/japan"
     },
     "JEY": {
       "nso": null,
@@ -1357,7 +1372,8 @@
       "unaids": "https://www.unaids.org/en/regionscountries/countries/mexico",
       "icrc": "https://www.icrc.org/en/where-we-work/mexico",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/mexico",
-      "unhcr": "https://data.unhcr.org/en/country/mex"
+      "unhcr": "https://data.unhcr.org/en/country/mex",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/mexico"
     },
     "FSM": {
       "nso": {
@@ -1482,7 +1498,8 @@
         "url": "http://www.cbs.nl/"
       },
       "who": "https://data.who.int/countries/528",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/netherlands"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/netherlands",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/netherlands"
     },
     "NCL": {
       "nso": null,
@@ -1496,7 +1513,8 @@
         "url": "http://www.stats.govt.nz/"
       },
       "who": "https://data.who.int/countries/554",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/newzealand"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/newzealand",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/new-zealand"
     },
     "NIC": {
       "nso": {
@@ -1530,7 +1548,8 @@
       "wfp": "https://www.wfp.org/countries/nigeria",
       "icrc": "https://www.icrc.org/en/where-we-work/nigeria",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/nigeria",
-      "unhcr": "https://data.unhcr.org/en/country/nga"
+      "unhcr": "https://data.unhcr.org/en/country/nga",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/nigeria"
     },
     "NIU": {
       "nso": {
@@ -1578,7 +1597,8 @@
         "url": "http://www.ssb.no"
       },
       "who": "https://data.who.int/countries/578",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/norway"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/norway",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/norway"
     },
     "OMN": {
       "nso": {
@@ -1600,7 +1620,8 @@
       "wfp": "https://www.wfp.org/countries/pakistan",
       "icrc": "https://www.icrc.org/en/where-we-work/pakistan",
       "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/pakistan",
-      "unhcr": "https://data.unhcr.org/en/country/pak"
+      "unhcr": "https://data.unhcr.org/en/country/pak",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/pakistan"
     },
     "PLW": {
       "nso": {
@@ -1674,7 +1695,8 @@
       "unaids": "https://www.unaids.org/en/regionscountries/countries/philippines",
       "wfp": "https://www.wfp.org/countries/philippines",
       "icrc": "https://www.icrc.org/en/where-we-work/philippines",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/philippines",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/philippines"
     },
     "PCN": {
       "nso": null,
@@ -1831,7 +1853,8 @@
         "url": "http://www.singstat.gov.sg/"
       },
       "who": "https://data.who.int/countries/702",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/singapore"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/singapore",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/singapore"
     },
     "SXM": {
       "nso": {
@@ -1923,7 +1946,8 @@
         "url": "http://www.ine.es/"
       },
       "who": "https://data.who.int/countries/724",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/spain"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/spain",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/spain"
     },
     "LKA": {
       "nso": {
@@ -2014,7 +2038,8 @@
         "url": "http://www.scb.se/"
       },
       "who": "https://data.who.int/countries/752",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/sweden"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/sweden",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/sweden"
     },
     "CHE": {
       "nso": {
@@ -2024,7 +2049,8 @@
       },
       "who": "https://data.who.int/countries/756",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/switzerland",
-      "icrc": "https://www.icrc.org/en/where-we-work/switzerland"
+      "icrc": "https://www.icrc.org/en/where-we-work/switzerland",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/switzerland"
     },
     "SYR": {
       "nso": {
@@ -2052,7 +2078,8 @@
     "TWN": {
       "nso": null,
       "who": null,
-      "unaids": null
+      "unaids": null,
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/taiwan"
     },
     "TJK": {
       "nso": {
@@ -2183,7 +2210,8 @@
       "who": "https://data.who.int/countries/792",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/turkey",
       "wfp": "https://www.wfp.org/countries/turkiye",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/turkey",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/turkiye"
     },
     "UMI": {
       "nso": null,
@@ -2250,7 +2278,8 @@
       "who": "https://data.who.int/countries/840",
       "unaids": "https://www.unaids.org/en/regionscountries/countries/unitedstatesofamerica",
       "icrc": "https://www.icrc.org/en/where-we-work/united-states-america",
-      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states"
+      "msf": "https://www.doctorswithoutborders.org/what-we-do/where-we-work/united-states",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/united-states"
     },
     "URY": {
       "nso": {
@@ -2306,7 +2335,8 @@
         "url": "http://www.gso.gov.vn"
       },
       "who": "https://data.who.int/countries/704",
-      "unaids": "https://www.unaids.org/en/regionscountries/countries/vietnam"
+      "unaids": "https://www.unaids.org/en/regionscountries/countries/vietnam",
+      "commonwealth_fund": "https://www.commonwealthfund.org/international-health-policy-center/countries/vietnam"
     },
     "WLF": {
       "nso": null,
