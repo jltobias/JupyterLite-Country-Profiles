@@ -279,7 +279,8 @@ async function initCountry() {
   );
   $('#comparison-links').append(
     link('Gapminder: list of countries', 'https://www.gapminder.org/tag/list-of-countries/'),
-    link('Gapminder interactive tools', 'https://www.gapminder.org/tools/')
+    link('Gapminder interactive tools', 'https://www.gapminder.org/tools/'),
+    link('UN SDG country profiles', 'https://unstats.un.org/sdgs/dataportal/countryprofiles/')
   );
   $('#economic-context-links').append(
     link(`${country.name} export treemap — Harvard Atlas`, atlasTreemap),
@@ -337,6 +338,7 @@ async function initCountry() {
   more.append(link('GISCorps volunteers', 'https://www.giscorps.org/our-volunteers/'));
   more.append(link('WANGO worldwide NGO directory', 'https://www.wango.org/resources.aspx?section=ngodir'));
   more.append(link('Gapminder country list', 'https://www.gapminder.org/tag/list-of-countries/'));
+  more.append(link('UN SDG country profiles', 'https://unstats.un.org/sdgs/dataportal/countryprofiles/'));
   more.append(link('Harvard Atlas of Economic Complexity', 'https://atlas.hks.harvard.edu/data-downloads/'));
   more.append(link('OEC export geomap', oecGeomap));
   more.append(link('U.S. Census International Database', 'https://www.census.gov/programs-surveys/international-programs/about/idb.html'));
