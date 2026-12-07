@@ -126,32 +126,49 @@ function drawFocusedMap(target, country) {
   new ResizeObserver(() => map.invalidateSize({ pan: false })).observe(target);
   return map;
 }
-function initMapModes(country, map) {
+function initMapModes(country, map, healthsitesCountry) {
   const shell = $('.country-map-shell');
   const frame = $('#rustgis-map');
+  const healthsitesFrame = $('#healthsites-map');
   const osmButton = $('#osm-view');
   const rustgisButton = $('#rustgis-view');
+  const healthsitesButton = $('#healthsites-view');
   const external = $('#rustgis-external');
+  const healthsitesExternal = $('#healthsites-external');
   const boundaryUrl = new URL(`../data/boundaries/${country.iso3}.geojson`, location.href);
   const rustgisUrl = `https://web.rustgis.app/?blank&data=${encodeURIComponent(boundaryUrl.href)}&tiles=${encodeURIComponent('https://tile.openstreetmap.org/{z}/{x}/{y}.png')}`;
   external.href = rustgisUrl;
+  const healthsitesUrl = healthsitesCountry ? `https://healthsites.io/map?country=${encodeURIComponent(healthsitesCountry)}` : null;
+  if (healthsitesUrl) {
+    healthsitesButton.hidden = false;
+    healthsitesExternal.href = healthsitesUrl;
+  }
+  const setMode = mode => {
+    $('.country-tour').classList.toggle('healthsites-mode', mode === 'healthsites');
+    shell.classList.toggle('rustgis-active', mode === 'rustgis');
+    shell.classList.toggle('healthsites-active', mode === 'healthsites');
+    frame.hidden = mode !== 'rustgis';
+    healthsitesFrame.hidden = mode !== 'healthsites';
+    external.hidden = mode !== 'rustgis';
+    healthsitesExternal.hidden = mode !== 'healthsites';
+    $('.rustgis-attribution').hidden = mode !== 'rustgis';
+    $('.healthsites-attribution').hidden = mode !== 'healthsites';
+    osmButton.setAttribute('aria-pressed', String(mode === 'osm'));
+    rustgisButton.setAttribute('aria-pressed', String(mode === 'rustgis'));
+    healthsitesButton.setAttribute('aria-pressed', String(mode === 'healthsites'));
+    if (mode === 'osm') map.invalidateSize({ pan: false });
+  };
   osmButton.addEventListener('click', () => {
-    shell.classList.remove('rustgis-active');
-    frame.hidden = true;
-    external.hidden = true;
-    $('.rustgis-attribution').hidden = true;
-    osmButton.setAttribute('aria-pressed', 'true');
-    rustgisButton.setAttribute('aria-pressed', 'false');
-    map.invalidateSize({ pan: false });
+    setMode('osm');
   });
   rustgisButton.addEventListener('click', () => {
     if (!frame.getAttribute('src')) frame.src = rustgisUrl;
-    frame.hidden = false;
-    external.hidden = false;
-    $('.rustgis-attribution').hidden = false;
-    shell.classList.add('rustgis-active');
-    osmButton.setAttribute('aria-pressed', 'false');
-    rustgisButton.setAttribute('aria-pressed', 'true');
+    setMode('rustgis');
+  });
+  healthsitesButton.addEventListener('click', () => {
+    if (!healthsitesUrl) return;
+    if (!healthsitesFrame.getAttribute('src')) healthsitesFrame.src = healthsitesUrl;
+    setMode('healthsites');
   });
 }
 function link(label, href) {
@@ -186,6 +203,8 @@ async function initCountry() {
   if (!country) throw new Error('Unknown ISO code');
   const sourceIndex = await (await fetch('../data/country_sources.json')).json();
   const countrySources = sourceIndex.countries[country.iso3] || {};
+  const healthsitesIndex = await (await fetch('../data/healthsites_countries.json')).json();
+  const healthsitesCountry = healthsitesIndex.countries[country.iso3];
   $('#flag').replaceChildren(flagIcon(country.iso2)); $('#flag').setAttribute('aria-label', `${country.name} flag icon`);
   $('#country-name').textContent = country.name; $('#region-label').textContent = `${country.region} · ${country.subregion}`;
   $('#iso-label').textContent = country.iso3;
@@ -207,7 +226,7 @@ async function initCountry() {
   $('#geo-download').href = `../data/boundaries/${country.iso3}.geojson`;
   await Promise.all([getGeo(), getTourGeo()]);
   const countryMap = drawFocusedMap($('#country-map'), country);
-  initMapModes(country, countryMap);
+  initMapModes(country, countryMap, healthsitesCountry);
   $('#map-caption-note').textContent = 'OpenStreetMap + Natural Earth boundary';
   drawMap($('#detail-map'), country.iso3);
   const groups = [...new Set(Object.values(db.indicators).map(i => i.group))];
@@ -231,7 +250,7 @@ async function initCountry() {
   const atlasTreemap = `https://atlas.hks.harvard.edu/explore/treemap/?exporter=country-${Number(country.numeric)}`;
   const oecGeomap = 'https://oec.world/en/visualize/geomap?dataset=hs92&flow=export&time=2024';
   $('#health-asset-links').append(
-    link('Healthsites global health facility map', 'https://healthsites.io/map'),
+    link(healthsitesCountry ? `${country.name}: Healthsites facility map` : 'Healthsites global health facility map', healthsitesCountry ? `https://healthsites.io/map?country=${encodeURIComponent(healthsitesCountry)}` : 'https://healthsites.io/map'),
     link('Healthsites data license and project information', 'https://healthsites.io/about')
   );
   $('#food-security-links').append(

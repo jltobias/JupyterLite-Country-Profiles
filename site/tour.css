@@ -94,10 +94,10 @@ body[data-page="country"] { background: #e4efea; }
 .tour-controls span { color: #a5d8ce; font-size: .7rem; white-space: nowrap; }
 .country-map-shell { position: relative; min-width: 0; min-height: 0; overflow: hidden; background: #e5f0e9; }
 .country-map-shell #country-map { position: absolute; top: 52px; left: 0; width: 100%; height: calc(100% - 52px); background: #e5f0e9; }
-.country-map-shell #rustgis-map { position: absolute; top: 52px; left: 0; width: 100%; height: calc(100% - 52px); border: 0; background: #e5f0e9; }
+.country-map-shell #rustgis-map, .country-map-shell #healthsites-map { position: absolute; top: 52px; left: 0; width: 100%; height: calc(100% - 52px); border: 0; background: #e5f0e9; }
 .country-map-shell [hidden] { display: none !important; }
-.country-map-shell.rustgis-active #country-map { visibility: hidden; pointer-events: none; }
-.country-map-shell.rustgis-active .map-controls, .country-map-shell.rustgis-active .map-caption { display: none; }
+.country-map-shell.rustgis-active #country-map, .country-map-shell.healthsites-active #country-map { visibility: hidden; pointer-events: none; }
+.country-map-shell.rustgis-active .map-controls, .country-map-shell.rustgis-active .map-caption, .country-map-shell.rustgis-active .country-map-credit, .country-map-shell.healthsites-active .map-controls, .country-map-shell.healthsites-active .map-caption, .country-map-shell.healthsites-active .country-map-credit { display: none; }
 .country-map-shell .leaflet-container { font: inherit; }
 .map-toolbar { position: absolute; z-index: 1200; top: 0; left: 0; right: 0; height: 52px; display: flex; align-items: center; gap: 8px; padding: 0 13px; background: #f7faf8; border-bottom: 1px solid #ccdcd4; }
 .map-topline {
@@ -121,11 +121,16 @@ body[data-page="country"] { background: #e4efea; }
 .map-caption small { color: #d3e9e1; font-size: .75rem; }
 .country-map-credit { position: absolute; z-index: 800; left: 20px; bottom: 8px; margin: 0; padding: 3px 6px; border-radius: 3px; color: #314d56; background: rgba(255,255,255,.82); font-size: .65rem; }
 .rustgis-attribution { position: absolute; z-index: 850; right: 20px; bottom: 8px; margin: 0; padding: 3px 6px; border-radius: 3px; color: #314d56; background: rgba(255,255,255,.92); font-size: .65rem; }
-.rustgis-attribution a { color: #155d69; }
+.healthsites-attribution { position: absolute; z-index: 850; left: 20px; bottom: 8px; margin: 0; padding: 3px 6px; border-radius: 3px; color: #314d56; background: rgba(255,255,255,.92); font-size: .65rem; }
+.rustgis-attribution a, .healthsites-attribution a { color: #155d69; }
 .country-map-shell .leaflet-control-attribution { font-size: .65rem; }
 .country-map-credit a { color: #155d69; }
+@media (max-width: 1250px) { .map-topline { display: none; } }
 @media (max-width: 900px) {
   .country-tour { display: flex; flex-direction: column; height: calc(100dvh - 106px); min-height: 680px; }
+  .country-tour.healthsites-mode { height: auto; min-height: 0; }
+  .country-tour.healthsites-mode .story-pane { flex: 0 0 auto; height: min(53dvh, 490px); min-height: 300px; }
+  .country-tour.healthsites-mode .country-map-shell { flex: 0 0 auto; height: 650px; }
   .story-pane { flex: 0 0 53%; border-right: 0; border-bottom: 1px solid #c8d9d1; }
   .country-map-shell { flex: 1; min-height: 270px; }
   .story-scroll { padding: 20px; }
@@ -140,7 +145,7 @@ body[data-page="country"] { background: #e4efea; }
   .story-flag { flex-basis: 94px; width: 94px; height: 70px; font-size: 3.3rem; }
   .story-flag img { width: 86px; height: 64px; }
   .map-toolbar { height: 46px; padding: 0 8px; gap: 3px; }
-  .country-map-shell #country-map, .country-map-shell #rustgis-map { top: 46px; height: calc(100% - 46px); }
+  .country-map-shell #country-map, .country-map-shell #rustgis-map, .country-map-shell #healthsites-map { top: 46px; height: calc(100% - 46px); }
   .map-topline { display: none; }
   .map-mode { padding: 3px; }
   .map-mode button, .map-mode a { padding: 5px 6px; font-size: .59rem; }
@@ -149,5 +154,6 @@ body[data-page="country"] { background: #e4efea; }
   .map-caption strong { font-size: 1.15rem; }
   .country-map-credit { left: 5px; bottom: 4px; font-size: .52rem; }
   .rustgis-attribution { right: 5px; bottom: 4px; font-size: .52rem; }
+  .healthsites-attribution { left: 5px; bottom: 4px; font-size: .52rem; }
   .country-map-shell .leaflet-control-attribution { font-size: .52rem; }
 }
