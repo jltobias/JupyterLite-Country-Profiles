@@ -1,5 +1,24 @@
-# Country data lab
+# Global Health Country Profiles · Python Lab
 
-Open `country_data.ipynb` to inspect sample World Bank indicator data. The complete 249-country CSV collection is available from the atlas at `https://jltobias.github.io/JupyterLite-Country-Profiles/data/ISO3.csv` (replace `ISO3` with a three-letter code).
+Open a notebook below in **JupyterLite Lab** and run its cells from top to bottom. All 249 ISO-coded country CSVs, the atlas indicator catalog, source directory, and Natural Earth outlines are bundled in `data/` by the Pages build. The browser executes Python locally with Pyodide; the interactive map and treemap notebooks install the free Plotly package on first use and need an internet connection for that package. Edit the ISO-3 codes in examples to explore another country.
 
-Data attribution: World Bank World Development Indicators, with original source organizations listed in the atlas metadata. See the repository README and REFERENCES.md.
+| Notebook | What it shows |
+| --- | --- |
+| [01_inventory.ipynb](01_inventory.ipynb) | Snapshot inventory and indicator coverage bars |
+| [02_population_trends.ipynb](02_population_trends.ipynb) | Population trend lines |
+| [03_age_structure.ipynb](03_age_structure.ipynb) | Broad age-share stacked area |
+| [04_child_mortality.ipynb](04_child_mortality.ipynb) | Under-five mortality trends |
+| [05_burden_panels.ipynb](05_burden_panels.ipynb) | Maternal mortality and tuberculosis panels |
+| [06_spending_scatter.ipynb](06_spending_scatter.ipynb) | Health spending and life expectancy scatter |
+| [07_health_systems.ipynb](07_health_systems.ipynb) | Beds and physicians scatter |
+| [08_world_health_map.ipynb](08_world_health_map.ipynb) | Interactive world health choropleth |
+| [09_country_outline.ipynb](09_country_outline.ipynb) | Interactive country-focused outline |
+| [10_population_treemap.ipynb](10_population_treemap.ipynb) | Population treemap |
+| [11_sanitation_urban.ipynb](11_sanitation_urban.ipynb) | Sanitation and urbanization scatter |
+| [12_missingness.ipynb](12_missingness.ipynb) | Regional data-availability heatmap |
+| [13_country_sources.ipynb](13_country_sources.ipynb) | Country portals and originating agencies |
+| [country_data.ipynb](country_data.ipynb) | Original CSV starter example |
+
+The plots use the **7 December 2026 World Bank World Development Indicators snapshot**. Country coverage and observation years vary. Some notebooks compare an exact year; the world map labels each country's latest available year. Trend lines connect published annual points and do not fill gaps. A chart does not establish causality. The source directory lists research portals without importing their datasets.
+
+**Attribution:** [World Bank WDI](https://databank.worldbank.org/source/world-development-indicators), with the originating agency for each indicator in `data/countries.json`; [datasets/country-codes](https://github.com/datasets/country-codes) (ODC-PDDL); [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) (public domain) for maps. See the repository [README](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution) and [REFERENCES.md](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md) for full citations, limitations, and external-source reuse terms.

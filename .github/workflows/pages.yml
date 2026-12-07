@@ -26,8 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           cp -R site/. _site/
-          mkdir -p lite/contents/data
-          cp site/data/USA.csv site/data/IND.csv site/data/NGA.csv lite/contents/data/
+          python scripts/prepare_lite.py
       - name: Build Jupyter Book
         run: |
           jupyter-book build book

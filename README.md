@@ -13,8 +13,28 @@ An open, browser-based tour of **249 ISO 3166-1 countries and territories**. Eac
 - [Country index](site/index.html), [map tour](site/countries/AFG.html), and [exploration view](site/explore.html): responsive static pages with a searchable country list, focused country maps, a 2D world map, a rotating globe, and a comparison chart.
 - [249 country pages](site/countries/): one HTML page per ISO 3166-1 entry. For example: [United States](site/countries/USA.html), [India](site/countries/IND.html), [Nigeria](site/countries/NGA.html).
 - [Country downloads](site/data/): `ISO3.csv` files with ISO-2, ISO-3, numeric code, indicator code, year, value, unit, and source. Examples: [USA.csv](site/data/USA.csv), [IND.csv](site/data/IND.csv), [NGA.csv](site/data/NGA.csv). [countries.json](site/data/countries.json) contains the complete index, time series, indicator definitions and original source organizations; its `has_overview_geometry` field refers only to the simplified global map. [country_sources.json](site/data/country_sources.json) matches ISO codes to external country portals. [tour.geojson](site/data/tour.geojson) contains 249 ISO-keyed country and territory outlines; [boundaries/](site/data/boundaries/) has one GeoJSON file per ISO-3 code for downloads and RustGIS; [world.geojson](site/data/world.geojson) contains the simplified global map.
-- [Jupyter Book source](book/) and [JupyterLite notebook](lite/contents/country_data.ipynb).
+- [Jupyter Book source](book/) and [JupyterLite Python Lab](lite/contents/README.md) with 13 Python notebooks, plus the original CSV starter. The Pages build bundles all 249 country CSVs and local map/source metadata into the Lab.
 - [Data refresh scripts](scripts/) and [GitHub Pages workflow](.github/workflows/pages.yml).
+
+## Python notebook gallery
+
+Open an example directly in the [JupyterLite Lab](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html). The examples use the bundled public data snapshot and run in the browser.
+
+| Explore | Open in Lab |
+| --- | --- |
+| Inventory and coverage | [01](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=01_inventory.ipynb) |
+| Population trends | [02](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=02_population_trends.ipynb) |
+| Age structure | [03](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=03_age_structure.ipynb) |
+| Under-five mortality | [04](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=04_child_mortality.ipynb) |
+| Maternal mortality and TB | [05](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=05_burden_panels.ipynb) |
+| Spending and life expectancy | [06](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=06_spending_scatter.ipynb) |
+| Beds and physicians | [07](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=07_health_systems.ipynb) |
+| Interactive world health map | [08](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=08_world_health_map.ipynb) |
+| Country-focused map | [09](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=09_country_outline.ipynb) |
+| Population treemap | [10](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=10_population_treemap.ipynb) |
+| Sanitation and urbanization | [11](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=11_sanitation_urban.ipynb) |
+| Regional data availability | [12](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=12_missingness.ipynb) |
+| Country source directory | [13](https://jltobias.github.io/JupyterLite-Country-Profiles/lite/lab/index.html?path=13_country_sources.ipynb) |
 
 ## Scope and interpretation
 
@@ -92,6 +112,8 @@ python scripts/build_data.py
 python scripts/build_tour_map.py
 python scripts/build_flags.py
 python scripts/build_sources.py
+python scripts/build_notebooks.py
+python scripts/prepare_lite.py
 python -m http.server 8000 --directory site
 ```
 
