@@ -497,6 +497,7 @@ async function initCountry() {
   if (countrySources.unaids) more.append(link('UNAIDS country page', countrySources.unaids));
   else more.append(link('UNAIDS countries directory', sourceIndex.directories.unaids));
   more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
+  more.append(link('Our World in Data: malaria', 'https://ourworldindata.org/malaria'));
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
   more.append(link('Healthsites health facility map (ODbL)', 'https://healthsites.io/map'));
