@@ -459,6 +459,16 @@ async function initCountry() {
   $('#food-security-links').append(
     link(countrySources.wfp ? `${country.name}: WFP country page` : 'WFP countries directory', countrySources.wfp || 'https://www.wfp.org/countries')
   );
+  const polioHeading = document.createElement('h3'); polioHeading.textContent = 'Polio surveillance';
+  const polioNote = document.createElement('p');
+  polioNote.textContent = 'GPEI lists places with poliovirus detections in the previous 12 months and separates endemic, outbreak and imported categories. This link is for current surveillance; it does not imply that this country is on the list. Check the source for its latest update.';
+  const polioLinks = document.createElement('div'); polioLinks.className = 'resource-grid';
+  polioLinks.append(
+    link('GPEI: countries with recent poliovirus detections', 'https://polioeradication.org/about-polio/polio-infected-countries/'),
+    link('GPEI: wild poliovirus counts', 'https://polioeradication.org/wild-poliovirus-count/'),
+    link('GPEI: circulating vaccine-derived poliovirus counts', 'https://polioeradication.org/circulating-vaccine-derived-poliovirus-count/')
+  );
+  $('#food-security-links').after(polioHeading, polioNote, polioLinks);
   $('#hiv-context-links').append(
     link('UNAIDS AIDSinfo epidemic and response', 'https://aidsinfo.unaids.org/?chp=false'),
     link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'),
@@ -541,6 +551,7 @@ async function initCountry() {
   if (countrySources.unaids) more.append(link('UNAIDS country page', countrySources.unaids));
   else more.append(link('UNAIDS countries directory', sourceIndex.directories.unaids));
   more.append(link('Malaria Atlas Project data', 'https://data.malariaatlas.org/'));
+  more.append(link('GPEI: polio-infected countries, previous 12 months', 'https://polioeradication.org/about-polio/polio-infected-countries/'));
   more.append(link('Our World in Data: malaria', 'https://ourworldindata.org/malaria'));
   more.append(link('WorldPop gridded population data', 'https://www.worldpop.org/datacatalog/'));
   more.append(link('City Population tables', 'https://www.citypopulation.de/'));
