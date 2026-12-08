@@ -315,6 +315,50 @@ async function initUnaids(country) {
   $('#statistics').after(panel);
 }
 
+async function initIhme(country) {
+  let index;
+  try {
+    const response = await fetch('../data/ihme_profiles.json');
+    if (!response.ok) return;
+    index = await response.json();
+  } catch (error) { console.warn('IHME profile links unavailable', error); return; }
+  const matched = index.countries[country.iso3];
+  const button = document.createElement('button');
+  button.type = 'button'; button.dataset.tab = 'ihme'; button.setAttribute('role', 'tab');
+  button.setAttribute('aria-selected', 'false'); button.textContent = 'IHME GBD';
+  (document.querySelector('[data-tab="unaids"]') || document.querySelector('[data-tab="statistics"]')).after(button);
+
+  const panel = document.createElement('section');
+  panel.className = 'panel hidden'; panel.id = 'ihme'; panel.setAttribute('role', 'tabpanel');
+  const eyebrow = document.createElement('p'); eyebrow.className = 'eyebrow dark'; eyebrow.textContent = 'GLOBAL BURDEN OF DISEASE';
+  const heading = document.createElement('h2'); heading.textContent = `IHME GBD: ${country.name}`;
+  const intro = document.createElement('p');
+  intro.textContent = matched
+    ? `IHME lists ${matched.ihme_name} in its country-profile selector. Explore its live country visualization below, or open the official profile for population health, demographics, mortality and causes of disease.`
+    : `IHME's country-profile selector does not list a separate profile for ${country.name}. Browse the official directory for available locations.`;
+  const resources = document.createElement('div'); resources.className = 'resource-grid';
+  if (matched) resources.append(link(`Open IHME profile: ${matched.ihme_name}`, matched.url));
+  else resources.append(link('Browse IHME country profiles', index.source));
+  resources.append(link('Open GBD Compare: select a location and Treemap', index.compare));
+  resources.append(link('IHME terms and permitted uses', index.terms));
+  const views = document.createElement('p'); views.className = 'muted';
+  views.textContent = `${matched ? 'The country profile below is served live by IHME; check each chart’s dataset and year. ' : ''}GBD Compare offers treemaps, maps, plots and other views; IHME currently asks visitors to register and sign in to use that separate tool.`;
+  const rights = document.createElement('p'); rights.className = 'muted';
+  rights.textContent = 'Attribution: Institute for Health Metrics and Evaluation (IHME), University of Washington, GBD country profiles and GBD Compare; accessed 8 December 2026. IHME permits attributed noncommercial copying of profile text and visualization screenshots under CC BY-NC-ND 4.0. Downloaded GBD data have a separate noncommercial user agreement with redistribution limits. The atlas stores only official source links; the profile visualization is loaded from IHME.';
+  const download = document.createElement('a'); download.className = 'button small';
+  download.href = '../data/ihme_profiles.json'; download.download = 'ihme_profiles.json';
+  download.textContent = 'Download ISO-to-IHME profile links ↗';
+  panel.append(eyebrow, heading, intro, resources, views);
+  if (matched?.visualization_url) {
+    const frame = document.createElement('iframe');
+    frame.className = 'ihme-frame'; frame.src = matched.visualization_url;
+    frame.title = `Live IHME GBD country profile for ${matched.ihme_name}`;
+    frame.loading = 'lazy'; panel.append(frame);
+  }
+  panel.append(rights, download);
+  (document.querySelector('#unaids') || document.querySelector('#statistics')).after(panel);
+}
+
 async function initCountry() {
   const country = db.countries.find(c => c.iso3 === document.body.dataset.iso);
   if (!country) throw new Error('Unknown ISO code');
@@ -548,6 +592,7 @@ async function initCountry() {
     $(id).setAttribute('aria-label', `${id === '#prev-country' ? 'Previous' : 'Next'} country: ${other.name}`);
   }
   await initUnaids(country);
+  await initIhme(country);
   document.querySelectorAll('[data-tab]').forEach(button => button.addEventListener('click', () => {
     document.querySelectorAll('[data-tab]').forEach(b => { const on = b === button; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
     document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== button.dataset.tab));

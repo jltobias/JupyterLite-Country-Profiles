@@ -1,0 +1,1029 @@
+{
+  "source": "https://www.healthdata.org/research-analysis/health-by-location/profiles",
+  "terms": "https://www.healthdata.org/data-tools-practices/data-practices/terms-and-conditions",
+  "compare": "https://vizhub.healthdata.org/gbd-compare/",
+  "retrieved": "2026-12-08",
+  "description": "ISO-to-IHME profile and official live visualization URLs only; no IHME estimates, figures, or downloaded data are included.",
+  "countries": {
+    "AFG": {
+      "ihme_name": "Afghanistan",
+      "url": "https://www.healthdata.org/node/5381",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=160&language=41"
+    },
+    "AGO": {
+      "ihme_name": "Angola",
+      "url": "https://www.healthdata.org/node/5405",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=168&language=41"
+    },
+    "ALB": {
+      "ihme_name": "Albania",
+      "url": "https://www.healthdata.org/node/5325",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=43&language=41"
+    },
+    "AND": {
+      "ihme_name": "Andorra",
+      "url": "https://www.healthdata.org/node/5287",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=74&language=41"
+    },
+    "ARE": {
+      "ihme_name": "United Arab Emirates",
+      "url": "https://www.healthdata.org/node/5468",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=156&language=41"
+    },
+    "ARG": {
+      "ihme_name": "Argentina",
+      "url": "https://www.healthdata.org/node/5375",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=97&language=41"
+    },
+    "ARM": {
+      "ihme_name": "Armenia",
+      "url": "https://www.healthdata.org/node/5423",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=33&language=41"
+    },
+    "ASM": {
+      "ihme_name": "American Samoa",
+      "url": "https://www.healthdata.org/node/5426",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=298&language=41"
+    },
+    "ATG": {
+      "ihme_name": "Antigua and Barbuda",
+      "url": "https://www.healthdata.org/node/5382",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=105&language=41"
+    },
+    "AUS": {
+      "ihme_name": "Australia",
+      "url": "https://www.healthdata.org/node/5431",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=71&language=41"
+    },
+    "AUT": {
+      "ihme_name": "Austria",
+      "url": "https://www.healthdata.org/node/5466",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=75&language=41"
+    },
+    "AZE": {
+      "ihme_name": "Azerbaijan",
+      "url": "https://www.healthdata.org/node/5302",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=34&language=41"
+    },
+    "BDI": {
+      "ihme_name": "Burundi",
+      "url": "https://www.healthdata.org/node/5380",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=175&language=41"
+    },
+    "BEL": {
+      "ihme_name": "Belgium",
+      "url": "https://www.healthdata.org/node/5313",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=76&language=41"
+    },
+    "BEN": {
+      "ihme_name": "Benin",
+      "url": "https://www.healthdata.org/node/5409",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=200&language=41"
+    },
+    "BFA": {
+      "ihme_name": "Burkina Faso",
+      "url": "https://www.healthdata.org/node/5346",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=201&language=41"
+    },
+    "BGD": {
+      "ihme_name": "Bangladesh",
+      "url": "https://www.healthdata.org/node/5330",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=161&language=41"
+    },
+    "BGR": {
+      "ihme_name": "Bulgaria",
+      "url": "https://www.healthdata.org/node/5360",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=45&language=41"
+    },
+    "BHR": {
+      "ihme_name": "Bahrain",
+      "url": "https://www.healthdata.org/node/5411",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=140&language=41"
+    },
+    "BHS": {
+      "ihme_name": "The Bahamas",
+      "url": "https://www.healthdata.org/node/5372",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=106&language=41"
+    },
+    "BIH": {
+      "ihme_name": "Bosnia and Herzegovina",
+      "url": "https://www.healthdata.org/node/5339",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=44&language=41"
+    },
+    "BLR": {
+      "ihme_name": "Belarus",
+      "url": "https://www.healthdata.org/node/5332",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=57&language=41"
+    },
+    "BLZ": {
+      "ihme_name": "Belize",
+      "url": "https://www.healthdata.org/node/5374",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=108&language=41"
+    },
+    "BMU": {
+      "ihme_name": "Bermuda",
+      "url": "https://www.healthdata.org/node/5472",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=305&language=41"
+    },
+    "BOL": {
+      "ihme_name": "Bolivia",
+      "url": "https://www.healthdata.org/node/5469",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=121&language=41"
+    },
+    "BRA": {
+      "ihme_name": "Brazil",
+      "url": "https://www.healthdata.org/node/5479",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=135&language=41"
+    },
+    "BRB": {
+      "ihme_name": "Barbados",
+      "url": "https://www.healthdata.org/node/5328",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=107&language=41"
+    },
+    "BRN": {
+      "ihme_name": "Brunei",
+      "url": "https://www.healthdata.org/node/5312",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=66&language=41"
+    },
+    "BTN": {
+      "ihme_name": "Bhutan",
+      "url": "https://www.healthdata.org/node/5412",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=162&language=41"
+    },
+    "BWA": {
+      "ihme_name": "Botswana",
+      "url": "https://www.healthdata.org/node/5345",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=193&language=41"
+    },
+    "CAF": {
+      "ihme_name": "Central African Republic",
+      "url": "https://www.healthdata.org/node/5347",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=169&language=41"
+    },
+    "CAN": {
+      "ihme_name": "Canada",
+      "url": "https://www.healthdata.org/node/5310",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=101&language=41"
+    },
+    "CHE": {
+      "ihme_name": "Switzerland",
+      "url": "https://www.healthdata.org/node/5424",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=94&language=41"
+    },
+    "CHL": {
+      "ihme_name": "Chile",
+      "url": "https://www.healthdata.org/node/5322",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=98&language=41"
+    },
+    "CHN": {
+      "ihme_name": "China",
+      "url": "https://www.healthdata.org/node/5317",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=6&language=41"
+    },
+    "CIV": {
+      "ihme_name": "Cote d'Ivoire",
+      "url": "https://www.healthdata.org/node/5384",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=205&language=41"
+    },
+    "CMR": {
+      "ihme_name": "Cameroon",
+      "url": "https://www.healthdata.org/node/5297",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=202&language=41"
+    },
+    "COD": {
+      "ihme_name": "Democratic Republic of the Congo",
+      "url": "https://www.healthdata.org/node/5353",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=171&language=41"
+    },
+    "COG": {
+      "ihme_name": "Congo",
+      "url": "https://www.healthdata.org/node/5454",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=170&language=41"
+    },
+    "COK": {
+      "ihme_name": "Cook Islands",
+      "url": "https://www.healthdata.org/node/7701",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=320&language=41"
+    },
+    "COL": {
+      "ihme_name": "Colombia",
+      "url": "https://www.healthdata.org/node/5441",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=125&language=41"
+    },
+    "COM": {
+      "ihme_name": "Comoros",
+      "url": "https://www.healthdata.org/node/5361",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=176&language=41"
+    },
+    "CPV": {
+      "ihme_name": "Cape Verde",
+      "url": "https://www.healthdata.org/node/5435",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=203&language=41"
+    },
+    "CRI": {
+      "ihme_name": "Costa Rica",
+      "url": "https://www.healthdata.org/node/5386",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=126&language=41"
+    },
+    "CUB": {
+      "ihme_name": "Cuba",
+      "url": "https://www.healthdata.org/node/5400",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=109&language=41"
+    },
+    "CYP": {
+      "ihme_name": "Cyprus",
+      "url": "https://www.healthdata.org/node/5420",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=77&language=41"
+    },
+    "CZE": {
+      "ihme_name": "Czech Republic",
+      "url": "https://www.healthdata.org/node/5455",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=47&language=41"
+    },
+    "DEU": {
+      "ihme_name": "Germany",
+      "url": "https://www.healthdata.org/node/5286",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=81&language=41"
+    },
+    "DJI": {
+      "ihme_name": "Djibouti",
+      "url": "https://www.healthdata.org/node/5471",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=177&language=41"
+    },
+    "DMA": {
+      "ihme_name": "Dominica",
+      "url": "https://www.healthdata.org/node/5410",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=110&language=41"
+    },
+    "DNK": {
+      "ihme_name": "Denmark",
+      "url": "https://www.healthdata.org/node/5459",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=78&language=41"
+    },
+    "DOM": {
+      "ihme_name": "Dominican Republic",
+      "url": "https://www.healthdata.org/node/5326",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=111&language=41"
+    },
+    "DZA": {
+      "ihme_name": "Algeria",
+      "url": "https://www.healthdata.org/node/5369",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=139&language=41"
+    },
+    "ECU": {
+      "ihme_name": "Ecuador",
+      "url": "https://www.healthdata.org/node/5448",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=122&language=41"
+    },
+    "EGY": {
+      "ihme_name": "Egypt",
+      "url": "https://www.healthdata.org/node/5461",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=141&language=41"
+    },
+    "ERI": {
+      "ihme_name": "Eritrea",
+      "url": "https://www.healthdata.org/node/5311",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=178&language=41"
+    },
+    "ESP": {
+      "ihme_name": "Spain",
+      "url": "https://www.healthdata.org/node/5416",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=92&language=41"
+    },
+    "EST": {
+      "ihme_name": "Estonia",
+      "url": "https://www.healthdata.org/node/5370",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=58&language=41"
+    },
+    "ETH": {
+      "ihme_name": "Ethiopia",
+      "url": "https://www.healthdata.org/node/5366",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=179&language=41"
+    },
+    "FIN": {
+      "ihme_name": "Finland",
+      "url": "https://www.healthdata.org/node/5464",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=79&language=41"
+    },
+    "FJI": {
+      "ihme_name": "Fiji",
+      "url": "https://www.healthdata.org/node/5453",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=22&language=41"
+    },
+    "FRA": {
+      "ihme_name": "France",
+      "url": "https://www.healthdata.org/node/5407",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=80&language=41"
+    },
+    "FSM": {
+      "ihme_name": "Federated States of Micronesia",
+      "url": "https://www.healthdata.org/node/5385",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=25&language=41"
+    },
+    "GAB": {
+      "ihme_name": "Gabon",
+      "url": "https://www.healthdata.org/node/5465",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=173&language=41"
+    },
+    "GBR": {
+      "ihme_name": "United Kingdom",
+      "url": "https://www.healthdata.org/node/5378",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=95&language=41"
+    },
+    "GEO": {
+      "ihme_name": "Georgia",
+      "url": "https://www.healthdata.org/node/5457",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=35&language=41"
+    },
+    "GHA": {
+      "ihme_name": "Ghana",
+      "url": "https://www.healthdata.org/node/5427",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=207&language=41"
+    },
+    "GIN": {
+      "ihme_name": "Guinea",
+      "url": "https://www.healthdata.org/node/5440",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=208&language=41"
+    },
+    "GMB": {
+      "ihme_name": "The Gambia",
+      "url": "https://www.healthdata.org/node/5324",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=206&language=41"
+    },
+    "GNB": {
+      "ihme_name": "Guinea-Bissau",
+      "url": "https://www.healthdata.org/node/5351",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=209&language=41"
+    },
+    "GNQ": {
+      "ihme_name": "Equatorial Guinea",
+      "url": "https://www.healthdata.org/node/5429",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=172&language=41"
+    },
+    "GRC": {
+      "ihme_name": "Greece",
+      "url": "https://www.healthdata.org/node/5447",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=82&language=41"
+    },
+    "GRD": {
+      "ihme_name": "Grenada",
+      "url": "https://www.healthdata.org/node/5354",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=112&language=41"
+    },
+    "GRL": {
+      "ihme_name": "Greenland",
+      "url": "https://www.healthdata.org/node/5373",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=349&language=41"
+    },
+    "GTM": {
+      "ihme_name": "Guatemala",
+      "url": "https://www.healthdata.org/node/5335",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=128&language=41"
+    },
+    "GUM": {
+      "ihme_name": "Guam",
+      "url": "https://www.healthdata.org/node/5467",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=351&language=41"
+    },
+    "GUY": {
+      "ihme_name": "Guyana",
+      "url": "https://www.healthdata.org/node/5392",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=113&language=41"
+    },
+    "HND": {
+      "ihme_name": "Honduras",
+      "url": "https://www.healthdata.org/node/5294",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=129&language=41"
+    },
+    "HRV": {
+      "ihme_name": "Croatia",
+      "url": "https://www.healthdata.org/node/5470",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=46&language=41"
+    },
+    "HTI": {
+      "ihme_name": "Haiti",
+      "url": "https://www.healthdata.org/node/5377",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=114&language=41"
+    },
+    "HUN": {
+      "ihme_name": "Hungary",
+      "url": "https://www.healthdata.org/node/5438",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=48&language=41"
+    },
+    "IDN": {
+      "ihme_name": "Indonesia",
+      "url": "https://www.healthdata.org/node/5417",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=11&language=41"
+    },
+    "IND": {
+      "ihme_name": "India",
+      "url": "https://www.healthdata.org/node/5463",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=163&language=41"
+    },
+    "IRL": {
+      "ihme_name": "Ireland",
+      "url": "https://www.healthdata.org/node/5288",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=84&language=41"
+    },
+    "IRN": {
+      "ihme_name": "Iran",
+      "url": "https://www.healthdata.org/node/5449",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=142&language=41"
+    },
+    "IRQ": {
+      "ihme_name": "Iraq",
+      "url": "https://www.healthdata.org/node/5301",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=143&language=41"
+    },
+    "ISL": {
+      "ihme_name": "Iceland",
+      "url": "https://www.healthdata.org/node/5419",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=83&language=41"
+    },
+    "ISR": {
+      "ihme_name": "Israel",
+      "url": "https://www.healthdata.org/node/5304",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=85&language=41"
+    },
+    "ITA": {
+      "ihme_name": "Italy",
+      "url": "https://www.healthdata.org/node/5356",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=86&language=41"
+    },
+    "JAM": {
+      "ihme_name": "Jamaica",
+      "url": "https://www.healthdata.org/node/5421",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=115&language=41"
+    },
+    "JOR": {
+      "ihme_name": "Jordan",
+      "url": "https://www.healthdata.org/node/5383",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=144&language=41"
+    },
+    "JPN": {
+      "ihme_name": "Japan",
+      "url": "https://www.healthdata.org/node/5334",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=67&language=41"
+    },
+    "KAZ": {
+      "ihme_name": "Kazakhstan",
+      "url": "https://www.healthdata.org/node/5319",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=36&language=41"
+    },
+    "KEN": {
+      "ihme_name": "Kenya",
+      "url": "https://www.healthdata.org/node/5352",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=180&language=41"
+    },
+    "KGZ": {
+      "ihme_name": "Kyrgyzstan",
+      "url": "https://www.healthdata.org/node/5303",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=37&language=41"
+    },
+    "KHM": {
+      "ihme_name": "Cambodia",
+      "url": "https://www.healthdata.org/node/5395",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=10&language=41"
+    },
+    "KIR": {
+      "ihme_name": "Kiribati",
+      "url": "https://www.healthdata.org/node/5444",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=23&language=41"
+    },
+    "KNA": {
+      "ihme_name": "Saint Kitts and Nevis",
+      "url": "https://www.healthdata.org/node/7707",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=393&language=41"
+    },
+    "KOR": {
+      "ihme_name": "South Korea",
+      "url": "https://www.healthdata.org/node/5364",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=68&language=41"
+    },
+    "KWT": {
+      "ihme_name": "Kuwait",
+      "url": "https://www.healthdata.org/node/5344",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=145&language=41"
+    },
+    "LAO": {
+      "ihme_name": "Laos",
+      "url": "https://www.healthdata.org/node/5358",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=12&language=41"
+    },
+    "LBN": {
+      "ihme_name": "Lebanon",
+      "url": "https://www.healthdata.org/node/5474",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=146&language=41"
+    },
+    "LBR": {
+      "ihme_name": "Liberia",
+      "url": "https://www.healthdata.org/node/5415",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=210&language=41"
+    },
+    "LBY": {
+      "ihme_name": "Libya",
+      "url": "https://www.healthdata.org/node/5290",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=147&language=41"
+    },
+    "LCA": {
+      "ihme_name": "Saint Lucia",
+      "url": "https://www.healthdata.org/node/5460",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=116&language=41"
+    },
+    "LKA": {
+      "ihme_name": "Sri Lanka",
+      "url": "https://www.healthdata.org/node/5337",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=17&language=41"
+    },
+    "LSO": {
+      "ihme_name": "Lesotho",
+      "url": "https://www.healthdata.org/node/5481",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=194&language=41"
+    },
+    "LTU": {
+      "ihme_name": "Lithuania",
+      "url": "https://www.healthdata.org/node/5443",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=60&language=41"
+    },
+    "LUX": {
+      "ihme_name": "Luxembourg",
+      "url": "https://www.healthdata.org/node/5396",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=87&language=41"
+    },
+    "LVA": {
+      "ihme_name": "Latvia",
+      "url": "https://www.healthdata.org/node/5439",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=59&language=41"
+    },
+    "MAR": {
+      "ihme_name": "Morocco",
+      "url": "https://www.healthdata.org/node/5414",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=148&language=41"
+    },
+    "MCO": {
+      "ihme_name": "Principality of Monaco",
+      "url": "https://www.healthdata.org/node/7702",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=367&language=41"
+    },
+    "MDA": {
+      "ihme_name": "Moldova",
+      "url": "https://www.healthdata.org/node/5367",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=61&language=41"
+    },
+    "MDG": {
+      "ihme_name": "Madagascar",
+      "url": "https://www.healthdata.org/node/5320",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=181&language=41"
+    },
+    "MDV": {
+      "ihme_name": "Maldives",
+      "url": "https://www.healthdata.org/node/5318",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=14&language=41"
+    },
+    "MEX": {
+      "ihme_name": "Mexico",
+      "url": "https://www.healthdata.org/node/5413",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=130&language=41"
+    },
+    "MHL": {
+      "ihme_name": "Marshall Islands",
+      "url": "https://www.healthdata.org/node/5389",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=24&language=41"
+    },
+    "MKD": {
+      "ihme_name": "Macedonia",
+      "url": "https://www.healthdata.org/node/5399",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=49&language=41"
+    },
+    "MLI": {
+      "ihme_name": "Mali",
+      "url": "https://www.healthdata.org/node/5475",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=211&language=41"
+    },
+    "MLT": {
+      "ihme_name": "Malta",
+      "url": "https://www.healthdata.org/node/5477",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=88&language=41"
+    },
+    "MMR": {
+      "ihme_name": "Myanmar",
+      "url": "https://www.healthdata.org/node/5368",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=15&language=41"
+    },
+    "MNE": {
+      "ihme_name": "Montenegro",
+      "url": "https://www.healthdata.org/node/5340",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=50&language=41"
+    },
+    "MNG": {
+      "ihme_name": "Mongolia",
+      "url": "https://www.healthdata.org/node/5422",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=38&language=41"
+    },
+    "MNP": {
+      "ihme_name": "Northern Mariana Islands",
+      "url": "https://www.healthdata.org/node/5387",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=376&language=41"
+    },
+    "MOZ": {
+      "ihme_name": "Mozambique",
+      "url": "https://www.healthdata.org/node/5305",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=184&language=41"
+    },
+    "MRT": {
+      "ihme_name": "Mauritania",
+      "url": "https://www.healthdata.org/node/5437",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=212&language=41"
+    },
+    "MUS": {
+      "ihme_name": "Mauritius",
+      "url": "https://www.healthdata.org/node/5480",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=183&language=41"
+    },
+    "MWI": {
+      "ihme_name": "Malawi",
+      "url": "https://www.healthdata.org/node/5484",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=182&language=41"
+    },
+    "MYS": {
+      "ihme_name": "Malaysia",
+      "url": "https://www.healthdata.org/node/5343",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=13&language=41"
+    },
+    "NAM": {
+      "ihme_name": "Namibia",
+      "url": "https://www.healthdata.org/node/5314",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=195&language=41"
+    },
+    "NER": {
+      "ihme_name": "Niger",
+      "url": "https://www.healthdata.org/node/5402",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=213&language=41"
+    },
+    "NGA": {
+      "ihme_name": "Nigeria",
+      "url": "https://www.healthdata.org/node/5376",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=214&language=41"
+    },
+    "NIC": {
+      "ihme_name": "Nicaragua",
+      "url": "https://www.healthdata.org/node/5306",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=131&language=41"
+    },
+    "NIU": {
+      "ihme_name": "Republic of Niue",
+      "url": "https://www.healthdata.org/node/7705",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=374&language=41"
+    },
+    "NLD": {
+      "ihme_name": "Netherlands",
+      "url": "https://www.healthdata.org/node/5350",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=89&language=41"
+    },
+    "NOR": {
+      "ihme_name": "Norway",
+      "url": "https://www.healthdata.org/node/5355",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=90&language=41"
+    },
+    "NPL": {
+      "ihme_name": "Nepal",
+      "url": "https://www.healthdata.org/node/5293",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=164&language=41"
+    },
+    "NRU": {
+      "ihme_name": "Republic of Nauru",
+      "url": "https://www.healthdata.org/node/7704",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=369&language=41"
+    },
+    "NZL": {
+      "ihme_name": "New Zealand",
+      "url": "https://www.healthdata.org/node/5289",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=72&language=41"
+    },
+    "OMN": {
+      "ihme_name": "Oman",
+      "url": "https://www.healthdata.org/node/5446",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=150&language=41"
+    },
+    "PAK": {
+      "ihme_name": "Pakistan",
+      "url": "https://www.healthdata.org/node/5434",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=165&language=41"
+    },
+    "PAN": {
+      "ihme_name": "Panama",
+      "url": "https://www.healthdata.org/node/5456",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=132&language=41"
+    },
+    "PER": {
+      "ihme_name": "Peru",
+      "url": "https://www.healthdata.org/node/5442",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=123&language=41"
+    },
+    "PHL": {
+      "ihme_name": "Philippines",
+      "url": "https://www.healthdata.org/node/5309",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=16&language=41"
+    },
+    "PLW": {
+      "ihme_name": "Republic of Palau",
+      "url": "https://www.healthdata.org/node/7706",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=380&language=41"
+    },
+    "PNG": {
+      "ihme_name": "Papua New Guinea",
+      "url": "https://www.healthdata.org/node/5291",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=26&language=41"
+    },
+    "POL": {
+      "ihme_name": "Poland",
+      "url": "https://www.healthdata.org/node/5473",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=51&language=41"
+    },
+    "PRI": {
+      "ihme_name": "Puerto Rico",
+      "url": "https://www.healthdata.org/node/5393",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=385&language=41"
+    },
+    "PRK": {
+      "ihme_name": "North Korea",
+      "url": "https://www.healthdata.org/node/5388",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=7&language=41"
+    },
+    "PRT": {
+      "ihme_name": "Portugal",
+      "url": "https://www.healthdata.org/node/5315",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=91&language=41"
+    },
+    "PRY": {
+      "ihme_name": "Paraguay",
+      "url": "https://www.healthdata.org/node/5348",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=136&language=41"
+    },
+    "PSE": {
+      "ihme_name": "Palestine",
+      "url": "https://www.healthdata.org/node/5296",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=149&language=41"
+    },
+    "QAT": {
+      "ihme_name": "Qatar",
+      "url": "https://www.healthdata.org/node/5451",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=151&language=41"
+    },
+    "ROU": {
+      "ihme_name": "Romania",
+      "url": "https://www.healthdata.org/node/5482",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=52&language=41"
+    },
+    "RUS": {
+      "ihme_name": "Russia",
+      "url": "https://www.healthdata.org/node/5329",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=62&language=41"
+    },
+    "RWA": {
+      "ihme_name": "Rwanda",
+      "url": "https://www.healthdata.org/node/5298",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=185&language=41"
+    },
+    "SAU": {
+      "ihme_name": "Saudi Arabia",
+      "url": "https://www.healthdata.org/node/5406",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=152&language=41"
+    },
+    "SDN": {
+      "ihme_name": "Sudan",
+      "url": "https://www.healthdata.org/node/5357",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=522&language=41"
+    },
+    "SEN": {
+      "ihme_name": "Senegal",
+      "url": "https://www.healthdata.org/node/5308",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=216&language=41"
+    },
+    "SGP": {
+      "ihme_name": "Singapore",
+      "url": "https://www.healthdata.org/node/5363",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=69&language=41"
+    },
+    "SLB": {
+      "ihme_name": "Solomon Islands",
+      "url": "https://www.healthdata.org/node/5391",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=28&language=41"
+    },
+    "SLE": {
+      "ihme_name": "Sierra Leone",
+      "url": "https://www.healthdata.org/node/5336",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=217&language=41"
+    },
+    "SLV": {
+      "ihme_name": "El Salvador",
+      "url": "https://www.healthdata.org/node/5365",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=127&language=41"
+    },
+    "SMR": {
+      "ihme_name": "Republic of San Marino",
+      "url": "https://www.healthdata.org/node/7703",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=396&language=41"
+    },
+    "SOM": {
+      "ihme_name": "Somalia",
+      "url": "https://www.healthdata.org/node/5342",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=187&language=41"
+    },
+    "SRB": {
+      "ihme_name": "Serbia",
+      "url": "https://www.healthdata.org/node/5430",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=53&language=41"
+    },
+    "SSD": {
+      "ihme_name": "South Sudan",
+      "url": "https://www.healthdata.org/node/5321",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=435&language=41"
+    },
+    "STP": {
+      "ihme_name": "Sao Tome and Principe",
+      "url": "https://www.healthdata.org/node/5476",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=215&language=41"
+    },
+    "SUR": {
+      "ihme_name": "Suriname",
+      "url": "https://www.healthdata.org/node/5462",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=118&language=41"
+    },
+    "SVK": {
+      "ihme_name": "Slovakia",
+      "url": "https://www.healthdata.org/node/5292",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=54&language=41"
+    },
+    "SVN": {
+      "ihme_name": "Slovenia",
+      "url": "https://www.healthdata.org/node/5450",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=55&language=41"
+    },
+    "SWE": {
+      "ihme_name": "Sweden",
+      "url": "https://www.healthdata.org/node/5299",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=93&language=41"
+    },
+    "SWZ": {
+      "ihme_name": "Swaziland",
+      "url": "https://www.healthdata.org/node/5418",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=197&language=41"
+    },
+    "SYC": {
+      "ihme_name": "Seychelles",
+      "url": "https://www.healthdata.org/node/5371",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=186&language=41"
+    },
+    "SYR": {
+      "ihme_name": "Syria",
+      "url": "https://www.healthdata.org/node/5394",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=153&language=41"
+    },
+    "TCD": {
+      "ihme_name": "Chad",
+      "url": "https://www.healthdata.org/node/5338",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=204&language=41"
+    },
+    "TGO": {
+      "ihme_name": "Togo",
+      "url": "https://www.healthdata.org/node/5333",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=218&language=41"
+    },
+    "THA": {
+      "ihme_name": "Thailand",
+      "url": "https://www.healthdata.org/node/5327",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=18&language=41"
+    },
+    "TJK": {
+      "ihme_name": "Tajikistan",
+      "url": "https://www.healthdata.org/node/5403",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=39&language=41"
+    },
+    "TKL": {
+      "ihme_name": "Tokelau",
+      "url": "https://www.healthdata.org/node/7708",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=413&language=41"
+    },
+    "TKM": {
+      "ihme_name": "Turkmenistan",
+      "url": "https://www.healthdata.org/node/5408",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=40&language=41"
+    },
+    "TLS": {
+      "ihme_name": "Timor-Leste",
+      "url": "https://www.healthdata.org/node/5452",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=19&language=41"
+    },
+    "TON": {
+      "ihme_name": "Tonga",
+      "url": "https://www.healthdata.org/node/5359",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=29&language=41"
+    },
+    "TTO": {
+      "ihme_name": "Trinidad and Tobago",
+      "url": "https://www.healthdata.org/node/5401",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=119&language=41"
+    },
+    "TUN": {
+      "ihme_name": "Tunisia",
+      "url": "https://www.healthdata.org/node/5295",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=154&language=41"
+    },
+    "TUR": {
+      "ihme_name": "Türkiye",
+      "url": "https://www.healthdata.org/node/5458",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=155&language=41"
+    },
+    "TUV": {
+      "ihme_name": "Tuvalu",
+      "url": "https://www.healthdata.org/node/7709",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=416&language=41"
+    },
+    "TWN": {
+      "ihme_name": "Taiwan",
+      "url": "https://www.healthdata.org/node/5362",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=8&language=41"
+    },
+    "TZA": {
+      "ihme_name": "Tanzania",
+      "url": "https://www.healthdata.org/node/5379",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=189&language=41"
+    },
+    "UGA": {
+      "ihme_name": "Uganda",
+      "url": "https://www.healthdata.org/node/5433",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=190&language=41"
+    },
+    "UKR": {
+      "ihme_name": "Ukraine",
+      "url": "https://www.healthdata.org/node/5436",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=63&language=41"
+    },
+    "URY": {
+      "ihme_name": "Uruguay",
+      "url": "https://www.healthdata.org/node/5307",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=99&language=41"
+    },
+    "USA": {
+      "ihme_name": "United States",
+      "url": "https://www.healthdata.org/node/5390",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=102&language=41"
+    },
+    "UZB": {
+      "ihme_name": "Uzbekistan",
+      "url": "https://www.healthdata.org/node/5485",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=41&language=41"
+    },
+    "VCT": {
+      "ihme_name": "Saint Vincent and the Grenadines",
+      "url": "https://www.healthdata.org/node/5445",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=117&language=41"
+    },
+    "VEN": {
+      "ihme_name": "Venezuela",
+      "url": "https://www.healthdata.org/node/5398",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=133&language=41"
+    },
+    "VIR": {
+      "ihme_name": "Virgin Islands, U.S.",
+      "url": "https://www.healthdata.org/node/5349",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=422&language=41"
+    },
+    "VNM": {
+      "ihme_name": "Vietnam",
+      "url": "https://www.healthdata.org/node/5428",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=20&language=41"
+    },
+    "VUT": {
+      "ihme_name": "Vanuatu",
+      "url": "https://www.healthdata.org/node/5397",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=30&language=41"
+    },
+    "WSM": {
+      "ihme_name": "Samoa",
+      "url": "https://www.healthdata.org/node/5316",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=27&language=41"
+    },
+    "YEM": {
+      "ihme_name": "Yemen",
+      "url": "https://www.healthdata.org/node/5478",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=157&language=41"
+    },
+    "ZAF": {
+      "ihme_name": "South Africa",
+      "url": "https://www.healthdata.org/node/5331",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=196&language=41"
+    },
+    "ZMB": {
+      "ihme_name": "Zambia",
+      "url": "https://www.healthdata.org/node/5425",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=191&language=41"
+    },
+    "ZWE": {
+      "ihme_name": "Zimbabwe",
+      "url": "https://www.healthdata.org/node/5432",
+      "visualization_url": "https://vizhub.healthdata.org/country-profile/?location=198&language=41"
+    }
+  }
+}
