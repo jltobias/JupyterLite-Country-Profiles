@@ -246,6 +246,75 @@ function chart(target, series, highlight = null) {
 }
 function latest(series) { return series.length ? series[series.length - 1] : null; }
 
+async function initUnaids(country) {
+  let manifest;
+  try {
+    const response = await fetch('../data/unaids_manifest.json');
+    if (!response.ok) return;
+    manifest = await response.json();
+  } catch (error) { console.warn('UNAIDS manifest unavailable', error); return; }
+  if (!manifest.countries[country.iso3]) return;
+  let profile;
+  try {
+    const response = await fetch(`../data/unaids/${country.iso3}.json`);
+    if (!response.ok) throw new Error(`UNAIDS profile: HTTP ${response.status}`);
+    profile = await response.json();
+  } catch (error) { console.warn('UNAIDS country data unavailable', error); return; }
+  if (!profile.indicators.length) return;
+
+  const button = document.createElement('button');
+  button.type = 'button'; button.dataset.tab = 'unaids'; button.setAttribute('role', 'tab');
+  button.setAttribute('aria-selected', 'false'); button.textContent = 'UNAIDS';
+  document.querySelector('[data-tab="statistics"]').after(button);
+
+  const panel = document.createElement('section');
+  panel.className = 'panel hidden'; panel.id = 'unaids'; panel.setAttribute('role', 'tabpanel');
+  const eyebrow = document.createElement('p'); eyebrow.className = 'eyebrow dark'; eyebrow.textContent = 'HIV EPIDEMIC & RESPONSE';
+  const heading = document.createElement('h2'); heading.textContent = 'UNAIDS country data';
+  const intro = document.createElement('p'); intro.className = 'muted';
+  intro.textContent = `Selected national HIV statistics from the UNAIDS AIDSinfo ${profile.release} estimates. Each card shows its observation year. Counts and modelled estimates are rounded as displayed by UNAIDS; availability and definitions differ by indicator.`;
+  const links = document.createElement('div'); links.className = 'resource-grid';
+  links.append(
+    link('Open AIDSinfo and select this country', 'https://aidsinfo.unaids.org/?chp=false'),
+    link('UNAIDS dataset and usage guidance', 'https://aidsinfo.unaids.org/dataset')
+  );
+  const download = document.createElement('a'); download.className = 'button small';
+  download.href = `../data/unaids/${country.iso3}.json`; download.download = `${country.iso3}-unaids.json`;
+  download.textContent = 'Download this country’s selected UNAIDS data ↗';
+  const grid = document.createElement('div'); grid.className = 'stat-grid';
+  for (const item of profile.indicators) {
+    const card = document.createElement('div'); card.className = 'stat-card';
+    const label = document.createElement('div'); label.className = 'label'; label.textContent = item.label;
+    const value = document.createElement('strong');
+    value.textContent = `${item.formatted}${item.unit === 'percent' ? '%' : ''}`;
+    const detail = document.createElement('small'); detail.textContent = `${item.year} · ${item.unit === 'percent' ? 'percent' : 'people'}`;
+    card.append(label, value, detail);
+    if (item.lower && item.upper) {
+      const range = document.createElement('small');
+      range.textContent = `Lower–upper estimates: ${item.lower}–${item.upper}${item.unit === 'percent' ? '%' : ''}`;
+      card.append(range);
+    }
+    if (item.footnote) {
+      const note = document.createElement('small'); note.textContent = item.footnote; card.append(note);
+    }
+    grid.append(card);
+  }
+  panel.append(eyebrow, heading, intro, links, download, grid);
+  if (profile.new_infections_trend.length > 1) {
+    const box = document.createElement('div'); box.className = 'chart-box';
+    const title = document.createElement('h3'); title.textContent = 'New HIV infections over time';
+    const note = document.createElement('p'); note.className = 'muted';
+    note.textContent = 'Unrounded UNAIDS estimates are used for this graph, following AIDSinfo’s guidance. Model revisions can change past values.';
+    const plot = svg('svg', { viewBox: '0 0 720 250', role: 'img', 'aria-label': `New HIV infections in ${country.name} over time` });
+    chart(plot, profile.new_infections_trend);
+    box.append(title, note, plot); panel.append(box);
+  }
+  const citation = document.createElement('p'); citation.className = 'muted';
+  citation.textContent = 'Source: UNAIDS AIDSinfo, 2026 estimates download, retrieved 8 December 2026. Figures are a small selected extract; consult AIDSinfo for methods, updates and the full dataset.';
+  panel.append(citation);
+  $('#statistics').after(panel);
+}
+
 async function initCountry() {
   const country = db.countries.find(c => c.iso3 === document.body.dataset.iso);
   if (!country) throw new Error('Unknown ISO code');
@@ -347,6 +416,7 @@ async function initCountry() {
     link(countrySources.wfp ? `${country.name}: WFP country page` : 'WFP countries directory', countrySources.wfp || 'https://www.wfp.org/countries')
   );
   $('#hiv-context-links').append(
+    link('UNAIDS AIDSinfo epidemic and response', 'https://aidsinfo.unaids.org/?chp=false'),
     link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'),
     link('UNAIDS key-populations data and notes', 'https://aidsinfo.unaids.org/dataset'),
     link('PEPFAR public program data', 'https://data.pepfar.gov/'),
@@ -437,6 +507,7 @@ async function initCountry() {
   more.append(link('Human Rights Watch countries', 'https://www.hrw.org/countries'));
   more.append(link('Human Dignity Trust map of criminalisation', 'https://www.humandignitytrust.org/lgbt-the-law/map-of-criminalisation/'));
   more.append(link('UNAIDS Key Populations Atlas', 'https://kpatlas.unaids.org/'));
+  more.append(link('UNAIDS AIDSinfo country HIV data', 'https://aidsinfo.unaids.org/?chp=false'));
   more.append(link('PEPFAR public program data', 'https://data.pepfar.gov/'));
   more.append(link('amfAR PEPFAR MER database', 'https://mer.amfar.org/'));
   more.append(link('WHO country TB profile', whoTbProfile));
@@ -475,6 +546,7 @@ async function initCountry() {
     $(id).title = other.name;
     $(id).setAttribute('aria-label', `${id === '#prev-country' ? 'Previous' : 'Next'} country: ${other.name}`);
   }
+  await initUnaids(country);
   document.querySelectorAll('[data-tab]').forEach(button => button.addEventListener('click', () => {
     document.querySelectorAll('[data-tab]').forEach(b => { const on = b === button; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
     document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== button.dataset.tab));

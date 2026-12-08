@@ -28,6 +28,7 @@ jobs:
           cp -R site/. _site/
           python scripts/prepare_lite.py
           python scripts/verify_rustgis_layers.py
+          python scripts/verify_unaids.py
       - name: Build Jupyter Book
         run: |
           jupyter-book build book

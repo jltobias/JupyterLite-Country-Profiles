@@ -15,6 +15,10 @@ FOOTER = """### Sources and limits
 
 Data: [World Bank World Development Indicators](https://databank.worldbank.org/source/world-development-indicators), repository snapshot generated **7 December 2026**. Indicator metadata in `data/countries.json` identifies the originating organizations. ISO identifiers: [datasets/country-codes](https://github.com/datasets/country-codes), ODC-PDDL. Country outlines where used: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public domain. See the repository [README](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution) and [REFERENCES.md](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md) for full citations. Missing observations are left missing; visual relationships are descriptive, not causal.
 """
+UNAIDS_FOOTER = """### Sources and limits
+
+Data: [UNAIDS AIDSinfo 2026 estimates](https://aidsinfo.unaids.org/dataset), selected and retrieved 8 December 2026. [AIDSinfo guidance](https://aidsinfo.unaids.org/dataset) recommends its rounded display values for narrative reports and unrounded estimates for graphs. The repository includes only eight headline indicators and one short trend per available country; see [README](https://github.com/jltobias/JupyterLite-Country-Profiles#data-sources-and-attribution) and [REFERENCES.md](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/REFERENCES.md). Missing values are not zero; modeled estimates and past values can change between releases. Cross-country associations are descriptive, not causal.
+"""
 
 
 def cell(kind, body):
@@ -23,10 +27,10 @@ def cell(kind, body):
             **({"execution_count": None, "outputs": []} if kind == "code" else {})}
 
 
-def book(name, title, introduction, blocks):
+def book(name, title, introduction, blocks, footer=FOOTER):
     cells = [cell("markdown", f"# {title}\n\n{introduction}\n")]
     cells.extend(cell(kind, body) for kind, body in blocks)
-    cells.append(cell("markdown", FOOTER))
+    cells.append(cell("markdown", footer))
     notebook = {"cells": cells,
                 "metadata": {"kernelspec": {"display_name": "Python (Pyodide)", "language": "python", "name": "python"},
                              "language_info": {"name": "python"}},
@@ -348,6 +352,53 @@ display(pd.DataFrame([{'place': f['properties']['name'], 'GeoNames ID': f['prope
                        'feature code': f['properties']['feature_code']} for f in features]).head(15))
 """),
     ("markdown", "Place data: [GeoNames cities1000 extract](https://download.geonames.org/export/dump/cities1000.zip), downloaded 7 December 2026, [CC BY 4.0](https://download.geonames.org/export/dump/readme.txt). **Attribution: GeoNames (geonames.org).** The [selection script](https://github.com/jltobias/JupyterLite-Country-Profiles/blob/main/scripts/build_geonames.py) prioritizes the capital and then the largest places by GeoNames' population field, capped at 80 per ISO entry. Names, coordinates and population fields may be incomplete or outdated. Outlines: Natural Earth, public domain.\n")])
+
+book("15_unaids_hiv.ipynb", "15 · UNAIDS HIV country statistics",
+     "Explore the small, cited UNAIDS AIDSinfo 2026 country extract. Select any ISO-3 code listed in the manifest; absent entries have no numerical value in this selected extract.", [
+    ("code", """import json
+from pathlib import Path
+import pandas as pd
+import matplotlib.pyplot as plt
+
+root = Path('data')
+manifest = json.loads((root / 'unaids_manifest.json').read_text(encoding='utf-8'))
+print(f"Countries with selected UNAIDS estimates: {len(manifest['countries'])}")
+print(f"Selected values: {manifest['selected_values']:,} of {manifest['source_rows']:,} source rows")
+iso3 = 'KEN'  # Pick a code from manifest['countries'].
+profile = json.loads((root / 'unaids' / f'{iso3}.json').read_text(encoding='utf-8'))
+print(f"{profile['name']} ({iso3}) · UNAIDS AIDSinfo {profile['release']}")
+display(pd.DataFrame([{'indicator': i['label'], 'year': i['year'],
+                       'UNAIDS display value': i['formatted'] + ('%' if i['unit']=='percent' else ''),
+                       'lower estimate': i.get('lower'), 'upper estimate': i.get('upper')}
+                      for i in profile['indicators']]))
+"""),
+    ("code", """trend = pd.DataFrame(profile['new_infections_trend'])
+if len(trend) > 1:
+    ax = trend.plot(x='year', y='value', kind='line', marker='o', legend=False,
+                    figsize=(9, 4), color='#177c80')
+    ax.set(title=f"New HIV infections · {profile['name']}", xlabel='Year', ylabel='People (estimate)')
+    ax.grid(alpha=.25)
+    plt.tight_layout(); plt.show()
+else:
+    print('No multi-year new-infections trend in this extract.')
+"""),
+    ("code", """rows = []
+for code in manifest['countries']:
+    item = json.loads((root / 'unaids' / f'{code}.json').read_text(encoding='utf-8'))
+    values = {indicator['code']: indicator for indicator in item['indicators']}
+    art = values.get('PERCENT_PLWH')
+    viral = values.get('VIRAL_LOAD_SUPPRESSION')
+    if art and viral and art['year'] == viral['year'] == 2025:
+        rows.append({'iso3': code, 'country': item['name'],
+                     'ART coverage (%)': art['value'], 'viral suppression (%)': viral['value']})
+comparison = pd.DataFrame(rows)
+ax = comparison.plot.scatter(x='ART coverage (%)', y='viral suppression (%)',
+                             figsize=(7, 5), color='#177c80', alpha=.65)
+ax.set(title=f"UNAIDS 2025 estimates · {len(comparison)} countries")
+ax.grid(alpha=.25)
+plt.tight_layout(); plt.show()
+display(comparison.head(10))
+""")], footer=UNAIDS_FOOTER)
 
 print(f"Generated {len(CREATED)} notebooks:")
 for name, title in CREATED:

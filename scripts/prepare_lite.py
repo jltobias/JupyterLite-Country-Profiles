@@ -16,7 +16,7 @@ def main() -> None:
         raise RuntimeError(f"Expected 249 country CSVs; found {len(csv_files)}")
     for path in csv_files:
         copy2(path, TARGET / path.name)
-    for name in ("countries.json", "tour.geojson", "world.geojson", "country_sources.json", "geonames_manifest.json"):
+    for name in ("countries.json", "tour.geojson", "world.geojson", "country_sources.json", "geonames_manifest.json", "unaids_manifest.json"):
         copy2(SOURCE / name, TARGET / name)
     geo_source = SOURCE / "geonames"
     geo_target = TARGET / "geonames"
@@ -26,7 +26,15 @@ def main() -> None:
         raise RuntimeError(f"Expected 249 GeoNames country layers; found {len(geo_files)}")
     for path in geo_files:
         copy2(path, geo_target / path.name)
-    print(f"Bundled {len(csv_files)} country CSVs, {len(geo_files)} GeoNames layers, and five metadata/map files in {TARGET}")
+    unaids_source = SOURCE / "unaids"
+    unaids_target = TARGET / "unaids"
+    unaids_target.mkdir(exist_ok=True)
+    unaids_files = sorted(unaids_source.glob("[A-Z][A-Z][A-Z].json"))
+    if len(unaids_files) < 100:
+        raise RuntimeError(f"Expected more than 100 UNAIDS country extracts; found {len(unaids_files)}")
+    for path in unaids_files:
+        copy2(path, unaids_target / path.name)
+    print(f"Bundled {len(csv_files)} country CSVs, {len(geo_files)} GeoNames layers, {len(unaids_files)} UNAIDS extracts, and six metadata/map files in {TARGET}")
 
 
 if __name__ == "__main__":
